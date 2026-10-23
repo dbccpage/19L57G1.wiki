@@ -1,0 +1,36 @@
+# Source file inventory: paper
+
+Source snapshot: [`85a83ae7ce64`](https://github.com/dbccpage/19L57G1/commit/85a83ae7ce64dc2123ff218568a4ecd37e566d33), reviewed 2026-10-23. This is a source reference, not a new execution receipt or theorem certification. [Review scope](review_scope_and_findings).
+
+All **30 tracked files** in this area at the pinned snapshot. [Repository map](repository_map).
+
+- [paper/.gitkeep](https://github.com/dbccpage/19L57G1/blob/85a83ae7ce64dc2123ff218568a4ecd37e566d33/paper/.gitkeep)
+- [paper/anti_skill_inbox.md](https://github.com/dbccpage/19L57G1/blob/85a83ae7ce64dc2123ff218568a4ecd37e566d33/paper/anti_skill_inbox.md)
+- [paper/bridge_provenance.md](https://github.com/dbccpage/19L57G1/blob/85a83ae7ce64dc2123ff218568a4ecd37e566d33/paper/bridge_provenance.md)
+- [paper/candidate_measure_space.md](https://github.com/dbccpage/19L57G1/blob/85a83ae7ce64dc2123ff218568a4ecd37e566d33/paper/candidate_measure_space.md)
+- [paper/computation_declarations.md](https://github.com/dbccpage/19L57G1/blob/85a83ae7ce64dc2123ff218568a4ecd37e566d33/paper/computation_declarations.md)
+- [paper/cost_bill.md](https://github.com/dbccpage/19L57G1/blob/85a83ae7ce64dc2123ff218568a4ecd37e566d33/paper/cost_bill.md)
+- [paper/difference_interface.md](https://github.com/dbccpage/19L57G1/blob/85a83ae7ce64dc2123ff218568a4ecd37e566d33/paper/difference_interface.md)
+- [paper/endogenous_generator.md](https://github.com/dbccpage/19L57G1/blob/85a83ae7ce64dc2123ff218568a4ecd37e566d33/paper/endogenous_generator.md)
+- [paper/native_derivation_completion.md](https://github.com/dbccpage/19L57G1/blob/85a83ae7ce64dc2123ff218568a4ecd37e566d33/paper/native_derivation_completion.md)
+- [paper/native_derivation_map.md](https://github.com/dbccpage/19L57G1/blob/85a83ae7ce64dc2123ff218568a4ecd37e566d33/paper/native_derivation_map.md)
+- [paper/observer_inventory.md](https://github.com/dbccpage/19L57G1/blob/85a83ae7ce64dc2123ff218568a4ecd37e566d33/paper/observer_inventory.md)
+- [paper/paper.md](https://github.com/dbccpage/19L57G1/blob/85a83ae7ce64dc2123ff218568a4ecd37e566d33/paper/paper.md)
+- [paper/paper_change_log.md](https://github.com/dbccpage/19L57G1/blob/85a83ae7ce64dc2123ff218568a4ecd37e566d33/paper/paper_change_log.md)
+- [paper/paper_claim_ledger.md](https://github.com/dbccpage/19L57G1/blob/85a83ae7ce64dc2123ff218568a4ecd37e566d33/paper/paper_claim_ledger.md)
+- [paper/pr11_correction_ledger.md](https://github.com/dbccpage/19L57G1/blob/85a83ae7ce64dc2123ff218568a4ecd37e566d33/paper/pr11_correction_ledger.md)
+- [paper/pr_review_template.md](https://github.com/dbccpage/19L57G1/blob/85a83ae7ce64dc2123ff218568a4ecd37e566d33/paper/pr_review_template.md)
+- [paper/primitive_controller_universality.md](https://github.com/dbccpage/19L57G1/blob/85a83ae7ce64dc2123ff218568a4ecd37e566d33/paper/primitive_controller_universality.md)
+- [paper/primitive_difference.md](https://github.com/dbccpage/19L57G1/blob/85a83ae7ce64dc2123ff218568a4ecd37e566d33/paper/primitive_difference.md)
+- [paper/primitive_difference_ascent.md](https://github.com/dbccpage/19L57G1/blob/85a83ae7ce64dc2123ff218568a4ecd37e566d33/paper/primitive_difference_ascent.md)
+- [paper/primitive_difference_contact.md](https://github.com/dbccpage/19L57G1/blob/85a83ae7ce64dc2123ff218568a4ecd37e566d33/paper/primitive_difference_contact.md)
+- [paper/primitive_difference_map.md](https://github.com/dbccpage/19L57G1/blob/85a83ae7ce64dc2123ff218568a4ecd37e566d33/paper/primitive_difference_map.md)
+- [paper/primitive_difference_passage.md](https://github.com/dbccpage/19L57G1/blob/85a83ae7ce64dc2123ff218568a4ecd37e566d33/paper/primitive_difference_passage.md)
+- [paper/primitive_interpreter_boundary.md](https://github.com/dbccpage/19L57G1/blob/85a83ae7ce64dc2123ff218568a4ecd37e566d33/paper/primitive_interpreter_boundary.md)
+- [paper/refusal_as_difference.md](https://github.com/dbccpage/19L57G1/blob/85a83ae7ce64dc2123ff218568a4ecd37e566d33/paper/refusal_as_difference.md)
+- [paper/refusal_difference.md](https://github.com/dbccpage/19L57G1/blob/85a83ae7ce64dc2123ff218568a4ecd37e566d33/paper/refusal_difference.md)
+- [paper/representative_selection.md](https://github.com/dbccpage/19L57G1/blob/85a83ae7ce64dc2123ff218568a4ecd37e566d33/paper/representative_selection.md)
+- [paper/represented_progress.md](https://github.com/dbccpage/19L57G1/blob/85a83ae7ce64dc2123ff218568a4ecd37e566d33/paper/represented_progress.md)
+- [paper/skill_inbox.md](https://github.com/dbccpage/19L57G1/blob/85a83ae7ce64dc2123ff218568a4ecd37e566d33/paper/skill_inbox.md)
+- [paper/succession_declarations.md](https://github.com/dbccpage/19L57G1/blob/85a83ae7ce64dc2123ff218568a4ecd37e566d33/paper/succession_declarations.md)
+- [paper/weight_profile_contact.md](https://github.com/dbccpage/19L57G1/blob/85a83ae7ce64dc2123ff218568a4ecd37e566d33/paper/weight_profile_contact.md)
