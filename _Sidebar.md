@@ -12,6 +12,7 @@
 ## Textbook
 
 - [First steps: three cards, two questions](textbook_first_steps)
+- [Search lab: demands, repairs, ties, and replay](textbook_search_lab)
 
 - [🚀 Start Here (15s Entrance)](textbook_start_here)
 - [📚 Textbook Hub (Units 00–74)](textbook_overview)

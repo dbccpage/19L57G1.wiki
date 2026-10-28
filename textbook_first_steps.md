@@ -77,7 +77,11 @@ in an unfamiliar example. Passing software checks establishes the declared
 calculations; comprehension requires reader feedback and transfer tasks.
 No novice learning result is claimed for this route yet.
 
+When you are ready, continue to the [search lab](textbook_search_lab).
+It starts a new ledger and follows a separation demand through proposed
+repairs, costs, ties, and independently replayed events.
+
 
 ---
 
-Source snapshot: [`c1b8947ab8fe`](https://github.com/dbccpage/19L57G1/blob/c1b8947ab8febde2abeef935faa5c3cc576d0280/textbook/first_steps/README.md). Teaching examples and apparatus; `AuthorityEffect: None`.
+Source snapshot: [`b46167845cb1`](https://github.com/dbccpage/19L57G1/blob/b46167845cb13581800e62f190faa7a4fd35717c/textbook/first_steps/README.md). Teaching examples and apparatus; `AuthorityEffect: None`.

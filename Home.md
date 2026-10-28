@@ -1,6 +1,7 @@
 # Genesis: A Reader's and Developer's Guide
 
 > **Begin with one small example:** [First steps: three cards, two questions](textbook_first_steps). Five short lessons, a prediction-first explorer, and separate practice answers.
+> **Then build a witnessed distinction:** [Search lab](textbook_search_lab) follows a demand through costs, tied repairs, protected distinctions, stopping bounds, and replay.
 
 Genesis (`19L57G1`) studies what follows from an opaque seed `<>` under declared finite challenges, what has to be admitted separately, and where the evidence stops. It contains a replayable admission kernel, deterministic searches, Lean 4 proofs, claim ledgers, a complete **93-unit introductory Textbook**, and a post-seal research estate.
 

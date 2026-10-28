@@ -6,3 +6,6 @@ Core textbook and video edition: [cd3d202c5742](https://github.com/dbccpage/19L5
 
 
 First-steps edition: [b5bc0864bb87](https://github.com/dbccpage/19L57G1/commit/b5bc0864bb879bbfe79d7234e818c13f1ecae1e0). Each lesson names its source snapshot.
+
+
+Search-lab edition: [b46167845cb1](https://github.com/dbccpage/19L57G1/commit/b46167845cb13581800e62f190faa7a4fd35717c). Each route names its own source snapshot.
