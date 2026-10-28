@@ -41,7 +41,11 @@ convention are supplied. These are formal teaching models, with no new
 physical measurements. Reading time and learning outcomes remain to be
 tested with novice readers.
 
+Continue to the [Path lab](textbook_path_lab) for a visual introduction
+to points, walks, faces, and signed boundaries. It uses a separate declared
+cell calculus, with its own membership and admission rules.
+
 
 ---
 
-Source snapshot: [`5da344ccaac6`](https://github.com/dbccpage/19L57G1/blob/5da344ccaac64049acc355f79634270d6c712043/textbook/change_lab/README.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`4b22e6ca5b6d`](https://github.com/dbccpage/19L57G1/blob/4b22e6ca5b6d2c05639f9951ca088515e2386bfa/textbook/change_lab/README.md). Teaching apparatus; `AuthorityEffect: None`.

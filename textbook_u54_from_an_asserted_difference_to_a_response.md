@@ -88,8 +88,8 @@ flowchart LR
 
 1. **What it supports:** The declared passage machine keeps assertion, retention, protection, observation, and execution distinct. Under the stated obstruction hypotheses it offers repair or extension proposals. Their execution still depends on the relevant guards.
 2. **What it does not support:** The positions Nat, the Option type, and the quantifier over every cols : List (List Nat) in the zero laws are metatheory.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `5da344ccaac6`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 55 ▶](textbook_u55_the_first_graph_is_supplied_its_observer_is_created) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/5da344ccaac64049acc355f79634270d6c712043/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `4b22e6ca5b6d`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 55 ▶](textbook_u55_the_first_graph_is_supplied_its_observer_is_created) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/4b22e6ca5b6d2c05639f9951ca088515e2386bfa/textbook).
 
 </details>
 

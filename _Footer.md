@@ -13,3 +13,5 @@ Search-lab edition: [028971573532](https://github.com/dbccpage/19L57G1/commit/02
 Change-lab and Units 54–55 correction edition: [5da344ccaac6](https://github.com/dbccpage/19L57G1/commit/5da344ccaac64049acc355f79634270d6c712043). Earlier routes and videos retain their own source pins.
 
 Reasoning prerequisite and plain-language correction edition: [2eba73d1d3e4](https://github.com/dbccpage/19L57G1/commit/2eba73d1d3e432fcdebf280aaf89a5edece06b78). Earlier pages and videos retain their own source pins.
+
+Path-lab edition and Unit 54 opening correction: [4b22e6ca5b6d](https://github.com/dbccpage/19L57G1/commit/4b22e6ca5b6d2c05639f9951ca088515e2386bfa). The author’s intervening Wiki edits and earlier corrected videos are preserved.

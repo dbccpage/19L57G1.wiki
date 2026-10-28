@@ -15,6 +15,7 @@
 - [Reasoning lab: rules, witnesses, and conditions](textbook_reasoning_lab)
 - [Search lab: demands, repairs, ties, and replay](textbook_search_lab)
 - [Change lab: retention, protection, and execution](textbook_change_lab)
+- [Path lab: walks, faces, and signed boundaries](textbook_path_lab)
 
 - [🚀 Start Here (15s Entrance)](textbook_start_here)
 - [📚 Textbook Hub (Units 00–74)](textbook_overview)
