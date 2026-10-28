@@ -1,8 +1,8 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Inst 15](textbook_i15_fixing_a_partition_and_the_promised_count_refutation) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Inst 17 ▶](textbook_i17_the_interpreter_boundary_at_verdict_level)
+[◀ Inst 15](textbook_i15_fixing_a_partition_and_the_promised_count_refutation) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 17 ▶](textbook_i17_the_interpreter_boundary_at_verdict_level)
 
-`Part 2 (Institutions)` · **Part 2 · Act XII · Discovery Tax n(n-1)/2, Uncollapse & Verdict Boundary (Institutions 12–17)** · Progress: `[███████████░]` (`17 / 18`) · `AuthorityEffect: None`
+`Part 2 (Institutions)` · **Part 2 · Act XII · Discovery Tax n(n-1)/2, Uncollapse & Verdict Boundary (Institutions 12+)** · Progress: `[███████████░]` (`17 / 18`) · `AuthorityEffect: None`
 
 ---
 
@@ -18,7 +18,7 @@
 
 ## 🎬 15-Second Manim Visual (`<= 15.0s`)
 
-![Part 2 · Act XII · Discovery Tax n(n-1)/2, Uncollapse & Verdict Boundary (Institutions 12–17) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act11_probing_uncollapse_verdict.gif)
+![Part 2 · Act XII · Discovery Tax n(n-1)/2, Uncollapse & Verdict Boundary (Institutions 12+) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act11_probing_uncollapse_verdict.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act11_probing_uncollapse_verdict.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** It shows that under single-regime extension (`applyDelta`), a well-formed regime uncollapses `d, d'` only when an admitted `.newInst f args` mentions `d` or `d'`, that mentioning is not sufficient when a rule...
 2. **What it does not support:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `decide`, `by_cases` on `derivable` / `wfCtx` | `uncollapse_by_delta`, `separable_of_not_collapsed`, `separable_isApart`, `collapsed_iff_indist` | decidable instances on finite regime...
-3. **Narrowest defensible claim:** Under extension of a single regime by admissions (`applyDelta`), a collapsed pair can become separated (`uncollapse_by_delta`); on a well-formed regime, a delta keeps a collapsed pair `d, d'` collapsed unless one of its items is a `.newInst f args` mentioning `d` or `d'` (`uncollapse_only_by_mention`, `uncollapse_only_by_mention_delta`), while mentioning is not sufficient when a rule already derives every plug (`mention_not_sufficient`). Conversely, a separated pair can be collapsed again by admitting a rule (`recollapse_by_rule`) or an instance (`recollapse_by_instance`), which alters an existing view rather than only adding views (`recollapse_changes_views`) and fails `validResponse` when it collapses the target (`recollapse_not_validResponse`) or a protected requirement (`recollapse_breaks_requirement`). Under a family of regimes (`collapsedIn`), adding `r'` uncollapses a pair iff `r'` separates it (`uncollapse_family_sep_iff`), raw indices depend on presentation (`family_index_dependence`), carrying correspondence maps repairs the dependence and prevents a renamed copy from uncollapsing (`family_index_repaired`, `collapsedInR_rename_cons`), and `separable r` is a constructive apartness whose indistinguishability relation is `collapsed r` (`separable_isApart`, `collapsed_iff_indist`). (Status: `derived`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Inst 17 ▶](textbook_i17_the_interpreter_boundary_at_verdict_level) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** Under extension of a single regime by admissions (`applyDelta`), a collapsed pair can become separated (`uncollapse_by_delta`); on a well-formed regime, a delta keeps a collapsed pair `d, d'` collapsed unless one of its items is a `.newInst f args` mentioning `d` or `d'` (`uncollapse_only_by_mention`, `uncollapse_only_by_mention_delta`), while mentioning is not sufficient when a rule already derives every plug (`mention_not_sufficient`). Conversely, a separated pair can be collapsed again by admitting a rule (`recollapse_by_rule`) or an instance (`recollapse_by_instance`), which alters an existing view rather than only adding views (`recollapse_changes_views`) and fails `validResponse` when it collapses the target (`recollapse_not_validResponse`) or a protected requirement (`recollapse_breaks_requirement`). Under a family of regimes (`collapsedIn`), adding `r'` uncollapses a pair iff `r'` separates it (`uncollapse_family_sep_iff`), raw indices depend on presentation (`family_index_dependence`), carrying correspondence maps repairs the dependence and prevents a renamed copy from uncollapsing (`family_index_repaired`, `collapsedInR_rename_cons`), and `separable r` is a constructive apartness whose indistinguishability relation is `collapsed r` (`separable_isApart`, `collapsed_iff_indist`). (Status: `derived`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Inst 17 ▶](textbook_i17_the_interpreter_boundary_at_verdict_level) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -416,4 +416,4 @@ explicit admissibility hypothesis (`separable_unadmitted`).
 
 ---
 
-[◀ Inst 15](textbook_i15_fixing_a_partition_and_the_promised_count_refutation) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Inst 17 ▶](textbook_i17_the_interpreter_boundary_at_verdict_level)
+[◀ Inst 15](textbook_i15_fixing_a_partition_and_the_promised_count_refutation) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 17 ▶](textbook_i17_the_interpreter_boundary_at_verdict_level)

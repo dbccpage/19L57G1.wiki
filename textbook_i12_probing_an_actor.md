@@ -1,8 +1,8 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Inst 11](textbook_i11_same_and_apart_outcomes) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Inst 13 ▶](textbook_i13_the_probe_lower_bound)
+[◀ Inst 11](textbook_i11_same_and_apart_outcomes) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 13 ▶](textbook_i13_the_probe_lower_bound)
 
-`Part 2 (Institutions)` · **Part 2 · Act XII · Discovery Tax n(n-1)/2, Uncollapse & Verdict Boundary (Institutions 12–17)** · Progress: `[█████████░░░]` (`13 / 18`) · `AuthorityEffect: None`
+`Part 2 (Institutions)` · **Part 2 · Act XII · Discovery Tax n(n-1)/2, Uncollapse & Verdict Boundary (Institutions 12+)** · Progress: `[█████████░░░]` (`13 / 18`) · `AuthorityEffect: None`
 
 ---
 
@@ -18,7 +18,7 @@
 
 ## 🎬 15-Second Manim Visual (`<= 15.0s`)
 
-![Part 2 · Act XII · Discovery Tax n(n-1)/2, Uncollapse & Verdict Boundary (Institutions 12–17) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act11_probing_uncollapse_verdict.gif)
+![Part 2 · Act XII · Discovery Tax n(n-1)/2, Uncollapse & Verdict Boundary (Institutions 12+) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act11_probing_uncollapse_verdict.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act11_probing_uncollapse_verdict.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** It shows that an adaptive protocol `π` running for `k` steps produces a consistent transcript of length at most `k`, and cannot distinguish two actors `p` and `p'` that agree on every...
 2. **What it does not support:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `Protocol` (`Transcript → Option (Nat × Nat)`) | `run` | metatheory function choosing the next probe from...
-3. **Narrowest defensible claim:** When an adaptive protocol `π : Transcript → Option (Nat × Nat)` probes an actor `p : Nat → Nat` by asking whether `p x = p y`, the resulting transcript `run π p k` has at most `k` entries, is consistent with `p`, and is identical for any two actors `p, p'` that give the same boolean answer `decide (p x = p y)` on every asked pair (`run_congr`). Moreover, on any finite carrier `D`, tabulating every member of an institution `Q` into a finite list of pairs `encode D Q : List (List (Nat × Nat))` and decoding back via `decode` preserves signatures, the canonical representative `pQ D Q`, knowledge of every question, and information (`encoding_faithful`); and knowing any `q : Nat → Nat` is equivalent to knowing its canonical representative `pQ D [q] : D → D` (`knows_iff_knows_pQ`). (Status: `derived (probe grammar admitted; `run_congr` and table fidelity`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Inst 13 ▶](textbook_i13_the_probe_lower_bound) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** When an adaptive protocol `π : Transcript → Option (Nat × Nat)` probes an actor `p : Nat → Nat` by asking whether `p x = p y`, the resulting transcript `run π p k` has at most `k` entries, is consistent with `p`, and is identical for any two actors `p, p'` that give the same boolean answer `decide (p x = p y)` on every asked pair (`run_congr`). Moreover, on any finite carrier `D`, tabulating every member of an institution `Q` into a finite list of pairs `encode D Q : List (List (Nat × Nat))` and decoding back via `decode` preserves signatures, the canonical representative `pQ D Q`, knowledge of every question, and information (`encoding_faithful`); and knowing any `q : Nat → Nat` is equivalent to knowing its canonical representative `pQ D [q] : D → D` (`knows_iff_knows_pQ`). (Status: `derived (probe grammar admitted; `run_congr` and table fidelity`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Inst 13 ▶](textbook_i13_the_probe_lower_bound) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -381,4 +381,4 @@ actor's partition; Units 13 and 14 prove the lower and upper bounds.
 
 ---
 
-[◀ Inst 11](textbook_i11_same_and_apart_outcomes) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Inst 13 ▶](textbook_i13_the_probe_lower_bound)
+[◀ Inst 11](textbook_i11_same_and_apart_outcomes) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 13 ▶](textbook_i13_the_probe_lower_bound)

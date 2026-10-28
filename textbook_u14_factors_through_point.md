@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 13](textbook_u13_second_token_required) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 15 ▶](textbook_u15_meta_diff_without_assertion)
+[◀ Unit 13](textbook_u13_second_token_required) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 15 ▶](textbook_u15_meta_diff_without_assertion)
 
 `Part 1 (Frozen Derivation)` · **Act II · Token Erasure & Observational Collapse (Units 05–16)** · Progress: `[██░░░░░░░░░░]` (`15 / 75`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** - For every type and every two elements, factoring through the point is equivalent to equality (Genesis, derived, axiom-free). - Hence A3, as a predicate, is `a ≠ b` (book Lean `A3_is_ne`...
 2. **What it does not support:** - That inequality is *available to the object language*. The theorem is about the metatheory's `=` on a Lean type. The system of Units 01 to 13 has no equality on its...
-3. **Narrowest defensible claim:** The selection of two elements `a`, `b` of a carrier factors through the one-point carrier exactly when `a = b`. So candidate A3 for "primitive difference", non-factorization through a point, is nothing other than the metatheory's own inequality `a ≠ b`, re-expressed once functions are admitted. **Status:** derived. **Lean:** `PrimDiff.factors_through_point_iff` (`lean4/Derivation/PrimDiff.lean` lines 67-78). **Axioms:** none. **Depends on:** nothing from the regime model; this module imports nothing of it. It needs only the metatheory's types, functions and equality (Unit 00). (Status: `derived`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Unit 15 ▶](textbook_u15_meta_diff_without_assertion) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** The selection of two elements `a`, `b` of a carrier factors through the one-point carrier exactly when `a = b`. So candidate A3 for "primitive difference", non-factorization through a point, is nothing other than the metatheory's own inequality `a ≠ b`, re-expressed once functions are admitted. **Status:** derived. **Lean:** `PrimDiff.factors_through_point_iff` (`lean4/Derivation/PrimDiff.lean` lines 67-78). **Axioms:** none. **Depends on:** nothing from the regime model; this module imports nothing of it. It needs only the metatheory's types, functions and equality (Unit 00). (Status: `derived`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Unit 15 ▶](textbook_u15_meta_diff_without_assertion) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -335,4 +335,4 @@ decidability assumed; the proof never decides anything.
 
 ---
 
-[◀ Unit 13](textbook_u13_second_token_required) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 15 ▶](textbook_u15_meta_diff_without_assertion)
+[◀ Unit 13](textbook_u13_second_token_required) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 15 ▶](textbook_u15_meta_diff_without_assertion)

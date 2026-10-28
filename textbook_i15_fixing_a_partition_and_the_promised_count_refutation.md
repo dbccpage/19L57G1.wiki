@@ -1,8 +1,8 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Inst 14](textbook_i14_the_complete_table_acquires) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Inst 16 ▶](textbook_i16_uncollapse_and_recollapse)
+[◀ Inst 14](textbook_i14_the_complete_table_acquires) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 16 ▶](textbook_i16_uncollapse_and_recollapse)
 
-`Part 2 (Institutions)` · **Part 2 · Act XII · Discovery Tax n(n-1)/2, Uncollapse & Verdict Boundary (Institutions 12–17)** · Progress: `[███████████░]` (`16 / 18`) · `AuthorityEffect: None`
+`Part 2 (Institutions)` · **Part 2 · Act XII · Discovery Tax n(n-1)/2, Uncollapse & Verdict Boundary (Institutions 12+)** · Progress: `[███████████░]` (`16 / 18`) · `AuthorityEffect: None`
 
 ---
 
@@ -18,7 +18,7 @@
 
 ## 🎬 15-Second Manim Visual (`<= 15.0s`)
 
-![Part 2 · Act XII · Discovery Tax n(n-1)/2, Uncollapse & Verdict Boundary (Institutions 12–17) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act11_probing_uncollapse_verdict.gif)
+![Part 2 · Act XII · Discovery Tax n(n-1)/2, Uncollapse & Verdict Boundary (Institutions 12+) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act11_probing_uncollapse_verdict.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act11_probing_uncollapse_verdict.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** It shows that `acquires_implies_fixes` holds on every carrier `D`, that the empty transcript fails `Fixes [0, 1] []`, and that `1` probe acquires the two-actor family `{id, merge 0 1}` on `List.range...
 2. **What it does not support:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `decide` | `complete_evaluator_for_two`, `probe01_transcripts`, `empty_transcript_fixes_nothing`, `exact_promise_zero_probes_two`, `proposal_count_two` | kernel evaluation on `[0, 1]` | | `Nat.decEq` |...
-3. **Narrowest defensible claim:** A transcript `T` fixes the partition on `D` (`Fixes D T`) when every two actors consistent with `T` have the same partition on `D`. Any evaluator `E` that is sharp for all actors consistent with `T` forces `Fixes D T` (`acquires_implies_fixes`), while the empty transcript on `[0, 1]` does not fix the partition (`empty_transcript_fixes_nothing`). For a fixed two-actor family `{fun z => z, merge 0 1}` on `List.range 2`, one probe on `(0, 1)` and the two-case rule `admit01` acquire both actors (`complete_evaluator_for_two`). When an actor is promised to have *exactly* `N` classes (`classCount D [p] = N`), the proposed formula `N(N - 1)/2 + (n - N)(N - 1)` (`TT-43o (ii)`) gives `1` at `n = N = 2` (`proposal_count_two`), whereas `0` probes suffice because the one-view evaluator `[[0]]` is already sharp for every two-class actor on `[0, 1]` (`exact_promise_zero_probes_two`). (Status: `derived (`acquires_implies_fixes`, `complete_evaluator_for_two`),`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Inst 16 ▶](textbook_i16_uncollapse_and_recollapse) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** A transcript `T` fixes the partition on `D` (`Fixes D T`) when every two actors consistent with `T` have the same partition on `D`. Any evaluator `E` that is sharp for all actors consistent with `T` forces `Fixes D T` (`acquires_implies_fixes`), while the empty transcript on `[0, 1]` does not fix the partition (`empty_transcript_fixes_nothing`). For a fixed two-actor family `{fun z => z, merge 0 1}` on `List.range 2`, one probe on `(0, 1)` and the two-case rule `admit01` acquire both actors (`complete_evaluator_for_two`). When an actor is promised to have *exactly* `N` classes (`classCount D [p] = N`), the proposed formula `N(N - 1)/2 + (n - N)(N - 1)` (`TT-43o (ii)`) gives `1` at `n = N = 2` (`proposal_count_two`), whereas `0` probes suffice because the one-view evaluator `[[0]]` is already sharp for every two-class actor on `[0, 1]` (`exact_promise_zero_probes_two`). (Status: `derived (`acquires_implies_fixes`, `complete_evaluator_for_two`),`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Inst 16 ▶](textbook_i16_uncollapse_and_recollapse) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -334,4 +334,4 @@ open) or the general Lean theorem for the "at most `N`" reading of `TT-43o (ii)`
 
 ---
 
-[◀ Inst 14](textbook_i14_the_complete_table_acquires) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Inst 16 ▶](textbook_i16_uncollapse_and_recollapse)
+[◀ Inst 14](textbook_i14_the_complete_table_acquires) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 16 ▶](textbook_i16_uncollapse_and_recollapse)

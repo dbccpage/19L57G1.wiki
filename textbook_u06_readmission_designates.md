@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 05](textbook_u05_two_readings) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 07 ▶](textbook_u07_erasure)
+[◀ Unit 05](textbook_u05_two_readings) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 07 ▶](textbook_u07_erasure)
 
 `Part 1 (Frozen Derivation)` · **Act II · Token Erasure & Observational Collapse (Units 05–16)** · Progress: `[█░░░░░░░░░░░]` (`7 / 75`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** - In the token-aware model, re-admission of a present token is the identity, and admission of an absent token appends it (book Lean, from the definition; derived). - The counting model by...
 2. **What it does not support:** - That dedup on presentation identity is the right convention. It is declared. A model that admitted a repeated token as a second datum is coherent too; Genesis did not choose it...
-3. **Narrowest defensible claim:** Admitting a token that is already admitted changes nothing: it points at the existing datum. This is a declared convention of the model, not a theorem. Its Lean form is the token-aware step `stepT`. (Status: `admitted`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Unit 07 ▶](textbook_u07_erasure) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** Admitting a token that is already admitted changes nothing: it points at the existing datum. This is a declared convention of the model, not a theorem. Its Lean form is the token-aware step `stepT`. (Status: `admitted`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Unit 07 ▶](textbook_u07_erasure) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -413,4 +413,4 @@ the whole effect of the convention on the derivation so far.
 
 ---
 
-[◀ Unit 05](textbook_u05_two_readings) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 07 ▶](textbook_u07_erasure)
+[◀ Unit 05](textbook_u05_two_readings) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 07 ▶](textbook_u07_erasure)

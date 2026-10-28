@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Inst 08](textbook_i08_determination_is_not_truth) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Inst 10 ▶](textbook_i10_scoped_authorization)
+[◀ Inst 08](textbook_i08_determination_is_not_truth) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 10 ▶](textbook_i10_scoped_authorization)
 
 `Part 2 (Institutions)` · **Part 2 · Act XI · Actors, Institutions, Synergy & Policy (Institutions 00–11)** · Progress: `[███████░░░░░]` (`10 / 18`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** It shows why `Wise` is trivial on every represented carrier (`wise_of_represented`), and why `Grounded` (`Knows D Q s`) and `residuals D Q s` provide the non-trivial distinction between claims that `Q`'s partition...
 2. **What it does not support:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `knowsB`, `settledB` | `respond`, `demurred` | finite list computations (`List.all`, `decide`) over the carrier `D` | |...
-3. **Narrowest defensible claim:** While the decidable disjunction `Wise` ("knows the claim or has a witness pair") holds of every institution on a represented carrier and so does not distinguish any institution from any other, a report `s` is `Grounded` (`Knows D Q s`) exactly when it makes no distinction `Q` cannot make, which is equivalent to its residual list `residuals D Q s` being empty. The response policy `respond D Q s` asserts when `s` is known and otherwise demurs with `residuals D Q s`, which is nonempty, shrinks monotonically as `Q` grows, can be removed by admitting a separating member (`residual_answerable`), and can never be removed by a function of `Q`'s present signatures (`evidence_is_not_a_digest`). Moreover, the modified claim `demurred D Q s`—which reports `s x + 1` where `x` is settled and `0` where `x` is unsettled—is always known (`demurred_known`) and is total on `D` iff `s` itself is known (`demurred_total_iff`). (Status: `derived (`Wise` refuted as a reading of wisdom; wisdom itself`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Inst 10 ▶](textbook_i10_scoped_authorization) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** While the decidable disjunction `Wise` ("knows the claim or has a witness pair") holds of every institution on a represented carrier and so does not distinguish any institution from any other, a report `s` is `Grounded` (`Knows D Q s`) exactly when it makes no distinction `Q` cannot make, which is equivalent to its residual list `residuals D Q s` being empty. The response policy `respond D Q s` asserts when `s` is known and otherwise demurs with `residuals D Q s`, which is nonempty, shrinks monotonically as `Q` grows, can be removed by admitting a separating member (`residual_answerable`), and can never be removed by a function of `Q`'s present signatures (`evidence_is_not_a_digest`). Moreover, the modified claim `demurred D Q s`—which reports `s x + 1` where `x` is settled and `0` where `x` is unsettled—is always known (`demurred_known`) and is total on `D` iff `s` itself is known (`demurred_total_iff`). (Status: `derived (`Wise` refuted as a reading of wisdom; wisdom itself`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Inst 10 ▶](textbook_i10_scoped_authorization) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -411,4 +411,4 @@ merged pairs `(x, y) ∈ residuals D Q s`.
 
 ---
 
-[◀ Inst 08](textbook_i08_determination_is_not_truth) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Inst 10 ▶](textbook_i10_scoped_authorization)
+[◀ Inst 08](textbook_i08_determination_is_not_truth) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 10 ▶](textbook_i10_scoped_authorization)

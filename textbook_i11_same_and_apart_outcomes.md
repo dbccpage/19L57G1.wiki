@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Inst 10](textbook_i10_scoped_authorization) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Inst 12 ▶](textbook_i12_probing_an_actor)
+[◀ Inst 10](textbook_i10_scoped_authorization) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 12 ▶](textbook_i12_probing_an_actor)
 
 `Part 2 (Institutions)` · **Part 2 · Act XI · Actors, Institutions, Synergy & Policy (Institutions 00–11)** · Progress: `[████████░░░░]` (`12 / 18`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** It shows the exact asymmetry between `.apart x y` and `.same x y` under extensions `Extends Q Q'`: a single separating member supports `.apart x y` and refutes `.same x y` permanently...
 2. **What it does not support:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `Q.any`, `Q.all`, `decide` | `separatesB`, `sameRel` | finite list tests over the members of `Q` | |...
-3. **Narrowest defensible claim:** Against an institution `Q`, a pair claim `.same x y` is either `.refuted` (when some member of `Q` separates `x` and `y`) or `.unresolved` (when `SigEq Q x y`), and is never `.supported`; a pair claim `.apart x y` is either `.supported` (when some member separates `x` and `y`) or `.unresolved`, and is never `.refuted`. Both `.supported` for `.apart x y` and `.refuted` for `.same x y` persist under every extension of `Q`; for any two distinct data `x ≠ y`, every institution has an extension that refutes `.same x y` (`same_never_established`), so `SigEq Q' x y` holds across all extensions `Q'` of `Q` iff `x = y` (`established_iff_eq`); and the institution-scoped identity test `sameRel Q x y` is relative to `Q` (`scoped_identity_not_absolute`). (Status: `derived`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Inst 12 ▶](textbook_i12_probing_an_actor) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** Against an institution `Q`, a pair claim `.same x y` is either `.refuted` (when some member of `Q` separates `x` and `y`) or `.unresolved` (when `SigEq Q x y`), and is never `.supported`; a pair claim `.apart x y` is either `.supported` (when some member separates `x` and `y`) or `.unresolved`, and is never `.refuted`. Both `.supported` for `.apart x y` and `.refuted` for `.same x y` persist under every extension of `Q`; for any two distinct data `x ≠ y`, every institution has an extension that refutes `.same x y` (`same_never_established`), so `SigEq Q' x y` holds across all extensions `Q'` of `Q` iff `x = y` (`established_iff_eq`); and the institution-scoped identity test `sameRel Q x y` is relative to `Q` (`scoped_identity_not_absolute`). (Status: `derived`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Inst 12 ▶](textbook_i12_probing_an_actor) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -353,4 +353,4 @@ from the unrestricted presentation type `Nat → Nat`.
 
 ---
 
-[◀ Inst 10](textbook_i10_scoped_authorization) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Inst 12 ▶](textbook_i12_probing_an_actor)
+[◀ Inst 10](textbook_i10_scoped_authorization) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 12 ▶](textbook_i12_probing_an_actor)

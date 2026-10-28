@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 23](textbook_u23_selfdiff_consistent) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 25 ▶](textbook_u25_obstruction_under_irrefl)
+[◀ Unit 23](textbook_u23_selfdiff_consistent) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 25 ▶](textbook_u25_obstruction_under_irrefl)
 
 `Part 1 (Frozen Derivation)` · **Act III · Witnessed Separation, Minimality & Irreflexivity (Units 17–26)** · Progress: `[████░░░░░░░░]` (`25 / 75`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** - Under irreflexivity, every asserted pair is metatheoretically distinct (Genesis, derived; conditional on the law). - The converse, so the law is equivalent to "every witnessed pair is distinct" (book). - The...
 2. **What it does not support:** - That any Genesis regime's relation is irreflexive. Genesis regimes have instances, not a binary relation with a law; the primitive- difference layer is a separate model. The ban on `xrx` in...
-3. **Narrowest defensible claim:** If a relation is irreflexive, then any asserted pair `r a b` has `a ≠ b`. This is the one implication, among the three options studied (no law, symmetry, irreflexivity), that carries an object-level assertion to metatheoretic distinctness. It is conditional on the law. (Status: `conditional`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Unit 25 ▶](textbook_u25_obstruction_under_irrefl) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** If a relation is irreflexive, then any asserted pair `r a b` has `a ≠ b`. This is the one implication, among the three options studied (no law, symmetry, irreflexivity), that carries an object-level assertion to metatheoretic distinctness. It is conditional on the law. (Status: `conditional`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Unit 25 ▶](textbook_u25_obstruction_under_irrefl) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -343,4 +343,4 @@ predicts.
 
 ---
 
-[◀ Unit 23](textbook_u23_selfdiff_consistent) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 25 ▶](textbook_u25_obstruction_under_irrefl)
+[◀ Unit 23](textbook_u23_selfdiff_consistent) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 25 ▶](textbook_u25_obstruction_under_irrefl)

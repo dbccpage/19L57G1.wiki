@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Inst 09](textbook_i09_assert_or_demur) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Inst 11 ▶](textbook_i11_same_and_apart_outcomes)
+[◀ Inst 09](textbook_i09_assert_or_demur) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 11 ▶](textbook_i11_same_and_apart_outcomes)
 
 `Part 2 (Institutions)` · **Part 2 · Act XI · Actors, Institutions, Synergy & Policy (Institutions 00–11)** · Progress: `[███████░░░░░]` (`11 / 18`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** It shows that `knowsB` is the largest rule satisfying `ScopedSound`, that every `ScopedSound` rule refuses every claim with a residual pair, and that `knowsB` authorizes everywhere-disagreeing constant claims on every nonempty carrier.
 2. **What it does not support:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `Rule` (`List Nat → Institution → (Nat → Nat) → Bool`) | `ScopedSound` | higher-order type of...
-3. **Narrowest defensible claim:** An authorization rule `A : List Nat → Institution → (Nat → Nat) → Bool` is `ScopedSound` when it authorizes only claims known by the institution on the carrier. The Boolean knowledge test `knowsB` is the largest scoped-sound rule; every scoped-sound rule refuses every claim that has a residual pair; and `knowsB` authorizes two claims (`fun _ => 0` and `fun _ => 1`) that disagree at every datum of any nonempty carrier, so authorization is relative to the institution's partition rather than an external target. Moreover, a report alone never certifies itself (`reports_do_not_certify`), and a report grounded on a carrier can fail to be grounded when a new datum is admitted (`grounded_here_not_there`). (Status: `derived (`ScopedSound` consequences conditional on `ScopedSound A`)`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Inst 11 ▶](textbook_i11_same_and_apart_outcomes) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** An authorization rule `A : List Nat → Institution → (Nat → Nat) → Bool` is `ScopedSound` when it authorizes only claims known by the institution on the carrier. The Boolean knowledge test `knowsB` is the largest scoped-sound rule; every scoped-sound rule refuses every claim that has a residual pair; and `knowsB` authorizes two claims (`fun _ => 0` and `fun _ => 1`) that disagree at every datum of any nonempty carrier, so authorization is relative to the institution's partition rather than an external target. Moreover, a report alone never certifies itself (`reports_do_not_certify`), and a report grounded on a carrier can fail to be grounded when a new datum is admitted (`grounded_here_not_there`). (Status: `derived (`ScopedSound` consequences conditional on `ScopedSound A`)`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Inst 11 ▶](textbook_i11_same_and_apart_outcomes) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -319,4 +319,4 @@ It does not derive which authorization rule an institution ought to adopt
 
 ---
 
-[◀ Inst 09](textbook_i09_assert_or_demur) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Inst 11 ▶](textbook_i11_same_and_apart_outcomes)
+[◀ Inst 09](textbook_i09_assert_or_demur) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 11 ▶](textbook_i11_same_and_apart_outcomes)

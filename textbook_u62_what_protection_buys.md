@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 61](textbook_u61_compressing_a_presentation_against_a_question_list) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 63 ▶](textbook_u63_where_new_occurrences_come_from)
+[◀ Unit 61](textbook_u61_compressing_a_presentation_against_a_question_list) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 63 ▶](textbook_u63_where_new_occurrences_come_from)
 
 `Part 1 (Frozen Derivation)` · **Act IX · Carrier Attachment, Boundary d² = 0, Compression & Profiles (Units 59–64)** · Progress: `[██████████░░]` (`63 / 75`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** 1. **Sufficiency of protected separation (`protSep_trace_stable`):** If `protSep s i j = true`, then `(i, j)` remains separated after every finite replay `h : List PEvent` (`TraceStableSep s i j`). 2. **Refutation...
 2. **What it does not support:** 1. **`openExactStabilityCharacterization` (OPEN):** Whether `TraceStableSep s i j` implies `protSep s i j = true` on all live (`s.halted = false`), funded (`0 < s.budget`) states with `SepHere s i j` is...
-3. **Narrowest defensible claim:**  (Status: `derived`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Unit 63 ▶](textbook_u63_where_new_occurrences_come_from) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:**  (Status: `derived`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Unit 63 ▶](textbook_u63_where_new_occurrences_come_from) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -587,4 +587,4 @@ Unit 62 Lean check: exit=0; axiom reports as expected: 20 of 20; failures: []
 
 ---
 
-[◀ Unit 61](textbook_u61_compressing_a_presentation_against_a_question_list) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 63 ▶](textbook_u63_where_new_occurrences_come_from)
+[◀ Unit 61](textbook_u61_compressing_a_presentation_against_a_question_list) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 63 ▶](textbook_u63_where_new_occurrences_come_from)

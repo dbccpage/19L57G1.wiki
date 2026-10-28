@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 20](textbook_u20_loop_separates) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 22 ▶](textbook_u22_mu2_unique)
+[◀ Unit 20](textbook_u20_loop_separates) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 22 ▶](textbook_u22_mu2_unique)
 
 `Part 1 (Frozen Derivation)` · **Act III · Witnessed Separation, Minimality & Irreflexivity (Units 17–26)** · Progress: `[████░░░░░░░░]` (`22 / 75`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** - The eight conjuncts above (Genesis, derived, reading L). - `U0 ≇ BL`, `U0 ≇ BD`, `BL ≇ BD` (Genesis, derived); their converses (book, by `isoSymm`). - `U0 ≅ U1` (Genesis, by...
 2. **What it does not support:** - Reading F non-uniqueness as a Lean theorem. The Lean is stated over `R2L`; the `{F: 5}` count is the bounded enumeration, and the ledger says so (`CL-3-NONUNIQUE-MU1`, scope made explicit 2026-08-18).
-3. **Narrowest defensible claim:** Under the item-count measure `mu1`, the minimum corrective augmentation at Challenge 3 is not unique: the unary mark `deltaU0` and the binary link `deltaBL` are both valid two-item responses, nothing cheaper is valid, and their results `U0` and `BL` are not isomorphic, because an isomorphism preserves arities and the two regimes' only forms have arities 1 and 2. **Status:** derived (reading L; reading F's count is a bounded computation). **Lean:** `Derivation.mu1_minimum_not_unique` (`lean4/Derivation/Minimality.lean` lines 281-294), with `Iso` (176-197), `isoRefl` (199-221), `isoU1U0` (227-248), `U0_not_iso_BL` (250-258). **Axioms:** `propext, Quot.sound`. **Depends on:** Units 18 (cost floor), 19 and 20 (the two-item answers), `U0`/`U1`/`deltaU0` (Minimality lines 38-61, introduced here). (Status: `derived (reading L; reading F's count is`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Unit 22 ▶](textbook_u22_mu2_unique) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** Under the item-count measure `mu1`, the minimum corrective augmentation at Challenge 3 is not unique: the unary mark `deltaU0` and the binary link `deltaBL` are both valid two-item responses, nothing cheaper is valid, and their results `U0` and `BL` are not isomorphic, because an isomorphism preserves arities and the two regimes' only forms have arities 1 and 2. **Status:** derived (reading L; reading F's count is a bounded computation). **Lean:** `Derivation.mu1_minimum_not_unique` (`lean4/Derivation/Minimality.lean` lines 281-294), with `Iso` (176-197), `isoRefl` (199-221), `isoU1U0` (227-248), `U0_not_iso_BL` (250-258). **Axioms:** `propext, Quot.sound`. **Depends on:** Units 18 (cost floor), 19 and 20 (the two-item answers), `U0`/`U1`/`deltaU0` (Minimality lines 38-61, introduced here). (Status: `derived (reading L; reading F's count is`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Unit 22 ▶](textbook_u22_mu2_unique) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -424,4 +424,4 @@ arities agree.
 
 ---
 
-[◀ Unit 20](textbook_u20_loop_separates) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 22 ▶](textbook_u22_mu2_unique)
+[◀ Unit 20](textbook_u20_loop_separates) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 22 ▶](textbook_u22_mu2_unique)

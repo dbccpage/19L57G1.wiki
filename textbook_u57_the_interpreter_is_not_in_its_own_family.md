@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 56](textbook_u56_sameness_earned_from_difference) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 58 ▶](textbook_u58_is_the_controller_unique)
+[◀ Unit 56](textbook_u56_sameness_earned_from_difference) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 58 ▶](textbook_u58_is_the_controller_unique)
 
 `Part 1 (Frozen Derivation)` · **Act VIII · Thirteen Codes, Trace Idempotence & Interpreter Boundary (Units 57–58, 65–66)** · Progress: `[█████████░░░]` (`58 / 75`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** - `indexWorld_len` (117), `diag_hit` (132), `tower_persists` (156): every finite code list under every evaluation map is missed by a step function of the same type. - `i2_universal_in_class` (199): `allDescs_complete` and `interp_describe`, paired.
 2. **What it does not support:** - That no self-interpreter exists, that the evaluator cannot be coded, or that self-evaluation is blocked under these rules. `tower_persists` says only that a finite list does not exhaust a function type...
-3. **Narrowest defensible claim:** The sealed constitution (Unit 48) has a 64-member family of codes `ConstitutionDesc`, one fixed evaluator `interpStep` that runs any code, and a verified self-description: the all-on code executes to the sealed step (`interp_describe`). The evaluator is a function over the codes and is not one of them. `InterpreterBoundary` studies that boundary and shows in this model exactly this much. **I1**, `tower_persists`: for any finite list of codes and any evaluation map into step functions, some step function differs from every coded one. The witness is a diagonal that, at the world whose datum count is the code's index, runs that code and appends one element to the operationally inert `notes` field. (Status: `derived`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Unit 58 ▶](textbook_u58_is_the_controller_unique) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** The sealed constitution (Unit 48) has a 64-member family of codes `ConstitutionDesc`, one fixed evaluator `interpStep` that runs any code, and a verified self-description: the all-on code executes to the sealed step (`interp_describe`). The evaluator is a function over the codes and is not one of them. `InterpreterBoundary` studies that boundary and shows in this model exactly this much. **I1**, `tower_persists`: for any finite list of codes and any evaluation map into step functions, some step function differs from every coded one. The witness is a diagonal that, at the world whose datum count is the code's index, runs that code and appends one element to the operationally inert `notes` field. (Status: `derived`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Unit 58 ▶](textbook_u58_is_the_controller_unique) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -651,4 +651,4 @@ stated and proved separately, and the module does not do that.
 
 ---
 
-[◀ Unit 56](textbook_u56_sameness_earned_from_difference) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 58 ▶](textbook_u58_is_the_controller_unique)
+[◀ Unit 56](textbook_u56_sameness_earned_from_difference) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 58 ▶](textbook_u58_is_the_controller_unique)

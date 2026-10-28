@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 04](textbook_u04_no_forced_successor) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 06 ▶](textbook_u06_readmission_designates)
+[◀ Unit 04](textbook_u04_no_forced_successor) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 06 ▶](textbook_u06_readmission_designates)
 
 `Part 1 (Frozen Derivation)` · **Act II · Token Erasure & Observational Collapse (Units 05–16)** · Progress: `[█░░░░░░░░░░░]` (`6 / 75`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** - Each reading's recorded history replays exactly to its Challenge-3 regime (Genesis, `historyL_replays`, `historyF_replays`, derived). - The two regimes differ, by one datum (book Lean, derived). - Reading F's demand is ill...
 2. **What it does not support:** - Which reading the seed intends. No theorem decides it, and the paper marks the matter **[unresolved]** for ⟨A⟩ at Challenge 1 (then resolved by convergence) and carries both readings for ⟨⟩...
-3. **Narrowest defensible claim:** The seed does not say whether the initial inscription ⟨⟩ is admitted at genesis. Genesis carries two readings, L and F, each as its own recorded history, and shows in this model that each history replays exactly to its Challenge-3 regime. Which reading is right is not decided by anything in the system. **Status:** open (the choice); derived (each replay). (Status: `open (the choice); derived (each replay)`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Unit 06 ▶](textbook_u06_readmission_designates) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** The seed does not say whether the initial inscription ⟨⟩ is admitted at genesis. Genesis carries two readings, L and F, each as its own recorded history, and shows in this model that each history replays exactly to its Challenge-3 regime. Which reading is right is not decided by anything in the system. **Status:** open (the choice); derived (each replay). (Status: `open (the choice); derived (each replay)`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Unit 06 ▶](textbook_u06_readmission_designates) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -467,4 +467,4 @@ supplies is irrelevant to the admitted state, which is the content of
 
 ---
 
-[◀ Unit 04](textbook_u04_no_forced_successor) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 06 ▶](textbook_u06_readmission_designates)
+[◀ Unit 04](textbook_u04_no_forced_successor) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 06 ▶](textbook_u06_readmission_designates)

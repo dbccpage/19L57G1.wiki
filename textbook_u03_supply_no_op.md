@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 02](textbook_u02_underivable_of_empty) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 04 ▶](textbook_u04_no_forced_successor)
+[◀ Unit 02](textbook_u02_underivable_of_empty) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 04 ▶](textbook_u04_no_forced_successor)
 
 `Part 1 (Frozen Derivation)` · **Act I · The Mark & Inertia (Units 00–04)** · Progress: `[█░░░░░░░░░░░]` (`4 / 75`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** It shows that a supply event never changes a regime and is never refused, whatever the regime and whatever the token. With `admitDatum_changes` it shows that supply and admission are different events...
 2. **What it does not support:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `(r : Regime)`, `(t : Nat)` | the theorem's two all-instances quantifiers, discharged once for arbitrary values...
-3. **Narrowest defensible claim:** For every regime `r` and every token `t`, the supply event `.supply t` leaves `r` exactly as it was. **Status:** derived. **Lean:** `Derivation.supply_no_op` (`lean4/Derivation/Inertia.lean`, line 17). (Status: `derived`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Unit 04 ▶](textbook_u04_no_forced_successor) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** For every regime `r` and every token `t`, the supply event `.supply t` leaves `r` exactly as it was. **Status:** derived. **Lean:** `Derivation.supply_no_op` (`lean4/Derivation/Inertia.lean`, line 17). (Status: `derived`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Unit 04 ▶](textbook_u04_no_forced_successor) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -615,4 +615,4 @@ It does not show that the representation is the right one (Unit 00).
 
 ---
 
-[◀ Unit 02](textbook_u02_underivable_of_empty) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 04 ▶](textbook_u04_no_forced_successor)
+[◀ Unit 02](textbook_u02_underivable_of_empty) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 04 ▶](textbook_u04_no_forced_successor)

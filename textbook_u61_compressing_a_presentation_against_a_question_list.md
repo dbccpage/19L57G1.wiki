@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 60](textbook_u60_one_guard_for_every_dimension_and_boundary_cancellation) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 62 ▶](textbook_u62_what_protection_buys)
+[◀ Unit 60](textbook_u60_one_guard_for_every_dimension_and_boundary_cancellation) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 62 ▶](textbook_u62_what_protection_buys)
 
 `Part 1 (Frozen Derivation)` · **Act IX · Carrier Attachment, Boundary d² = 0, Compression & Profiles (Units 59–64)** · Progress: `[██████████░░]` (`62 / 75`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** 1. **Factorization equivalence and image-scoped uniqueness (`factors_iff_fiberConstant`, `factor_unique_on_image`, `factor_not_unique_off_image`):** Over any represented domain `D : List Nat`, a question `q` factors through a presentation `p` on `D` if and only if `p`'s...
 2. **What it does not support:** 1. **Off-domain behavior or undeclared question families:** Every theorem is scoped to membership in the list `D : List Nat` and to questions in the list `Q : List (Nat → Nat)`.
-3. **Narrowest defensible claim:**  (Status: `derived`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Unit 62 ▶](textbook_u62_what_protection_buys) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:**  (Status: `derived`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Unit 62 ▶](textbook_u62_what_protection_buys) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -664,4 +664,4 @@ Unit 61 Lean check: exit=0; axiom reports as expected: 25 of 25; failures: []
 
 ---
 
-[◀ Unit 60](textbook_u60_one_guard_for_every_dimension_and_boundary_cancellation) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 62 ▶](textbook_u62_what_protection_buys)
+[◀ Unit 60](textbook_u60_one_guard_for_every_dimension_and_boundary_cancellation) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 62 ▶](textbook_u62_what_protection_buys)

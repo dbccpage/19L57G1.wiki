@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Inst 02](textbook_i02_knowing_is_factoring) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Inst 04 ▶](textbook_i04_family_knows_more)
+[◀ Inst 02](textbook_i02_knowing_is_factoring) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 04 ▶](textbook_i04_family_knows_more)
 
 `Part 2 (Institutions)` · **Part 2 · Act XI · Actors, Institutions, Synergy & Policy (Institutions 00–11)** · Progress: `[███░░░░░░░░░]` (`4 / 18`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** It shows that the number is well behaved: bounded by the carrier, monotone in the family, unchanged by a known claim, strictly raised by an unknown one. And it shows the last...
 2. **What it does not support:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `List (List Nat)`, `D.map`, `dedupL`, `.length` | the list of signatures and its count | metatheory list...
-3. **Narrowest defensible claim:** The information of a family is the number of signature classes on the carrier. It never exceeds the carrier, never falls when the family grows, and stays the same when a claim is added exactly when the family knows that claim: `Knows D Q q ↔ information D (Q ++ [q]) = information D Q`. (Status: `derived`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Inst 04 ▶](textbook_i04_family_knows_more) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** The information of a family is the number of signature classes on the carrier. It never exceeds the carrier, never falls when the family grows, and stays the same when a claim is added exactly when the family knows that claim: `Knows D Q q ↔ information D (Q ++ [q]) = information D Q`. (Status: `derived`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Inst 04 ▶](textbook_i04_family_knows_more) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -600,4 +600,4 @@ classes there are, not which.
 
 ---
 
-[◀ Inst 02](textbook_i02_knowing_is_factoring) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Inst 04 ▶](textbook_i04_family_knows_more)
+[◀ Inst 02](textbook_i02_knowing_is_factoring) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 04 ▶](textbook_i04_family_knows_more)

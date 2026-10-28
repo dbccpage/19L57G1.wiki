@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 06](textbook_u06_readmission_designates) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 08 ▶](textbook_u08_contexts_and_collapse)
+[◀ Unit 06](textbook_u06_readmission_designates) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 08 ▶](textbook_u08_contexts_and_collapse)
 
 `Part 1 (Frozen Derivation)` · **Act II · Token Erasure & Observational Collapse (Units 05–16)** · Progress: `[█░░░░░░░░░░░]` (`8 / 75`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** - One token-aware step, erased, equals one counting-model step of the erased event (`erase_step`, derived). - The same for whole histories, refusals included (`erase_replay`, derived). - Instances: reading L's history; a history...
 2. **What it does not support:** - Anything about the Python program. The theorem relates two Lean models. The ledger says so in its endpoints: "the Python implementation is connected to the token-aware model by the executable checks...
-3. **Narrowest defensible claim:** Replaying a token-aware history (tokens kept, re-admissions designate) and then forgetting the tokens gives the same ledger as replaying the *erased* history in the counting model, where each re-admission has first been turned into a bare supply. So the counting model, which every later theorem is stated in, is a sound abstraction of the token-aware model, which is what the Python runs. (Status: `derived`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Unit 08 ▶](textbook_u08_contexts_and_collapse) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** Replaying a token-aware history (tokens kept, re-admissions designate) and then forgetting the tokens gives the same ledger as replaying the *erased* history in the counting model, where each re-admission has first been turned into a bare supply. So the counting model, which every later theorem is stated in, is a sound abstraction of the token-aware model, which is what the Python runs. (Status: `derived`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Unit 08 ▶](textbook_u08_contexts_and_collapse) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -479,4 +479,4 @@ variant by `decide`.)
 
 ---
 
-[◀ Unit 06](textbook_u06_readmission_designates) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 08 ▶](textbook_u08_contexts_and_collapse)
+[◀ Unit 06](textbook_u06_readmission_designates) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 08 ▶](textbook_u08_contexts_and_collapse)

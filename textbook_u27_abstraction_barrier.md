@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 26](textbook_u26_irrefl_law_not_entailed) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 28 ▶](textbook_u28_closure_must_stop)
+[◀ Unit 26](textbook_u26_irrefl_law_not_entailed) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 28 ▶](textbook_u28_closure_must_stop)
 
 `Part 1 (Frozen Derivation)` · **Act IV · Quotients, Pair Counting & Transport (Units 27–36)** · Progress: `[████░░░░░░░░]` (`28 / 75`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** - For every relation and every function out of its quotient, related elements have equal images (Genesis, derived; two forms). - At `R2L`, every function on the collapse classes gives one value...
 2. **What it does not support:** - That the distinction cannot be recovered by *changing* the abstraction. It can: Challenge 3 changes the regime, and Units 18 to 22 price the change. The barrier is about staying inside...
-3. **Narrowest defensible claim:** If an abstraction identifies two cases, no operation defined only on that abstraction can tell them apart: for any relation `rel` on a type and any function `f` out of the quotient by `rel`, `rel a b` gives `f ⟦a⟧ = f ⟦b⟧`. Instantiated at Challenge 2: in `R2L`, where `⟨a⟩` and `⟨ab⟩` are collapsed, every function defined on the collapse classes returns one value on both. **Status:** derived. **Lean:** `Derivation.quotient_barrier` (`lean4/Derivation/Quot.lean` lines 17-20), `quot_barrier` (23-26), `collapseRel` (31), `barrier_R2L` (33-35). (Status: `derived`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Unit 28 ▶](textbook_u28_closure_must_stop) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** If an abstraction identifies two cases, no operation defined only on that abstraction can tell them apart: for any relation `rel` on a type and any function `f` out of the quotient by `rel`, `rel a b` gives `f ⟦a⟧ = f ⟦b⟧`. Instantiated at Challenge 2: in `R2L`, where `⟨a⟩` and `⟨ab⟩` are collapsed, every function defined on the collapse classes returns one value on both. **Status:** derived. **Lean:** `Derivation.quotient_barrier` (`lean4/Derivation/Quot.lean` lines 17-20), `quot_barrier` (23-26), `collapseRel` (31), `barrier_R2L` (33-35). (Status: `derived`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Unit 28 ▶](textbook_u28_closure_must_stop) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -414,4 +414,4 @@ and Unit 18 proves that costs at least two items.
 
 ---
 
-[◀ Unit 26](textbook_u26_irrefl_law_not_entailed) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 28 ▶](textbook_u28_closure_must_stop)
+[◀ Unit 26](textbook_u26_irrefl_law_not_entailed) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 28 ▶](textbook_u28_closure_must_stop)

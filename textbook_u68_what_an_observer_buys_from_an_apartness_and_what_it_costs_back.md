@@ -1,8 +1,8 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 67](textbook_u67_descending_a_view_through_the_observer_quotient) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 69 ▶](textbook_u69_the_common_kernel_of_a_witnessed_difference)
+[◀ Unit 67](textbook_u67_descending_a_view_through_the_observer_quotient) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 69 ▶](textbook_u69_the_common_kernel_of_a_witnessed_difference)
 
-`Part 1 (Frozen Derivation)` · **Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67–74)** · Progress: `[███████████░]` (`69 / 75`) · `AuthorityEffect: None`
+`Part 1 (Frozen Derivation)` · **Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67+)** · Progress: `[███████████░]` (`69 / 75`) · `AuthorityEffect: None`
 
 ---
 
@@ -18,7 +18,7 @@
 
 ## 🎬 15-Second Manim Visual (`<= 15.0s`)
 
-![Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67–74) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.gif)
+![Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67+) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** - Free complement laws: `obsApart_irrefl` (119), `obsApart_symm` (124), `obsApart_stable` (130), `zeroRel_indist` (135). - Observer-induced setting cells: `obsSetting_w` (156), `obsSetting_a` (161), `obsSetting_bs` (166), `obsApart_cotrans` (175), `obsSetting_bc` (184), `obsSetting_bl` (193), `obsSetting_d` (203), `obsSetting_e` (211)...
 2. **What it does not support:** - `ContactBridge` audit finding 1 (header item 7 vs `declared_zero_as_view`): The module header says the declared observation stage derives — at the sealed `kernelObs`, equality-grade — the three laws an arriving observer...
-3. **Narrowest defensible claim:** `ContactBridge` compares the observer presentation of difference (`DiffInterface.DiffObs`, Unit 44) with the relational candidate readings (`PrimitiveCore`, Unit 51) and positive apartness (`Apartness.IsApart`, Unit 56), in both directions. From any observer `O : DiffObs X R`, the zero-complement `obsApart O x y := ¬ ZeroRel O x y` gets irreflexivity, symmetry, and double-negation stability for free by contraposing `O`'s law fields (`obsApart_irrefl`, `obsApart_symm`, `obsApart_stable`, `zeroRel_indist`). Given a complement-witnessed pair `hab : obsApart O a b`, the empty-store setting `obsSetting O a b` satisfies candidate readings W, A, Bs, D, and E-at-empty-stores outright (`obsSetting_w`, `obsSetting_a`, `obsSetting_bs`, `obsSetting_d`, `obsSetting_e`), while Bc, Bl, and positive apartness of `obsApart O` hold under an explicit pointwise decidability hypothesis `[∀ x y, Decidable (ZeroRel O x y)]` (`obsApart_cotrans`, `obsSetting_bc`, `obsSetting_bl`, `obsApart_isApart`, `indist_obsApart_iff`; under that hypothesis indistinguishability of `obsApart O` is transitive, `obsApart_indist_trans`). In the converse direction, an admitted apartness `h : IsApart r` builds a Prop-valued observer `apartObs r h` by spending its three admitted laws one for one (`apartObs_zeroRel`), and recovers `obsApart (apartObs r h) x y ↔ r x y` under a *different*, non-interchangeable decidability hypothesis `[∀ x y, Decidable (r x y)]` (`apartObs_roundtrip`, `isApart_repr`). A relation `r : X → X → Prop` is the zero-complement of some `DiffObs X Prop` if and only if `¬ r` is an equivalence and `r` is double-negation stable (`obsApart_repr_iff`); four finite countermodels (Status: `derived`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Unit 69 ▶](textbook_u69_the_common_kernel_of_a_witnessed_difference) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** `ContactBridge` compares the observer presentation of difference (`DiffInterface.DiffObs`, Unit 44) with the relational candidate readings (`PrimitiveCore`, Unit 51) and positive apartness (`Apartness.IsApart`, Unit 56), in both directions. From any observer `O : DiffObs X R`, the zero-complement `obsApart O x y := ¬ ZeroRel O x y` gets irreflexivity, symmetry, and double-negation stability for free by contraposing `O`'s law fields (`obsApart_irrefl`, `obsApart_symm`, `obsApart_stable`, `zeroRel_indist`). Given a complement-witnessed pair `hab : obsApart O a b`, the empty-store setting `obsSetting O a b` satisfies candidate readings W, A, Bs, D, and E-at-empty-stores outright (`obsSetting_w`, `obsSetting_a`, `obsSetting_bs`, `obsSetting_d`, `obsSetting_e`), while Bc, Bl, and positive apartness of `obsApart O` hold under an explicit pointwise decidability hypothesis `[∀ x y, Decidable (ZeroRel O x y)]` (`obsApart_cotrans`, `obsSetting_bc`, `obsSetting_bl`, `obsApart_isApart`, `indist_obsApart_iff`; under that hypothesis indistinguishability of `obsApart O` is transitive, `obsApart_indist_trans`). In the converse direction, an admitted apartness `h : IsApart r` builds a Prop-valued observer `apartObs r h` by spending its three admitted laws one for one (`apartObs_zeroRel`), and recovers `obsApart (apartObs r h) x y ↔ r x y` under a *different*, non-interchangeable decidability hypothesis `[∀ x y, Decidable (r x y)]` (`apartObs_roundtrip`, `isApart_repr`). A relation `r : X → X → Prop` is the zero-complement of some `DiffObs X Prop` if and only if `¬ r` is an equivalence and `r` is double-negation stable (`obsApart_repr_iff`); four finite countermodels (Status: `derived`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Unit 69 ▶](textbook_u69_the_common_kernel_of_a_witnessed_difference) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -676,4 +676,4 @@ priced by `stability_schema_iff_dne` at full double-negation elimination
 
 ---
 
-[◀ Unit 67](textbook_u67_descending_a_view_through_the_observer_quotient) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 69 ▶](textbook_u69_the_common_kernel_of_a_witnessed_difference)
+[◀ Unit 67](textbook_u67_descending_a_view_through_the_observer_quotient) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 69 ▶](textbook_u69_the_common_kernel_of_a_witnessed_difference)

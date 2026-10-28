@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 36](textbook_u36_lists_that_mean_sets) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 38 ▶](textbook_u38_refusal_as_a_source_of_difference)
+[◀ Unit 36](textbook_u36_lists_that_mean_sets) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 38 ▶](textbook_u38_refusal_as_a_source_of_difference)
 
 `Part 1 (Frozen Derivation)` · **Act V · Refusal Rungs, Demand Generator & Capacity Bounds (Units 37–43)** · Progress: `[██████░░░░░░]` (`38 / 75`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** - Every decidable irreflexive relation on `Bool` is one of four named ones (Genesis, derived); the four are pairwise distinct (Genesis for one pair, book for three more). - In the witness...
 2. **What it does not support:** - That the nine slots are the right carving, or a complete one. The paper's header says so: "a declared classification of existing objects", "nothing below treats the carving as derived". -...
-3. **Narrowest defensible claim:** On the two-point carrier `Bool`, every decidable irreflexive relation is one of exactly four: the empty relation, `D2`, `D2rev` or `S2` (`bool_irrefl_full_classification`). Around that census the module files nine *slots* of existing objects (`carrier`, `local_state`, `support`, `defect`, `reversal`, `closure`, `residual`, `maps`, `terminal`), and in each slot it shows in this model that a tempting uniqueness claim fails: two witness assignments exist as data, two reversal maps agree on `D2` and differ elsewhere, two residuals disagree on `D2`, two local states satisfy the irreflexivity law. The slot names are a *declared* classification; the theorems are derived; nothing here authorizes a response to a demand. (Status: `derived (census and residuals), declared metatheory (the slot`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Unit 38 ▶](textbook_u38_refusal_as_a_source_of_difference) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** On the two-point carrier `Bool`, every decidable irreflexive relation is one of exactly four: the empty relation, `D2`, `D2rev` or `S2` (`bool_irrefl_full_classification`). Around that census the module files nine *slots* of existing objects (`carrier`, `local_state`, `support`, `defect`, `reversal`, `closure`, `residual`, `maps`, `terminal`), and in each slot it shows in this model that a tempting uniqueness claim fails: two witness assignments exist as data, two reversal maps agree on `D2` and differ elsewhere, two residuals disagree on `D2`, two local states satisfy the irreflexivity law. The slot names are a *declared* classification; the theorems are derived; nothing here authorizes a response to a demand. (Status: `derived (census and residuals), declared metatheory (the slot`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Unit 38 ▶](textbook_u38_refusal_as_a_source_of_difference) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -566,4 +566,4 @@ why the book adds them.
 
 ---
 
-[◀ Unit 36](textbook_u36_lists_that_mean_sets) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 38 ▶](textbook_u38_refusal_as_a_source_of_difference)
+[◀ Unit 36](textbook_u36_lists_that_mean_sets) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 38 ▶](textbook_u38_refusal_as_a_source_of_difference)

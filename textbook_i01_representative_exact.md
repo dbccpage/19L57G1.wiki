@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Inst 00](textbook_i00_presentations_and_families) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Inst 02 ▶](textbook_i02_knowing_is_factoring)
+[◀ Inst 00](textbook_i00_presentations_and_families) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 02 ▶](textbook_i02_knowing_is_factoring)
 
 `Part 2 (Institutions)` · **Part 2 · Act XI · Actors, Institutions, Synergy & Policy (Institutions 00–11)** · Progress: `[█░░░░░░░░░░░]` (`2 / 18`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** It shows that a family, however many members it has, is summarized by one presentation as far as merging and telling apart go: the representative's fibers are the signature classes. That is...
 2. **What it does not support:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `Option Nat`, `some`, `none`, `.getD 0` | the result of a search that may find nothing |...
-3. **Narrowest defensible claim:** For data `x` and `x'` on the carrier, the family's representative gives them the same value exactly when the family cannot tell them apart: `pQ D Q x = pQ D Q x' ↔ SigEq Q x x'`. (Status: `derived`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Inst 02 ▶](textbook_i02_knowing_is_factoring) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** For data `x` and `x'` on the carrier, the family's representative gives them the same value exactly when the family cannot tell them apart: `pQ D Q x = pQ D Q x' ↔ SigEq Q x x'`. (Status: `derived`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Inst 02 ▶](textbook_i02_knowing_is_factoring) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -374,4 +374,4 @@ of a class is nothing beyond which data are in it.
 
 ---
 
-[◀ Inst 00](textbook_i00_presentations_and_families) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Inst 02 ▶](textbook_i02_knowing_is_factoring)
+[◀ Inst 00](textbook_i00_presentations_and_families) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 02 ▶](textbook_i02_knowing_is_factoring)

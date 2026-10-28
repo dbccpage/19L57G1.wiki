@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 09](textbook_u09_separable_not_collapsed) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 11 ▶](textbook_u11_single_token_bound)
+[◀ Unit 09](textbook_u09_separable_not_collapsed) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 11 ▶](textbook_u11_single_token_bound)
 
 `Part 1 (Frozen Derivation)` · **Act II · Token Erasure & Observational Collapse (Units 05–16)** · Progress: `[██░░░░░░░░░░]` (`11 / 75`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** - Every regime with no instances has every pair of data collapsed, forms and rules notwithstanding (Genesis, derived). - Both Challenge-2 regimes are totally collapsed (Genesis, derived). - A uniform rule makes...
 2. **What it does not support:** - That instances are the *only* thing that can ever separate. In this grammar, yes: derivability has two disjuncts and the rule disjunct is uniform. A grammar with other inference would need...
-3. **Narrowest defensible claim:** In any regime with no admitted instances, every pair of data is collapsed, whatever forms and rules it has. In particular the two Challenge-2 regimes are totally collapsed: ⟨A⟩ and ⟨AB⟩, externally distinct, are internally the same. **Status:** derived. **Lean:** `Derivation.collapsed_of_no_insts`, instantiated as `R2L_collapsed` and `R2F_collapsed` (`lean4/Derivation/Inertia.lean` lines 37-55). (Status: `derived`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Unit 11 ▶](textbook_u11_single_token_bound) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** In any regime with no admitted instances, every pair of data is collapsed, whatever forms and rules it has. In particular the two Challenge-2 regimes are totally collapsed: ⟨A⟩ and ⟨AB⟩, externally distinct, are internally the same. **Status:** derived. **Lean:** `Derivation.collapsed_of_no_insts`, instantiated as `R2L_collapsed` and `R2F_collapsed` (`lean4/Derivation/Inertia.lean` lines 37-55). (Status: `derived`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Unit 11 ▶](textbook_u11_single_token_bound) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -368,4 +368,4 @@ contexts, and all three profiles are equal. All three pairs, `(0, 1)`,
 
 ---
 
-[◀ Unit 09](textbook_u09_separable_not_collapsed) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 11 ▶](textbook_u11_single_token_bound)
+[◀ Unit 09](textbook_u09_separable_not_collapsed) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 11 ▶](textbook_u11_single_token_bound)

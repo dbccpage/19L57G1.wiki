@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 00](textbook_u00_mark_and_constructor) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 02 ▶](textbook_u02_underivable_of_empty)
+[◀ Unit 00](textbook_u00_mark_and_constructor) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 02 ▶](textbook_u02_underivable_of_empty)
 
 `Part 1 (Frozen Derivation)` · **Act I · The Mark & Inertia (Units 00–04)** · Progress: `[█░░░░░░░░░░░]` (`2 / 75`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** It shows that the starting ledger supports no judgment instance: none is derivable under the declared inference mechanism, not even one about ⟨⟩, because there is no admitted instance and no admitted...
 2. **What it does not support:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `Nat` | the data count `data`, form numbers, arities, data numbers in an instance | metatheory (paper...
-3. **Narrowest defensible claim:** In the starting ledger, no judgment instance is derivable. (Status: `derived`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Unit 02 ▶](textbook_u02_underivable_of_empty) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** In the starting ledger, no judgment instance is derivable. (Status: `derived`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Unit 02 ▶](textbook_u02_underivable_of_empty) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -463,4 +463,4 @@ forms it holds.
 
 ---
 
-[◀ Unit 00](textbook_u00_mark_and_constructor) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 02 ▶](textbook_u02_underivable_of_empty)
+[◀ Unit 00](textbook_u00_mark_and_constructor) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 02 ▶](textbook_u02_underivable_of_empty)

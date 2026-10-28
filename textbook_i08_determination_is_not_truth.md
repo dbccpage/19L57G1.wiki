@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Inst 07](textbook_i07_long_chains_go_stationary) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Inst 09 ▶](textbook_i09_assert_or_demur)
+[◀ Inst 07](textbook_i07_long_chains_go_stationary) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 09 ▶](textbook_i09_assert_or_demur)
 
 `Part 2 (Institutions)` · **Part 2 · Act XI · Actors, Institutions, Synergy & Policy (Institutions 00–11)** · Progress: `[██████░░░░░░]` (`9 / 18`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** It shows that `information D Q ≥ 2` does not imply `Knows D Q q` for a given `q` (`information_without_determination`), and that `Knows D Q q` does not imply `Corr D q...
 2. **What it does not support:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `decide` | `information_without_determination`, `corr_iff_agreeQ`, `truth_is_a_further_question` | kernel evaluation on `[0, 1, 2, 3]` and `[0, 1]` |...
-3. **Narrowest defensible claim:** Having classes of information is not knowing a given claim; knowing a claim is functional determination, not agreement with a target; on any nonempty carrier every institution knows two claims that disagree everywhere; whether a known claim agrees with a target is itself a further question that the institution need not know; and admitting the target as a member suffices for both the claim and its agreement question to be known. (Status: `derived`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Inst 09 ▶](textbook_i09_assert_or_demur) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** Having classes of information is not knowing a given claim; knowing a claim is functional determination, not agreement with a target; on any nonempty carrier every institution knows two claims that disagree everywhere; whether a known claim agrees with a target is itself a further question that the institution need not know; and admitting the target as a member suffices for both the claim and its agreement question to be known. (Status: `derived`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Inst 09 ▶](textbook_i09_assert_or_demur) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -368,4 +368,4 @@ whether `t` is the "right" target to admit without already holding `t`.
 
 ---
 
-[◀ Inst 07](textbook_i07_long_chains_go_stationary) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Inst 09 ▶](textbook_i09_assert_or_demur)
+[◀ Inst 07](textbook_i07_long_chains_go_stationary) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 09 ▶](textbook_i09_assert_or_demur)

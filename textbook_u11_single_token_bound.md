@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 10](textbook_u10_collapsed_of_no_insts) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 12 ▶](textbook_u12_fresh_datum_no_power)
+[◀ Unit 10](textbook_u10_collapsed_of_no_insts) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 12 ▶](textbook_u12_fresh_datum_no_power)
 
 `Part 1 (Frozen Derivation)` · **Act II · Token Erasure & Observational Collapse (Units 05–16)** · Progress: `[██░░░░░░░░░░]` (`12 / 75`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** - Under single-token admission, the token store is always `[]` or `[t0]` (Genesis, derived). - Hence any single-token history, from any state satisfying the invariant, leaves at most one datum (Genesis, derived).
 2. **What it does not support:** - That a second token is *required* for two data. That is the contrapositive, witness-producing theorem `second_token_required` (Unit 13); this unit shows in this model only the bound. - Anything about the...
-3. **Narrowest defensible claim:** Any history whose datum admissions all carry one and the same token leaves at most one admitted datum, however often that token is re-supplied or re-admitted, and whatever forms, instances, rules or demands are admitted along the way. **Status:** derived. **Lean:** `Bridge.single_token_carrier_bound`, via `Bridge.stepT_preserves_atMostTok` (`lean4/Derivation/Bridge.lean` lines 31-112). **Axioms:** `propext, Quot.sound`. **Depends on:** `TRegime`, `TEvent`, `stepT`, `replayT`, `replayT_cons` (Units 06, 07); designation by re-admission (Unit 06). (Status: `derived`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Unit 12 ▶](textbook_u12_fresh_datum_no_power) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** Any history whose datum admissions all carry one and the same token leaves at most one admitted datum, however often that token is re-supplied or re-admitted, and whatever forms, instances, rules or demands are admitted along the way. **Status:** derived. **Lean:** `Bridge.single_token_carrier_bound`, via `Bridge.stepT_preserves_atMostTok` (`lean4/Derivation/Bridge.lean` lines 31-112). **Axioms:** `propext, Quot.sound`. **Depends on:** `TRegime`, `TEvent`, `stepT`, `replayT`, `replayT_cons` (Units 06, 07); designation by re-admission (Unit 06). (Status: `derived`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Unit 12 ▶](textbook_u12_fresh_datum_no_power) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -464,4 +464,4 @@ tokens 0 and 1.)
 
 ---
 
-[◀ Unit 10](textbook_u10_collapsed_of_no_insts) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 12 ▶](textbook_u12_fresh_datum_no_power)
+[◀ Unit 10](textbook_u10_collapsed_of_no_insts) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 12 ▶](textbook_u12_fresh_datum_no_power)

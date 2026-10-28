@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 35](textbook_u35_a_demand_can_always_be_met) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 37 ▶](textbook_u37_an_inventory_is_not_a_derivation)
+[◀ Unit 35](textbook_u35_a_demand_can_always_be_met) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 37 ▶](textbook_u37_an_inventory_is_not_a_derivation)
 
 `Part 1 (Frozen Derivation)` · **Act IV · Quotients, Pair Counting & Transport (Units 27–36)** · Progress: `[██████░░░░░░]` (`37 / 75`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** - The seven observables transport along `RegimeExt` (Genesis, derived; the second half of ledger `CL-TOKEN-ERASURE`). - `RegimeExt` is reflexive and symmetric (Genesis); transitive (book). - Two concrete admission orders are two Lean...
 2. **What it does not support:** - That every *exported claim* factors through the seven observables. The ledger narrowed this on 2026-08-18: claims stated at the representation level, such as the concrete replay equalities of Unit 07, are...
-3. **Narrowest defensible claim:** Genesis's Python keeps a regime's instances, rules and demands as sets; its Lean keeps them as duplicate-free lists. Under the relation `RegimeExt` (equal datum count, equal form table, membership-equal instance, rule and demand lists) every observable of the development transports: derivability, context well-formedness, collapse, separability, item and delta application, and response validity (`derivable_ext` through `validResponse_ext`). So no claim *stated in terms of these observables* depends on the order in which admissions were listed. That every exported claim factors through these observables is not proved and not asserted. **Status:** derived. **Lean:** `Derivation.SetEq` (`lean4/Derivation/Ext.lean` line 21), `RegimeExt` (37-39), `derivable_ext` (50-52), `wfCtx_ext` (56-59), `collapsed_ext` (62-71), `separable_ext` (74-83), `OptExt` (86-89), `applyItem_ext` (92-126), `applyDelta_ext` (129-147), `validResponse_ext` (152-177). (Status: `derived`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Unit 37 ▶](textbook_u37_an_inventory_is_not_a_derivation) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** Genesis's Python keeps a regime's instances, rules and demands as sets; its Lean keeps them as duplicate-free lists. Under the relation `RegimeExt` (equal datum count, equal form table, membership-equal instance, rule and demand lists) every observable of the development transports: derivability, context well-formedness, collapse, separability, item and delta application, and response validity (`derivable_ext` through `validResponse_ext`). So no claim *stated in terms of these observables* depends on the order in which admissions were listed. That every exported claim factors through these observables is not proved and not asserted. **Status:** derived. **Lean:** `Derivation.SetEq` (`lean4/Derivation/Ext.lean` line 21), `RegimeExt` (37-39), `derivable_ext` (50-52), `wfCtx_ext` (56-59), `collapsed_ext` (62-71), `separable_ext` (74-83), `OptExt` (86-89), `applyItem_ext` (92-126), `applyDelta_ext` (129-147), `validResponse_ext` (152-177). (Status: `derived`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Unit 37 ▶](textbook_u37_an_inventory_is_not_a_derivation) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -492,4 +492,4 @@ address forms by index; the same holds for data, which `newInst` and
 
 ---
 
-[◀ Unit 35](textbook_u35_a_demand_can_always_be_met) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 37 ▶](textbook_u37_an_inventory_is_not_a_derivation)
+[◀ Unit 35](textbook_u35_a_demand_can_always_be_met) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 37 ▶](textbook_u37_an_inventory_is_not_a_derivation)

@@ -1,8 +1,8 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Inst 13](textbook_i13_the_probe_lower_bound) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Inst 15 ▶](textbook_i15_fixing_a_partition_and_the_promised_count_refutation)
+[◀ Inst 13](textbook_i13_the_probe_lower_bound) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 15 ▶](textbook_i15_fixing_a_partition_and_the_promised_count_refutation)
 
-`Part 2 (Institutions)` · **Part 2 · Act XII · Discovery Tax n(n-1)/2, Uncollapse & Verdict Boundary (Institutions 12–17)** · Progress: `[██████████░░]` (`15 / 18`) · `AuthorityEffect: None`
+`Part 2 (Institutions)` · **Part 2 · Act XII · Discovery Tax n(n-1)/2, Uncollapse & Verdict Boundary (Institutions 12+)** · Progress: `[██████████░░]` (`15 / 18`) · `AuthorityEffect: None`
 
 ---
 
@@ -18,7 +18,7 @@
 
 ## 🎬 15-Second Manim Visual (`<= 15.0s`)
 
-![Part 2 · Act XII · Discovery Tax n(n-1)/2, Uncollapse & Verdict Boundary (Institutions 12–17) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act11_probing_uncollapse_verdict.gif)
+![Part 2 · Act XII · Discovery Tax n(n-1)/2, Uncollapse & Verdict Boundary (Institutions 12+) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act11_probing_uncollapse_verdict.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act11_probing_uncollapse_verdict.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** It shows that `n(n - 1)/2` probes are both necessary and sufficient in the worst case to acquire an arbitrary actor on `List.range n` (`acquisition_cost_exact`), and that once the `n(n - 1)/2`-entry...
 2. **What it does not support:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `List.drop`, `List.take`, `Nat.decLt` | `scripted`, `run_scripted`, `sameT_full` | list slicing and linear order on `Nat` in the...
-3. **Narrowest defensible claim:** Probing all `(allPairs n).length = n(n - 1)/2` unordered pairs on `List.range n` via `scripted (allPairs n)` produces the complete transcript `fullT n p`, from which `tableE n (fullT n p)` builds an `n`-view evaluator that is sharp for every actor `p` (`table_sharp`, `complete_table_acquires`). Combined with Unit 13's lower bound, the worst-case number of probes required to acquire an arbitrary actor on `List.range n` is `n(n - 1)/2` (`acquisition_cost_exact`). Moreover, an actor `p` is sharply observable by some `m`-view observer on `D` iff `classCount D [p] ≤ 2 ^ m` (`sharp_observable_iff`), sharpness factors into sufficiency and consistency (`sharp_iff_sufficient_and_consistent`), the binary-code observer `sharpObserver D p m` depends on `p` only through `p`'s partition (`sharpObserver_congr`), and once the complete probe table `fullT n p` has been acquired, an `m`-view sharp evaluator `logE n (fullT n p) m` can be computed from the transcript alone whenever `classCount (List.range n) [p] ≤ 2 ^ m` (`log_views`). (Status: `derived`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Inst 15 ▶](textbook_i15_fixing_a_partition_and_the_promised_count_refutation) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** Probing all `(allPairs n).length = n(n - 1)/2` unordered pairs on `List.range n` via `scripted (allPairs n)` produces the complete transcript `fullT n p`, from which `tableE n (fullT n p)` builds an `n`-view evaluator that is sharp for every actor `p` (`table_sharp`, `complete_table_acquires`). Combined with Unit 13's lower bound, the worst-case number of probes required to acquire an arbitrary actor on `List.range n` is `n(n - 1)/2` (`acquisition_cost_exact`). Moreover, an actor `p` is sharply observable by some `m`-view observer on `D` iff `classCount D [p] ≤ 2 ^ m` (`sharp_observable_iff`), sharpness factors into sufficiency and consistency (`sharp_iff_sufficient_and_consistent`), the binary-code observer `sharpObserver D p m` depends on `p` only through `p`'s partition (`sharpObserver_congr`), and once the complete probe table `fullT n p` has been acquired, an `m`-view sharp evaluator `logE n (fullT n p) m` can be computed from the transcript alone whenever `classCount (List.range n) [p] ≤ 2 ^ m` (`log_views`). (Status: `derived`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Inst 15 ▶](textbook_i15_fixing_a_partition_and_the_promised_count_refutation) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -386,4 +386,4 @@ examines promised class counts.
 
 ---
 
-[◀ Inst 13](textbook_i13_the_probe_lower_bound) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Inst 15 ▶](textbook_i15_fixing_a_partition_and_the_promised_count_refutation)
+[◀ Inst 13](textbook_i13_the_probe_lower_bound) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 15 ▶](textbook_i15_fixing_a_partition_and_the_promised_count_refutation)

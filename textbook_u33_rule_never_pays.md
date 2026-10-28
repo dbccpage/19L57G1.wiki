@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 32](textbook_u32_same_proof_one_more_datum) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 34 ▶](textbook_u34_closed_run_bound)
+[◀ Unit 32](textbook_u32_same_proof_one_more_datum) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 34 ▶](textbook_u34_closed_run_bound)
 
 `Part 1 (Frozen Derivation)` · **Act IV · Quotients, Pair Counting & Transport (Units 27–36)** · Progress: `[█████░░░░░░░]` (`34 / 75`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** - Admission never removes a rule (Genesis, derived). - The rule-free part of a delta applies over any rule field and yields the same regime up to `rules` (Genesis, derived; the bridge).
 2. **What it does not support:** - "Never a minimum under `mu2`" as a Lean statement. Lean has no `mu1` or `mu2`; the step from "shorter with equal arity sum" to "smaller under the lexicographic pair" is made...
-3. **Narrowest defensible claim:** A response delta that contains a uniform-rule item is never a minimum valid response under either declared measure. Dropping every rule item from a valid delta leaves a valid delta (`validResponse_dropRules`) that is strictly shorter and has the same new-form arity sum (`rule_item_never_minimal`), so it beats the original under `mu1` and under lexicographic `mu2`. The bridge that makes this possible is definitional: no guard of `applyItem` reads the rule field and only `newRuleAll` writes it, so the rule-free part of a delta applies over any rule field and produces the same regime except for `rules` (`applyDelta_dropRules`). **Status:** derived (R4, discharged 2026-08-18; the comparison of measures is prose over the declared `mu1`, `mu2`). (Status: `derived (R4, discharged 2026-08-18;`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Unit 34 ▶](textbook_u34_closed_run_bound) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** A response delta that contains a uniform-rule item is never a minimum valid response under either declared measure. Dropping every rule item from a valid delta leaves a valid delta (`validResponse_dropRules`) that is strictly shorter and has the same new-form arity sum (`rule_item_never_minimal`), so it beats the original under `mu1` and under lexicographic `mu2`. The bridge that makes this possible is definitional: no guard of `applyItem` reads the rule field and only `newRuleAll` writes it, so the rule-free part of a delta applies over any rule field and produces the same regime except for `rules` (`applyDelta_dropRules`). **Status:** derived (R4, discharged 2026-08-18; the comparison of measures is prose over the declared `mu1`, `mu2`). (Status: `derived (R4, discharged 2026-08-18;`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Unit 34 ▶](textbook_u34_closed_run_bound) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -536,4 +536,4 @@ supplies exactly that.
 
 ---
 
-[◀ Unit 32](textbook_u32_same_proof_one_more_datum) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 34 ▶](textbook_u34_closed_run_bound)
+[◀ Unit 32](textbook_u32_same_proof_one_more_datum) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 34 ▶](textbook_u34_closed_run_bound)

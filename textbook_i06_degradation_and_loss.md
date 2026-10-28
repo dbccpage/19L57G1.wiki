@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Inst 05](textbook_i05_correspondence_is_an_admission) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Inst 07 ▶](textbook_i07_long_chains_go_stationary)
+[◀ Inst 05](textbook_i05_correspondence_is_an_admission) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 07 ▶](textbook_i07_long_chains_go_stationary)
 
 `Part 2 (Institutions)` · **Part 2 · Act XI · Actors, Institutions, Synergy & Policy (Institutions 00–11)** · Progress: `[█████░░░░░░░]` (`7 / 18`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** It shows that summaries, digests, and duplicate members determined by an existing family add zero information and zero knowledge, and that removing a member strictly drops information iff the remaining members do...
 2. **What it does not support:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | Induction on `M : List (Nat → Nat)` | `aggregates_inert`, `aggregates_inert_knows` | structural induction on the list...
-3. **Narrowest defensible claim:** Appending any list of aggregates (presentations the family already knows) leaves both information and knowledge unchanged; a member is essential exactly when the remaining members do not know it; an aggregate hides whether it arose from one fine member or from a family that exceeds its members; losing a member can turn a separated pair into unanimous agreement while losing knowledge; and a member that guesses a report beyond its own partition cannot locate the pair on which it guessed, whereas the family locates it exactly when another member splits that pair. (Status: `derived`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Inst 07 ▶](textbook_i07_long_chains_go_stationary) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** Appending any list of aggregates (presentations the family already knows) leaves both information and knowledge unchanged; a member is essential exactly when the remaining members do not know it; an aggregate hides whether it arose from one fine member or from a family that exceeds its members; losing a member can turn a separated pair into unanimous agreement while losing knowledge; and a member that guesses a report beyond its own partition cannot locate the pair on which it guessed, whereas the family locates it exactly when another member splits that pair. (Status: `derived`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Inst 07 ▶](textbook_i07_long_chains_go_stationary) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -402,4 +402,4 @@ family chooses which members to retain or drop.
 
 ---
 
-[◀ Inst 05](textbook_i05_correspondence_is_an_admission) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Inst 07 ▶](textbook_i07_long_chains_go_stationary)
+[◀ Inst 05](textbook_i05_correspondence_is_an_admission) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 07 ▶](textbook_i07_long_chains_go_stationary)

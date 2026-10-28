@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 22](textbook_u22_mu2_unique) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 24 ▶](textbook_u24_irrefl_witness_ne)
+[◀ Unit 22](textbook_u22_mu2_unique) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 24 ▶](textbook_u24_irrefl_witness_ne)
 
 `Part 1 (Frozen Derivation)` · **Act III · Witnessed Separation, Minimality & Irreflexivity (Units 17–26)** · Progress: `[████░░░░░░░░]` (`24 / 75`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** - A1 does not imply A3; symmetry with A1 does not imply A3 (Genesis, derived, by countermodel). - The countermodel is not irreflexive, so A1 does not imply A1i either (book; also...
 2. **What it does not support:** - That any Genesis regime *is* a self-difference. The regimes of Units 19 to 22 are the metatheory's objects, and their indices are distinct by metatheory. The point is that this distinctness...
-3. **Narrowest defensible claim:** There is a relation on a one-point carrier that holds of the point and itself. So a bare asserted pair `r a b` does not entail that `a` and `b` are metatheoretically distinct: A1 (assertion) does not imply A3 (inequality). Requiring the relation to be symmetric does not change this. **Status:** derived (a countermodel). **Lean:** `PrimDiff.selfdiff_consistent` (`lean4/Derivation/PrimDiff.lean` lines 46-49), `PrimDiff.symm_selfdiff_consistent` (53-58). **Axioms:** none. (Status: `derived (a countermodel)`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Unit 24 ▶](textbook_u24_irrefl_witness_ne) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** There is a relation on a one-point carrier that holds of the point and itself. So a bare asserted pair `r a b` does not entail that `a` and `b` are metatheoretically distinct: A1 (assertion) does not imply A3 (inequality). Requiring the relation to be symmetric does not change this. **Status:** derived (a countermodel). **Lean:** `PrimDiff.selfdiff_consistent` (`lean4/Derivation/PrimDiff.lean` lines 46-49), `PrimDiff.symm_selfdiff_consistent` (53-58). **Axioms:** none. (Status: `derived (a countermodel)`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Unit 24 ▶](textbook_u24_irrefl_witness_ne) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -344,4 +344,4 @@ designated point; whether `(false, false)`, `(false, true)` or
 
 ---
 
-[◀ Unit 22](textbook_u22_mu2_unique) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 24 ▶](textbook_u24_irrefl_witness_ne)
+[◀ Unit 22](textbook_u22_mu2_unique) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 24 ▶](textbook_u24_irrefl_witness_ne)

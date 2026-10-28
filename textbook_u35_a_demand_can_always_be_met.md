@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 34](textbook_u34_closed_run_bound) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 36 ▶](textbook_u36_lists_that_mean_sets)
+[◀ Unit 34](textbook_u34_closed_run_bound) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 36 ▶](textbook_u36_lists_that_mean_sets)
 
 `Part 1 (Frozen Derivation)` · **Act IV · Quotients, Pair Counting & Transport (Units 27–36)** · Progress: `[██████░░░░░░]` (`36 / 75`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** - The fresh-mark delta applies to any well-formed regime (Genesis). - It separates any two distinct admitted data (Genesis). - It keeps every imposed demand that was met (Genesis). - Therefore it...
 2. **What it does not support:** - Anything about *which* demand comes next, or that one comes at all. The paper's §10.7 summary says "every supplied demand has a response" without the hypotheses; the audit records that as...
-3. **Narrowest defensible claim:** On any well-formed regime whose imposed demands are all met, every supplied demand on two distinct admitted data has a valid response: one fresh unary form, and one instance of it on the second datum (`mark_progress`). The response applies, separates the target, and keeps every imposed demand separated. This is response *existence* and nothing more: it does not say where demands come from, and it does not say how long the process runs. **Status:** derived. **Lean:** `Derivation.mark_progress` (`lean4/Derivation/Progress.lean` lines 75-193), with `derivable_extend` (45-68), `getD_concat_self` (27-31), `getD_append_lt` (34-41), `old_inst_form_lt` (22-24). **Axioms:** `propext, Quot.sound` (`derivable_extend`: `propext`). **Depends on:** `Regime.wf`, `wfCtx`, `derivable`, `separable`, `validResponse` (Units 08, 09, 18); `applyItem` and its guards (Unit 11); the unary mark (Unit 22); the mention lemma for the counterexample (Unit 30). (Status: `derived`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Unit 36 ▶](textbook_u36_lists_that_mean_sets) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** On any well-formed regime whose imposed demands are all met, every supplied demand on two distinct admitted data has a valid response: one fresh unary form, and one instance of it on the second datum (`mark_progress`). The response applies, separates the target, and keeps every imposed demand separated. This is response *existence* and nothing more: it does not say where demands come from, and it does not say how long the process runs. **Status:** derived. **Lean:** `Derivation.mark_progress` (`lean4/Derivation/Progress.lean` lines 75-193), with `derivable_extend` (45-68), `getD_concat_self` (27-31), `getD_append_lt` (34-41), `old_inst_form_lt` (22-24). **Axioms:** `propext, Quot.sound` (`derivable_extend`: `propext`). **Depends on:** `Regime.wf`, `wfCtx`, `derivable`, `separable`, `validResponse` (Units 08, 09, 18); `applyItem` and its guards (Unit 11); the unary mark (Unit 22); the mention lemma for the counterexample (Unit 30). (Status: `derived`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Unit 36 ▶](textbook_u36_lists_that_mean_sets) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -553,4 +553,4 @@ and no old context can, if they were collapsed before. Unit 32's
 
 ---
 
-[◀ Unit 34](textbook_u34_closed_run_bound) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 36 ▶](textbook_u36_lists_that_mean_sets)
+[◀ Unit 34](textbook_u34_closed_run_bound) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 36 ▶](textbook_u36_lists_that_mean_sets)

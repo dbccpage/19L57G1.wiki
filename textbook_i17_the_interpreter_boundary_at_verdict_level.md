@@ -1,8 +1,8 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Inst 16](textbook_i16_uncollapse_and_recollapse) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Derivation Coverage Map ▶](textbook_coverage)
+[◀ Inst 16](textbook_i16_uncollapse_and_recollapse) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Derivation Coverage Map ▶](textbook_coverage)
 
-`Part 2 (Institutions)` · **Part 2 · Act XII · Discovery Tax n(n-1)/2, Uncollapse & Verdict Boundary (Institutions 12–17)** · Progress: `[████████████]` (`18 / 18`) · `AuthorityEffect: None`
+`Part 2 (Institutions)` · **Part 2 · Act XII · Discovery Tax n(n-1)/2, Uncollapse & Verdict Boundary (Institutions 12+)** · Progress: `[████████████]` (`18 / 18`) · `AuthorityEffect: None`
 
 ---
 
@@ -18,7 +18,7 @@
 
 ## 🎬 15-Second Manim Visual (`<= 15.0s`)
 
-![Part 2 · Act XII · Discovery Tax n(n-1)/2, Uncollapse & Verdict Boundary (Institutions 12–17) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act11_probing_uncollapse_verdict.gif)
+![Part 2 · Act XII · Discovery Tax n(n-1)/2, Uncollapse & Verdict Boundary (Institutions 12+) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act11_probing_uncollapse_verdict.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act11_probing_uncollapse_verdict.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** It shows that on `RWorld := ConstitutionDesc × World`, `Interprets` and `Quotes` uniquely determine `rstep` at every world and event without `funext` (`lawful_unique_at`), and that `VSep` separates `none` from every `some d`...
 2. **What it does not support:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `cases` on the 6 booleans of `ConstitutionDesc`, `decide` | `quiescent_reads_guard`, `quiescent_reads_accept`, `accWorld_reached`, `accWorld_wf` | finite case exhaustion...
-3. **Narrowest defensible claim:** On reflective worlds `RWorld := ConstitutionDesc × World`, the two sealed laws `Interprets` and `Quotes` uniquely fix the reflective step `rstep` at every point without function extensionality (`lawful_unique_at`), whereas any step function `s : World → Event → World` lifted to `RWorld` ignores the carried code and disagrees with `rstep` on quiescence at `genesis` under `.require 0 0` (`quiescent_reads_guard`, `interp_not_step`) and at the well-formed reached world `accWorld` under `.mark [0] 1` with both outcomes well-formed (`quiescent_reads_accept`, `interp_not_step_wf`, `vsep_uncoded_wf`). Identifying the uncoded role `none` with any coded member `some d` or lifted step function changes a quiescence verdict (`identification_changes_quiescence`), while at an aligned world `(d, w)` carrying `d` itself the coded member `some d` and the uncoded role `none` are definitionally equal (`aligned_coded_equals_uncoded`, `vsep_uncoded_iff`), and two codes can differ on quiescence at `(w, e)` only when a kernel guard fails (`codes_agree_of_guardsPass`, `codes_separated_needs_guard`). Alongside this, on `World → Event → World` the support-level diagonal `opDiag` misses every finite catalogue on represented support (`tower_persists_operational`) by violating the declared transition (`opDiag_not_lawful`), and a `Lawful` function escapes a catalogue iff no code in the catalogue is `Lawful` (`lawful_escape_iff`, `lawful_no_escape`). (Status: `derived (`V11` refutes aligned self-difference; `Bl` and`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Derivation Coverage Map ▶](textbook_coverage) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** On reflective worlds `RWorld := ConstitutionDesc × World`, the two sealed laws `Interprets` and `Quotes` uniquely fix the reflective step `rstep` at every point without function extensionality (`lawful_unique_at`), whereas any step function `s : World → Event → World` lifted to `RWorld` ignores the carried code and disagrees with `rstep` on quiescence at `genesis` under `.require 0 0` (`quiescent_reads_guard`, `interp_not_step`) and at the well-formed reached world `accWorld` under `.mark [0] 1` with both outcomes well-formed (`quiescent_reads_accept`, `interp_not_step_wf`, `vsep_uncoded_wf`). Identifying the uncoded role `none` with any coded member `some d` or lifted step function changes a quiescence verdict (`identification_changes_quiescence`), while at an aligned world `(d, w)` carrying `d` itself the coded member `some d` and the uncoded role `none` are definitionally equal (`aligned_coded_equals_uncoded`, `vsep_uncoded_iff`), and two codes can differ on quiescence at `(w, e)` only when a kernel guard fails (`codes_agree_of_guardsPass`, `codes_separated_needs_guard`). Alongside this, on `World → Event → World` the support-level diagonal `opDiag` misses every finite catalogue on represented support (`tower_persists_operational`) by violating the declared transition (`opDiag_not_lawful`), and a `Lawful` function escapes a catalogue iff no code in the catalogue is `Lawful` (`lawful_escape_iff`, `lawful_no_escape`). (Status: `derived (`V11` refutes aligned self-difference; `Bl` and`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Derivation Coverage Map ▶](textbook_coverage) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -527,4 +527,4 @@ open.
 
 ---
 
-[◀ Inst 16](textbook_i16_uncollapse_and_recollapse) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Derivation Coverage Map ▶](textbook_coverage)
+[◀ Inst 16](textbook_i16_uncollapse_and_recollapse) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Derivation Coverage Map ▶](textbook_coverage)

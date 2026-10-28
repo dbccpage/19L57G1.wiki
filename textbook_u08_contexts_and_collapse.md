@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 07](textbook_u07_erasure) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 09 ▶](textbook_u09_separable_not_collapsed)
+[◀ Unit 07](textbook_u07_erasure) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 09 ▶](textbook_u09_separable_not_collapsed)
 
 `Part 1 (Frozen Derivation)` · **Act II · Token Erasure & Observational Collapse (Units 05–16)** · Progress: `[█░░░░░░░░░░░]` (`9 / 75`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** Nothing general in this unit: it introduces definitions. The book's Lean shows in this model concrete instances (a context is or is not well formed; a plugging computes; a specific pair is...
 2. **What it does not support:** - That this is the right sense of "telling apart". It is the declared sense. Other senses exist (negative information, token comparison, counting), and the derivation uses none of them. - That...
-3. **Narrowest defensible claim:** Genesis declares what it means for the system to tell two data apart: there is a well-formed context that is derivable when plugged with one datum and not when plugged with the other. Two data with no such context are *collapsed*. These are definitions, chosen by the external constructor. **Status:** admitted. **Lean:** `Derivation.Ctx`, `plug`, `derivable`, `wfCtx`, `collapsed`, `separable` (`lean4/Derivation/Basic.lean` lines 74-125). **Axioms:** `propext` in the definitions (through `List.getD`). **Depends on:** `Regime`, `Inst` (Unit 01); `derivable` was first met in Unit 01. (Status: `admitted`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Unit 09 ▶](textbook_u09_separable_not_collapsed) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** Genesis declares what it means for the system to tell two data apart: there is a well-formed context that is derivable when plugged with one datum and not when plugged with the other. Two data with no such context are *collapsed*. These are definitions, chosen by the external constructor. **Status:** admitted. **Lean:** `Derivation.Ctx`, `plug`, `derivable`, `wfCtx`, `collapsed`, `separable` (`lean4/Derivation/Basic.lean` lines 74-125). **Axioms:** `propext` in the definitions (through `List.getD`). **Depends on:** `Regime`, `Inst` (Unit 01); `derivable` was first met in Unit 01. (Status: `admitted`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Unit 09 ▶](textbook_u09_separable_not_collapsed) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -432,4 +432,4 @@ underivable.
 
 ---
 
-[◀ Unit 07](textbook_u07_erasure) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 09 ▶](textbook_u09_separable_not_collapsed)
+[◀ Unit 07](textbook_u07_erasure) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 09 ▶](textbook_u09_separable_not_collapsed)

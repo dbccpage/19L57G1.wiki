@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 18](textbook_u18_cost1_insufficient) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 20 ▶](textbook_u20_loop_separates)
+[◀ Unit 18](textbook_u18_cost1_insufficient) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 20 ▶](textbook_u20_loop_separates)
 
 `Part 1 (Frozen Derivation)` · **Act III · Witnessed Separation, Minimality & Irreflexivity (Units 17–26)** · Progress: `[███░░░░░░░░░]` (`20 / 75`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** - `BL` separates 0 from 1, with the named witness (Genesis, derived). - `deltaBL` applies to `R2L`, lands on `BL`, and is a valid response (Genesis, derived). - A second witness exists...
 2. **What it does not support:** - That `BL` is the only or the cheapest answer. Unit 20 gives a second two-item answer that is not isomorphic to it; Unit 21 shows in this model the non-uniqueness; Unit...
-3. **Narrowest defensible claim:** Admitting one binary form and one instance linking datum 0 to datum 1 produces a regime in which the two data are separable. The witness is the context "hole in the first slot, datum 1 in the second": plugged with 0 it is the admitted link, plugged with 1 it is not. The two-item delta that builds it is a valid response to the demand, so the cost floor of Unit 18 is attained. **Status:** derived. **Lean:** `Derivation.BL_separable` (`lean4/Derivation/Minimality.lean` lines 52-53), with `BL` (line 42), `deltaBL` (line 62), `validResponse_R2L` (67-77) and `deltaBL_valid` (85-86). **Axioms:** `propext, Quot.sound` (by `decide`). (Status: `derived`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Unit 20 ▶](textbook_u20_loop_separates) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** Admitting one binary form and one instance linking datum 0 to datum 1 produces a regime in which the two data are separable. The witness is the context "hole in the first slot, datum 1 in the second": plugged with 0 it is the admitted link, plugged with 1 it is not. The two-item delta that builds it is a valid response to the demand, so the cost floor of Unit 18 is attained. **Status:** derived. **Lean:** `Derivation.BL_separable` (`lean4/Derivation/Minimality.lean` lines 52-53), with `BL` (line 42), `deltaBL` (line 62), `validResponse_R2L` (67-77) and `deltaBL_valid` (85-86). **Axioms:** `propext, Quot.sound` (by `decide`). (Status: `derived`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Unit 20 ▶](textbook_u20_loop_separates) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -358,4 +358,4 @@ under the swap of data: they are one class.
 
 ---
 
-[◀ Unit 18](textbook_u18_cost1_insufficient) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 20 ▶](textbook_u20_loop_separates)
+[◀ Unit 18](textbook_u18_cost1_insufficient) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 20 ▶](textbook_u20_loop_separates)

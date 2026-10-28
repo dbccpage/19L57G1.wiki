@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Inst 04](textbook_i04_family_knows_more) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Inst 06 ▶](textbook_i06_degradation_and_loss)
+[◀ Inst 04](textbook_i04_family_knows_more) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 06 ▶](textbook_i06_degradation_and_loss)
 
 `Part 2 (Institutions)` · **Part 2 · Act XI · Actors, Institutions, Synergy & Policy (Institutions 00–11)** · Progress: `[████░░░░░░░░]` (`6 / 18`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** It shows that the alignment of data across members of a family is an explicit admission: permuting a single member (`swap01`) destroys the exceeding witness of Unit 04, while permuting the carrier...
 2. **What it does not support:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `decide` | `correspondence_matters`, `constant_not_faithful`, `empty_actor_not_faithful` | kernel evaluation of closed decidable statements on `[0, 1, 2]` and...
-3. **Narrowest defensible claim:** Re-indexing one member's data by a permutation can destroy what a family knows, while applying one invertible renaming simultaneously to the carrier, every member, and the claim leaves knowledge unchanged. More generally, reading an observer or a family through a correspondence `f` transports sharpness along `f` without restriction, and forces `f` to be constant only on the fibers of the observed presentation—so injectivity (`Faithful`) is required exactly when the observed presentation is the identity. (Status: `derived`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Inst 06 ▶](textbook_i06_degradation_and_loss) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** Re-indexing one member's data by a permutation can destroy what a family knows, while applying one invertible renaming simultaneously to the carrier, every member, and the claim leaves knowledge unchanged. More generally, reading an observer or a family through a correspondence `f` transports sharpness along `f` without restriction, and forces `f` to be constant only on the fibers of the observed presentation—so injectivity (`Faithful`) is required exactly when the observed presentation is the identity. (Status: `derived`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Inst 06 ▶](textbook_i06_degradation_and_loss) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -419,4 +419,4 @@ correspondence.
 
 ---
 
-[◀ Inst 04](textbook_i04_family_knows_more) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Inst 06 ▶](textbook_i06_degradation_and_loss)
+[◀ Inst 04](textbook_i04_family_knows_more) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 06 ▶](textbook_i06_degradation_and_loss)

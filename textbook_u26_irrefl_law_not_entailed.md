@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 25](textbook_u25_obstruction_under_irrefl) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 27 ▶](textbook_u27_abstraction_barrier)
+[◀ Unit 25](textbook_u25_obstruction_under_irrefl) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 27 ▶](textbook_u27_abstraction_barrier)
 
 `Part 1 (Frozen Derivation)` · **Act III · Witnessed Separation, Minimality & Irreflexivity (Units 17–26)** · Progress: `[████░░░░░░░░]` (`27 / 75`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** - Every relation on a pointed carrier has a non-irreflexive extension (Genesis, derived). - Hence no fact set entails the law on its extensions (book, as a negated existence on `Bool`). -...
 2. **What it does not support:** - That the law should not be adopted. The theorem says it cannot be derived from facts; Units 24 and 25 say what it buys once adopted. The decision is the metatheory's...
-3. **Narrowest defensible claim:** Take any relation `r` on any carrier with a point `a`. There is a relation `r'` that asserts everything `r` asserts and also asserts `a` against itself. So `r'` extends the facts of `r` and is not irreflexive. Hence no set of asserted facts, however many and however irreflexive as facts, entails irreflexivity as a *law*: the law is a declaration, never a consequence. **Status:** derived. **Lean:** `Bridge.irrefl_law_not_entailed` (`lean4/Derivation/Bridge.lean` lines 227-236). **Axioms:** none. **Depends on:** `Irrefl` (Unit 24), the distinction between a law protected and a fact asserted (Unit 25). (Status: `derived`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Unit 27 ▶](textbook_u27_abstraction_barrier) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** Take any relation `r` on any carrier with a point `a`. There is a relation `r'` that asserts everything `r` asserts and also asserts `a` against itself. So `r'` extends the facts of `r` and is not irreflexive. Hence no set of asserted facts, however many and however irreflexive as facts, entails irreflexivity as a *law*: the law is a declaration, never a consequence. **Status:** derived. **Lean:** `Bridge.irrefl_law_not_entailed` (`lean4/Derivation/Bridge.lean` lines 227-236). **Axioms:** none. **Depends on:** `Irrefl` (Unit 24), the distinction between a law protected and a fact asserted (Unit 25). (Status: `derived`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Unit 27 ▶](textbook_u27_abstraction_barrier) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -360,4 +360,4 @@ law about points says anything.
 
 ---
 
-[◀ Unit 25](textbook_u25_obstruction_under_irrefl) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 27 ▶](textbook_u27_abstraction_barrier)
+[◀ Unit 25](textbook_u25_obstruction_under_irrefl) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 27 ▶](textbook_u27_abstraction_barrier)

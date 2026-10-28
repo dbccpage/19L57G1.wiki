@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 19](textbook_u19_link_separates) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 21 ▶](textbook_u21_mu1_not_unique)
+[◀ Unit 19](textbook_u19_link_separates) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 21 ▶](textbook_u21_mu1_not_unique)
 
 `Part 1 (Frozen Derivation)` · **Act III · Witnessed Separation, Minimality & Irreflexivity (Units 17–26)** · Progress: `[███░░░░░░░░░]` (`21 / 75`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** - `BD` separates 0 from 1 with the named witness (Genesis, derived). - `deltaBD` lands on `BD` and is a valid response (Genesis, derived). - There is no isomorphism from `BL` to...
 2. **What it does not support:** - `Iso BD BL → False` in the frozen derivation. Genesis shows in this model the direction it needs; no Genesis theorem states the other. The book shows in this model it...
-3. **Narrowest defensible claim:** Admitting one binary form and one instance relating datum 0 to itself also separates the two data. The witness is "hole first, datum 0 second": plugged with 0 it is the admitted loop `(0, [0, 0])`, plugged with 1 it is `(0, [1, 0])`, not admitted. This regime, `BD`, is not isomorphic to the link `BL`: an isomorphism would have to send both ends of the link onto one datum. **Status:** derived. **Lean:** `Derivation.BD_separable` (`lean4/Derivation/Minimality.lean` lines 55-56), `BD` (line 44), `deltaBD_valid` (88-89), `BL_not_iso_BD` (270-280). **Axioms:** `propext, Quot.sound`. **Depends on:** Unit 19 (the same machinery, a different instance); `Iso` (Unit 21, introduced there in full). (Status: `derived`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Unit 21 ▶](textbook_u21_mu1_not_unique) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** Admitting one binary form and one instance relating datum 0 to itself also separates the two data. The witness is "hole first, datum 0 second": plugged with 0 it is the admitted loop `(0, [0, 0])`, plugged with 1 it is `(0, [1, 0])`, not admitted. This regime, `BD`, is not isomorphic to the link `BL`: an isomorphism would have to send both ends of the link onto one datum. **Status:** derived. **Lean:** `Derivation.BD_separable` (`lean4/Derivation/Minimality.lean` lines 55-56), `BD` (line 44), `deltaBD_valid` (88-89), `BL_not_iso_BD` (270-280). **Axioms:** `propext, Quot.sound`. **Depends on:** Unit 19 (the same machinery, a different instance); `Iso` (Unit 21, introduced there in full). (Status: `derived`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Unit 21 ▶](textbook_u21_mu1_not_unique) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -339,4 +339,4 @@ book Lean; the frozen derivation did not need either.
 
 ---
 
-[◀ Unit 19](textbook_u19_link_separates) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 21 ▶](textbook_u21_mu1_not_unique)
+[◀ Unit 19](textbook_u19_link_separates) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 21 ▶](textbook_u21_mu1_not_unique)

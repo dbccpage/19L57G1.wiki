@@ -1,8 +1,8 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 69](textbook_u69_the_common_kernel_of_a_witnessed_difference) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 71 ▶](textbook_u71_when_are_two_presentations_the_same_and_what_a_failed_comparison_forces)
+[◀ Unit 69](textbook_u69_the_common_kernel_of_a_witnessed_difference) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 71 ▶](textbook_u71_when_are_two_presentations_the_same_and_what_a_failed_comparison_forces)
 
-`Part 1 (Frozen Derivation)` · **Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67–74)** · Progress: `[███████████░]` (`71 / 75`) · `AuthorityEffect: None`
+`Part 1 (Frozen Derivation)` · **Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67+)** · Progress: `[███████████░]` (`71 / 75`) · `AuthorityEffect: None`
 
 ---
 
@@ -18,7 +18,7 @@
 
 ## 🎬 15-Second Manim Visual (`<= 15.0s`)
 
-![Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67–74) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.gif)
+![Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67+) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** - **Bijection and presentation-isomorphism calculus**: `Bij.fwd_injective`, `zeroRel_transport`, `refl_car`, `trans_car`, `symm_car_left`, `symm_car_right`, `symm_symm_car`, `viable_transport`, `mapPair_refl`, `mapPair_trans`, `mapPair_symm_left`, and `mapPair_symm_right`. - **Section-level fixed-point obstructions**: `no_natural_section_of_fixed_point_free`, `fixed_pair_of_natural_section`, and `no_natural_section_of_endo` (plus Book `natural_section_iff_fixed_pair`). - **Two-element and...
 2. **What it does not support:** - **Endomorphisms only, and empty cross-object arrows in the two-object fixtures**: In `no_natural_section_of_endo`, the obstruction uses only a declared endomorphism `h : D.Hom a a` at a single object `a`; arrows between...
-3. **Narrowest defensible claim:**  (Status: `derived`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Unit 71 ▶](textbook_u71_when_are_two_presentations_the_same_and_what_a_failed_comparison_forces) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:**  (Status: `derived`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Unit 71 ▶](textbook_u71_when_are_two_presentations_the_same_and_what_a_failed_comparison_forces) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -395,4 +395,4 @@ Both scripts must exit `0` with `failures: []`.
 
 ---
 
-[◀ Unit 69](textbook_u69_the_common_kernel_of_a_witnessed_difference) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 71 ▶](textbook_u71_when_are_two_presentations_the_same_and_what_a_failed_comparison_forces)
+[◀ Unit 69](textbook_u69_the_common_kernel_of_a_witnessed_difference) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 71 ▶](textbook_u71_when_are_two_presentations_the_same_and_what_a_failed_comparison_forces)

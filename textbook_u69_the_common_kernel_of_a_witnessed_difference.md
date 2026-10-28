@@ -1,8 +1,8 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 68](textbook_u68_what_an_observer_buys_from_an_apartness_and_what_it_costs_back) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 70 ▶](textbook_u70_can_a_pair_be_chosen_in_a_way_every_relabelling_respects)
+[◀ Unit 68](textbook_u68_what_an_observer_buys_from_an_apartness_and_what_it_costs_back) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 70 ▶](textbook_u70_can_a_pair_be_chosen_in_a_way_every_relabelling_respects)
 
-`Part 1 (Frozen Derivation)` · **Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67–74)** · Progress: `[███████████░]` (`70 / 75`) · `AuthorityEffect: None`
+`Part 1 (Frozen Derivation)` · **Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67+)** · Progress: `[███████████░]` (`70 / 75`) · `AuthorityEffect: None`
 
 ---
 
@@ -18,7 +18,7 @@
 
 ## 🎬 15-Second Manim Visual (`<= 15.0s`)
 
-![Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67–74) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.gif)
+![Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67+) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** - **The replacement kernel and its realizations**: `WitnessedDiff` satisfies `kernelApart_irrefl`, `kernel_endpoints_ne`, `no_kernel_on_subsingleton`, `toSetting_A`, `toNativeKernel`, `ofSetting_exact` (under `[∀ x y, Decidable (S.r x y)]`), and `ofSetting_ret_irrelevant`. - **Observer-to-kernel pair correspondence and non-uniqueness**: `kernel_from_obs_iff_pair`...
 2. **What it does not support:** - **What `kernel_licenses_entry` does and does not connect**: The module header says "the kernel enters the sealed passage at the pre-retention state." In Lean, `kernel_licenses_entry (K : WitnessedDiff X R)` has type...
-3. **Narrowest defensible claim:**  (Status: `derived`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Unit 70 ▶](textbook_u70_can_a_pair_be_chosen_in_a_way_every_relabelling_respects) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:**  (Status: `derived`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Unit 70 ▶](textbook_u70_can_a_pair_be_chosen_in_a_way_every_relabelling_respects) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -462,4 +462,4 @@ Both scripts must exit `0` with `failures: []`.
 
 ---
 
-[◀ Unit 68](textbook_u68_what_an_observer_buys_from_an_apartness_and_what_it_costs_back) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 70 ▶](textbook_u70_can_a_pair_be_chosen_in_a_way_every_relabelling_respects)
+[◀ Unit 68](textbook_u68_what_an_observer_buys_from_an_apartness_and_what_it_costs_back) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 70 ▶](textbook_u70_can_a_pair_be_chosen_in_a_way_every_relabelling_respects)

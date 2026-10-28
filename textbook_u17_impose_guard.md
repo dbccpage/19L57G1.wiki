@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 16](textbook_u16_demand_not_met) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 18 ▶](textbook_u18_cost1_insufficient)
+[◀ Unit 16](textbook_u16_demand_not_met) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 18 ▶](textbook_u18_cost1_insufficient)
 
 `Part 1 (Frozen Derivation)` · **Act III · Witnessed Separation, Minimality & Irreflexivity (Units 17–26)** · Progress: `[███░░░░░░░░░]` (`18 / 75`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** - `impose d d` is rejected on every regime (book, derived). - An `impose` succeeds exactly when the guard holds (book, derived). - The invariant "every demand has `i < j`" is...
 2. **What it does not support:** - That the guard is the right one. It is a definition. A different constructor might allow `impose j i` and sort on insertion, or allow a self-demand and let it be...
-3. **Narrowest defensible claim:** The event `impose i j` records a separation demand only when `i < j` and `j < r.data`. So a demand never names a datum against itself, never names a datum that is not there, and is always written with the smaller index first. This is a definition, chosen by the external constructor; nothing derives it. **Status:** admitted. **Lean:** `Derivation.stepE`, case `.impose` (`lean4/Derivation/Basic.lean` lines 159-162). **Axioms:** `propext` in the definition (through `insertNew`). (Status: `admitted`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Unit 18 ▶](textbook_u18_cost1_insufficient) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** The event `impose i j` records a separation demand only when `i < j` and `j < r.data`. So a demand never names a datum against itself, never names a datum that is not there, and is always written with the smaller index first. This is a definition, chosen by the external constructor; nothing derives it. **Status:** admitted. **Lean:** `Derivation.stepE`, case `.impose` (`lean4/Derivation/Basic.lean` lines 159-162). **Axioms:** `propext` in the definition (through `insertNew`). (Status: `admitted`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Unit 18 ▶](textbook_u18_cost1_insufficient) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -378,4 +378,4 @@ history and classes it as inadmissible.
 
 ---
 
-[◀ Unit 16](textbook_u16_demand_not_met) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 18 ▶](textbook_u18_cost1_insufficient)
+[◀ Unit 16](textbook_u16_demand_not_met) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 18 ▶](textbook_u18_cost1_insufficient)

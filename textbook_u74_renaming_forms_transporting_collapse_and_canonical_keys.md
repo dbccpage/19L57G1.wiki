@@ -1,8 +1,8 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 73](textbook_u73_a_side_can_be_imposed_but_not_chosen_symmetrically_and_composition_without_an_operator) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Inst 00 (Part 2) ▶](textbook_i00_presentations_and_families)
+[◀ Unit 73](textbook_u73_a_side_can_be_imposed_but_not_chosen_symmetrically_and_composition_without_an_operator) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 00 (Part 2) ▶](textbook_i00_presentations_and_families)
 
-`Part 1 (Frozen Derivation)` · **Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67–74)** · Progress: `[████████████]` (`75 / 75`) · `AuthorityEffect: None`
+`Part 1 (Frozen Derivation)` · **Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67+)** · Progress: `[████████████]` (`75 / 75`) · `AuthorityEffect: None`
 
 ---
 
@@ -18,7 +18,7 @@
 
 ## 🎬 15-Second Manim Visual (`<= 15.0s`)
 
-![Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67–74) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.gif)
+![Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67+) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** 1. **What it supports:** - **Form renaming and transport (`FormRenaming.lean`, `FormTransport.lean`):** `permForms` and `renameForms` preserve form count and arities (`permForms_length`, `renameForms_arity`), invert on fixed-form-length fibres (`renameForms_gf`), and preserve context well-formedness (`wfCtx_renameForms`), derivability...
 2. **What it does not support:** 1. **No transition-step lift under form renaming (`FormTransport.md` §4):** `FormTransport.lean` transports `wfCtx`, `derivable`, and `collapsed`, and explicitly notes that lifting `validResponse`, `respond`, and `TransStep` to form renamings is not established there. 2.
-3. **Narrowest defensible claim:** In the parked form-renaming and isomorphism modules (`lean4/Derivation/FormRenaming.lean`, `FormTransport.lean`, `IsoCollapse.lean`, `IsoCanon.lean`, `IsoBridge.lean`, and their five `*Compat.lean` companions), permuting a regime's form-arity list via `permForms` and relabelling instance and rule form indices via `renameForms` preserves form arities (`renameForms_arity`), has a two-sided inverse on fixed-form-length fibres (`renameForms_gf`), and transports `wfCtx`, `derivable`, and observational collapse (`collapsed_renameForms`, `collapsed_renameDataForm`). Across the membership-based isomorphism relation `Minimality.Iso`, `Iso.symm` and `Iso.trans` establish symmetry and transitivity, `Iso.collapsed_transport` transports observational collapse along `h.dmap`, `relabel_iso` establishes that the combined datum-and-form relabelling action produces an isomorphic regime when requirements are ordered, `iso_of_relabel_eq` establishes the canonical-key soundness kernel, and `Iso.of_components` bridges componentwise membership equality to `Iso`. Finally, `lean4/Derivation.lean` (62 modules, 1 482 axiom reports) together with `lean4/ParkedAudit.lean` (12 parked modules, 48 axiom reports) and `ci/check_declaration_axioms.py` (which also audits `Type`-valued definitions such as `Iso.symm`, `Iso.trans`, `relabel_iso`, `iso_of_relabel_eq`, and `Iso.of_components`) account for all 75 modules in `lean4/Derivation/` and all 1 530 lines of `artifacts/lean_axioms.txt`. (Status: ``FROZEN` / `CONDITIONAL` (ordered requirements `∀ q ∈ r.reqs, q.1 ≤ q.2` required for `relabel_iso`, `iso_of_relabel_eq`, `Iso.of_components`, and `isoRefl`)`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Inst 00 (Part 2) ▶](textbook_i00_presentations_and_families) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** In the parked form-renaming and isomorphism modules (`lean4/Derivation/FormRenaming.lean`, `FormTransport.lean`, `IsoCollapse.lean`, `IsoCanon.lean`, `IsoBridge.lean`, and their five `*Compat.lean` companions), permuting a regime's form-arity list via `permForms` and relabelling instance and rule form indices via `renameForms` preserves form arities (`renameForms_arity`), has a two-sided inverse on fixed-form-length fibres (`renameForms_gf`), and transports `wfCtx`, `derivable`, and observational collapse (`collapsed_renameForms`, `collapsed_renameDataForm`). Across the membership-based isomorphism relation `Minimality.Iso`, `Iso.symm` and `Iso.trans` establish symmetry and transitivity, `Iso.collapsed_transport` transports observational collapse along `h.dmap`, `relabel_iso` establishes that the combined datum-and-form relabelling action produces an isomorphic regime when requirements are ordered, `iso_of_relabel_eq` establishes the canonical-key soundness kernel, and `Iso.of_components` bridges componentwise membership equality to `Iso`. Finally, `lean4/Derivation.lean` (62 modules, 1 482 axiom reports) together with `lean4/ParkedAudit.lean` (12 parked modules, 48 axiom reports) and `ci/check_declaration_axioms.py` (which also audits `Type`-valued definitions such as `Iso.symm`, `Iso.trans`, `relabel_iso`, `iso_of_relabel_eq`, and `Iso.of_components`) account for all 75 modules in `lean4/Derivation/` and all 1 530 lines of `artifacts/lean_axioms.txt`. (Status: ``FROZEN` / `CONDITIONAL` (ordered requirements `∀ q ∈ r.reqs, q.1 ≤ q.2` required for `relabel_iso`, `iso_of_relabel_eq`, `Iso.of_components`, and `isoRefl`)`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Inst 00 (Part 2) ▶](textbook_i00_presentations_and_families) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -390,4 +390,4 @@ Consider the regime `r_unord` with `data = 3`, `forms = [1]`, `insts = [(0, [0])
 
 ---
 
-[◀ Unit 73](textbook_u73_a_side_can_be_imposed_but_not_chosen_symmetrically_and_composition_without_an_operator) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Inst 00 (Part 2) ▶](textbook_i00_presentations_and_families)
+[◀ Unit 73](textbook_u73_a_side_can_be_imposed_but_not_chosen_symmetrically_and_composition_without_an_operator) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 00 (Part 2) ▶](textbook_i00_presentations_and_families)

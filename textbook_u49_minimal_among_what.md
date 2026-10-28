@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 48](textbook_u48_generating_the_stream_from_the_state) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 50 ▶](textbook_u50_from_stage_3_to_every_stage)
+[◀ Unit 48](textbook_u48_generating_the_stream_from_the_state) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 50 ▶](textbook_u50_from_stage_3_to_every_stage)
 
 `Part 1 (Frozen Derivation)` · **Act VI · Represented Kernel, Rule 1 & Every-Stage Horizon (Units 44–50)** · Progress: `[████████░░░░]` (`50 / 75`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** - Six separations: each guard off fails its probe while the kernel passes (Genesis); each relaxed machine's outcome, and that a single toggle fails only its own probe (book); on all sixty-four...
 2. **What it does not support:** - Categorical initiality, or minimality in any class other than the sixty-four descriptors; the paper says "underdetermined as an absolute claim". - That a guard is necessary for a sealed theorem. The...
-3. **Narrowest defensible claim:** `Initiality` declares a comparison class, the 64 descriptors of Unit 48 run by the family interpreter, and a compliance battery of six probes, one per guard, each a single world and event on which the sealed kernel is a no-op. Switching any one guard off fails its probe (`dedup_load_bearing`, `require_guard_load_bearing`, `accept_guard_load_bearing`, `budget_gate_load_bearing`, `license_gate_load_bearing`, `refusal_certificate_load_bearing`); the kernel's descriptor is the unique compliant member (`unique_compliant`, `minimum_unique_in_class`); the panel-extended kernel of Unit 47 projects back onto the kernel along every base event and history (`extension_retract`, `extension_retract_replay`, split by `retract_section`). **Status:** VERIFIED_FINITE, class- and battery-relative; categorical initiality is not claimed and the terminal was renamed to say so. **Lean:** `lean4/Derivation/Initiality.lean` lines 52-169, imports `Constitution` and `NoOutside`. **Axioms:** `retract_section` none; the other ten `{propext, Quot.sound}`. (Status: `VERIFIED_FINITE, class- and`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Unit 50 ▶](textbook_u50_from_stage_3_to_every_stage) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** `Initiality` declares a comparison class, the 64 descriptors of Unit 48 run by the family interpreter, and a compliance battery of six probes, one per guard, each a single world and event on which the sealed kernel is a no-op. Switching any one guard off fails its probe (`dedup_load_bearing`, `require_guard_load_bearing`, `accept_guard_load_bearing`, `budget_gate_load_bearing`, `license_gate_load_bearing`, `refusal_certificate_load_bearing`); the kernel's descriptor is the unique compliant member (`unique_compliant`, `minimum_unique_in_class`); the panel-extended kernel of Unit 47 projects back onto the kernel along every base event and history (`extension_retract`, `extension_retract_replay`, split by `retract_section`). **Status:** VERIFIED_FINITE, class- and battery-relative; categorical initiality is not claimed and the terminal was renamed to say so. **Lean:** `lean4/Derivation/Initiality.lean` lines 52-169, imports `Constitution` and `NoOutside`. **Axioms:** `retract_section` none; the other ten `{propext, Quot.sound}`. (Status: `VERIFIED_FINITE, class- and`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Unit 50 ▶](textbook_u50_from_stage_3_to_every_stage) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -548,4 +548,4 @@ and is not described by any member of the class.
 
 ---
 
-[◀ Unit 48](textbook_u48_generating_the_stream_from_the_state) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 50 ▶](textbook_u50_from_stage_3_to_every_stage)
+[◀ Unit 48](textbook_u48_generating_the_stream_from_the_state) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 50 ▶](textbook_u50_from_stage_3_to_every_stage)

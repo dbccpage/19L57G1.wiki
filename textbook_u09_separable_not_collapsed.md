@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 08](textbook_u08_contexts_and_collapse) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 10 ▶](textbook_u10_collapsed_of_no_insts)
+[◀ Unit 08](textbook_u08_contexts_and_collapse) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 10 ▶](textbook_u10_collapsed_of_no_insts)
 
 `Part 1 (Frozen Derivation)` · **Act II · Token Erasure & Observational Collapse (Units 05–16)** · Progress: `[██░░░░░░░░░░]` (`10 / 75`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** - Separable implies not collapsed, for every regime and every pair (Genesis, derived). - Not separable implies collapsed, constructively (book Lean, derived). - So, for every regime and pair, collapsed and separable...
 2. **What it does not support:** - Which pairs are separable in any given regime. That is decided case by case (Unit 10 for regimes with no instances; Units 18-22 for the first regimes that separate anything). -...
-3. **Narrowest defensible claim:** If two data are separable, they are not collapsed. The proof is constructive: the witness context that separates them is the very context on which collapse would have to hold. **Status:** derived. **Lean:** `Derivation.separable_not_collapsed` (`lean4/Derivation/Basic.lean` lines 128-130). **Axioms:** `propext` (from the definitions). **Depends on:** `collapsed`, `separable` (Unit 08). (Status: `derived`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Unit 10 ▶](textbook_u10_collapsed_of_no_insts) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** If two data are separable, they are not collapsed. The proof is constructive: the witness context that separates them is the very context on which collapse would have to hold. **Status:** derived. **Lean:** `Derivation.separable_not_collapsed` (`lean4/Derivation/Basic.lean` lines 128-130). **Axioms:** `propext` (from the definitions). **Depends on:** `collapsed`, `separable` (Unit 08). (Status: `derived`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Unit 10 ▶](textbook_u10_collapsed_of_no_insts) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -357,4 +357,4 @@ concrete context).
 
 ---
 
-[◀ Unit 08](textbook_u08_contexts_and_collapse) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 10 ▶](textbook_u10_collapsed_of_no_insts)
+[◀ Unit 08](textbook_u08_contexts_and_collapse) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 10 ▶](textbook_u10_collapsed_of_no_insts)

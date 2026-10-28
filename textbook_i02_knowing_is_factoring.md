@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Inst 01](textbook_i01_representative_exact) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Inst 03 ▶](textbook_i03_information_counts_classes)
+[◀ Inst 01](textbook_i01_representative_exact) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 03 ▶](textbook_i03_information_counts_classes)
 
 `Part 2 (Institutions)` · **Part 2 · Act XI · Actors, Institutions, Synergy & Policy (Institutions 00–11)** · Progress: `[██░░░░░░░░░░]` (`3 / 18`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** It shows that knowing, as the trees define it, is a pairwise condition on the carrier: the claim never separates what the family merges. It shows that the definition is stable under...
 2. **What it does not support:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `∃ g : Nat → Nat, …` | "there is a way to read `q` off the...
-3. **Narrowest defensible claim:** A family knows a claim exactly when data the family cannot tell apart always get the same value from the claim: `Knows D Q q ↔ ∀ x ∈ D, ∀ y ∈ D, SigEq Q x y → q x = q y`. (Status: `derived`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Inst 03 ▶](textbook_i03_information_counts_classes) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** A family knows a claim exactly when data the family cannot tell apart always get the same value from the claim: `Knows D Q q ↔ ∀ x ∈ D, ∀ y ∈ D, SigEq Q x y → q x = q y`. (Status: `derived`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Inst 03 ▶](textbook_i03_information_counts_classes) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -325,4 +325,4 @@ family knows two claims that cannot both correspond to anything, and Unit
 
 ---
 
-[◀ Inst 01](textbook_i01_representative_exact) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Inst 03 ▶](textbook_i03_information_counts_classes)
+[◀ Inst 01](textbook_i01_representative_exact) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 03 ▶](textbook_i03_information_counts_classes)

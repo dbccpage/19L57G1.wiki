@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 31](textbook_u31_transition_transport) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 33 ▶](textbook_u33_rule_never_pays)
+[◀ Unit 31](textbook_u31_transition_transport) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 33 ▶](textbook_u33_rule_never_pays)
 
 `Part 1 (Frozen Derivation)` · **Act IV · Quotients, Pair Counting & Transport (Units 27–36)** · Progress: `[█████░░░░░░░]` (`33 / 75`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** - Below two items nothing is valid on `R2F` (Genesis, derived). - The mark on datum 1 is valid, so the minimum cost is exactly two (Genesis, derived). - Every valid two-item...
 2. **What it does not support:** - That `mu2` is the right measure. Unit 22's caveat stands: uniqueness is measure-relative, and under `mu1` reading F has the same three-way tie as L (`CL-3-TIE-MU1`). - Anything about the genesis...
-3. **Narrowest defensible claim:** Reading F admits the opaque genesis datum `<>` before `<a>` and `<ab>`, so Challenge 3 is imposed on the pair `(1, 2)` of a three-datum regime `R2F`. Under `mu2`, every valid two-item response with new-form arity sum at most 1 still yields a regime isomorphic to the unary mark on a required datum, `U0F` (`mu2_unique_F`). The proof is Unit 22's case tree with one new terminal case, the mark on the genesis datum `0`, and that case is closed by the mention lemma: the mark mentions neither required datum, so `(1, 2)` stays collapsed and the response is not valid (`genesis_mark_not_separable`). **Status:** derived (R5, discharged 2026-08-18). **Lean:** `Derivation.U0F` (`lean4/Derivation/MinimalityF.lean` line 37), `U2F` (40), `swap12` (43), `isoU2F_U0F` (47-65), `genesis_mark_not_separable` (72-81), `mu2_unique_F` (86-195); from `Minimality.lean`: `cost1_insufficient_F` (149-151), `deltaU0F_valid` (155-166). **Axioms:** `propext, Quot.sound` (`cost1_insufficient_F`: `propext`). **Depends on:** the two readings of genesis (Unit 06); `mu2_unique` and its case tree (Unit 22); the mention lemma R3 (Unit 30); `Iso` (Unit 21). (Status: `derived (R5, discharged`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Unit 33 ▶](textbook_u33_rule_never_pays) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** Reading F admits the opaque genesis datum `<>` before `<a>` and `<ab>`, so Challenge 3 is imposed on the pair `(1, 2)` of a three-datum regime `R2F`. Under `mu2`, every valid two-item response with new-form arity sum at most 1 still yields a regime isomorphic to the unary mark on a required datum, `U0F` (`mu2_unique_F`). The proof is Unit 22's case tree with one new terminal case, the mark on the genesis datum `0`, and that case is closed by the mention lemma: the mark mentions neither required datum, so `(1, 2)` stays collapsed and the response is not valid (`genesis_mark_not_separable`). **Status:** derived (R5, discharged 2026-08-18). **Lean:** `Derivation.U0F` (`lean4/Derivation/MinimalityF.lean` line 37), `U2F` (40), `swap12` (43), `isoU2F_U0F` (47-65), `genesis_mark_not_separable` (72-81), `mu2_unique_F` (86-195); from `Minimality.lean`: `cost1_insufficient_F` (149-151), `deltaU0F_valid` (155-166). **Axioms:** `propext, Quot.sound` (`cost1_insufficient_F`: `propext`). **Depends on:** the two readings of genesis (Unit 06); `mu2_unique` and its case tree (Unit 22); the mention lemma R3 (Unit 30); `Iso` (Unit 21). (Status: `derived (R5, discharged`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Unit 33 ▶](textbook_u33_rule_never_pays) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -470,4 +470,4 @@ datum bound raised, which is what the module header predicts.
 
 ---
 
-[◀ Unit 31](textbook_u31_transition_transport) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 33 ▶](textbook_u33_rule_never_pays)
+[◀ Unit 31](textbook_u31_transition_transport) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 33 ▶](textbook_u33_rule_never_pays)

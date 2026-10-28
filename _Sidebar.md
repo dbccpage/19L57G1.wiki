@@ -17,6 +17,7 @@
 - [🎬 15s Manim Video Gallery](textbook_video_15s)
 - [🗺️ Derivation Coverage Matrix](textbook_coverage)
 - [🔍 75-Module Source Audit](textbook_audit)
+- [🌲 Synced Research Trees (115)](textbook_research_trees)
 
 <details>
 <summary><b>Act I · Mark & Inertia (U00–U04)</b></summary>

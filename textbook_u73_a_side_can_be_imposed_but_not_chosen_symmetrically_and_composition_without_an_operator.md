@@ -1,8 +1,8 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 72](textbook_u72_round_trip_coherence_quotient_retention_and_the_fidelity_closure) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 74 ▶](textbook_u74_renaming_forms_transporting_collapse_and_canonical_keys)
+[◀ Unit 72](textbook_u72_round_trip_coherence_quotient_retention_and_the_fidelity_closure) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 74 ▶](textbook_u74_renaming_forms_transporting_collapse_and_canonical_keys)
 
-`Part 1 (Frozen Derivation)` · **Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67–74)** · Progress: `[████████████]` (`74 / 75`) · `AuthorityEffect: None`
+`Part 1 (Frozen Derivation)` · **Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67+)** · Progress: `[████████████]` (`74 / 75`) · `AuthorityEffect: None`
 
 ---
 
@@ -18,7 +18,7 @@
 
 ## 🎬 15-Second Manim Visual (`<= 15.0s`)
 
-![Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67–74) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.gif)
+![Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67+) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** | Module | Total theorems | In `artifacts/lean_axioms.txt` | Axiom footprint | Core established statements | | :--- | :---: | :---: | :--- | :--- | | `Breaking` (root-imported) | 15...
 2. **What it does not support:** The in-file self-audit comments in `Breaking.lean` and `Composing.lean` (and their module audits `Breaking.md` and `Composing.md`) document several withdrawn earlier overclaims and remaining gaps: 1. **Audit Finding 1 in `Breaking.md` (§11): 8 of...
-3. **Narrowest defensible claim:** In `lean4/Derivation/Breaking.lean`, an action `act : Sym → W → W` on an inhabited carrier `w : W` admits an endomap `s : W → W` that is simultaneously orbit-constant (`∀ g w, s (act g w) = s w`) and equivariant (`∀ g w, s (act g w) = act g (s w)`) if and only if `act` has a common fixed point (`∃ p, ∀ g, act g p = p`) (`selector_iff_common_fixed_point`). Consequently, for any fixed-point-free involution `B : Break` (`no_orbit_constant_equivariant_endomap`) or any fixed-point-free family `S : Symmetry` (`no_orbit_constant_equivariant_selector`), no inhabited carrier admits an orbit-constant equivariant selector, although a side can be imposed without equivariance (`imposable_but_not_equivariant` on `boolBreak` via `constFalse`); and on the 3-element type `Tri`, no fixed-point-free involution exists at all (`no_fixed_point_free_involution_on_Tri`), whereas the 3-cycle `rot` forms a valid `Symmetry` (`triSymmetry`). In the parked companion module `lean4/Derivation/Composing.lean`, a relational `Web` (`Composes : (a b c : Node) → Arr a b → Arr b c → Arr a c → Prop`) can fail totality (`composition_may_fail`), fail identity existence (`noneCompose_no_identity`), have non-unique composites (`composite_may_be_nonunique`) while still admitting a total composite-selection function (`selection_is_possible`), and fail both one-way and full relational associativity (`skew_not_relAssocLeft`, `skew_not_relAssoc`). Every theorem in both modules is axiom-free (`none`), and neither module defines a Layer 3 bridge to `Regime`, `DiffObs`, `PresIso`, `NonZeroPair`, or `HFamily`. (Status: `derived`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Unit 74 ▶](textbook_u74_renaming_forms_transporting_collapse_and_canonical_keys) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** In `lean4/Derivation/Breaking.lean`, an action `act : Sym → W → W` on an inhabited carrier `w : W` admits an endomap `s : W → W` that is simultaneously orbit-constant (`∀ g w, s (act g w) = s w`) and equivariant (`∀ g w, s (act g w) = act g (s w)`) if and only if `act` has a common fixed point (`∃ p, ∀ g, act g p = p`) (`selector_iff_common_fixed_point`). Consequently, for any fixed-point-free involution `B : Break` (`no_orbit_constant_equivariant_endomap`) or any fixed-point-free family `S : Symmetry` (`no_orbit_constant_equivariant_selector`), no inhabited carrier admits an orbit-constant equivariant selector, although a side can be imposed without equivariance (`imposable_but_not_equivariant` on `boolBreak` via `constFalse`); and on the 3-element type `Tri`, no fixed-point-free involution exists at all (`no_fixed_point_free_involution_on_Tri`), whereas the 3-cycle `rot` forms a valid `Symmetry` (`triSymmetry`). In the parked companion module `lean4/Derivation/Composing.lean`, a relational `Web` (`Composes : (a b c : Node) → Arr a b → Arr b c → Arr a c → Prop`) can fail totality (`composition_may_fail`), fail identity existence (`noneCompose_no_identity`), have non-unique composites (`composite_may_be_nonunique`) while still admitting a total composite-selection function (`selection_is_possible`), and fail both one-way and full relational associativity (`skew_not_relAssocLeft`, `skew_not_relAssoc`). Every theorem in both modules is axiom-free (`none`), and neither module defines a Layer 3 bridge to `Regime`, `DiffObs`, `PresIso`, `NonZeroPair`, or `HFamily`. (Status: `derived`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Unit 74 ▶](textbook_u74_renaming_forms_transporting_collapse_and_canonical_keys) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -400,4 +400,4 @@ Both commands exit with status `0` and `failures: []`.
 
 ---
 
-[◀ Unit 72](textbook_u72_round_trip_coherence_quotient_retention_and_the_fidelity_closure) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 74 ▶](textbook_u74_renaming_forms_transporting_collapse_and_canonical_keys)
+[◀ Unit 72](textbook_u72_round_trip_coherence_quotient_retention_and_the_fidelity_closure) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 74 ▶](textbook_u74_renaming_forms_transporting_collapse_and_canonical_keys)

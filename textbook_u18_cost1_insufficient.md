@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 17](textbook_u17_impose_guard) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 19 ▶](textbook_u19_link_separates)
+[◀ Unit 17](textbook_u17_impose_guard) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 19 ▶](textbook_u19_link_separates)
 
 `Part 1 (Frozen Derivation)` · **Act III · Witnessed Separation, Minimality & Irreflexivity (Units 17–26)** · Progress: `[███░░░░░░░░░]` (`19 / 75`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** - On every form-less, instance-less regime, for every pair and every delta of length at most one, the delta is not a valid response (Genesis, derived, absolute over the item grammar). -...
 2. **What it does not support:** - That two items suffice. That is Unit 19 (`deltaBL_valid`) and, for the cheapest, Unit 22; the paper's "minimum cost is exactly 2" combines this unit's floor with those witnesses (`CL-3-MIN-TWO`). -...
-3. **Narrowest defensible claim:** On any regime with no forms and no instances, no delta of zero or one item is a valid response to a separation demand. Every such delta either fails to apply (an instance or a rule with no form to attach to) or applies and leaves the instance list empty, and with no instances the pair stays collapsed. So the least cost of meeting the Challenge 3 demand, measured in items, is at least two. **Status:** derived. **Lean:** `Derivation.cost1_insufficient_general` (`lean4/Derivation/Minimality.lean` lines 98-142), instantiated as `cost1_insufficient` (reading L) and `cost1_insufficient_F` (reading F). **Axioms:** `propext`. **Depends on:** `Item`, `applyItem`, `applyDelta`, `validResponse` (`Basic.lean` lines 171-200, introduced here); `collapsed_of_no_insts` (Unit 10); `separable_not_collapsed` (Unit 09). (Status: `derived`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Unit 19 ▶](textbook_u19_link_separates) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** On any regime with no forms and no instances, no delta of zero or one item is a valid response to a separation demand. Every such delta either fails to apply (an instance or a rule with no form to attach to) or applies and leaves the instance list empty, and with no instances the pair stays collapsed. So the least cost of meeting the Challenge 3 demand, measured in items, is at least two. **Status:** derived. **Lean:** `Derivation.cost1_insufficient_general` (`lean4/Derivation/Minimality.lean` lines 98-142), instantiated as `cost1_insufficient` (reading L) and `cost1_insufficient_F` (reading F). **Axioms:** `propext`. **Depends on:** `Item`, `applyItem`, `applyDelta`, `validResponse` (`Basic.lean` lines 171-200, introduced here); `collapsed_of_no_insts` (Unit 10); `separable_not_collapsed` (Unit 09). (Status: `derived`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Unit 19 ▶](textbook_u19_link_separates) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -407,4 +407,4 @@ forms.
 
 ---
 
-[◀ Unit 17](textbook_u17_impose_guard) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 19 ▶](textbook_u19_link_separates)
+[◀ Unit 17](textbook_u17_impose_guard) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 19 ▶](textbook_u19_link_separates)

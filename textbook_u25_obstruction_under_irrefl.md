@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 24](textbook_u24_irrefl_witness_ne) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 26 ▶](textbook_u26_irrefl_law_not_entailed)
+[◀ Unit 24](textbook_u24_irrefl_witness_ne) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 26 ▶](textbook_u26_irrefl_law_not_entailed)
 
 `Part 1 (Frozen Derivation)` · **Act III · Witnessed Separation, Minimality & Irreflexivity (Units 17–26)** · Progress: `[████░░░░░░░░]` (`26 / 75`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** - Identifying a witnessed pair always collides, law or no law (Genesis, derived). - A collision makes the pushforward non-irreflexive (Genesis, derived). - Hence, relative to `Irrefl`, collapsing a witnessed pair is...
 2. **What it does not support:** - That any particular law *should* be protected. `Irrefl` is studied because it is the weakest found with consequences (Unit 24); its adoption is a declaration (Unit 26). - That the engine's...
-3. **Narrowest defensible claim:** Identify two points `a`, `b` of a relation by a map `c` with `c a = c b`. If `r a b` was asserted, the identification *collides*: an asserted edge has both ends sent to one point. A collision becomes an *obstruction* only relative to a protected law the pushed-forward relation violates; with irreflexivity protected, every such collision is an obstruction, because the pushforward now asserts `c a` against itself. With no law protected, the same collision is admissible. **Status:** conditional (on the protected law). **Lean:** `PrimDiff.obstruction_under_irrefl` (`lean4/Derivation/PrimDiff.lean` lines 220-227), with `Push` (165-167), `CollapseCollision` (172-176), `FidelityObstruction` (178-183), `collision_not_irrefl` (199-203), `bare_collapse_admissible` (205-212). **Axioms:** none. **Depends on:** `Irrefl` (Unit 24), Unit 23 (the bare self-difference). (Status: `conditional (on the protected law)`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Unit 26 ▶](textbook_u26_irrefl_law_not_entailed) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** Identify two points `a`, `b` of a relation by a map `c` with `c a = c b`. If `r a b` was asserted, the identification *collides*: an asserted edge has both ends sent to one point. A collision becomes an *obstruction* only relative to a protected law the pushed-forward relation violates; with irreflexivity protected, every such collision is an obstruction, because the pushforward now asserts `c a` against itself. With no law protected, the same collision is admissible. **Status:** conditional (on the protected law). **Lean:** `PrimDiff.obstruction_under_irrefl` (`lean4/Derivation/PrimDiff.lean` lines 220-227), with `Push` (165-167), `CollapseCollision` (172-176), `FidelityObstruction` (178-183), `collision_not_irrefl` (199-203), `bare_collapse_admissible` (205-212). **Axioms:** none. **Depends on:** `Irrefl` (Unit 24), Unit 23 (the bare self-difference). (Status: `conditional (on the protected law)`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Unit 26 ▶](textbook_u26_irrefl_law_not_entailed) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -393,4 +393,4 @@ symmetrization only, which is the content of
 
 ---
 
-[◀ Unit 24](textbook_u24_irrefl_witness_ne) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 26 ▶](textbook_u26_irrefl_law_not_entailed)
+[◀ Unit 24](textbook_u24_irrefl_witness_ne) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 26 ▶](textbook_u26_irrefl_law_not_entailed)

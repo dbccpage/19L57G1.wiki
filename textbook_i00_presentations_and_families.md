@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 74 (Part 1)](textbook_u74_renaming_forms_transporting_collapse_and_canonical_keys) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Inst 01 ▶](textbook_i01_representative_exact)
+[◀ Unit 74 (Part 1)](textbook_u74_renaming_forms_transporting_collapse_and_canonical_keys) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 01 ▶](textbook_i01_representative_exact)
 
 `Part 2 (Institutions)` · **Part 2 · Act XI · Actors, Institutions, Synergy & Policy (Institutions 00–11)** · Progress: `[█░░░░░░░░░░░]` (`1 / 18`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** It shows what every word of this part is attached to: presentation, member, family, carrier, signature, merged, told apart, cannot tell apart. It shows that the two readings of "cannot tell apart"...
 2. **What it does not support:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `Nat → Nat` | a presentation | metatheory: Lean's function type. The system holds the table on...
-3. **Narrowest defensible claim:** Before anything can be proved about actors and institutions, three things must be admitted: a presentation is a function from data numbers to values; a family is a list of presentations; the signature of a datum under a family is the list of the members' values at it. Nothing below derives these from the mark. (Status: `admitted`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Inst 01 ▶](textbook_i01_representative_exact) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** Before anything can be proved about actors and institutions, three things must be admitted: a presentation is a function from data numbers to values; a family is a list of presentations; the signature of a datum under a family is the list of the members' values at it. Nothing below derives these from the mark. (Status: `admitted`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Inst 01 ▶](textbook_i01_representative_exact) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -395,4 +395,4 @@ the admission Unit 05 is about.
 
 ---
 
-[◀ Unit 74 (Part 1)](textbook_u74_renaming_forms_transporting_collapse_and_canonical_keys) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Inst 01 ▶](textbook_i01_representative_exact)
+[◀ Unit 74 (Part 1)](textbook_u74_renaming_forms_transporting_collapse_and_canonical_keys) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 01 ▶](textbook_i01_representative_exact)

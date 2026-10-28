@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[🏠 Genesis Wiki Home](Home) · [🚀 Start Here](textbook_start_here) · [📚 Textbook Hub](textbook_overview) · [🗺️ Coverage Matrix](textbook_coverage) · **[🔍 75-Module Source Audit](textbook_audit)**
+[🏠 Genesis Wiki Home](Home) · [🚀 Start Here](textbook_start_here) · [📚 Textbook Hub](textbook_overview) · [🗺️ Coverage Matrix](textbook_coverage) · **[🔍 75-Module Source Audit](textbook_audit)** · [🌲 Research Trees](textbook_research_trees)
 
 ---
 
@@ -23,7 +23,7 @@ the paper and the ledger, and reproducible from the files named.
   root `lean4/Derivation.lean`. 62 modules are imported by the root; 13 are
   parked (imported by `lean4/ParkedAudit.lean`, the second default target,
   so they build and report axioms under plain `lake build`). All 75 have a
-  record in [`modules/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/); none is omitted.
+  record in [`modules/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/); none is omitted.
 - **Snapshot.** Records were written against commit
   `33100245bb687b8242262279758bcc101ff2b5af` and carry the file's line count
   and the first 16 hex digits of its SHA-256. At the branch head
@@ -31,8 +31,8 @@ the paper and the ledger, and reproducible from the files named.
   `7631e25`), `git diff --stat 33100245 HEAD -- lean4/Derivation
   lean4/Derivation.lean artifacts/lean_axioms.txt` is empty: the audited
   bytes are the current bytes.
-- **Inventory.** [`inventory.py`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/inventory.py) (a read-only script) produced
-  [`inventory.json`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook/audit/inventory.json): per module the imports, namespaces,
+- **Inventory.** [`inventory.py`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/inventory.py) (a read-only script) produced
+  [`inventory.json`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook/audit/inventory.json): per module the imports, namespaces,
   declaration counts and theorem names; 1 685 theorems over 30 978 lines.
 - **Record shape.** Each record has a header table (path, commit, hash,
   lines, root import, imports, declarations, axiom reports, forbidden-token
@@ -52,7 +52,7 @@ the paper and the ledger, and reproducible from the files named.
   "dependencies" split between the header and section 5.
 - **Probes.** Where a reading could not be settled from the text, a small
   Lean file was compiled against the built library. The eighteen probes are
-  in [`probes/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/probes/), grouped by batch (A–F2). They are book Lean: not
+  in [`probes/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/probes/), grouped by batch (A–F2). They are book Lean: not
   part of Genesis's build, inventory or gates, and they add no theorem to
   the frozen derivation.
 
@@ -63,7 +63,7 @@ the paper and the ledger, and reproducible from the files named.
 | Command | `lake build` in `lean4/` (both default targets, `Derivation` and `ParkedAudit`) |
 | Toolchain | Lean 4.33.0 (`d8b18978322de05a8f3dba51ef03cf5461676c17`), Lake from the same release tarball, Linux x86_64 |
 | Tree | `461e6d47ee53cf89b7fac57f6e1b653f3ec6eadf`; sealed paths byte-identical to `33100245` |
-| Exit code | 0 (last line of [`lake_build_receipt.log`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/lake_build_receipt.log)) |
+| Exit code | 0 (last line of [`lake_build_receipt.log`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/lake_build_receipt.log)) |
 | Build | 80 jobs, replayed from this session's earlier full build of the same sources; one pre-existing linter warning (`Progress.lean:31`, `simpa`) |
 | Axiom reports | 1 530 `#print axioms` lines in the log |
 | `python ci/check_lean_audit.py textbook/audit/lake_build_receipt.log` | exit 0: "77 sources, 1530 axiom reports, axioms within ['Quot.sound', 'propext']" |
@@ -86,81 +86,81 @@ PROOF DEFECT; how many INTERPRETATION DEFECT classifications it carries.
 
 | module | root | lines | thms | axioms (none / propext / Quot.sound / both) | proof defect | interp. defects |
 |---|---|---|---|---|---|---|
-| [Apartness](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/Apartness.md) | yes | 338 | 28 | 22 none / 3 propext / 3 Quot.sound / 0 both | - | - |
-| [Attachment](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/Attachment.md) | yes | 1173 | 54 | 4 none / 7 propext / 0 Quot.sound / 43 both | - | 1 |
-| [Basic](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/Basic.md) | yes | 218 | 7 | 0 none / 1 propext / 0 Quot.sound / 0 both / 6 not in artifact | - | 1 |
-| [BoundaryCancellation](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/BoundaryCancellation.md) | yes | 662 | 37 | 3 none / 4 propext / 0 Quot.sound / 30 both | - | - |
-| [Breaking](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/Breaking.md) | yes | 446 | 15 | 7 none / 0 propext / 0 Quot.sound / 0 both / 8 not in artifact | - | 1 |
-| [Bridge](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/Bridge.md) | yes | 317 | 12 | 4 none / 0 propext / 0 Quot.sound / 7 both / 1 not in artifact | - | 2 |
-| [CapacityBound](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/CapacityBound.md) | yes | 255 | 10 | 1 none / 1 propext / 0 Quot.sound / 6 both / 2 not in artifact | - | 2 |
-| [ClosureSymmetry](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/ClosureSymmetry.md) | yes | 167 | 7 | 0 none / 5 propext / 1 Quot.sound / 1 both | - | 1 |
-| [Completion](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/Completion.md) | yes | 530 | 22 | 2 none / 1 propext / 0 Quot.sound / 19 both | - | 1 |
-| [Composing](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/Composing.md) | no (parked) | 229 | 7 | 7 none / 0 propext / 0 Quot.sound / 0 both | - | 1 |
-| [Compression](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/Compression.md) | yes | 788 | 38 | 12 none / 2 propext / 4 Quot.sound / 4 both / 16 not in artifact | - | 2 |
-| [Constitution](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/Constitution.md) | yes | 394 | 16 | 2 none / 1 propext / 0 Quot.sound / 13 both | - | 2 |
-| [ContactBridge](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/ContactBridge.md) | yes | 711 | 35 | 29 none / 1 propext / 1 Quot.sound / 4 both | - | 3 |
-| [ContactKernel](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/ContactKernel.md) | yes | 1026 | 53 | 41 none / 4 propext / 5 Quot.sound / 3 both | - | 3 |
-| [ControllerCategory](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/ControllerCategory.md) | yes | 775 | 63 | 16 none / 1 propext / 0 Quot.sound / 46 both | - | 3 |
-| [CountTransport](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/CountTransport.md) | yes | 307 | 13 | 0 none / 0 propext / 0 Quot.sound / 8 both / 5 not in artifact | - | 1 |
-| [Counting](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/Counting.md) | yes | 87 | 4 | 0 none / 0 propext / 0 Quot.sound / 4 both | - | - |
-| [DiffAnchor](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/DiffAnchor.md) | no (parked) | 74 | 3 | 0 none / 0 propext / 0 Quot.sound / 3 both | - | 2 |
-| [DiffAnchorCompat](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/DiffAnchorCompat.md) | no (parked) | 18 | 0 | 0 none / 0 propext / 0 Quot.sound / 0 both | - | - |
-| [DiffInterface](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/DiffInterface.md) | yes | 762 | 35 | 17 none / 1 propext / 1 Quot.sound / 16 both | - | 3 |
-| [EndogenousFidelityGenerator](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/EndogenousFidelityGenerator.md) | yes | 110 | 6 | 3 none / 0 propext / 1 Quot.sound / 2 both | - | 1 |
-| [Erasure](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/Erasure.md) | yes | 162 | 4 | 0 none / 0 propext / 0 Quot.sound / 2 both / 2 not in artifact | - | - |
-| [Ext](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/Ext.md) | yes | 180 | 12 | 1 none / 6 propext / 0 Quot.sound / 0 both / 5 not in artifact | - | - |
-| [FidelityClosure](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/FidelityClosure.md) | yes | 235 | 11 | 6 none / 0 propext / 3 Quot.sound / 2 both | - | - |
-| [FormRenaming](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/FormRenaming.md) | no (parked) | 148 | 9 | 1 none / 4 propext / 0 Quot.sound / 3 both / 1 not in artifact | - | 1 |
-| [FormTransport](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/FormTransport.md) | no (parked) | 197 | 11 | 1 none / 6 propext / 0 Quot.sound / 4 both | - | 2 |
-| [FormTransportCompat](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/FormTransportCompat.md) | no (parked) | 24 | 0 | 0 none / 0 propext / 0 Quot.sound / 0 both | - | - |
-| [G1Class](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/G1Class.md) | yes | 46 | 3 | 0 none / 0 propext / 0 Quot.sound / 3 both | - | 1 |
-| [Generator](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/Generator.md) | yes | 297 | 16 | 0 none / 1 propext / 0 Quot.sound / 15 both | - | 1 |
-| [GraphGenesis](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/GraphGenesis.md) | yes | 721 | 28 | 2 none / 0 propext / 0 Quot.sound / 26 both | - | 1 |
-| [HigherStructure](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/HigherStructure.md) | yes | 817 | 40 | 1 none / 1 propext / 0 Quot.sound / 35 both / 3 not in artifact | - | 3 |
-| [Horizon](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/Horizon.md) | yes | 425 | 27 | 0 none / 0 propext / 0 Quot.sound / 10 both / 17 not in artifact | - | 1 |
-| [Inertia](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/Inertia.md) | yes | 95 | 10 | 2 none / 7 propext / 0 Quot.sound / 1 both | - | 2 |
-| [Initiality](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/Initiality.md) | yes | 172 | 11 | 1 none / 0 propext / 0 Quot.sound / 10 both | - | 2 |
-| [InterpreterBoundary](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/InterpreterBoundary.md) | yes | 395 | 15 | 4 none / 2 propext / 0 Quot.sound / 7 both / 2 not in artifact | - | 3 |
-| [IsoBridge](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/IsoBridge.md) | no (parked) | 76 | 0 | 0 none / 0 propext / 0 Quot.sound / 0 both | - | - |
-| [IsoBridgeCompat](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/IsoBridgeCompat.md) | no (parked) | 18 | 0 | 0 none / 0 propext / 0 Quot.sound / 0 both | - | - |
-| [IsoCanon](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/IsoCanon.md) | no (parked) | 233 | 10 | 0 none / 10 propext / 0 Quot.sound / 0 both | - | 1 |
-| [IsoCanonCompat](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/IsoCanonCompat.md) | no (parked) | 18 | 0 | 0 none / 0 propext / 0 Quot.sound / 0 both | - | - |
-| [IsoCollapse](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/IsoCollapse.md) | no (parked) | 178 | 8 | 0 none / 1 propext / 0 Quot.sound / 1 both / 6 not in artifact | - | 1 |
-| [IsoCollapseCompat](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/IsoCollapseCompat.md) | no (parked) | 18 | 0 | 0 none / 0 propext / 0 Quot.sound / 0 both | - | - |
-| [LadderGeneral](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/LadderGeneral.md) | yes | 330 | 13 | 2 none / 0 propext / 0 Quot.sound / 11 both | PROOF | - |
-| [LocalStrategy](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/LocalStrategy.md) | no (parked) | 263 | 23 | 1 none / 5 propext / 0 Quot.sound / 17 both | - | 3 |
-| [Mention](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/Mention.md) | yes | 200 | 7 | 1 none / 3 propext / 0 Quot.sound / 3 both | - | 2 |
-| [Minimality](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/Minimality.md) | yes | 488 | 26 | 1 none / 4 propext / 0 Quot.sound / 17 both / 4 not in artifact | - | 2 |
-| [MinimalityF](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/MinimalityF.md) | yes | 198 | 2 | 0 none / 0 propext / 0 Quot.sound / 2 both | - | - |
-| [NoOutside](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/NoOutside.md) | yes | 271 | 13 | 2 none / 0 propext / 0 Quot.sound / 10 both / 1 not in artifact | - | 2 |
-| [NoOutsideFidelity](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/NoOutsideFidelity.md) | yes | 106 | 6 | 0 none / 5 propext / 0 Quot.sound / 1 both | - | 1 |
-| [ObsDescent](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/ObsDescent.md) | yes | 540 | 37 | 10 none / 2 propext / 13 Quot.sound / 12 both | - | - |
-| [ObserverInventory](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/ObserverInventory.md) | yes | 232 | 17 | 11 none / 1 propext / 0 Quot.sound / 5 both | - | 1 |
-| [Pigeonhole](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/Pigeonhole.md) | yes | 233 | 11 | 1 none / 2 propext / 0 Quot.sound / 5 both / 4 not in artifact | - | - |
-| [PresentationDescent](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/PresentationDescent.md) | yes | 226 | 7 | 6 none / 1 propext / 0 Quot.sound / 0 both | - | 1 |
-| [PresentationNaturality](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/PresentationNaturality.md) | yes | 666 | 30 | 28 none / 0 propext / 1 Quot.sound / 0 both / 1 not in artifact | - | 2 |
-| [PresentationRelativity](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/PresentationRelativity.md) | yes | 638 | 34 | 2 none / 3 propext / 10 Quot.sound / 15 both / 4 not in artifact | - | - |
-| [PrimDiff](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/PrimDiff.md) | yes | 546 | 44 | 35 none / 4 propext / 0 Quot.sound / 5 both | - | 5 |
-| [PrimitiveCats](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/PrimitiveCats.md) | yes | 722 | 49 | 33 none / 3 propext / 7 Quot.sound / 6 both | - | 1 |
-| [PrimitiveContact](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/PrimitiveContact.md) | yes | 143 | 4 | 2 none / 0 propext / 1 Quot.sound / 0 both / 1 not in artifact | - | - |
-| [PrimitiveCore](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/PrimitiveCore.md) | yes | 919 | 129 | 76 none / 4 propext / 0 Quot.sound / 1 both / 48 not in artifact | - | 2 |
-| [PrimitivePassage](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/PrimitivePassage.md) | yes | 1299 | 58 | 2 none / 0 propext / 0 Quot.sound / 54 both / 3 not in artifact | - | 3 |
-| [Progress](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/Progress.md) | yes | 238 | 6 | 0 none / 1 propext / 0 Quot.sound / 1 both / 4 not in artifact | - | 1 |
-| [Quot](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/Quot.md) | yes | 38 | 3 | 0 none / 0 propext / 2 Quot.sound / 1 both | - | 1 |
-| [QuotientRetention](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/QuotientRetention.md) | yes | 144 | 9 | 2 none / 0 propext / 3 Quot.sound / 4 both | - | 1 |
-| [Refusal](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/Refusal.md) | yes | 290 | 18 | 0 none / 1 propext / 0 Quot.sound / 15 both / 2 not in artifact | - | 2 |
-| [RefusalFrontier](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/RefusalFrontier.md) | yes | 372 | 20 | 6 none / 5 propext / 0 Quot.sound / 9 both | - | 3 |
-| [RenamingStructure](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/RenamingStructure.md) | yes | 483 | 28 | 4 none / 1 propext / 0 Quot.sound / 23 both | - | - |
-| [Represented](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/Represented.md) | yes | 1364 | 65 | 2 none / 2 propext / 0 Quot.sound / 44 both / 17 not in artifact | - | 2 |
-| [ResidualClosure](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/ResidualClosure.md) | yes | 123 | 7 | 0 none / 0 propext / 4 Quot.sound / 3 both | - | - |
-| [Rounds](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/Rounds.md) | yes | 483 | 25 | 1 none / 11 propext / 0 Quot.sound / 9 both / 4 not in artifact | - | - |
-| [RuleBridge](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/RuleBridge.md) | yes | 269 | 8 | 0 none / 8 propext / 0 Quot.sound / 0 both | - | 1 |
-| [SeparationCapacity](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/SeparationCapacity.md) | yes | 239 | 14 | 0 none / 1 propext / 0 Quot.sound / 13 both | - | - |
-| [StableContent](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/StableContent.md) | yes | 583 | 18 | 0 none / 0 propext / 0 Quot.sound / 18 both | - | 1 |
-| [TraceAlgebra](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/TraceAlgebra.md) | yes | 1002 | 72 | 13 none / 10 propext / 0 Quot.sound / 48 both / 1 not in artifact | - | 3 |
-| [TransitionAlphabet](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/TransitionAlphabet.md) | yes | 1894 | 118 | 10 none / 9 propext / 0 Quot.sound / 97 both / 2 not in artifact | - | 3 |
-| [TransitionTransport](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/TransitionTransport.md) | yes | 1071 | 53 | 6 none / 26 propext / 0 Quot.sound / 21 both | - | 1 |
-| [WeightProfile](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/WeightProfile.md) | yes | 523 | 31 | 4 none / 2 propext / 0 Quot.sound / 25 both | - | 1 |
+| [Apartness](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/Apartness.md) | yes | 338 | 28 | 22 none / 3 propext / 3 Quot.sound / 0 both | - | - |
+| [Attachment](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/Attachment.md) | yes | 1173 | 54 | 4 none / 7 propext / 0 Quot.sound / 43 both | - | 1 |
+| [Basic](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/Basic.md) | yes | 218 | 7 | 0 none / 1 propext / 0 Quot.sound / 0 both / 6 not in artifact | - | 1 |
+| [BoundaryCancellation](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/BoundaryCancellation.md) | yes | 662 | 37 | 3 none / 4 propext / 0 Quot.sound / 30 both | - | - |
+| [Breaking](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/Breaking.md) | yes | 446 | 15 | 7 none / 0 propext / 0 Quot.sound / 0 both / 8 not in artifact | - | 1 |
+| [Bridge](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/Bridge.md) | yes | 317 | 12 | 4 none / 0 propext / 0 Quot.sound / 7 both / 1 not in artifact | - | 2 |
+| [CapacityBound](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/CapacityBound.md) | yes | 255 | 10 | 1 none / 1 propext / 0 Quot.sound / 6 both / 2 not in artifact | - | 2 |
+| [ClosureSymmetry](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/ClosureSymmetry.md) | yes | 167 | 7 | 0 none / 5 propext / 1 Quot.sound / 1 both | - | 1 |
+| [Completion](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/Completion.md) | yes | 530 | 22 | 2 none / 1 propext / 0 Quot.sound / 19 both | - | 1 |
+| [Composing](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/Composing.md) | no (parked) | 229 | 7 | 7 none / 0 propext / 0 Quot.sound / 0 both | - | 1 |
+| [Compression](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/Compression.md) | yes | 788 | 38 | 12 none / 2 propext / 4 Quot.sound / 4 both / 16 not in artifact | - | 2 |
+| [Constitution](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/Constitution.md) | yes | 394 | 16 | 2 none / 1 propext / 0 Quot.sound / 13 both | - | 2 |
+| [ContactBridge](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/ContactBridge.md) | yes | 711 | 35 | 29 none / 1 propext / 1 Quot.sound / 4 both | - | 3 |
+| [ContactKernel](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/ContactKernel.md) | yes | 1026 | 53 | 41 none / 4 propext / 5 Quot.sound / 3 both | - | 3 |
+| [ControllerCategory](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/ControllerCategory.md) | yes | 775 | 63 | 16 none / 1 propext / 0 Quot.sound / 46 both | - | 3 |
+| [CountTransport](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/CountTransport.md) | yes | 307 | 13 | 0 none / 0 propext / 0 Quot.sound / 8 both / 5 not in artifact | - | 1 |
+| [Counting](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/Counting.md) | yes | 87 | 4 | 0 none / 0 propext / 0 Quot.sound / 4 both | - | - |
+| [DiffAnchor](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/DiffAnchor.md) | no (parked) | 74 | 3 | 0 none / 0 propext / 0 Quot.sound / 3 both | - | 2 |
+| [DiffAnchorCompat](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/DiffAnchorCompat.md) | no (parked) | 18 | 0 | 0 none / 0 propext / 0 Quot.sound / 0 both | - | - |
+| [DiffInterface](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/DiffInterface.md) | yes | 762 | 35 | 17 none / 1 propext / 1 Quot.sound / 16 both | - | 3 |
+| [EndogenousFidelityGenerator](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/EndogenousFidelityGenerator.md) | yes | 110 | 6 | 3 none / 0 propext / 1 Quot.sound / 2 both | - | 1 |
+| [Erasure](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/Erasure.md) | yes | 162 | 4 | 0 none / 0 propext / 0 Quot.sound / 2 both / 2 not in artifact | - | - |
+| [Ext](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/Ext.md) | yes | 180 | 12 | 1 none / 6 propext / 0 Quot.sound / 0 both / 5 not in artifact | - | - |
+| [FidelityClosure](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/FidelityClosure.md) | yes | 235 | 11 | 6 none / 0 propext / 3 Quot.sound / 2 both | - | - |
+| [FormRenaming](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/FormRenaming.md) | no (parked) | 148 | 9 | 1 none / 4 propext / 0 Quot.sound / 3 both / 1 not in artifact | - | 1 |
+| [FormTransport](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/FormTransport.md) | no (parked) | 197 | 11 | 1 none / 6 propext / 0 Quot.sound / 4 both | - | 2 |
+| [FormTransportCompat](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/FormTransportCompat.md) | no (parked) | 24 | 0 | 0 none / 0 propext / 0 Quot.sound / 0 both | - | - |
+| [G1Class](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/G1Class.md) | yes | 46 | 3 | 0 none / 0 propext / 0 Quot.sound / 3 both | - | 1 |
+| [Generator](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/Generator.md) | yes | 297 | 16 | 0 none / 1 propext / 0 Quot.sound / 15 both | - | 1 |
+| [GraphGenesis](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/GraphGenesis.md) | yes | 721 | 28 | 2 none / 0 propext / 0 Quot.sound / 26 both | - | 1 |
+| [HigherStructure](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/HigherStructure.md) | yes | 817 | 40 | 1 none / 1 propext / 0 Quot.sound / 35 both / 3 not in artifact | - | 3 |
+| [Horizon](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/Horizon.md) | yes | 425 | 27 | 0 none / 0 propext / 0 Quot.sound / 10 both / 17 not in artifact | - | 1 |
+| [Inertia](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/Inertia.md) | yes | 95 | 10 | 2 none / 7 propext / 0 Quot.sound / 1 both | - | 2 |
+| [Initiality](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/Initiality.md) | yes | 172 | 11 | 1 none / 0 propext / 0 Quot.sound / 10 both | - | 2 |
+| [InterpreterBoundary](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/InterpreterBoundary.md) | yes | 395 | 15 | 4 none / 2 propext / 0 Quot.sound / 7 both / 2 not in artifact | - | 3 |
+| [IsoBridge](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/IsoBridge.md) | no (parked) | 76 | 0 | 0 none / 0 propext / 0 Quot.sound / 0 both | - | - |
+| [IsoBridgeCompat](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/IsoBridgeCompat.md) | no (parked) | 18 | 0 | 0 none / 0 propext / 0 Quot.sound / 0 both | - | - |
+| [IsoCanon](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/IsoCanon.md) | no (parked) | 233 | 10 | 0 none / 10 propext / 0 Quot.sound / 0 both | - | 1 |
+| [IsoCanonCompat](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/IsoCanonCompat.md) | no (parked) | 18 | 0 | 0 none / 0 propext / 0 Quot.sound / 0 both | - | - |
+| [IsoCollapse](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/IsoCollapse.md) | no (parked) | 178 | 8 | 0 none / 1 propext / 0 Quot.sound / 1 both / 6 not in artifact | - | 1 |
+| [IsoCollapseCompat](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/IsoCollapseCompat.md) | no (parked) | 18 | 0 | 0 none / 0 propext / 0 Quot.sound / 0 both | - | - |
+| [LadderGeneral](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/LadderGeneral.md) | yes | 330 | 13 | 2 none / 0 propext / 0 Quot.sound / 11 both | PROOF | - |
+| [LocalStrategy](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/LocalStrategy.md) | no (parked) | 263 | 23 | 1 none / 5 propext / 0 Quot.sound / 17 both | - | 3 |
+| [Mention](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/Mention.md) | yes | 200 | 7 | 1 none / 3 propext / 0 Quot.sound / 3 both | - | 2 |
+| [Minimality](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/Minimality.md) | yes | 488 | 26 | 1 none / 4 propext / 0 Quot.sound / 17 both / 4 not in artifact | - | 2 |
+| [MinimalityF](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/MinimalityF.md) | yes | 198 | 2 | 0 none / 0 propext / 0 Quot.sound / 2 both | - | - |
+| [NoOutside](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/NoOutside.md) | yes | 271 | 13 | 2 none / 0 propext / 0 Quot.sound / 10 both / 1 not in artifact | - | 2 |
+| [NoOutsideFidelity](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/NoOutsideFidelity.md) | yes | 106 | 6 | 0 none / 5 propext / 0 Quot.sound / 1 both | - | 1 |
+| [ObsDescent](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/ObsDescent.md) | yes | 540 | 37 | 10 none / 2 propext / 13 Quot.sound / 12 both | - | - |
+| [ObserverInventory](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/ObserverInventory.md) | yes | 232 | 17 | 11 none / 1 propext / 0 Quot.sound / 5 both | - | 1 |
+| [Pigeonhole](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/Pigeonhole.md) | yes | 233 | 11 | 1 none / 2 propext / 0 Quot.sound / 5 both / 4 not in artifact | - | - |
+| [PresentationDescent](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/PresentationDescent.md) | yes | 226 | 7 | 6 none / 1 propext / 0 Quot.sound / 0 both | - | 1 |
+| [PresentationNaturality](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/PresentationNaturality.md) | yes | 666 | 30 | 28 none / 0 propext / 1 Quot.sound / 0 both / 1 not in artifact | - | 2 |
+| [PresentationRelativity](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/PresentationRelativity.md) | yes | 638 | 34 | 2 none / 3 propext / 10 Quot.sound / 15 both / 4 not in artifact | - | - |
+| [PrimDiff](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/PrimDiff.md) | yes | 546 | 44 | 35 none / 4 propext / 0 Quot.sound / 5 both | - | 5 |
+| [PrimitiveCats](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/PrimitiveCats.md) | yes | 722 | 49 | 33 none / 3 propext / 7 Quot.sound / 6 both | - | 1 |
+| [PrimitiveContact](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/PrimitiveContact.md) | yes | 143 | 4 | 2 none / 0 propext / 1 Quot.sound / 0 both / 1 not in artifact | - | - |
+| [PrimitiveCore](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/PrimitiveCore.md) | yes | 919 | 129 | 76 none / 4 propext / 0 Quot.sound / 1 both / 48 not in artifact | - | 2 |
+| [PrimitivePassage](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/PrimitivePassage.md) | yes | 1299 | 58 | 2 none / 0 propext / 0 Quot.sound / 54 both / 3 not in artifact | - | 3 |
+| [Progress](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/Progress.md) | yes | 238 | 6 | 0 none / 1 propext / 0 Quot.sound / 1 both / 4 not in artifact | - | 1 |
+| [Quot](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/Quot.md) | yes | 38 | 3 | 0 none / 0 propext / 2 Quot.sound / 1 both | - | 1 |
+| [QuotientRetention](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/QuotientRetention.md) | yes | 144 | 9 | 2 none / 0 propext / 3 Quot.sound / 4 both | - | 1 |
+| [Refusal](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/Refusal.md) | yes | 290 | 18 | 0 none / 1 propext / 0 Quot.sound / 15 both / 2 not in artifact | - | 2 |
+| [RefusalFrontier](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/RefusalFrontier.md) | yes | 372 | 20 | 6 none / 5 propext / 0 Quot.sound / 9 both | - | 3 |
+| [RenamingStructure](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/RenamingStructure.md) | yes | 483 | 28 | 4 none / 1 propext / 0 Quot.sound / 23 both | - | - |
+| [Represented](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/Represented.md) | yes | 1364 | 65 | 2 none / 2 propext / 0 Quot.sound / 44 both / 17 not in artifact | - | 2 |
+| [ResidualClosure](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/ResidualClosure.md) | yes | 123 | 7 | 0 none / 0 propext / 4 Quot.sound / 3 both | - | - |
+| [Rounds](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/Rounds.md) | yes | 483 | 25 | 1 none / 11 propext / 0 Quot.sound / 9 both / 4 not in artifact | - | - |
+| [RuleBridge](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/RuleBridge.md) | yes | 269 | 8 | 0 none / 8 propext / 0 Quot.sound / 0 both | - | 1 |
+| [SeparationCapacity](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/SeparationCapacity.md) | yes | 239 | 14 | 0 none / 1 propext / 0 Quot.sound / 13 both | - | - |
+| [StableContent](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/StableContent.md) | yes | 583 | 18 | 0 none / 0 propext / 0 Quot.sound / 18 both | - | 1 |
+| [TraceAlgebra](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/TraceAlgebra.md) | yes | 1002 | 72 | 13 none / 10 propext / 0 Quot.sound / 48 both / 1 not in artifact | - | 3 |
+| [TransitionAlphabet](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/TransitionAlphabet.md) | yes | 1894 | 118 | 10 none / 9 propext / 0 Quot.sound / 97 both / 2 not in artifact | - | 3 |
+| [TransitionTransport](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/TransitionTransport.md) | yes | 1071 | 53 | 6 none / 26 propext / 0 Quot.sound / 21 both | - | 1 |
+| [WeightProfile](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/WeightProfile.md) | yes | 523 | 31 | 4 none / 2 propext / 0 Quot.sound / 25 both | - | 1 |
 
 Totals over the matched theorems: 450 with no axioms, 184 `propext`
 only, 60 `Quot.sound` only, 823 both. No theorem anywhere
@@ -186,7 +186,7 @@ by neither root nor `ParkedAudit` is incorrect at this commit: it is
 
 | module | theorem | finding | smallest counterexample | consequence |
 |---|---|---|---|---|
-| [LadderGeneral](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/modules/LadderGeneral.md) §11.1 | `d2_zero_dims_2_3_4` | Conjuncts 1 and 2 are vacuously true: `coeffN e (pushN (bdN t))` filters on `p.2 == e`, and `e` ranges over cells one dimension away from the chain's support, so the coefficient is `0` for every chain. Only conjunct 3 tests the right dimension. | Replace `bdN` by any map at all in conjunct 1; the conjunct still decides to `true` (probe `probes/E/lg_vacuity.lean`). | The theorem is a correct Lean statement whose first two conjuncts carry no information. The general theorem `BoundaryCancellation.d2_zero_unrestricted` covers what the docstring claims. No downstream theorem depends on the vacuous conjuncts. The ledger entry `CL-PD2-LADDER-GENERAL` should describe conjunct 3 only. Not altered in the frozen derivation; recorded here and in the record. |
+| [LadderGeneral](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/modules/LadderGeneral.md) §11.1 | `d2_zero_dims_2_3_4` | Conjuncts 1 and 2 are vacuously true: `coeffN e (pushN (bdN t))` filters on `p.2 == e`, and `e` ranges over cells one dimension away from the chain's support, so the coefficient is `0` for every chain. Only conjunct 3 tests the right dimension. | Replace `bdN` by any map at all in conjunct 1; the conjunct still decides to `true` (probe `probes/E/lg_vacuity.lean`). | The theorem is a correct Lean statement whose first two conjuncts carry no information. The general theorem `BoundaryCancellation.d2_zero_unrestricted` covers what the docstring claims. No downstream theorem depends on the vacuous conjuncts. The ledger entry `CL-PD2-LADDER-GENERAL` should describe conjunct 3 only. Not altered in the frozen derivation; recorded here and in the record. |
 
 Two further records write "PROOF DEFECT: none found" explicitly
 (`ContactBridge` §11.6, `ContactKernel` §11.11); every other record's §11

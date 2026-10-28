@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 21](textbook_u21_mu1_not_unique) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 23 ▶](textbook_u23_selfdiff_consistent)
+[◀ Unit 21](textbook_u21_mu1_not_unique) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 23 ▶](textbook_u23_selfdiff_consistent)
 
 `Part 1 (Frozen Derivation)` · **Act III · Witnessed Separation, Minimality & Irreflexivity (Units 17–26)** · Progress: `[████░░░░░░░░]` (`23 / 75`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** - Every valid two-item response of arity sum at most 1 is isomorphic to `U0` (Genesis, derived, grammar-wide, reading L). - Reading F: every such response is isomorphic to `U0F`, the one...
 2. **What it does not support:** - That `mu2` is "the" cost. It is declared. The paper's own framing: the answer to "is a minimum necessarily unique?" is *no under `mu1`, yes up to isomorphism under `mu2`*, and...
-3. **Narrowest defensible claim:** Measure a delta by `mu2 = (number of items, total arity of new forms)`, compared lexicographically. Then every valid two-item response to Challenge 3 whose new-form arity sum is at most 1 yields a regime isomorphic to the unary mark `U0`. With the cost floor of Unit 18 and the absence of valid two-item deltas of arity sum 0, the `mu2` minimum is `(2, 1)` and is unique up to isomorphism. **Status:** derived (reading L; reading F by `mu2_unique_F`). **Lean:** `Derivation.mu2_unique` (`lean4/Derivation/Minimality.lean` lines 371-485), `aritySum` (15-18). (Status: `derived`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Unit 23 ▶](textbook_u23_selfdiff_consistent) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** Measure a delta by `mu2 = (number of items, total arity of new forms)`, compared lexicographically. Then every valid two-item response to Challenge 3 whose new-form arity sum is at most 1 yields a regime isomorphic to the unary mark `U0`. With the cost floor of Unit 18 and the absence of valid two-item deltas of arity sum 0, the `mu2` minimum is `(2, 1)` and is unique up to isomorphism. **Status:** derived (reading L; reading F by `mu2_unique_F`). **Lean:** `Derivation.mu2_unique` (`lean4/Derivation/Minimality.lean` lines 371-485), `aritySum` (15-18). (Status: `derived`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Unit 23 ▶](textbook_u23_selfdiff_consistent) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -419,4 +419,4 @@ does, breaks it.
 
 ---
 
-[◀ Unit 21](textbook_u21_mu1_not_unique) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 23 ▶](textbook_u23_selfdiff_consistent)
+[◀ Unit 21](textbook_u21_mu1_not_unique) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 23 ▶](textbook_u23_selfdiff_consistent)

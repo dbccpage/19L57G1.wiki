@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 27](textbook_u27_abstraction_barrier) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 29 ▶](textbook_u29_renaming_changes_nothing_seen)
+[◀ Unit 27](textbook_u27_abstraction_barrier) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 29 ▶](textbook_u29_renaming_changes_nothing_seen)
 
 `Part 1 (Frozen Derivation)` · **Act IV · Quotients, Pair Counting & Transport (Units 27–36)** · Progress: `[█████░░░░░░░]` (`29 / 75`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** - A strictly climbing measure dominates its index, and a climbing, bounded measure bounds the run length by `B + 1` (Genesis, derived). - There are exactly `n(n-1)/2` demands available over `n`...
 2. **What it does not support:** - In this module: that Genesis's closed rounds have a climbing, bounded measure. `no_supply_round_bound` assumes it. `Rounds.lean` shows in this model it under the declared round shape (`round_reqs_succ`, `round_data_eq`, `closedRun_round_bound_from_empty`, Unit 34)...
-3. **Narrowest defensible claim:** A run whose measure strictly increases every round and never exceeds `B` has at most `B + 1` states (`strict_bounded_length`). The demands of a regime with `n` data are the pairs `i < j < n`, and there are exactly `n(n-1)/2` of them, stated without division as `2 * length = n * (n - 1)` (`allPairs_length`). So a run in which every round adds one demand over a fixed set of `n` data makes at most `n(n-1)/2` rounds (`no_supply_round_bound`). **Status:** derived for the two counting laws; conditional for the round bound, whose hypotheses are about an arbitrary measure. The connection to Genesis's own rounds is proved later, under the declared round shape, in `Rounds.lean` (Unit 34). (Status: `derived for the`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Unit 29 ▶](textbook_u29_renaming_changes_nothing_seen) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** A run whose measure strictly increases every round and never exceeds `B` has at most `B + 1` states (`strict_bounded_length`). The demands of a regime with `n` data are the pairs `i < j < n`, and there are exactly `n(n-1)/2` of them, stated without division as `2 * length = n * (n - 1)` (`allPairs_length`). So a run in which every round adds one demand over a fixed set of `n` data makes at most `n(n-1)/2` rounds (`no_supply_round_bound`). **Status:** derived for the two counting laws; conditional for the round bound, whose hypotheses are about an arbitrary measure. The connection to Genesis's own rounds is proved later, under the declared round shape, in `Rounds.lean` (Unit 34). (Status: `derived for the`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Unit 29 ▶](textbook_u29_renaming_changes_nothing_seen) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -460,4 +460,4 @@ handed to `strict_bounded_length`, which accepts any `B`.
 
 ---
 
-[◀ Unit 27](textbook_u27_abstraction_barrier) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 29 ▶](textbook_u29_renaming_changes_nothing_seen)
+[◀ Unit 27](textbook_u27_abstraction_barrier) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 29 ▶](textbook_u29_renaming_changes_nothing_seen)

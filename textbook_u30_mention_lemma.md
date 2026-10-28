@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 29](textbook_u29_renaming_changes_nothing_seen) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 31 ▶](textbook_u31_transition_transport)
+[◀ Unit 29](textbook_u29_renaming_changes_nothing_seen) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 31 ▶](textbook_u31_transition_transport)
 
 `Part 1 (Frozen Derivation)` · **Act IV · Quotients, Pair Counting & Transport (Units 27–36)** · Progress: `[█████░░░░░░░]` (`31 / 75`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** - Every plugging mentions its datum (Genesis, derived). - R3: appending unmentioning instances preserves the collapse of the named pair, both ways (Genesis, derived). - R1 and R2: a fresh unreferenced datum...
 2. **What it does not support:** - In Lean, the enclosing claim "the pruned enumeration contains every minimum". That quantifies over the declared cost-2 grammar slice and is the bounded computation `test_pruned_cost2_contains_every_valid_full_delta`, cross-checked against the unpruned space. The...
-3. **Narrowest defensible claim:** Adding instances that mention neither `d` nor `d'` leaves the collapse of the pair `(d, d')` exactly as it was: `collapsed { r with insts := r.insts ++ new } d d' ↔ collapsed r d d'` whenever no instance in `new` mentions `d` or `d'` (R3, the mention lemma). Two corollaries follow by the same argument: admitting a fresh datum (R1, Unit 12) or a fresh form that no instance uses and no rule names (R2) changes no existing pair's collapse. **Status:** derived. **Lean:** `Derivation.mem_plug_of_hole` (`lean4/Derivation/Mention.lean` line 40), `not_mem_of_arg_out_of_range` (47), `exists_out_of_range_slot` (56), `collapsed_append_unmentioning` (88-110), `collapsed_fresh_datum` (124), `getD_append_left` (157), `collapsed_fresh_form` (168-187). **Axioms:** `propext, Quot.sound` for R3 and R1; `propext` for R2. **Depends on:** contexts, plugging, derivability, collapse (Unit 08); `collapsed_of_no_insts` (Unit 10); the fresh-datum corollary already taught (Unit 12); the cost-2 enumeration (Unit 18). (Status: `derived`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Unit 31 ▶](textbook_u31_transition_transport) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** Adding instances that mention neither `d` nor `d'` leaves the collapse of the pair `(d, d')` exactly as it was: `collapsed { r with insts := r.insts ++ new } d d' ↔ collapsed r d d'` whenever no instance in `new` mentions `d` or `d'` (R3, the mention lemma). Two corollaries follow by the same argument: admitting a fresh datum (R1, Unit 12) or a fresh form that no instance uses and no rule names (R2) changes no existing pair's collapse. **Status:** derived. **Lean:** `Derivation.mem_plug_of_hole` (`lean4/Derivation/Mention.lean` line 40), `not_mem_of_arg_out_of_range` (47), `exists_out_of_range_slot` (56), `collapsed_append_unmentioning` (88-110), `collapsed_fresh_datum` (124), `getD_append_left` (157), `collapsed_fresh_form` (168-187). **Axioms:** `propext, Quot.sound` for R3 and R1; `propext` for R2. **Depends on:** contexts, plugging, derivability, collapse (Unit 08); `collapsed_of_no_insts` (Unit 10); the fresh-datum corollary already taught (Unit 12); the cost-2 enumeration (Unit 18). (Status: `derived`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Unit 31 ▶](textbook_u31_transition_transport) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -476,4 +476,4 @@ that mentions it *and* is generated for the target pair.
 
 ---
 
-[◀ Unit 29](textbook_u29_renaming_changes_nothing_seen) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 31 ▶](textbook_u31_transition_transport)
+[◀ Unit 29](textbook_u29_renaming_changes_nothing_seen) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 31 ▶](textbook_u31_transition_transport)

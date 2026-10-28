@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 15](textbook_u15_meta_diff_without_assertion) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 17 ▶](textbook_u17_impose_guard)
+[◀ Unit 15](textbook_u15_meta_diff_without_assertion) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 17 ▶](textbook_u17_impose_guard)
 
 `Part 1 (Frozen Derivation)` · **Act II · Token Erasure & Observational Collapse (Units 05–16)** · Progress: `[███░░░░░░░░░]` (`17 / 75`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** - `collapsed R2L 0 1` and `collapsed R2F d d'` for all `d, d'` (Genesis, derived). - Hence `¬ separable R2L 0 1` and `¬ separable R2F 1 2` (book, derived, one...
 2. **What it does not support:** - That the demand *cannot* be met. The next units show it can, at a cost of two items. - That the two data are "really" different. The metatheory knows they are...
-3. **Narrowest defensible claim:** When the caller requires ⟨A⟩ and ⟨AB⟩ to be internally separable, the regime as it stands after Challenge 2 cannot comply: the pair is collapsed, so no witness context exists. In reading L this is `collapsed R2L 0 1`; in reading F, `collapsed R2F 1 2`, and the other two pairs with it. **Status:** derived. **Lean:** `Derivation.R2L_collapsed`, `Derivation.R2F_collapsed` (`lean4/Derivation/Inertia.lean` lines 48-55), read through `Derivation.separable_not_collapsed` (`Basic.lean` lines 127-130). **Axioms:** `propext`. **Depends on:** `collapsed_of_no_insts` (Unit 10), `separable_not_collapsed` (Unit 09), `R2L`, `R2F` (Unit 05), the demand event `impose` (Unit 17). (Status: `derived`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Unit 17 ▶](textbook_u17_impose_guard) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** When the caller requires ⟨A⟩ and ⟨AB⟩ to be internally separable, the regime as it stands after Challenge 2 cannot comply: the pair is collapsed, so no witness context exists. In reading L this is `collapsed R2L 0 1`; in reading F, `collapsed R2F 1 2`, and the other two pairs with it. **Status:** derived. **Lean:** `Derivation.R2L_collapsed`, `Derivation.R2F_collapsed` (`lean4/Derivation/Inertia.lean` lines 48-55), read through `Derivation.separable_not_collapsed` (`Basic.lean` lines 127-130). **Axioms:** `propext`. **Depends on:** `collapsed_of_no_insts` (Unit 10), `separable_not_collapsed` (Unit 09), `R2L`, `R2F` (Unit 05), the demand event `impose` (Unit 17). (Status: `derived`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Unit 17 ▶](textbook_u17_impose_guard) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -358,4 +358,4 @@ reading-F regime: `collapsed_pairs` lists all three pairs.
 
 ---
 
-[◀ Unit 15](textbook_u15_meta_diff_without_assertion) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 17 ▶](textbook_u17_impose_guard)
+[◀ Unit 15](textbook_u15_meta_diff_without_assertion) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 17 ▶](textbook_u17_impose_guard)

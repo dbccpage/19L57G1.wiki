@@ -1,8 +1,8 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Inst 12](textbook_i12_probing_an_actor) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Inst 14 ▶](textbook_i14_the_complete_table_acquires)
+[◀ Inst 12](textbook_i12_probing_an_actor) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 14 ▶](textbook_i14_the_complete_table_acquires)
 
-`Part 2 (Institutions)` · **Part 2 · Act XII · Discovery Tax n(n-1)/2, Uncollapse & Verdict Boundary (Institutions 12–17)** · Progress: `[█████████░░░]` (`14 / 18`) · `AuthorityEffect: None`
+`Part 2 (Institutions)` · **Part 2 · Act XII · Discovery Tax n(n-1)/2, Uncollapse & Verdict Boundary (Institutions 12+)** · Progress: `[█████████░░░]` (`14 / 18`) · `AuthorityEffect: None`
 
 ---
 
@@ -18,7 +18,7 @@
 
 ## 🎬 15-Second Manim Visual (`<= 15.0s`)
 
-![Part 2 · Act XII · Discovery Tax n(n-1)/2, Uncollapse & Verdict Boundary (Institutions 12–17) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act11_probing_uncollapse_verdict.gif)
+![Part 2 · Act XII · Discovery Tax n(n-1)/2, Uncollapse & Verdict Boundary (Institutions 12+) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act11_probing_uncollapse_verdict.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act11_probing_uncollapse_verdict.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** It shows that any protocol taking fewer than `n(n - 1)/2` probes on `List.range n` leaves some pair `x < y < n` unprobed against `fun z => z`, so `merge x...
 2. **What it does not support:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `dropAll`, `nodup_subset_length` | `uncovered_pair` | constructive list-length induction on `[DecidableEq α]` | | `all_false_witness` | `uncovered_pair` |...
-3. **Narrowest defensible claim:** Whenever the transcript of an adaptive protocol `π` against the identity actor `fun z => z` on `List.range n` has fewer than `(allPairs n).length = n(n - 1)/2` entries, some pair `x < y < n` was never probed (`uncovered_pair`), and the actor `merge x y` (which identifies `y` with `x` and leaves every other datum fixed) produces the exact same transcript as `fun z => z` (`lower_bound`). Consequently, for any admission rule `rule : Transcript → Evaluator` and any step budget `k < n(n - 1)/2`, at least one of the two actors `fun z => z` or `merge x y` fails to be sharply presented by `rule (run π p k)` (`no_acquisition_below_bound`, `no_acquisition_in_fewer_steps`, `no_acquisition_below_half_square`), and two actors of different capability have identical transcripts (`transcripts_identical_capabilities_differ`). Analogously, at the static observer level, wherever an observer `E` merges two distinct data `x ≠ y ∈ D`, two actors (`pQ D (questions E)` and `markOne (pQ D (questions E)) x`) are both consistent with `E` while one merges `(x, y)` and the other splits it (`observer_cannot_read_resolution`). (Status: `derived`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Inst 14 ▶](textbook_i14_the_complete_table_acquires) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** Whenever the transcript of an adaptive protocol `π` against the identity actor `fun z => z` on `List.range n` has fewer than `(allPairs n).length = n(n - 1)/2` entries, some pair `x < y < n` was never probed (`uncovered_pair`), and the actor `merge x y` (which identifies `y` with `x` and leaves every other datum fixed) produces the exact same transcript as `fun z => z` (`lower_bound`). Consequently, for any admission rule `rule : Transcript → Evaluator` and any step budget `k < n(n - 1)/2`, at least one of the two actors `fun z => z` or `merge x y` fails to be sharply presented by `rule (run π p k)` (`no_acquisition_below_bound`, `no_acquisition_in_fewer_steps`, `no_acquisition_below_half_square`), and two actors of different capability have identical transcripts (`transcripts_identical_capabilities_differ`). Analogously, at the static observer level, wherever an observer `E` merges two distinct data `x ≠ y ∈ D`, two actors (`pQ D (questions E)` and `markOne (pQ D (questions E)) x`) are both consistent with `E` while one merges `(x, y)` and the other splits it (`observer_cannot_read_resolution`). (Status: `derived`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Inst 14 ▶](textbook_i14_the_complete_table_acquires) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -373,4 +373,4 @@ budget or merged pairs.
 
 ---
 
-[◀ Inst 12](textbook_i12_probing_an_actor) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Inst 14 ▶](textbook_i14_the_complete_table_acquires)
+[◀ Inst 12](textbook_i12_probing_an_actor) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 14 ▶](textbook_i14_the_complete_table_acquires)

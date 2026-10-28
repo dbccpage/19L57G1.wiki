@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Inst 06](textbook_i06_degradation_and_loss) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Inst 08 ▶](textbook_i08_determination_is_not_truth)
+[◀ Inst 06](textbook_i06_degradation_and_loss) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 08 ▶](textbook_i08_determination_is_not_truth)
 
 `Part 2 (Institutions)` · **Part 2 · Act XI · Actors, Institutions, Synergy & Policy (Institutions 00–11)** · Progress: `[█████░░░░░░░]` (`8 / 18`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** It shows that any extension chain of institutions on a nonempty carrier `D` with `D.length < L.length` has at least one stationary step (`long_chain_stationary`), and that the bound is tight on `range(3)`...
 2. **What it does not support:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | Induction on `t : List Institution` | `stationary_of_bound` | structural induction along the chain of institutions |...
-3. **Narrowest defensible claim:** Any extension chain of institutions on a nonempty carrier `D` that contains more than `D.length` institutions has a stationary step at which information does not increase; at any stationary step every member of the newer institution was already known by the older one, so nothing new becomes known; and replacing a subfamily by its canonical representative (`pQ D Q'`) or keeping members already known by one fine member adds no information and no knowledge. (Status: `derived`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Inst 08 ▶](textbook_i08_determination_is_not_truth) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** Any extension chain of institutions on a nonempty carrier `D` that contains more than `D.length` institutions has a stationary step at which information does not increase; at any stationary step every member of the newer institution was already known by the older one, so nothing new becomes known; and replacing a subfamily by its canonical representative (`pQ D Q'`) or keeping members already known by one fine member adds no information and no knowledge. (Status: `derived`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Inst 08 ▶](textbook_i08_determination_is_not_truth) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -406,4 +406,4 @@ It does not model chains that drop old members while adding new ones (where
 
 ---
 
-[◀ Inst 06](textbook_i06_degradation_and_loss) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Inst 08 ▶](textbook_i08_determination_is_not_truth)
+[◀ Inst 06](textbook_i06_degradation_and_loss) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 08 ▶](textbook_i08_determination_is_not_truth)

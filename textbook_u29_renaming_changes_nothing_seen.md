@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 28](textbook_u28_closure_must_stop) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 30 ▶](textbook_u30_mention_lemma)
+[◀ Unit 28](textbook_u28_closure_must_stop) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 30 ▶](textbook_u30_mention_lemma)
 
 `Part 1 (Frozen Derivation)` · **Act IV · Quotients, Pair Counting & Transport (Units 27–36)** · Progress: `[█████░░░░░░░]` (`30 / 75`) · `AuthorityEffect: None`
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** - Plugging, derivability and well-formedness each transport along a renaming (Genesis, derived; the first needs no hypothesis, the second injectivity, the third the bounds). - Collapse transports, as an `iff`, needing only...
 2. **What it does not support:** - That `collapsed` is decidable, or any enumeration of well-formed contexts. `collapsedCount_rename` takes the decision procedure as a parameter with a proof that it agrees with `collapsed`; Python supplies it (`collapsed_pairs`). This...
-3. **Narrowest defensible claim:** Observational collapse is invariant under a renaming of the datum indices. For a renaming `σ`, a bijection on `Nat` that keeps the admitted range in both directions, `collapsed (renameRegime σ.f r) (σ.f d) (σ.f d') ↔ collapsed r d d'`; so the number of collapsed pairs over any list of candidate pairs is the same before and after (`collapsedCount_rename`). The bijection hypothesis is doing work: under the constant map the transport is false (`non_injective_does_not_transport`). **Status:** derived. **Lean:** `Derivation.DRen` (`lean4/Derivation/CountTransport.lean` line 50), `mapInst` (79), `mapCtx` (83), `renameRegime` (90), `plug_mapCtx` (125), `derivable_rename` (137), `wfCtx_rename` (154), `collapsed_rename` (204-220), `collapsedCount_rename` (239-253), `cmRegime` (286), `cm_separable` (292), `non_injective_does_not_transport` (300-305). **Axioms:** `propext, Quot.sound` throughout. **Depends on:** contexts, plugging and collapse (Unit 08); the witness theorem (Unit 09); the engine's quotient by isomorphism (Unit 21). (Status: `derived`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Unit 30 ▶](textbook_u30_mention_lemma) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** Observational collapse is invariant under a renaming of the datum indices. For a renaming `σ`, a bijection on `Nat` that keeps the admitted range in both directions, `collapsed (renameRegime σ.f r) (σ.f d) (σ.f d') ↔ collapsed r d d'`; so the number of collapsed pairs over any list of candidate pairs is the same before and after (`collapsedCount_rename`). The bijection hypothesis is doing work: under the constant map the transport is false (`non_injective_does_not_transport`). **Status:** derived. **Lean:** `Derivation.DRen` (`lean4/Derivation/CountTransport.lean` line 50), `mapInst` (79), `mapCtx` (83), `renameRegime` (90), `plug_mapCtx` (125), `derivable_rename` (137), `wfCtx_rename` (154), `collapsed_rename` (204-220), `collapsedCount_rename` (239-253), `cmRegime` (286), `cm_separable` (292), `non_injective_does_not_transport` (300-305). **Axioms:** `propext, Quot.sound` throughout. **Depends on:** contexts, plugging and collapse (Unit 08); the witness theorem (Unit 09); the engine's quotient by isomorphism (Unit 21). (Status: `derived`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Unit 30 ▶](textbook_u30_mention_lemma) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -478,4 +478,4 @@ the renaming's bounds" apart from well-formedness.
 
 ---
 
-[◀ Unit 28](textbook_u28_closure_must_stop) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 30 ▶](textbook_u30_mention_lemma)
+[◀ Unit 28](textbook_u28_closure_must_stop) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 30 ▶](textbook_u30_mention_lemma)

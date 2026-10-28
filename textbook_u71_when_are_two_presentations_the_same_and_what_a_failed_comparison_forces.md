@@ -1,8 +1,8 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 70](textbook_u70_can_a_pair_be_chosen_in_a_way_every_relabelling_respects) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 72 ▶](textbook_u72_round_trip_coherence_quotient_retention_and_the_fidelity_closure)
+[◀ Unit 70](textbook_u70_can_a_pair_be_chosen_in_a_way_every_relabelling_respects) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 72 ▶](textbook_u72_round_trip_coherence_quotient_retention_and_the_fidelity_closure)
 
-`Part 1 (Frozen Derivation)` · **Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67–74)** · Progress: `[████████████]` (`72 / 75`) · `AuthorityEffect: None`
+`Part 1 (Frozen Derivation)` · **Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67+)** · Progress: `[████████████]` (`72 / 75`) · `AuthorityEffect: None`
 
 ---
 
@@ -18,7 +18,7 @@
 
 ## 🎬 15-Second Manim Visual (`<= 15.0s`)
 
-![Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67–74) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.gif)
+![Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67+) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
@@ -86,8 +86,8 @@ flowchart LR
 
 1. **What it supports:** Across `PresentationRelativity.lean` (32 theorems), `ClosureSymmetry.lean` (7 theorems), and `ResidualClosure.lean` (7 theorems) — all 46 audited in `artifacts/lean_axioms.txt` (lines 1288–1333) within `{propext, Quot.sound}`: | Module | Theorems | Axiom footprint in `artifacts/lean_axioms.txt` |...
 2. **What it does not support:** 1. **Homogeneous codomain requirement for `jointPresentation` (`PresentationRelativity.md` §4, `ResidualClosure.md` §4).** While `FactorsOn D p q`, `PresentationIdentityOn D p q`, `DirectionalResidual D p q`, and `InternalSymmetryBreak D p q` allow `p : X...
-3. **Narrowest defensible claim:** Two presentations `p : X → P` and `q : X → Q` of a finite domain list `D : List X` are presentation-identical on `D` (`PresentationIdentityOn D p q`, defined as mutual factorization `FactorsOn D p q ∧ FactorsOn D q p`) if and only if they have the same fibers on `D` (`FiberIdentityOn D p q`), and if and only if the directional residual `DirectionalResidual D p q` (an ordered pair `(x, y)` in `D` merged by `p` and separated by `q`) is empty in both directions. When `p` does not factor through `q` on `D`, `forced_split_of_factorization_failure` yields a witness `DirectionalResidual D p q` together with `classCount D p < classCount D (pQ D [p, q])`; `ClosureSymmetry` packages the same pair as an `InternalSymmetryBreak D p q` whose involutive `transpose` swaps `(x, y)` to `(y, x)`; and `ResidualClosure` shows that passing to `jointPresentation D p q := pQ D [p, q]` closes the current comparison obstruction `(jointPresentation D p q) → q` by splitting the left face while breaking invariance under the generating pair-swap. In the `Metatheory` sub-namespace, quantifying over all `Bool`-valued views collapses identification to meta-level Lean equality (`attempted_absolute_identification_collapses_to_equality`) and refutes simultaneously satisfying both polarities (`attempted_absolute_polarities_are_refuted`). (Status: `derived`, checked at revision `f07625c50303`).
-4. **Next test / unit needed:** Proceed to [Unit 72 ▶](textbook_u72_round_trip_coherence_quotient_retention_and_the_fidelity_closure) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/f07625c503032b85768a9098e82ce881cc3e396c/textbook).
+3. **Narrowest defensible claim:** Two presentations `p : X → P` and `q : X → Q` of a finite domain list `D : List X` are presentation-identical on `D` (`PresentationIdentityOn D p q`, defined as mutual factorization `FactorsOn D p q ∧ FactorsOn D q p`) if and only if they have the same fibers on `D` (`FiberIdentityOn D p q`), and if and only if the directional residual `DirectionalResidual D p q` (an ordered pair `(x, y)` in `D` merged by `p` and separated by `q`) is empty in both directions. When `p` does not factor through `q` on `D`, `forced_split_of_factorization_failure` yields a witness `DirectionalResidual D p q` together with `classCount D p < classCount D (pQ D [p, q])`; `ClosureSymmetry` packages the same pair as an `InternalSymmetryBreak D p q` whose involutive `transpose` swaps `(x, y)` to `(y, x)`; and `ResidualClosure` shows that passing to `jointPresentation D p q := pQ D [p, q]` closes the current comparison obstruction `(jointPresentation D p q) → q` by splitting the left face while breaking invariance under the generating pair-swap. In the `Metatheory` sub-namespace, quantifying over all `Bool`-valued views collapses identification to meta-level Lean equality (`attempted_absolute_identification_collapses_to_equality`) and refutes simultaneously satisfying both polarities (`attempted_absolute_polarities_are_refuted`). (Status: `derived`, checked at revision `c9ef6d4842c1`).
+4. **Next test / unit needed:** Proceed to [Unit 72 ▶](textbook_u72_round_trip_coherence_quotient_retention_and_the_fidelity_closure) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
 
 </details>
 
@@ -595,4 +595,4 @@ Both commands exit with status `0` and `failures: []`.
 
 ---
 
-[◀ Unit 70](textbook_u70_can_a_pair_be_chosen_in_a_way_every_relabelling_respects) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [Unit 72 ▶](textbook_u72_round_trip_coherence_quotient_retention_and_the_fidelity_closure)
+[◀ Unit 70](textbook_u70_can_a_pair_be_chosen_in_a_way_every_relabelling_respects) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 72 ▶](textbook_u72_round_trip_coherence_quotient_retention_and_the_fidelity_closure)
