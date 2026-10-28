@@ -9,3 +9,5 @@ First-steps edition: [b5bc0864bb87](https://github.com/dbccpage/19L57G1/commit/b
 
 
 Search-lab edition: [028971573532](https://github.com/dbccpage/19L57G1/commit/0289715735320ca37b81715a093594be89c79407). Each route names its own source snapshot.
+
+Change-lab and Units 54–55 correction edition: [5da344ccaac6](https://github.com/dbccpage/19L57G1/commit/5da344ccaac64049acc355f79634270d6c712043). Earlier routes and videos retain their own source pins.

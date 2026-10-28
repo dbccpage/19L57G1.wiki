@@ -43,7 +43,10 @@ AuthorityEffect: None. This is explanatory apparatus outside the sealed
 derivation. The kernel is consumed read-only. Learning outcomes and
 reading time still require novice testing.
 
+Continue with the [Change lab](textbook_change_lab) to separate
+retention, protection, permission, execution, refusal, and halt.
+
 
 ---
 
-Source snapshot: [`028971573532`](https://github.com/dbccpage/19L57G1/blob/0289715735320ca37b81715a093594be89c79407/textbook/search_lab/README.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`5da344ccaac6`](https://github.com/dbccpage/19L57G1/blob/5da344ccaac64049acc355f79634270d6c712043/textbook/search_lab/README.md). Teaching apparatus; `AuthorityEffect: None`.
