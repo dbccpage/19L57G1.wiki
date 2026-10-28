@@ -12,6 +12,7 @@
 ## Textbook
 
 - [First steps: three cards, two questions](textbook_first_steps)
+- [Reasoning lab: rules, witnesses, and conditions](textbook_reasoning_lab)
 - [Search lab: demands, repairs, ties, and replay](textbook_search_lab)
 - [Change lab: retention, protection, and execution](textbook_change_lab)
 

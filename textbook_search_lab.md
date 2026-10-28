@@ -6,7 +6,9 @@ Start with two entries and no questions that distinguish them. You are
 asked to make a distinction available. What could you add? What would
 count as the cheapest repair? What evidence would let someone check it?
 
-Read [First steps](textbook_first_steps) first. Here we build a new
+Read [First steps](textbook_first_steps), then use the
+[Reasoning lab](textbook_reasoning_lab) for functions, hypotheses,
+and witness scope. Here we build a new
 ledger; we do not reuse the cards' supplied colors or shapes. The whole
 worked example is small enough to inspect.
 
@@ -49,4 +51,4 @@ retention, protection, permission, execution, refusal, and halt.
 
 ---
 
-Source snapshot: [`5da344ccaac6`](https://github.com/dbccpage/19L57G1/blob/5da344ccaac64049acc355f79634270d6c712043/textbook/search_lab/README.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`2eba73d1d3e4`](https://github.com/dbccpage/19L57G1/blob/2eba73d1d3e432fcdebf280aaf89a5edece06b78/textbook/search_lab/README.md). Teaching apparatus; `AuthorityEffect: None`.

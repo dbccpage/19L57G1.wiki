@@ -6,10 +6,10 @@
 
 ## Possible is a different question from executable now
 
-A **budget** is a number stored in this machine. A permitted observation
-change needs a positive budget and subtracts one unit when it executes.
-The unit is part of the model. It is not automatically a unit of money,
-time, or physical energy.
+A **budget** is a number stored in this machine. An accepted column
+refinement or append needs a positive budget and subtracts one unit when
+it executes. The unit is part of the model. An application must supply
+and check any interpretation as a measured resource.
 
 A **permission switch**, called `licensed` in the source, controls creation
 of new columns. It is a supplied program setting, not a proof of authority
@@ -50,4 +50,4 @@ AuthorityEffect: None. These are the actual passage event guards.
 
 ---
 
-Source snapshot: [`5da344ccaac6`](https://github.com/dbccpage/19L57G1/blob/5da344ccaac64049acc355f79634270d6c712043/textbook/change_lab/03_budget_and_permission.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`2eba73d1d3e4`](https://github.com/dbccpage/19L57G1/blob/2eba73d1d3e432fcdebf280aaf89a5edece06b78/textbook/change_lab/03_budget_and_permission.md). Teaching apparatus; `AuthorityEffect: None`.

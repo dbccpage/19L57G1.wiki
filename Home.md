@@ -1,6 +1,7 @@
 # Genesis: A Reader's and Developer's Guide
 
 > **Begin with one small example:** [First steps: three cards, two questions](textbook_first_steps). Five short lessons, a prediction-first explorer, and separate practice answers.
+> **Read a claim precisely:** [Reasoning lab](textbook_reasoning_lab) teaches rules, functions, if-then claims, witnesses, counterexamples, hypotheses, and evidence on the same three cards.
 > **Then build a witnessed distinction:** [Search lab](textbook_search_lab) follows a demand through costs, tied repairs, protected distinctions, stopping bounds, and replay.
 > **Separate a proposal from its execution:** [Change lab](textbook_change_lab) follows retention, protection, observation, budget, permission, refusal, and halt on three entries.
 
