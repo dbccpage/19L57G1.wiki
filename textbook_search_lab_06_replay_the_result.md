@@ -59,4 +59,4 @@ declared admission kernel. It is not an independently implemented kernel proof.
 
 ---
 
-Source snapshot: [`b46167845cb1`](https://github.com/dbccpage/19L57G1/blob/b46167845cb13581800e62f190faa7a4fd35717c/textbook/search_lab/06_replay_the_result.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`028971573532`](https://github.com/dbccpage/19L57G1/blob/0289715735320ca37b81715a093594be89c79407/textbook/search_lab/06_replay_the_result.md). Teaching apparatus; `AuthorityEffect: None`.
