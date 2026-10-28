@@ -24,7 +24,7 @@
 
 | Beat | Window | Visual & Pedagogical Beat (15s Total) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** ### 1. An instance An instance is a candidate statement: a form number and a list of data. ```lean -- Lean (Genesis), lean4/Derivation/Basic.lean line 21 abbrev Inst := Nat × List Nat... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** 1. An instance is a candidate statement: a form number and a list of data. ```lean -- Lean (Genesis), lean4/Derivation/Basic.lean line 21 abbrev Inst := Nat × List Nat... |
 | **2. Move** | `0:03–0:07` | **Mechanism:** **Step 0. What `¬` means.** In Lean, `¬ P` is defined as `P → False`. To prove it, you assume `P` and derive a contradiction. **Step 1. `intro h`.** Assume the thing... |
 | **3. Result** | `0:07–0:11` | **Established:** It shows that the starting ledger supports no judgment instance: none is derivable under the declared inference mechanism, not even one about ⟨⟩, because there is no admitted instance and no admitted... |
 | **4. Boundary** | `0:11–0:15` | **Scope Limit:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `Nat` | the data count `data`, form numbers, arities, data numbers in an instance | metatheory (paper... |
