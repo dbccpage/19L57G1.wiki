@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U27`) — Read This First
-> **Core Claim:** If an abstraction identifies two cases, no operation defined only on that abstraction can tell them apart: for any relation `rel` on a type and any function `f` out of the quotient by `rel`, `rel a b` gives `f ⟦a⟧ = f ⟦b⟧`. Instantiated at Challenge 2: in `R2L`, where `⟨a⟩` and `⟨ab⟩` are collapsed, every function defined on the collapse classes returns one value on both. **Status:** derived. **Lean:** `Derivation.quotient_barrier` (`lean4/Derivation/Quot.lean` lines 17-20), `quot_barrier` (23-26), `collapseRel` (31), `barrier_R2L` (33-35).
+> **Core idea:** Read the complete statement below for its definitions, hypotheses, and scope.
 >
-> - **Evidence Status:** `derived`
-> - **Formal Anchor:** `Derivation.quotient_barrier` (`lean4/Derivation/Quot.lean` lines 17-20),
-> - **15-Second Takeaway:** - For every relation and every function out of its quotient, related elements have equal images (Genesis, derived; two forms). - At `R2L`, every function on the collapse classes gives one value...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** Read the complete statement below for its definitions, hypotheses, and scope.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act IV · Quotients, Pair Counting & Transport (Units 27–36) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act03_quotients_counting_transport.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act03_quotients_counting_transport.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** The paper's required question 5 (`paper/paper.md` §10) asks: if a current abstraction identifies two cases that a declared task requires to be separate, can any operation defined only on that abstraction recover... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** An abstraction is a decision to treat several things as one thing. Once the decision is made and you work only with the merged thing, no procedure you can write on the... |
-| **3. Result** | `0:07–0:11` | **Established:** - For every relation and every function out of its quotient, related elements have equal images (Genesis, derived; two forms). - At `R2L`, every function on the collapse classes gives one value... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - That the distinction cannot be recovered by *changing* the abstraction. It can: Challenge 3 changes the regime, and Units 18 to 22 price the change. The barrier is about staying inside... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** An abstraction is a decision to treat several things as one thing. |
+| **3. Result** | `0:07–0:11` | **Established:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** Someone proposes the operation "return the token of the datum" to recover the distinction between `⟨a⟩` and `⟨ab⟩` in `R2L`. Does `barrier_R2L` forbid it? Does it answer the paper's question 5?
+**Challenge:** Someone proposes the operation "return the token of the datum" to recover the distinction between ⟨a⟩ and ⟨ab⟩ in R2L. Does barrier_R2L forbid it? Does it answer the paper's question 5?
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived`):** It is not forbidden and it does not answer the question. The operation reads the presentation token, which is not part of the collapse class, so it is not a function out of `Quot (collapseRel R2L)` and the theorem is silent about it (compare `raw_function_separates`). Question 5 asks...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | The paper's required question 5 (`paper/paper.md` §10) asks: if a current abstraction identifies two cases that a declared task requires to be separate, can any operation defined only on that abstraction recover... |
-| **2. The Move (`15–30s`)** | An abstraction is a decision to treat several things as one thing. Once the decision is made and you work only with the merged thing, no procedure you can write on the... |
-| **3. What Holds (`30–45s`)** | - For every relation and every function out of its quotient, related elements have equal images (Genesis, derived; two forms). - At `R2L`, every function on the collapse classes gives one value... |
-| **4. Where It Stops (`45–60s`)** | - That the distinction cannot be recovered by *changing* the abstraction. It can: Challenge 3 changes the regime, and Units 18 to 22 price the change. The barrier is about staying inside... |
+| **1. The Question (`0–15s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. The Move (`15–30s`)** | An abstraction is a decision to treat several things as one thing. |
+| **3. What Holds (`30–45s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U27)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U27)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - For every relation and every function out of its quotient, related elements have equal images (Genesis, derived; two forms). - At `R2L`, every function on the collapse classes gives one value...
-2. **What it does not support:** - That the distinction cannot be recovered by *changing* the abstraction. It can: Challenge 3 changes the regime, and Units 18 to 22 price the change. The barrier is about staying inside...
-3. **Narrowest defensible claim:** If an abstraction identifies two cases, no operation defined only on that abstraction can tell them apart: for any relation `rel` on a type and any function `f` out of the quotient by `rel`, `rel a b` gives `f ⟦a⟧ = f ⟦b⟧`. Instantiated at Challenge 2: in `R2L`, where `⟨a⟩` and `⟨ab⟩` are collapsed, every function defined on the collapse classes returns one value on both. **Status:** derived. **Lean:** `Derivation.quotient_barrier` (`lean4/Derivation/Quot.lean` lines 17-20), `quot_barrier` (23-26), `collapseRel` (31), `barrier_R2L` (33-35). (Status: `derived`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 28 ▶](textbook_u28_closure_must_stop) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** Read the complete statement below for its definitions, hypotheses, and scope.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 28 ▶](textbook_u28_closure_must_stop) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

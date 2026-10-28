@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U73`) — Read This First
-> **Core Claim:** In `lean4/Derivation/Breaking.lean`, an action `act : Sym → W → W` on an inhabited carrier `w : W` admits an endomap `s : W → W` that is simultaneously orbit-constant (`∀ g w, s (act g w) = s w`) and equivariant (`∀ g w, s (act g w) = act g (s w)`) if and only if `act` has a common fixed point (`∃ p, ∀ g, act g p = p`) (`selector_iff_common_fixed_point`). Consequently, for any fixed-point-free involution `B : Break` (`no_orbit_constant_equivariant_endomap`) or any fixed-point-free family `S : Symmetry` (`no_orbit_constant_equivariant_selector`), no inhabited carrier admits an orbit-constant equivariant selector, although a side can be imposed without equivariance (`imposable_but_not_equivariant` on `boolBreak` via `constFalse`); and on the 3-element type `Tri`, no fixed-point-free involution exists at all (`no_fixed_point_free_involution_on_Tri`), whereas the 3-cycle `rot` forms a valid `Symmetry` (`triSymmetry`). In the parked companion module `lean4/Derivation/Composing.lean`, a relational `Web` (`Composes : (a b c : Node) → Arr a b → Arr b c → Arr a c → Prop`) can fail totality (`composition_may_fail`), fail identity existence (`noneCompose_no_identity`), have non-unique composites (`composite_may_be_nonunique`) while still admitting a total composite-selection function (`selection_is_possible`), and fail both one-way and full relational associativity (`skew_not_relAssocLeft`, `skew_not_relAssoc`). Every theorem in both modules is axiom-free (`none`), and neither module defines a Layer 3 bridge to `Regime`, `DiffObs`, `PresIso`, `NonZeroPair`, or `HFamily`.
+> **Core idea:** On an inhabited carrier, an orbit-constant equivariant endomap exists exactly when the action has a common fixed point. A separate composition relation need not supply uniqueness or associativity.
 >
-> - **Evidence Status:** `derived`
-> - **Formal Anchor:** see unit
-> - **15-Second Takeaway:** | Module | Total theorems | In `artifacts/lean_axioms.txt` | Axiom footprint | Core established statements | | :--- | :---: | :---: | :--- | :--- | | `Breaking` (root-imported) | 15...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** On an inhabited carrier, an orbit-constant equivariant endomap exists exactly when the action has a common fixed point. A separate composition relation need not supply uniqueness or associativity.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67+) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Suppose a carrier `W` carries a reflection `e : W → W` with `e (e w) = w` and `e w ≠ w` (or, more generally, an action `act : Sym →... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** - **`Breaking.lean`:** Imagine a pair of shoes `{Left, Right}` under the reflection `e` that swaps `Left ↔ Right`. - If you want a rule `s` that picks **the same shoe** regardless of... |
-| **3. Result** | `0:07–0:11` | **Established:** | Module | Total theorems | In `artifacts/lean_axioms.txt` | Axiom footprint | Core established statements | | :--- | :---: | :---: | :--- | :--- | | `Breaking` (root-imported) | 15... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** The in-file self-audit comments in `Breaking.lean` and `Composing.lean` (and their module audits `Breaking.md` and `Composing.md`) document several withdrawn earlier overclaims and remaining gaps: 1. **Audit Finding 1 in `Breaking.md` (§11): 8 of... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** Orbit-constant means the chosen output is the same throughout an orbit. Equivariant means changing the input by a symmetry changes the output by that symmetry. |
+| **3. Result** | `0:07–0:11` | **Established:** On an inhabited carrier, an orbit-constant equivariant endomap exists exactly when the action has a common fixed point. A separate composition relation need not supply uniqueness or associativity. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** 1. On `fourBreak` (`Whole := Bool × Bool`, `e(b₁, b₂) = (!b₁, b₂)`), define `s(b₁, b₂) = (false, b₂)`. - Does `s` satisfy `Represents fourBreak s`? - Does `s` satisfy `OrbitConstant fourBreak s`? - Does `s` satisfy `Equivariant fourBreak s`? 2. On...
+**Challenge:** On fourBreak (Whole := Bool × Bool, e(b₁, b₂) = (!b₁, b₂)), define s(b₁, b₂) = (false, b₂). Does s satisfy Represents fourBreak s? Does s satisfy OrbitConstant fourBreak s? Does s satisfy Equivariant fourBreak s?
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived`):** 1. For `s(b₁, b₂) = (false, b₂)` on `fourBreak`: - **`Represents fourBreak s` is True:** If `b₁ = false`, `s(false, b₂) = (false, b₂) = (b₁, b₂)`. If `b₁ = true`, `s(true, b₂) = (false, b₂) = (!true, b₂) = e(true, b₂)`. - **`OrbitConstant fourBreak s` is True:**...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Suppose a carrier `W` carries a reflection `e : W → W` with `e (e w) = w` and `e w ≠ w` (or, more generally, an action `act : Sym →... |
-| **2. The Move (`15–30s`)** | - **`Breaking.lean`:** Imagine a pair of shoes `{Left, Right}` under the reflection `e` that swaps `Left ↔ Right`. - If you want a rule `s` that picks **the same shoe** regardless of... |
-| **3. What Holds (`30–45s`)** | | Module | Total theorems | In `artifacts/lean_axioms.txt` | Axiom footprint | Core established statements | | :--- | :---: | :---: | :--- | :--- | | `Breaking` (root-imported) | 15... |
-| **4. Where It Stops (`45–60s`)** | The in-file self-audit comments in `Breaking.lean` and `Composing.lean` (and their module audits `Breaking.md` and `Composing.md`) document several withdrawn earlier overclaims and remaining gaps: 1. **Audit Finding 1 in `Breaking.md` (§11): 8 of... |
+| **1. The Question (`0–15s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. The Move (`15–30s`)** | Orbit-constant means the chosen output is the same throughout an orbit. Equivariant means changing the input by a symmetry changes the output by that symmetry. |
+| **3. What Holds (`30–45s`)** | On an inhabited carrier, an orbit-constant equivariant endomap exists exactly when the action has a common fixed point. A separate composition relation need not supply uniqueness or associativity. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U73)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U73)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** | Module | Total theorems | In `artifacts/lean_axioms.txt` | Axiom footprint | Core established statements | | :--- | :---: | :---: | :--- | :--- | | `Breaking` (root-imported) | 15...
-2. **What it does not support:** The in-file self-audit comments in `Breaking.lean` and `Composing.lean` (and their module audits `Breaking.md` and `Composing.md`) document several withdrawn earlier overclaims and remaining gaps: 1. **Audit Finding 1 in `Breaking.md` (§11): 8 of...
-3. **Narrowest defensible claim:** In `lean4/Derivation/Breaking.lean`, an action `act : Sym → W → W` on an inhabited carrier `w : W` admits an endomap `s : W → W` that is simultaneously orbit-constant (`∀ g w, s (act g w) = s w`) and equivariant (`∀ g w, s (act g w) = act g (s w)`) if and only if `act` has a common fixed point (`∃ p, ∀ g, act g p = p`) (`selector_iff_common_fixed_point`). Consequently, for any fixed-point-free involution `B : Break` (`no_orbit_constant_equivariant_endomap`) or any fixed-point-free family `S : Symmetry` (`no_orbit_constant_equivariant_selector`), no inhabited carrier admits an orbit-constant equivariant selector, although a side can be imposed without equivariance (`imposable_but_not_equivariant` on `boolBreak` via `constFalse`); and on the 3-element type `Tri`, no fixed-point-free involution exists at all (`no_fixed_point_free_involution_on_Tri`), whereas the 3-cycle `rot` forms a valid `Symmetry` (`triSymmetry`). In the parked companion module `lean4/Derivation/Composing.lean`, a relational `Web` (`Composes : (a b c : Node) → Arr a b → Arr b c → Arr a c → Prop`) can fail totality (`composition_may_fail`), fail identity existence (`noneCompose_no_identity`), have non-unique composites (`composite_may_be_nonunique`) while still admitting a total composite-selection function (`selection_is_possible`), and fail both one-way and full relational associativity (`skew_not_relAssocLeft`, `skew_not_relAssoc`). Every theorem in both modules is axiom-free (`none`), and neither module defines a Layer 3 bridge to `Regime`, `DiffObs`, `PresIso`, `NonZeroPair`, or `HFamily`. (Status: `derived`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 74 ▶](textbook_u74_renaming_forms_transporting_collapse_and_canonical_keys) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** On an inhabited carrier, an orbit-constant equivariant endomap exists exactly when the action has a common fixed point. A separate composition relation need not supply uniqueness or associativity.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 74 ▶](textbook_u74_renaming_forms_transporting_collapse_and_canonical_keys) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 
@@ -97,9 +99,29 @@ flowchart LR
 
 # Unit 73 — A Side Can Be Imposed, Not Chosen Symmetrically, and Composition Without an Operator
 
-**Claim.** In `lean4/Derivation/Breaking.lean`, an action `act : Sym → W → W` on an inhabited carrier `w : W` admits an endomap `s : W → W` that is simultaneously orbit-constant (`∀ g w, s (act g w) = s w`) and equivariant (`∀ g w, s (act g w) = act g (s w)`) if and only if `act` has a common fixed point (`∃ p, ∀ g, act g p = p`) (`selector_iff_common_fixed_point`). Consequently, for any fixed-point-free involution `B : Break` (`no_orbit_constant_equivariant_endomap`) or any fixed-point-free family `S : Symmetry` (`no_orbit_constant_equivariant_selector`), no inhabited carrier admits an orbit-constant equivariant selector, although a side can be imposed without equivariance (`imposable_but_not_equivariant` on `boolBreak` via `constFalse`); and on the 3-element type `Tri`, no fixed-point-free involution exists at all (`no_fixed_point_free_involution_on_Tri`), whereas the 3-cycle `rot` forms a valid `Symmetry` (`triSymmetry`). In the parked companion module `lean4/Derivation/Composing.lean`, a relational `Web` (`Composes : (a b c : Node) → Arr a b → Arr b c → Arr a c → Prop`) can fail totality (`composition_may_fail`), fail identity existence (`noneCompose_no_identity`), have non-unique composites (`composite_may_be_nonunique`) while still admitting a total composite-selection function (`selection_is_possible`), and fail both one-way and full relational associativity (`skew_not_relAssocLeft`, `skew_not_relAssoc`). Every theorem in both modules is axiom-free (`none`), and neither module defines a Layer 3 bridge to `Regime`, `DiffObs`, `PresIso`, `NonZeroPair`, or `HFamily`.
+**Claim.** On an inhabited carrier, an orbit-constant equivariant endomap exists exactly when the action has a common fixed point. A separate composition relation need not supply uniqueness or associativity.
+
+
 
 ---
+
+## First pass
+
+Orbit-constant means the chosen output is the same throughout an orbit. Equivariant means changing the input by a symmetry changes the output by that symmetry.
+
+Requiring both makes each chosen output a fixed point of every symmetry. With no common fixed point, such an endomap cannot exist.
+
+The second half starts a separate question: a relation saying which composites are allowed does not by itself choose a unique composite. Read it after the selection example.
+
+## Detailed claim and formal anchors
+
+In `lean4/Derivation/Breaking.lean`, an action `act : Sym → W → W` on an inhabited carrier `w : W` admits an endomap `s : W → W` that is simultaneously orbit-constant (`∀ g w, s (act g w) = s w`) and equivariant (`∀ g w, s (act g w) = act g (s w)`) if and only if `act` has a common fixed point (`∃ p, ∀ g, act g p = p`) (`selector_iff_common_fixed_point`).
+
+Consequently, for any fixed-point-free involution `B : Break` (`no_orbit_constant_equivariant_endomap`) or any fixed-point-free family `S : Symmetry` (`no_orbit_constant_equivariant_selector`), no inhabited carrier admits an orbit-constant equivariant selector, although a side can be imposed without equivariance (`imposable_but_not_equivariant` on `boolBreak` via `constFalse`); and on the 3-element type `Tri`, no fixed-point-free involution exists at all (`no_fixed_point_free_involution_on_Tri`), whereas the 3-cycle `rot` forms a valid `Symmetry` (`triSymmetry`).
+
+In the parked companion module `lean4/Derivation/Composing.lean`, a relational `Web` (`Composes : (a b c : Node) → Arr a b → Arr b c → Arr a c → Prop`) can fail totality (`composition_may_fail`), fail identity existence (`noneCompose_no_identity`), have non-unique composites (`composite_may_be_nonunique`) while still admitting a total composite-selection function (`selection_is_possible`), and fail both one-way and full relational associativity (`skew_not_relAssocLeft`, `skew_not_relAssoc`).
+
+Every theorem in both modules is axiom-free (`none`), and neither module defines a Layer 3 bridge to `Regime`, `DiffObs`, `PresIso`, `NonZeroPair`, or `HFamily`.
 
 ## Question
 

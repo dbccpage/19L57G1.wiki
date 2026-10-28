@@ -2,32 +2,34 @@
 
 [◀ Unit 56](textbook_u56_sameness_earned_from_difference) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 58 ▶](textbook_u58_is_the_controller_unique)
 
-`Part 1 (Frozen Derivation)` · **Act VIII · Thirteen Codes, Trace Idempotence & Interpreter Boundary (Units 57–58, 65–66)** · Progress: `[█████████░░░]` (`58 / 75`) · `AuthorityEffect: None`
+`Part 1 (Frozen Derivation)` · **Act VIII · Effect Classes, Repeated Events & Interpreter Boundary (Units 57–58, 65–66)** · Progress: `[█████████░░░]` (`58 / 75`) · `AuthorityEffect: None`
 
 ---
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U57`) — Read This First
-> **Core Claim:** The sealed constitution (Unit 48) has a 64-member family of codes `ConstitutionDesc`, one fixed evaluator `interpStep` that runs any code, and a verified self-description: the all-on code executes to the sealed step (`interp_describe`). The evaluator is a function over the codes and is not one of them. `InterpreterBoundary` studies that boundary and shows in this model exactly this much. **I1**, `tower_persists`: for any finite list of codes and any evaluation map into step functions, some step function differs from every coded one. The witness is a diagonal that, at the world whose datum count is the code's index, runs that code and appends one element to the operationally inert `notes` field.
+> **Core idea:** A notes-diagonal step differs from every member of the finite constitution-code family. Because notes are operationally inert, this does not establish the meaning of an uncoded interpreter role.
 >
-> - **Evidence Status:** `derived`
-> - **Formal Anchor:** see unit
-> - **15-Second Takeaway:** - `indexWorld_len` (117), `diag_hit` (132), `tower_persists` (156): every finite code list under every evaluation map is missed by a step function of the same type. - `i2_universal_in_class` (199): `allDescs_complete` and `interp_describe`, paired.
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** A notes-diagonal step differs from every member of the finite constitution-code family. Because notes are operationally inert, this does not establish the meaning of an uncoded interpreter role.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
 
-![Act VIII · Thirteen Codes, Trace Idempotence & Interpreter Boundary (Units 57–58, 65–66) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act07_interpreter_controller_boundary.gif)
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
+
+![Act VIII · Effect Classes, Repeated Events & Interpreter Boundary (Units 57–58, 65–66) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act07_interpreter_controller_boundary.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act07_interpreter_controller_boundary.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** A machine can carry a description of itself and we can prove the description runs as the machine does. Does that make the machine its own interpreter? And if not, what exactly... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Think of the 64 codes as 64 cards, each saying which of six guards to switch on. There is one reader, `interpStep`, that takes any card and behaves accordingly. One card, all... |
-| **3. Result** | `0:07–0:11` | **Established:** - `indexWorld_len` (117), `diag_hit` (132), `tower_persists` (156): every finite code list under every evaluation map is missed by a step function of the same type. - `i2_universal_in_class` (199): `allDescs_complete` and `interp_describe`, paired. |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - That no self-interpreter exists, that the evaluator cannot be coded, or that self-evaluation is blocked under these rules. `tower_persists` says only that a finite list does not exhaust a function type... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** A machine can carry a description of itself and we can prove the description runs as the machine does. Does that make the machine its own interpreter? |
+| **2. Move** | `0:03–0:07` | **Mechanism:** There are 64 constitution descriptors and one fixed interpreter that executes them. A descriptor and the function interpreting descriptors have different types and roles. |
+| **3. Result** | `0:07–0:11` | **Established:** A notes-diagonal step differs from every member of the finite constitution-code family. Because notes are operationally inert, this does not establish the meaning of an uncoded interpreter role. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** The reading of none as "the interpreter's role" is a reading. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** The diagonal appends `999` to `notes`. Suppose instead it appended the code's index to `data`: at `indexWorld i` it ran code `i` and then added the datum `i` to the result. Does the proof of `tower_persists` still go through as written? And...
+**Challenge:** The diagonal appends 999 to notes. Suppose instead it appended the code's index to data: at indexWorld i it ran code i and then added the datum i to the result. Does the proof of tower_persists still go through as written?
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived`):** The proof as written breaks at `hlen`: it compares `notes` lengths, and the modified diagonal leaves `notes` alone. A proof could be repaired by comparing `data` lengths instead, since `(ev c (indexWorld i) (.note 0)).data` has length `i` (a note event adds no datum) and the modified diagonal's...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | A machine can carry a description of itself and we can prove the description runs as the machine does. Does that make the machine its own interpreter? And if not, what exactly... |
-| **2. The Move (`15–30s`)** | Think of the 64 codes as 64 cards, each saying which of six guards to switch on. There is one reader, `interpStep`, that takes any card and behaves accordingly. One card, all... |
-| **3. What Holds (`30–45s`)** | - `indexWorld_len` (117), `diag_hit` (132), `tower_persists` (156): every finite code list under every evaluation map is missed by a step function of the same type. - `i2_universal_in_class` (199): `allDescs_complete` and `interp_describe`, paired. |
-| **4. Where It Stops (`45–60s`)** | - That no self-interpreter exists, that the evaluator cannot be coded, or that self-evaluation is blocked under these rules. `tower_persists` says only that a finite list does not exhaust a function type... |
+| **1. The Question (`0–15s`)** | A machine can carry a description of itself and we can prove the description runs as the machine does. Does that make the machine its own interpreter? |
+| **2. The Move (`15–30s`)** | There are 64 constitution descriptors and one fixed interpreter that executes them. A descriptor and the function interpreting descriptors have different types and roles. |
+| **3. What Holds (`30–45s`)** | A notes-diagonal step differs from every member of the finite constitution-code family. Because notes are operationally inert, this does not establish the meaning of an uncoded interpreter role. |
+| **4. Where It Stops (`45–60s`)** | The reading of none as "the interpreter's role" is a reading. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U57)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U57)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - `indexWorld_len` (117), `diag_hit` (132), `tower_persists` (156): every finite code list under every evaluation map is missed by a step function of the same type. - `i2_universal_in_class` (199): `allDescs_complete` and `interp_describe`, paired.
-2. **What it does not support:** - That no self-interpreter exists, that the evaluator cannot be coded, or that self-evaluation is blocked under these rules. `tower_persists` says only that a finite list does not exhaust a function type...
-3. **Narrowest defensible claim:** The sealed constitution (Unit 48) has a 64-member family of codes `ConstitutionDesc`, one fixed evaluator `interpStep` that runs any code, and a verified self-description: the all-on code executes to the sealed step (`interp_describe`). The evaluator is a function over the codes and is not one of them. `InterpreterBoundary` studies that boundary and shows in this model exactly this much. **I1**, `tower_persists`: for any finite list of codes and any evaluation map into step functions, some step function differs from every coded one. The witness is a diagonal that, at the world whose datum count is the code's index, runs that code and appends one element to the operationally inert `notes` field. (Status: `derived`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 58 ▶](textbook_u58_is_the_controller_unique) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** A notes-diagonal step differs from every member of the finite constitution-code family. Because notes are operationally inert, this does not establish the meaning of an uncoded interpreter role.
+2. **What it does not support:** The reading of none as "the interpreter's role" is a reading.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 58 ▶](textbook_u58_is_the_controller_unique) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 
@@ -97,33 +99,9 @@ flowchart LR
 
 # Unit 57. The interpreter is not in its own family: what a notes-diagonal does and does not show
 
-**Claim.** The sealed constitution (Unit 48) has a 64-member family of
-codes `ConstitutionDesc`, one fixed evaluator `interpStep` that runs any
-code, and a verified self-description: the all-on code executes to the
-sealed step (`interp_describe`). The evaluator is a function over the
-codes and is not one of them. `InterpreterBoundary` studies that
-boundary and proves exactly this much. **I1**, `tower_persists`: for any
-finite list of codes and any evaluation map into step functions, some
-step function differs from every coded one. The witness is a diagonal
-that, at the world whose datum count is the code's index, runs that
-code and appends one element to the operationally inert `notes` field.
-**I2**, `i2_universal_in_class`: the pair of `allDescs_complete` and
-`interp_describe`. **I3**, `evalOpt`: one evaluator on
-`Option ConstitutionDesc` that returns `none` for the uncoded input, by
-definition. **I4**, `family_missed`: I1 at the sealed family. **I5**: a
-`PrimitiveCore.Setting` on the 65-element carrier whose asserted,
-retained and protected relation is the single ordered pair (kernel
-code, uncoded role); it satisfies A and F (`i5_boundary_is_A`,
-`i5_boundary_is_F`) and identifying its two endpoints is obstructed
-under irreflexivity (`i5_collapse_obstructed`). What is *not* proved,
-and is recorded as such: that the uncoded role means anything, that the
-missed function is "the interpreter", or that the boundary difference
-changes any accessible verdict. `arbitrary_uncoded_assignment` proves
-that any function at all can be assigned to the uncoded role, so the
-existence of such an assignment grounds nothing. The denotational
-bridge is the OPEN label `openDenotationalBridge`; the identification
-of the boundary with a primitive difference is the retained conjecture
-`frontierConjecture`. **Status:** FROZEN (the thirteen theorems);
+**Claim.** A notes-diagonal step differs from every member of the finite constitution-code family. Because notes are operationally inert, this does not establish the meaning of an uncoded interpreter role.
+
+**Status:** FROZEN (the thirteen theorems);
 VERIFIED_FINITE (the 65-count, the Python diagonal over 64 indices);
 ADMITTED (the relation, retention and protection of `boundarySetting`,
 inserted by definition); OPEN (the denotational bridge; absolute
@@ -135,6 +113,50 @@ on:** Unit 45 (`World`, `step`, `supp`, `notes_inert`), Unit 48
 (`ConstitutionDesc`, `interpStep`, `kernelDesc`, `allDescs`,
 `interp_describe`), Unit 25 (`FidelityObstruction`,
 `obstruction_under_irrefl`), Unit 51 (`Setting`, A, F).
+
+## First pass
+
+There are 64 constitution descriptors and one fixed interpreter that executes them. A descriptor and the function interpreting descriptors have different types and roles.
+
+The diagonal witness changes notes to differ from every coded step. That proves the stated difference of functions; the operational meaning of an uncoded role remains an open bridge.
+
+## Detailed claim and formal anchors
+
+The sealed constitution (Unit 48) has a 64-member family of
+codes `ConstitutionDesc`, one fixed evaluator `interpStep` that runs any
+code, and a verified self-description: the all-on code executes to the
+sealed step (`interp_describe`).
+
+The evaluator is a function over the
+codes and is not one of them. `InterpreterBoundary` studies that
+boundary and proves exactly this much. **I1**, `tower_persists`: for any
+finite list of codes and any evaluation map into step functions, some
+step function differs from every coded one.
+
+The witness is a diagonal
+that, at the world whose datum count is the code's index, runs that
+code and appends one element to the operationally inert `notes` field.
+**I2**, `i2_universal_in_class`: the pair of `allDescs_complete` and
+`interp_describe`. **I3**, `evalOpt`: one evaluator on
+`Option ConstitutionDesc` that returns `none` for the uncoded input, by
+definition. **I4**, `family_missed`: I1 at the sealed family. **I5**: a
+`PrimitiveCore.Setting` on the 65-element carrier whose asserted,
+retained and protected relation is the single ordered pair (kernel
+code, uncoded role); it satisfies A and F (`i5_boundary_is_A`,
+`i5_boundary_is_F`) and identifying its two endpoints is obstructed
+under irreflexivity (`i5_collapse_obstructed`).
+
+What is *not* proved,
+and is recorded as such: that the uncoded role means anything, that the
+missed function is "the interpreter", or that the boundary difference
+changes any accessible verdict. `arbitrary_uncoded_assignment` proves
+that any function at all can be assigned to the uncoded role, so the
+existence of such an assignment grounds nothing.
+
+The denotational
+bridge is the OPEN label `openDenotationalBridge`; the identification
+of the boundary with a primitive difference is the retained conjecture
+`frontierConjecture`.
 
 ## Question
 

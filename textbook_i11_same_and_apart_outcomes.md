@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`I11`) — Read This First
-> **Core Claim:** Against an institution `Q`, a pair claim `.same x y` is either `.refuted` (when some member of `Q` separates `x` and `y`) or `.unresolved` (when `SigEq Q x y`), and is never `.supported`; a pair claim `.apart x y` is either `.supported` (when some member separates `x` and `y`) or `.unresolved`, and is never `.refuted`. Both `.supported` for `.apart x y` and `.refuted` for `.same x y` persist under every extension of `Q`; for any two distinct data `x ≠ y`, every institution has an extension that refutes `.same x y` (`same_never_established`), so `SigEq Q' x y` holds across all extensions `Q'` of `Q` iff `x = y` (`established_iff_eq`); and the institution-scoped identity test `sameRel Q x y` is relative to `Q` (`scoped_identity_not_absolute`).
+> **Core idea:** Read the complete statement below for its definitions, hypotheses, and scope.
 >
-> - **Evidence Status:** `derived`
-> - **Formal Anchor:** `Policy.PairClaim`, `Policy.Outcome`,
-> - **15-Second Takeaway:** It shows the exact asymmetry between `.apart x y` and `.same x y` under extensions `Extends Q Q'`: a single separating member supports `.apart x y` and refutes `.same x y` permanently...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** Read the complete statement below for its definitions, hypotheses, and scope.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Part 2 · Act XI · Actors, Institutions, Synergy & Policy (Institutions 00–11) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act10_institutions_synergy_policy.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act10_institutions_synergy_policy.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 00 (`SigEq`), Unit 03 (`sigList`, `sigEq_iff_sigList`), Unit 04 (`exists_separator_of_not_sigEq`), and Unit 07 (`Extends`). ### 1. Pair claims, outcomes, and the separator test ```lean -- Lean (research), research/actor_institution/lean/ResearchActorInstitution/Policy.lean lines 255–283 inductive PairClaim... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** **Step 1. Outcomes of `.same` and `.apart`.** Case-splitting on `separatesB Q x y` in the definition of `outcome` shows that `outcome Q (.same x y)` is `.refuted` when `separatesB Q x y... |
-| **3. Result** | `0:07–0:11` | **Established:** It shows the exact asymmetry between `.apart x y` and `.same x y` under extensions `Extends Q Q'`: a single separating member supports `.apart x y` and refutes `.same x y` permanently... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `Q.any`, `Q.all`, `decide` | `separatesB`, `sameRel` | finite list tests over the members of `Q` | |... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 00 (SigEq), Unit 03 (sigList, sigEq_iff_sigList), Unit 04 (exists_separator_of_not_sigEq), and Unit 07 (Extends). ### 1. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** **Step 1. |
+| **3. Result** | `0:07–0:11` | **Established:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -41,27 +43,27 @@
 **Challenge:** Before reading the proof of `I11`, ask: does `Unit 11. Same and apart outcomes` follow from the mark ⟨⟩ alone, or does it depend on the admitted representation and hypotheses listed below?
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived`):** Against an institution `Q`, a pair claim `.same x y` is either `.refuted` (when some member of `Q` separates `x` and `y`) or `.unresolved` (when `SigEq Q x y`), and is never `.supported`; a pair claim `.apart x y` is either `.supported` (when some member separates `x` and `y`) or `.unresolved`, and is never `.refuted`. Both `.supported` for `.apart x y` and `.refuted` for `.same x y` persist under every extension of `Q`; for any two distinct data `x ≠ y`, every institution has an extension that refutes `.same x y` (`same_never_established`), so `SigEq Q' x y` holds across all extensions `Q'` of `Q` iff `x = y` (`established_iff_eq`); and the institution-scoped identity test `sameRel Q x y` is relative to `Q` (`scoped_identity_not_absolute`). — Status: **derived**. In Genesis, every derived step holds relative to the explicitly admitted definitions and carries zero authority over the physical universe.
+> **Answer guide:** Check the complete claim and classification below. A definition is an admission; a theorem depends on its stated hypotheses.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 00 (`SigEq`), Unit 03 (`sigList`, `sigEq_iff_sigList`), Unit 04 (`exists_separator_of_not_sigEq`), and Unit 07 (`Extends`). ### 1. Pair claims, outcomes, and the separator test ```lean -- Lean (research), research/actor_institution/lean/ResearchActorInstitution/Policy.lean lines 255–283 inductive PairClaim... |
-| **2. The Move (`15–30s`)** | **Step 1. Outcomes of `.same` and `.apart`.** Case-splitting on `separatesB Q x y` in the definition of `outcome` shows that `outcome Q (.same x y)` is `.refuted` when `separatesB Q x y... |
-| **3. What Holds (`30–45s`)** | It shows the exact asymmetry between `.apart x y` and `.same x y` under extensions `Extends Q Q'`: a single separating member supports `.apart x y` and refutes `.same x y` permanently... |
-| **4. Where It Stops (`45–60s`)** | **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `Q.any`, `Q.all`, `decide` | `separatesB`, `sameRel` | finite list tests over the members of `Q` | |... |
+| **1. The Question (`0–15s`)** | Unit 00 (SigEq), Unit 03 (sigList, sigEq_iff_sigList), Unit 04 (exists_separator_of_not_sigEq), and Unit 07 (Extends). ### 1. |
+| **2. The Move (`15–30s`)** | **Step 1. |
+| **3. What Holds (`30–45s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(I11)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(I11)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** It shows the exact asymmetry between `.apart x y` and `.same x y` under extensions `Extends Q Q'`: a single separating member supports `.apart x y` and refutes `.same x y` permanently...
-2. **What it does not support:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `Q.any`, `Q.all`, `decide` | `separatesB`, `sameRel` | finite list tests over the members of `Q` | |...
-3. **Narrowest defensible claim:** Against an institution `Q`, a pair claim `.same x y` is either `.refuted` (when some member of `Q` separates `x` and `y`) or `.unresolved` (when `SigEq Q x y`), and is never `.supported`; a pair claim `.apart x y` is either `.supported` (when some member separates `x` and `y`) or `.unresolved`, and is never `.refuted`. Both `.supported` for `.apart x y` and `.refuted` for `.same x y` persist under every extension of `Q`; for any two distinct data `x ≠ y`, every institution has an extension that refutes `.same x y` (`same_never_established`), so `SigEq Q' x y` holds across all extensions `Q'` of `Q` iff `x = y` (`established_iff_eq`); and the institution-scoped identity test `sameRel Q x y` is relative to `Q` (`scoped_identity_not_absolute`). (Status: `derived`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Inst 12 ▶](textbook_i12_probing_an_actor) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** Read the complete statement below for its definitions, hypotheses, and scope.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Inst 12 ▶](textbook_i12_probing_an_actor) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

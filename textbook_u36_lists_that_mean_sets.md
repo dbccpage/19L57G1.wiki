@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U36`) — Read This First
-> **Core Claim:** Genesis's Python keeps a regime's instances, rules and demands as sets; its Lean keeps them as duplicate-free lists. Under the relation `RegimeExt` (equal datum count, equal form table, membership-equal instance, rule and demand lists) every observable of the development transports: derivability, context well-formedness, collapse, separability, item and delta application, and response validity (`derivable_ext` through `validResponse_ext`). So no claim *stated in terms of these observables* depends on the order in which admissions were listed. That every exported claim factors through these observables is not proved and not asserted. **Status:** derived. **Lean:** `Derivation.SetEq` (`lean4/Derivation/Ext.lean` line 21), `RegimeExt` (37-39), `derivable_ext` (50-52), `wfCtx_ext` (56-59), `collapsed_ext` (62-71), `separable_ext` (74-83), `OptExt` (86-89), `applyItem_ext` (92-126), `applyDelta_ext` (129-147), `validResponse_ext` (152-177).
+> **Core idea:** Genesis's Python keeps a regime's instances, rules and demands as sets; its Lean keeps them as duplicate-free lists.
 >
-> - **Evidence Status:** `derived`
-> - **Formal Anchor:** `Derivation.SetEq` (`lean4/Derivation/Ext.lean` line 21), `RegimeExt`
-> - **15-Second Takeaway:** - The seven observables transport along `RegimeExt` (Genesis, derived; the second half of ledger `CL-TOKEN-ERASURE`). - `RegimeExt` is reflexive and symmetric (Genesis); transitive (book). - Two concrete admission orders are two Lean...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** Genesis's Python keeps a regime's instances, rules and demands as sets; its Lean keeps them as duplicate-free lists.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act IV · Quotients, Pair Counting & Transport (Units 27–36) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act03_quotients_counting_transport.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act03_quotients_counting_transport.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 07 connected the token-aware Python to the token-erased Lean for *data*. One gap remained. A Python regime is a frozenset of instances; a Lean regime is a list. Two admission orders... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Two clerks keep the same ledger. One writes entries in the order they arrive; the other sorts them. The ledgers look different on the page. The question is whether any decision made... |
-| **3. Result** | `0:07–0:11` | **Established:** - The seven observables transport along `RegimeExt` (Genesis, derived; the second half of ledger `CL-TOKEN-ERASURE`). - `RegimeExt` is reflexive and symmetric (Genesis); transitive (book). - Two concrete admission orders are two Lean... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - That every *exported claim* factors through the seven observables. The ledger narrowed this on 2026-08-18: claims stated at the representation level, such as the concrete replay equalities of Unit 07, are... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 07 connected the token-aware Python to the token-erased Lean for *data*. One gap remained. A Python regime is a frozenset of instances; a Lean regime is a list. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** Two clerks keep the same ledger. One writes entries in the order they arrive; the other sorts them. The ledgers look different on the page. |
+| **3. Result** | `0:07–0:11` | **Established:** Genesis's Python keeps a regime's instances, rules and demands as sets; its Lean keeps them as duplicate-free lists. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** `RegimeExt` compares `forms` as lists but `insts` as sets. Suppose someone proposed to also compare `forms` as sets. Give a pair of regimes that would then be related, and an observable of this unit that would fail to transport.
+**Challenge:** RegimeExt compares forms as lists but insts as sets. Suppose someone proposed to also compare forms as sets. Give a pair of regimes that would then be related, and an observable of this unit that would fail to transport.
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived`):** `⟨2, [1, 2], [], [], []⟩` and `⟨2, [2, 1], [], [], []⟩` have the same set of arities. In the first, form `0` is unary; in the second, form `0` is binary. `wfCtx` fails to transport: the context `⟨0, [none]⟩` is well formed in the first (slot...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 07 connected the token-aware Python to the token-erased Lean for *data*. One gap remained. A Python regime is a frozenset of instances; a Lean regime is a list. Two admission orders... |
-| **2. The Move (`15–30s`)** | Two clerks keep the same ledger. One writes entries in the order they arrive; the other sorts them. The ledgers look different on the page. The question is whether any decision made... |
-| **3. What Holds (`30–45s`)** | - The seven observables transport along `RegimeExt` (Genesis, derived; the second half of ledger `CL-TOKEN-ERASURE`). - `RegimeExt` is reflexive and symmetric (Genesis); transitive (book). - Two concrete admission orders are two Lean... |
-| **4. Where It Stops (`45–60s`)** | - That every *exported claim* factors through the seven observables. The ledger narrowed this on 2026-08-18: claims stated at the representation level, such as the concrete replay equalities of Unit 07, are... |
+| **1. The Question (`0–15s`)** | Unit 07 connected the token-aware Python to the token-erased Lean for *data*. One gap remained. A Python regime is a frozenset of instances; a Lean regime is a list. |
+| **2. The Move (`15–30s`)** | Two clerks keep the same ledger. One writes entries in the order they arrive; the other sorts them. The ledgers look different on the page. |
+| **3. What Holds (`30–45s`)** | Genesis's Python keeps a regime's instances, rules and demands as sets; its Lean keeps them as duplicate-free lists. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U36)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U36)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - The seven observables transport along `RegimeExt` (Genesis, derived; the second half of ledger `CL-TOKEN-ERASURE`). - `RegimeExt` is reflexive and symmetric (Genesis); transitive (book). - Two concrete admission orders are two Lean...
-2. **What it does not support:** - That every *exported claim* factors through the seven observables. The ledger narrowed this on 2026-08-18: claims stated at the representation level, such as the concrete replay equalities of Unit 07, are...
-3. **Narrowest defensible claim:** Genesis's Python keeps a regime's instances, rules and demands as sets; its Lean keeps them as duplicate-free lists. Under the relation `RegimeExt` (equal datum count, equal form table, membership-equal instance, rule and demand lists) every observable of the development transports: derivability, context well-formedness, collapse, separability, item and delta application, and response validity (`derivable_ext` through `validResponse_ext`). So no claim *stated in terms of these observables* depends on the order in which admissions were listed. That every exported claim factors through these observables is not proved and not asserted. **Status:** derived. **Lean:** `Derivation.SetEq` (`lean4/Derivation/Ext.lean` line 21), `RegimeExt` (37-39), `derivable_ext` (50-52), `wfCtx_ext` (56-59), `collapsed_ext` (62-71), `separable_ext` (74-83), `OptExt` (86-89), `applyItem_ext` (92-126), `applyDelta_ext` (129-147), `validResponse_ext` (152-177). (Status: `derived`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 37 ▶](textbook_u37_an_inventory_is_not_a_derivation) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** Genesis's Python keeps a regime's instances, rules and demands as sets; its Lean keeps them as duplicate-free lists.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 37 ▶](textbook_u37_an_inventory_is_not_a_derivation) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

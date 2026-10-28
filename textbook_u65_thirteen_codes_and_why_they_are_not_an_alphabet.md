@@ -2,32 +2,34 @@
 
 [◀ Unit 64](textbook_u64_a_profile_without_division) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 66 ▶](textbook_u66_every_step_is_idempotent_and_that_is_almost_all_the_algebra_there_is)
 
-`Part 1 (Frozen Derivation)` · **Act VIII · Thirteen Codes, Trace Idempotence & Interpreter Boundary (Units 57–58, 65–66)** · Progress: `[███████████░]` (`66 / 75`) · `AuthorityEffect: None`
+`Part 1 (Frozen Derivation)` · **Act VIII · Effect Classes, Repeated Events & Interpreter Boundary (Units 57–58, 65–66)** · Progress: `[███████████░]` (`66 / 75`) · `AuthorityEffect: None`
 
 ---
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U65`) — Read This First
-> **Core Claim:** On the eleven-constructor primitive-passage transition system `(PState, PEvent, step)`, acceptance `Accepted s e := decide (step s e ≠ s)` coincides with the explicit constructor guard `guardHolds s e`; on the live well-formed class `WFClass s` (`s.halted = false ∧ ∀ p ∈ s.prot, p ∈ s.wit`), every accepted transition `(s, e)` maps through the five-component projection `sigOf s e : ClassSig` to a unique member of a thirteen-element `EffectClass` codebook (`declared_codebook_size : (dedup (allClasses.map classSig)).length = 13`); erasing the guard label (`eraseGuard : ClassSig → EffectSig`) merges `.refineObservation` and `.extendObservation` (`refine_addCol_effect_merge`) into a twelve-element codebook (`guard_erased_codebook_size = 12`) even though `.refineCol` does not check `s.licensed` while `.addCol` does (`refine_addCol_domain_countermodel`); and these thirteen codes are a one-step transition codebook on `(s, e)` rather than a composable event alphabet because equal signatures are separated by a common suffix (`classSig_not_right_congruent_occurrence`, `classSig_not_right_congruent_budget`), the dropped profile components `ObstEffect` (`.untouched` vs. `.preserved`) and `BudgetDelta` (`.rewritten` vs. `.spentOne`) vary across pre-states (`preserved_untouched_not_invariant`, `budgetDelta_not_invariant`), `WFClass` is load-bearing for retention (`retention_creates_outside_class`), and `nextFamilyP` emits the environment-classified constructor `.setBudget 1` (`env_ownership_claim_refuted`, `internal_family_env_only_unit_funding`) (`TransitionAlphabet.accepted_eq_guardHolds`, `TransitionAlphabet.exists_unique_class`, `TransitionAlphabet.declared_codebook_size`, `TransitionAlphabet.guard_erased_codebook_size`, `TransitionAlphabet.classSig_not_right_congruent_occurrence`, `TransitionAlphabet.classSig_not_right_congruent_budget`, `TransitionAlphabet.refine_addCol_effect_merge`, `TransitionAlphabet.refine_addCol_domain_countermodel`, `TransitionAlphabet.preserved_untouched_not_invariant`, `TransitionAlphabet.budgetDelta_not_invariant`, `TransitionAlphabet.budgetDelta_of_funded_guard`, `TransitionAlphabet.retention_creates_outside_class`, `TransitionAlphabet.refuse_preserves`, `TransitionAlphabet.env_ownership_claim_refuted`, `TransitionAlphabet.internal_family_env_only_unit_funding`, `TransitionAlphabet.nonEnv_preserves_occ_licensed`, `TransitionAlphabet.class_witnesses`, `TransitionAlphabet.class_witness_sizes`).
+> **Core idea:** On the declared live, well-formed class, thirteen effect classes summarize accepted single transitions. Equal class signatures can behave differently under a common suffix, so they do not form a composable event alphabet.
 >
-> - **Evidence Status:** `FROZEN (the guard characterization, 13-code partition on `WFClass`, 12-code guard-erased collapse, non-congruence countermodels, non-invariance countermodels, refusal preservation of `obstEffect`, load-bearing `WFClass` countermodel `outsideClass`, refutation of unqualified environment ownership, and 13 store-coherent witnesses); ADMITTED (the profile types `ObstEffect`, `ObstMove`, `FieldDelta`, `GuardKind`, `BudgetDelta`, `Continuity`, `Origin`, `Profile`, `ClassSig`, `EffectSig`, `EffectClass`, and `WFClass`); VERIFIED_FINITE (`artifacts/transition_alphabet.json`)`
-> - **Formal Anchor:** `lean4/Derivation/TransitionAlphabet.lean` lines 75–1893
-> - **15-Second Takeaway:** - **Acceptance equals explicit guard (`accepted_eq_guardHolds`):** `step s e ≠ s` holds if and only if `guardHolds s e = true`. - **Unique 13-code partition of accepted transitions on `WFClass` (`sig_eq_classSig`, `classSig_inj`...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** On the declared live, well-formed class, thirteen effect classes summarize accepted single transitions. Equal class signatures can behave differently under a common suffix, so they do not form a composable event alphabet.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
 
-![Act VIII · Thirteen Codes, Trace Idempotence & Interpreter Boundary (Units 57–58, 65–66) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act07_interpreter_controller_boundary.gif)
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
+
+![Act VIII · Effect Classes, Repeated Events & Interpreter Boundary (Units 57–58, 65–66) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act07_interpreter_controller_boundary.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act07_interpreter_controller_boundary.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** The primitive-passage grammar `PEvent` has eleven constructors (`admitOcc`, `assertWit`, `admitWit`, `protect`, `declareObs`, `refineCol`, `addCol`, `refuse`, `setBudget`, `setLicense`, `halt`). When we classify every accepted transition `s ↦ step s e` of a live... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** When a live well-formed ledger `s` (`WFClass s`) accepts an event `e`, we can summarize the transition `s ↦ step s e` by five items (`ClassSig`): 1. Which of the 9 fields... |
-| **3. Result** | `0:07–0:11` | **Established:** - **Acceptance equals explicit guard (`accepted_eq_guardHolds`):** `step s e ≠ s` holds if and only if `guardHolds s e = true`. - **Unique 13-code partition of accepted transitions on `WFClass` (`sig_eq_classSig`, `classSig_inj`... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - **No quotient transition system or event alphabet:** Because `sigOf s e` is not right-congruent, traces of `EffectClass` codes cannot be replayed without keeping the underlying `PState` and `PEvent` values. - **Section... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** The primitive-passage grammar PEvent has eleven constructors (admitOcc, assertWit, admitWit, protect, declareObs, refineCol, addCol, refuse, setBudget, setLicense, halt). |
+| **2. Move** | `0:03–0:07` | **Mechanism:** A concrete event has parameters and acts on a particular state. An effect class summarizes selected features of that one transition. |
+| **3. Result** | `0:07–0:11` | **Established:** On the declared live, well-formed class, thirteen effect classes summarize accepted single transitions. Equal class signatures can behave differently under a common suffix, so they do not form a composable event alphabet. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** Let `s = budS wObstructed 2` (so `s.occ = [0, 1]`, `s.asserted = s.wit = s.prot = [(0, 1)]`, `s.obs = some []`, `s.budget = 2`, `s.licensed = true`, `s.halted = false`). 1. Verify that `Accepted s (.setBudget 0) = true` and...
+**Challenge:** Let s = budS wObstructed 2 (so s.occ = [0, 1], s.asserted = s.wit = s.prot = [(0, 1)], s.obs = some [], s.budget = 2, s.licensed = true, s.halted = false).
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`FROZEN (the guard characterization, 13-code partition on `WFClass`, 12-code guard-erased collapse, non-congruence countermodels, non-invariance countermodels, refusal preservation of `obstEffect`, load-bearing `WFClass` countermodel `outsideClass`, refutation of unqualified environment ownership, and 13 store-coherent witnesses); ADMITTED (the profile types `ObstEffect`, `ObstMove`, `FieldDelta`, `GuardKind`, `BudgetDelta`, `Continuity`, `Origin`, `Profile`, `ClassSig`, `EffectSig`, `EffectClass`, and `WFClass`); VERIFIED_FINITE (`artifacts/transition_alphabet.json`)`):** 1. **Acceptance, `classOf`, and `budgetDeltaOf` at `s = budS wObstructed 2`:** - Since `s.halted = false` and `s.budget = 2`, both `0 ≠ 2` and `1 ≠ 2` hold, so `Accepted s (.setBudget 0) = true` and `Accepted s (.setBudget 1) = true`. - Both transitions map to...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | The primitive-passage grammar `PEvent` has eleven constructors (`admitOcc`, `assertWit`, `admitWit`, `protect`, `declareObs`, `refineCol`, `addCol`, `refuse`, `setBudget`, `setLicense`, `halt`). When we classify every accepted transition `s ↦ step s e` of a live... |
-| **2. The Move (`15–30s`)** | When a live well-formed ledger `s` (`WFClass s`) accepts an event `e`, we can summarize the transition `s ↦ step s e` by five items (`ClassSig`): 1. Which of the 9 fields... |
-| **3. What Holds (`30–45s`)** | - **Acceptance equals explicit guard (`accepted_eq_guardHolds`):** `step s e ≠ s` holds if and only if `guardHolds s e = true`. - **Unique 13-code partition of accepted transitions on `WFClass` (`sig_eq_classSig`, `classSig_inj`... |
-| **4. Where It Stops (`45–60s`)** | - **No quotient transition system or event alphabet:** Because `sigOf s e` is not right-congruent, traces of `EffectClass` codes cannot be replayed without keeping the underlying `PState` and `PEvent` values. - **Section... |
+| **1. The Question (`0–15s`)** | The primitive-passage grammar PEvent has eleven constructors (admitOcc, assertWit, admitWit, protect, declareObs, refineCol, addCol, refuse, setBudget, setLicense, halt). |
+| **2. The Move (`15–30s`)** | A concrete event has parameters and acts on a particular state. An effect class summarizes selected features of that one transition. |
+| **3. What Holds (`30–45s`)** | On the declared live, well-formed class, thirteen effect classes summarize accepted single transitions. Equal class signatures can behave differently under a common suffix, so they do not form a composable event alphabet. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U65)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: FROZEN (the guard characteri"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U65)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - **Acceptance equals explicit guard (`accepted_eq_guardHolds`):** `step s e ≠ s` holds if and only if `guardHolds s e = true`. - **Unique 13-code partition of accepted transitions on `WFClass` (`sig_eq_classSig`, `classSig_inj`...
-2. **What it does not support:** - **No quotient transition system or event alphabet:** Because `sigOf s e` is not right-congruent, traces of `EffectClass` codes cannot be replayed without keeping the underlying `PState` and `PEvent` values. - **Section...
-3. **Narrowest defensible claim:** On the eleven-constructor primitive-passage transition system `(PState, PEvent, step)`, acceptance `Accepted s e := decide (step s e ≠ s)` coincides with the explicit constructor guard `guardHolds s e`; on the live well-formed class `WFClass s` (`s.halted = false ∧ ∀ p ∈ s.prot, p ∈ s.wit`), every accepted transition `(s, e)` maps through the five-component projection `sigOf s e : ClassSig` to a unique member of a thirteen-element `EffectClass` codebook (`declared_codebook_size : (dedup (allClasses.map classSig)).length = 13`); erasing the guard label (`eraseGuard : ClassSig → EffectSig`) merges `.refineObservation` and `.extendObservation` (`refine_addCol_effect_merge`) into a twelve-element codebook (`guard_erased_codebook_size = 12`) even though `.refineCol` does not check `s.licensed` while `.addCol` does (`refine_addCol_domain_countermodel`); and these thirteen codes are a one-step transition codebook on `(s, e)` rather than a composable event alphabet because equal signatures are separated by a common suffix (`classSig_not_right_congruent_occurrence`, `classSig_not_right_congruent_budget`), the dropped profile components `ObstEffect` (`.untouched` vs. `.preserved`) and `BudgetDelta` (`.rewritten` vs. `.spentOne`) vary across pre-states (`preserved_untouched_not_invariant`, `budgetDelta_not_invariant`), `WFClass` is load-bearing for retention (`retention_creates_outside_class`), and `nextFamilyP` emits the environment-classified constructor `.setBudget 1` (`env_ownership_claim_refuted`, `internal_family_env_only_unit_funding`) (`TransitionAlphabet.accepted_eq_guardHolds`, `TransitionAlphabet.exists_unique_class`, `TransitionAlphabet.declared_codebook_size`, `TransitionAlphabet.guard_erased_codebook_size`, `TransitionAlphabet.classSig_not_right_congruent_occurrence`, `TransitionAlphabet.classSig_not_right_congruent_budget`, `TransitionAlphabet.refine_addCol_effect_merge`, `TransitionAlphabet.refine_addCol_domain_countermodel`, `TransitionAlphabet.preserved_untouched_not_invariant`, `TransitionAlphabet.budgetDelta_not_invariant`, `TransitionAlphabet.budgetDelta_of_funded_guard`, `TransitionAlphabet.retention_creates_outside_class`, `TransitionAlphabet.refuse_preserves`, `TransitionAlphabet.env_ownership_claim_refuted`, `TransitionAlphabet.internal_family_env_only_unit_funding`, `TransitionAlphabet.nonEnv_preserves_occ_licensed`, `TransitionAlphabet.class_witnesses`, `TransitionAlphabet.class_witness_sizes`). (Status: `FROZEN (the guard characterization, 13-code partition on `WFClass`, 12-code guard-erased collapse, non-congruence countermodels, non-invariance countermodels, refusal preservation of `obstEffect`, load-bearing `WFClass` countermodel `outsideClass`, refutation of unqualified environment ownership, and 13 store-coherent witnesses); ADMITTED (the profile types `ObstEffect`, `ObstMove`, `FieldDelta`, `GuardKind`, `BudgetDelta`, `Continuity`, `Origin`, `Profile`, `ClassSig`, `EffectSig`, `EffectClass`, and `WFClass`); VERIFIED_FINITE (`artifacts/transition_alphabet.json`)`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 66 ▶](textbook_u66_every_step_is_idempotent_and_that_is_almost_all_the_algebra_there_is) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** On the declared live, well-formed class, thirteen effect classes summarize accepted single transitions. Equal class signatures can behave differently under a common suffix, so they do not form a composable event alphabet.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 66 ▶](textbook_u66_every_step_is_idempotent_and_that_is_almost_all_the_algebra_there_is) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 
@@ -97,13 +99,24 @@ flowchart LR
 
 # Unit 65. Thirteen codes, and why they are not an alphabet
 
-**Claim.** On the eleven-constructor primitive-passage transition system `(PState, PEvent, step)`, acceptance `Accepted s e := decide (step s e ≠ s)` coincides with the explicit constructor guard `guardHolds s e`; on the live well-formed class `WFClass s` (`s.halted = false ∧ ∀ p ∈ s.prot, p ∈ s.wit`), every accepted transition `(s, e)` maps through the five-component projection `sigOf s e : ClassSig` to a unique member of a thirteen-element `EffectClass` codebook (`declared_codebook_size : (dedup (allClasses.map classSig)).length = 13`); erasing the guard label (`eraseGuard : ClassSig → EffectSig`) merges `.refineObservation` and `.extendObservation` (`refine_addCol_effect_merge`) into a twelve-element codebook (`guard_erased_codebook_size = 12`) even though `.refineCol` does not check `s.licensed` while `.addCol` does (`refine_addCol_domain_countermodel`); and these thirteen codes are a one-step transition codebook on `(s, e)` rather than a composable event alphabet because equal signatures are separated by a common suffix (`classSig_not_right_congruent_occurrence`, `classSig_not_right_congruent_budget`), the dropped profile components `ObstEffect` (`.untouched` vs. `.preserved`) and `BudgetDelta` (`.rewritten` vs. `.spentOne`) vary across pre-states (`preserved_untouched_not_invariant`, `budgetDelta_not_invariant`), `WFClass` is load-bearing for retention (`retention_creates_outside_class`), and `nextFamilyP` emits the environment-classified constructor `.setBudget 1` (`env_ownership_claim_refuted`, `internal_family_env_only_unit_funding`) (`TransitionAlphabet.accepted_eq_guardHolds`, `TransitionAlphabet.exists_unique_class`, `TransitionAlphabet.declared_codebook_size`, `TransitionAlphabet.guard_erased_codebook_size`, `TransitionAlphabet.classSig_not_right_congruent_occurrence`, `TransitionAlphabet.classSig_not_right_congruent_budget`, `TransitionAlphabet.refine_addCol_effect_merge`, `TransitionAlphabet.refine_addCol_domain_countermodel`, `TransitionAlphabet.preserved_untouched_not_invariant`, `TransitionAlphabet.budgetDelta_not_invariant`, `TransitionAlphabet.budgetDelta_of_funded_guard`, `TransitionAlphabet.retention_creates_outside_class`, `TransitionAlphabet.refuse_preserves`, `TransitionAlphabet.env_ownership_claim_refuted`, `TransitionAlphabet.internal_family_env_only_unit_funding`, `TransitionAlphabet.nonEnv_preserves_occ_licensed`, `TransitionAlphabet.class_witnesses`, `TransitionAlphabet.class_witness_sizes`).
+**Claim.** On the declared live, well-formed class, thirteen effect classes summarize accepted single transitions. Equal class signatures can behave differently under a common suffix, so they do not form a composable event alphabet.
+
 **Status:** FROZEN (the guard characterization, 13-code partition on `WFClass`, 12-code guard-erased collapse, non-congruence countermodels, non-invariance countermodels, refusal preservation of `obstEffect`, load-bearing `WFClass` countermodel `outsideClass`, refutation of unqualified environment ownership, and 13 store-coherent witnesses); ADMITTED (the profile types `ObstEffect`, `ObstMove`, `FieldDelta`, `GuardKind`, `BudgetDelta`, `Continuity`, `Origin`, `Profile`, `ClassSig`, `EffectSig`, `EffectClass`, and `WFClass`); VERIFIED_FINITE (`artifacts/transition_alphabet.json`).
 **Lean:** `lean4/Derivation/TransitionAlphabet.lean` lines 75–1893.
 **Axioms:** `propext`, `Quot.sound` on 100 of 116 public theorem reports; `propext` on 7; `none` on 9 (`artifacts/lean_axioms.txt` lines 889–1004).
 **Depends on:** Unit 54 (`PrimitivePassage.PState`, `PEvent`, `step`, `replayP`, `genesisP`, `obstP`, `obstructedPairs`, `nextFamilyP`, `step_halted`, `wfPair`, `refineOk`, `colOk`).
 
 ---
+
+## First pass
+
+A concrete event has parameters and acts on a particular state. An effect class summarizes selected features of that one transition.
+
+Two transitions can receive the same summary and still respond differently to the same later event. Therefore use the class for its one-step classification; do not substitute it for the complete event history.
+
+## Detailed claim and formal anchors
+
+On the eleven-constructor primitive-passage transition system `(PState, PEvent, step)`, acceptance `Accepted s e := decide (step s e ≠ s)` coincides with the explicit constructor guard `guardHolds s e`; on the live well-formed class `WFClass s` (`s.halted = false ∧ ∀ p ∈ s.prot, p ∈ s.wit`), every accepted transition `(s, e)` maps through the five-component projection `sigOf s e : ClassSig` to a unique member of a thirteen-element `EffectClass` codebook (`declared_codebook_size : (dedup (allClasses.map classSig)).length = 13`); erasing the guard label (`eraseGuard : ClassSig → EffectSig`) merges `.refineObservation` and `.extendObservation` (`refine_addCol_effect_merge`) into a twelve-element codebook (`guard_erased_codebook_size = 12`) even though `.refineCol` does not check `s.licensed` while `.addCol` does (`refine_addCol_domain_countermodel`); and these thirteen codes are a one-step transition codebook on `(s, e)` rather than a composable event alphabet because equal signatures are separated by a common suffix (`classSig_not_right_congruent_occurrence`, `classSig_not_right_congruent_budget`), the dropped profile components `ObstEffect` (`.untouched` vs. `.preserved`) and `BudgetDelta` (`.rewritten` vs. `.spentOne`) vary across pre-states (`preserved_untouched_not_invariant`, `budgetDelta_not_invariant`), `WFClass` is load-bearing for retention (`retention_creates_outside_class`), and `nextFamilyP` emits the environment-classified constructor `.setBudget 1` (`env_ownership_claim_refuted`, `internal_family_env_only_unit_funding`) (`TransitionAlphabet.accepted_eq_guardHolds`, `TransitionAlphabet.exists_unique_class`, `TransitionAlphabet.declared_codebook_size`, `TransitionAlphabet.guard_erased_codebook_size`, `TransitionAlphabet.classSig_not_right_congruent_occurrence`, `TransitionAlphabet.classSig_not_right_congruent_budget`, `TransitionAlphabet.refine_addCol_effect_merge`, `TransitionAlphabet.refine_addCol_domain_countermodel`, `TransitionAlphabet.preserved_untouched_not_invariant`, `TransitionAlphabet.budgetDelta_not_invariant`, `TransitionAlphabet.budgetDelta_of_funded_guard`, `TransitionAlphabet.retention_creates_outside_class`, `TransitionAlphabet.refuse_preserves`, `TransitionAlphabet.env_ownership_claim_refuted`, `TransitionAlphabet.internal_family_env_only_unit_funding`, `TransitionAlphabet.nonEnv_preserves_occ_licensed`, `TransitionAlphabet.class_witnesses`, `TransitionAlphabet.class_witness_sizes`).
 
 ## Question
 

@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U50`) — Read This First
-> **Core Claim:** `Horizon` writes down the complete record of the generated world at stage `k` (`specWorld k`: carrier `0..k`, one singleton column `[i+1]` and one requirement `(0, i+1)` per earlier stage, no refusals, budget spent to zero, licensed) and shows in this model by induction that the supplied run equals it at every stage (`worldAt_spec`). From the characterisation it reads off quiescence (`worldAt_quiescent`), well-formedness (`worldAt_wf`) and the acceptance of each of the four events of every block (`block_all_accepted`, `genesis_accepted`), and lifts the first two to the driver's generated run (`gen_quiescent`, `gen_wf`) through Unit 48's `driver_reproduces_tower`. A second theorem pins the budget semantics shared with the Python mirror: for every descriptor and every event the family interpreter leaves the budget alone, applies the saturating `Nat` decrement, or sets it by an explicit `setBudget` (`interp_budget_bound`); the audit's countermodel at budget zero is a no-op in Lean, decided over all 64 descriptors. **Status:** FROZEN (the every-stage theorems), VERIFIED_FINITE (the two saturation instances); correction module of the second review (C6 repaired upward, C10 repaired). **Lean:** `lean4/Derivation/Horizon.lean` lines 45-422, imports `Initiality`. **Axioms:** all ten exported theorems `{propext, Quot.sound}`. **Depends on:** Unit 45 (`histUpTo`, `worldAt`, `blockEvents`, `worldAt_three_quiescent`, `WF`), Unit 48 (`towerGen`, `genWorld`, `driver_reproduces_tower`, `interpStep`), Unit 49 (the probe worlds, reused for the budget pin).
+> **Core idea:** The characterized generated run is well formed and quiescent at every stage under its declared construction. The theorem extends the earlier finite examples by induction on the stage.
 >
-> - **Evidence Status:** `FROZEN (the`
-> - **Formal Anchor:** `lean4/Derivation/Horizon.lean` lines 45-422,
-> - **15-Second Takeaway:** - `worldAt k = specWorld k` for every `k` (Genesis, induction); the closed form evaluated and the stream run at stage 3 agree (book). - Quiescence and well-formedness of the generated world...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** The characterized generated run is well formed and quiescent at every stage under its declared construction. The theorem extends the earlier finite examples by induction on the stage.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act VI · Represented Kernel, Rule 1 & Every-Stage Horizon (Units 44–50) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act05_represented_kernel_horizon.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act05_represented_kernel_horizon.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 45 proved the generated world quiescent at stage 3, by running it. The claim ledger said "lawful across extension". How does one turn an instance check into a theorem at every... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** A run can be checked at stage 3 by turning the handle three times. It cannot be checked at every stage that way. What `Horizon` does instead is guess the shape of... |
-| **3. Result** | `0:07–0:11` | **Established:** - `worldAt k = specWorld k` for every `k` (Genesis, induction); the closed form evaluated and the stream run at stage 3 agree (book). - Quiescence and well-formedness of the generated world... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - Anything about the `close` policy's run (no driver exists for it) or about events outside the tower blocks. - "Accepted ⇔ changed": only "changed ⇒ guard passed" is used, and the... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 45 proved the generated world quiescent at stage 3, by running it. The claim ledger said "lawful across extension". |
+| **2. Move** | `0:03–0:07` | **Mechanism:** A check at stage 3 establishes only that instance. An induction first checks the initial stage and then proves that one round preserves the full state description. |
+| **3. Result** | `0:07–0:11` | **Established:** The characterized generated run is well formed and quiescent at every stage under its declared construction. The theorem extends the earlier finite examples by induction on the stage. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** Suppose the block were `[setBudget 1, admitTok k, require 0 k, addView [0, k]]`, with a two-element column. Which helper breaks first in the induction step, and would `worldAt_quiescent` still hold at every stage?
+**Challenge:** Suppose the block were [setBudget 1, admitTok k, require 0 k, addView [0, k]], with a two-element column. Which helper breaks first in the induction step, and would worldAt_quiescent still hold at every stage?
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`FROZEN (the`):** `sep_new_col` is the first to break in spirit, though its statement is about `[m+1]`: the column `[0, m+1]` contains both `0` and `m+1`, so `sepB [0, m+1] 0 (m+1) = false`, and the new requirement `(0, m+1)` would not be separated by its own column. `increase_guard` then fails...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 45 proved the generated world quiescent at stage 3, by running it. The claim ledger said "lawful across extension". How does one turn an instance check into a theorem at every... |
-| **2. The Move (`15–30s`)** | A run can be checked at stage 3 by turning the handle three times. It cannot be checked at every stage that way. What `Horizon` does instead is guess the shape of... |
-| **3. What Holds (`30–45s`)** | - `worldAt k = specWorld k` for every `k` (Genesis, induction); the closed form evaluated and the stream run at stage 3 agree (book). - Quiescence and well-formedness of the generated world... |
-| **4. Where It Stops (`45–60s`)** | - Anything about the `close` policy's run (no driver exists for it) or about events outside the tower blocks. - "Accepted ⇔ changed": only "changed ⇒ guard passed" is used, and the... |
+| **1. The Question (`0–15s`)** | Unit 45 proved the generated world quiescent at stage 3, by running it. The claim ledger said "lawful across extension". |
+| **2. The Move (`15–30s`)** | A check at stage 3 establishes only that instance. An induction first checks the initial stage and then proves that one round preserves the full state description. |
+| **3. What Holds (`30–45s`)** | The characterized generated run is well formed and quiescent at every stage under its declared construction. The theorem extends the earlier finite examples by induction on the stage. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U50)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: FROZEN (the"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U50)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - `worldAt k = specWorld k` for every `k` (Genesis, induction); the closed form evaluated and the stream run at stage 3 agree (book). - Quiescence and well-formedness of the generated world...
-2. **What it does not support:** - Anything about the `close` policy's run (no driver exists for it) or about events outside the tower blocks. - "Accepted ⇔ changed": only "changed ⇒ guard passed" is used, and the...
-3. **Narrowest defensible claim:** `Horizon` writes down the complete record of the generated world at stage `k` (`specWorld k`: carrier `0..k`, one singleton column `[i+1]` and one requirement `(0, i+1)` per earlier stage, no refusals, budget spent to zero, licensed) and shows in this model by induction that the supplied run equals it at every stage (`worldAt_spec`). From the characterisation it reads off quiescence (`worldAt_quiescent`), well-formedness (`worldAt_wf`) and the acceptance of each of the four events of every block (`block_all_accepted`, `genesis_accepted`), and lifts the first two to the driver's generated run (`gen_quiescent`, `gen_wf`) through Unit 48's `driver_reproduces_tower`. A second theorem pins the budget semantics shared with the Python mirror: for every descriptor and every event the family interpreter leaves the budget alone, applies the saturating `Nat` decrement, or sets it by an explicit `setBudget` (`interp_budget_bound`); the audit's countermodel at budget zero is a no-op in Lean, decided over all 64 descriptors. **Status:** FROZEN (the every-stage theorems), VERIFIED_FINITE (the two saturation instances); correction module of the second review (C6 repaired upward, C10 repaired). **Lean:** `lean4/Derivation/Horizon.lean` lines 45-422, imports `Initiality`. **Axioms:** all ten exported theorems `{propext, Quot.sound}`. **Depends on:** Unit 45 (`histUpTo`, `worldAt`, `blockEvents`, `worldAt_three_quiescent`, `WF`), Unit 48 (`towerGen`, `genWorld`, `driver_reproduces_tower`, `interpStep`), Unit 49 (the probe worlds, reused for the budget pin). (Status: `FROZEN (the`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 51 ▶](textbook_u51_nine_readings_of_one_difference) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** The characterized generated run is well formed and quiescent at every stage under its declared construction. The theorem extends the earlier finite examples by induction on the stage.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 51 ▶](textbook_u51_nine_readings_of_one_difference) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 
@@ -97,21 +99,9 @@ flowchart LR
 
 # Unit 50. From stage 3 to every stage: characterising the generated run
 
-**Claim.** `Horizon` writes down the complete record of the generated
-world at stage `k` (`specWorld k`: carrier `0..k`, one singleton column
-`[i+1]` and one requirement `(0, i+1)` per earlier stage, no refusals,
-budget spent to zero, licensed) and proves by induction that the supplied
-run equals it at every stage (`worldAt_spec`). From the characterisation
-it reads off quiescence (`worldAt_quiescent`), well-formedness
-(`worldAt_wf`) and the acceptance of each of the four events of every
-block (`block_all_accepted`, `genesis_accepted`), and lifts the first two
-to the driver's generated run (`gen_quiescent`, `gen_wf`) through Unit
-48's `driver_reproduces_tower`. A second theorem pins the budget
-semantics shared with the Python mirror: for every descriptor and every
-event the family interpreter leaves the budget alone, applies the
-saturating `Nat` decrement, or sets it by an explicit `setBudget`
-(`interp_budget_bound`); the audit's countermodel at budget zero is a
-no-op in Lean, decided over all 64 descriptors. **Status:** FROZEN (the
+**Claim.** The characterized generated run is well formed and quiescent at every stage under its declared construction. The theorem extends the earlier finite examples by induction on the stage.
+
+**Status:** FROZEN (the
 every-stage theorems), VERIFIED_FINITE (the two saturation instances);
 correction module of the second review (C6 repaired upward, C10
 repaired). **Lean:** `lean4/Derivation/Horizon.lean` lines 45-422,
@@ -120,6 +110,34 @@ Quot.sound}`. **Depends on:** Unit 45 (`histUpTo`, `worldAt`,
 `blockEvents`, `worldAt_three_quiescent`, `WF`), Unit 48 (`towerGen`,
 `genWorld`, `driver_reproduces_tower`, `interpStep`), Unit 49 (the probe
 worlds, reused for the budget pin).
+
+## First pass
+
+A check at stage 3 establishes only that instance. An induction first checks the initial stage and then proves that one round preserves the full state description.
+
+The resulting every-stage theorem concerns this specified driver and state formula. It does not replace them with an arbitrary future process.
+
+## Detailed claim and formal anchors
+
+`Horizon` writes down the complete record of the generated
+world at stage `k` (`specWorld k`: carrier `0..k`, one singleton column
+`[i+1]` and one requirement `(0, i+1)` per earlier stage, no refusals,
+budget spent to zero, licensed) and proves by induction that the supplied
+run equals it at every stage (`worldAt_spec`).
+
+From the characterisation
+it reads off quiescence (`worldAt_quiescent`), well-formedness
+(`worldAt_wf`) and the acceptance of each of the four events of every
+block (`block_all_accepted`, `genesis_accepted`), and lifts the first two
+to the driver's generated run (`gen_quiescent`, `gen_wf`) through Unit
+48's `driver_reproduces_tower`.
+
+A second theorem pins the budget
+semantics shared with the Python mirror: for every descriptor and every
+event the family interpreter leaves the budget alone, applies the
+saturating `Nat` decrement, or sets it by an explicit `setBudget`
+(`interp_budget_bound`); the audit's countermodel at budget zero is a
+no-op in Lean, decided over all 64 descriptors.
 
 ## Question
 

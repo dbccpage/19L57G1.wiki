@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U64`) — Read This First
-> **Core Claim:** On a finite list of positions `l : List Nat` and natural-number weight assignments `w v u : Nat → Nat`, the cross-multiplied relation `SameProfile l w v := ∀ p ∈ l, w p * total l v = v p * total l w` is reflexive and symmetric on all assignments, transitive whenever the middle assignment has positive total `0 < total l v` (`profile_equivalence_positive`), equivalent under positive totals to scaling onto a common positive ray `a * w p = b * v p` (`profile_iff_ray`), preserves support (`w p = 0 ↔ v p = 0`) and pairwise order (`w p ≤ w q ↔ v p ≤ v q`) under positive totals, forgets the overall scale `total l w` (`profile_forgets_total`), makes the profile of any decorated presentation `Presents l m c w` identical to the profile of `w` (`presentation_profile_redundant`, `presentations_agree_on_profile`), determines an unsigned pre-square decoration `c : Nat → Nat` uniquely on `l` from `Presents l sq c w` (`unsigned_decoration_determined`), fails to determine a signed pre-square decoration `c : Nat → Int` under both `SignedSquarePresents [0, 1] c unitIntWeights` and the two-input read-out `mixSum (c 0) (c 1)` (`signed_square_presentations_split`), makes the squared linear read-out `readOut a b x y * readOut a b x y` constant across `ModulusBlind` inputs if and only if `a * b = 0` (`descent_iff_subsingleton_support`), and refutes the scalar uniqueness schema `ClaimedReadOutUniqueness` (`WeightProfile.profile_equivalence_positive`, `WeightProfile.zero_scale_boundary`, `WeightProfile.profile_iff_ray`, `WeightProfile.profile_support`, `WeightProfile.profile_order`, `WeightProfile.profile_forgets_total`, `WeightProfile.presentation_profile_redundant`, `WeightProfile.presentations_agree_on_profile`, `WeightProfile.unsigned_decoration_determined`, `WeightProfile.signed_square_presentations_split`, `WeightProfile.descent_iff_subsingleton_support`, `WeightProfile.decoratedCarrierShape_exists`, `WeightProfile.claimedReadOutUniqueness_false`, `WeightProfile.finite_scope_summary`).
+> **Core idea:** The declared weight profiles compare proportions by cross-multiplication. Their arithmetic results concern admitted decorations; no bridge to the regime's observations is established here.
 >
-> - **Evidence Status:** `FROZEN (all arithmetic theorems on `SameProfile`, `Presents`, `SignedSquarePresents`, `ModulusBlind` descent, `decoratedCarrierShape_exists`, and `claimedReadOutUniqueness_false`); ADMITTED (the definitions `Weights`, `CarrierList`, `total`, `SameProfile`, `Presents`, `sq`, `sqInt`, `SignedSquarePresents`, `mixSum`, `readOut`, `ModulusBlind`, and `ClaimedReadOutUniqueness`, with no proved bridge to `Basic.lean` or `PrimitivePassage.PState`); VERIFIED_FINITE (`artifacts/weight_profile.json`)`
-> - **Formal Anchor:** `lean4/Derivation/WeightProfile.lean` lines 57–522
-> - **15-Second Takeaway:** - **Positive-total equivalence and ray characterization (`profile_refl`, `profile_symm`, `profile_trans`, `profile_equivalence_positive`, `profile_iff_ray`):** `SameProfile l w v` is an equivalence relation on assignments with `0 < total l w`, where it holds if and...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** The declared weight profiles compare proportions by cross-multiplication. Their arithmetic results concern admitted decorations; no bridge to the regime's observations is established here.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act IX · Carrier Attachment, Boundary d² = 0, Compression & Profiles (Units 59–64) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act08_attachment_ladder_compression.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act08_attachment_ladder_compression.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Suppose a finite list of positions `l : List Nat` is decorated by a natural-number count assignment `w : Nat → Nat`. How can two assignments `w` and `v` be compared for... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** When each position `p` in a finite list `l` holds a natural-number count `w p`, we can test whether two count tables `w` and `v` have the same relative proportions without dividing... |
-| **3. Result** | `0:07–0:11` | **Established:** - **Positive-total equivalence and ray characterization (`profile_refl`, `profile_symm`, `profile_trans`, `profile_equivalence_positive`, `profile_iff_ray`):** `SameProfile l w v` is an equivalence relation on assignments with `0 < total l w`, where it holds if and... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - **No bridge to `Basic.lean` or `PrimitivePassage.lean`:** Nothing in `WeightProfile.lean` connects `Weights`, `CarrierList`, `SameProfile`, `Presents`, `SignedSquarePresents`, or `readOut` to `Basic.Regime`, `Basic.Context`, `Basic.separable`, or `PrimitivePassage.PState`. - **`CarrierList` (`l.Nodup`) is not consumed in any... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Suppose a finite list of positions l : List Nat is decorated by a natural-number count assignment w : Nat → Nat. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** To compare 2:3 with 4:6, multiply across: 2 × 6 = 3 × 4. Division is unnecessary. |
+| **3. Result** | `0:07–0:11` | **Established:** The declared weight profiles compare proportions by cross-multiplication. Their arithmetic results concern admitted decorations; no bridge to the regime's observations is established here. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** Let `l = [0, 1]`, and consider the three weight assignments on `l`: - `u` with `u 0 = 1, u 1 = 2`, - `v` with `v 0 = 0, v 1 = 0`, - `w` with `w 0 = 2...
+**Challenge:** Read the complete statement below for its definitions, hypotheses, and scope.
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`FROZEN (all arithmetic theorems on `SameProfile`, `Presents`, `SignedSquarePresents`, `ModulusBlind` descent, `decoratedCarrierShape_exists`, and `claimedReadOutUniqueness_false`); ADMITTED (the definitions `Weights`, `CarrierList`, `total`, `SameProfile`, `Presents`, `sq`, `sqInt`, `SignedSquarePresents`, `mixSum`, `readOut`, `ModulusBlind`, and `ClaimedReadOutUniqueness`, with no proved bridge to `Basic.lean` or `PrimitivePassage.PState`); VERIFIED_FINITE (`artifacts/weight_profile.json`)`):** 1. **Totals:** - `total [0, 1] u = 1 + 2 = 3`, - `total [0, 1] v = 0 + 0 = 0`, - `total [0, 1] w = 2 + 1 = 3`. 2. **Transitivity failure across a zero-total middle assignment:** - For `SameProfile [0, 1]...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Suppose a finite list of positions `l : List Nat` is decorated by a natural-number count assignment `w : Nat → Nat`. How can two assignments `w` and `v` be compared for... |
-| **2. The Move (`15–30s`)** | When each position `p` in a finite list `l` holds a natural-number count `w p`, we can test whether two count tables `w` and `v` have the same relative proportions without dividing... |
-| **3. What Holds (`30–45s`)** | - **Positive-total equivalence and ray characterization (`profile_refl`, `profile_symm`, `profile_trans`, `profile_equivalence_positive`, `profile_iff_ray`):** `SameProfile l w v` is an equivalence relation on assignments with `0 < total l w`, where it holds if and... |
-| **4. Where It Stops (`45–60s`)** | - **No bridge to `Basic.lean` or `PrimitivePassage.lean`:** Nothing in `WeightProfile.lean` connects `Weights`, `CarrierList`, `SameProfile`, `Presents`, `SignedSquarePresents`, or `readOut` to `Basic.Regime`, `Basic.Context`, `Basic.separable`, or `PrimitivePassage.PState`. - **`CarrierList` (`l.Nodup`) is not consumed in any... |
+| **1. The Question (`0–15s`)** | Suppose a finite list of positions l : List Nat is decorated by a natural-number count assignment w : Nat → Nat. |
+| **2. The Move (`15–30s`)** | To compare 2:3 with 4:6, multiply across: 2 × 6 = 3 × 4. Division is unnecessary. |
+| **3. What Holds (`30–45s`)** | The declared weight profiles compare proportions by cross-multiplication. Their arithmetic results concern admitted decorations; no bridge to the regime's observations is established here. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U64)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: FROZEN (all arithmetic theor"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U64)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - **Positive-total equivalence and ray characterization (`profile_refl`, `profile_symm`, `profile_trans`, `profile_equivalence_positive`, `profile_iff_ray`):** `SameProfile l w v` is an equivalence relation on assignments with `0 < total l w`, where it holds if and...
-2. **What it does not support:** - **No bridge to `Basic.lean` or `PrimitivePassage.lean`:** Nothing in `WeightProfile.lean` connects `Weights`, `CarrierList`, `SameProfile`, `Presents`, `SignedSquarePresents`, or `readOut` to `Basic.Regime`, `Basic.Context`, `Basic.separable`, or `PrimitivePassage.PState`. - **`CarrierList` (`l.Nodup`) is not consumed in any...
-3. **Narrowest defensible claim:** On a finite list of positions `l : List Nat` and natural-number weight assignments `w v u : Nat → Nat`, the cross-multiplied relation `SameProfile l w v := ∀ p ∈ l, w p * total l v = v p * total l w` is reflexive and symmetric on all assignments, transitive whenever the middle assignment has positive total `0 < total l v` (`profile_equivalence_positive`), equivalent under positive totals to scaling onto a common positive ray `a * w p = b * v p` (`profile_iff_ray`), preserves support (`w p = 0 ↔ v p = 0`) and pairwise order (`w p ≤ w q ↔ v p ≤ v q`) under positive totals, forgets the overall scale `total l w` (`profile_forgets_total`), makes the profile of any decorated presentation `Presents l m c w` identical to the profile of `w` (`presentation_profile_redundant`, `presentations_agree_on_profile`), determines an unsigned pre-square decoration `c : Nat → Nat` uniquely on `l` from `Presents l sq c w` (`unsigned_decoration_determined`), fails to determine a signed pre-square decoration `c : Nat → Int` under both `SignedSquarePresents [0, 1] c unitIntWeights` and the two-input read-out `mixSum (c 0) (c 1)` (`signed_square_presentations_split`), makes the squared linear read-out `readOut a b x y * readOut a b x y` constant across `ModulusBlind` inputs if and only if `a * b = 0` (`descent_iff_subsingleton_support`), and refutes the scalar uniqueness schema `ClaimedReadOutUniqueness` (`WeightProfile.profile_equivalence_positive`, `WeightProfile.zero_scale_boundary`, `WeightProfile.profile_iff_ray`, `WeightProfile.profile_support`, `WeightProfile.profile_order`, `WeightProfile.profile_forgets_total`, `WeightProfile.presentation_profile_redundant`, `WeightProfile.presentations_agree_on_profile`, `WeightProfile.unsigned_decoration_determined`, `WeightProfile.signed_square_presentations_split`, `WeightProfile.descent_iff_subsingleton_support`, `WeightProfile.decoratedCarrierShape_exists`, `WeightProfile.claimedReadOutUniqueness_false`, `WeightProfile.finite_scope_summary`). (Status: `FROZEN (all arithmetic theorems on `SameProfile`, `Presents`, `SignedSquarePresents`, `ModulusBlind` descent, `decoratedCarrierShape_exists`, and `claimedReadOutUniqueness_false`); ADMITTED (the definitions `Weights`, `CarrierList`, `total`, `SameProfile`, `Presents`, `sq`, `sqInt`, `SignedSquarePresents`, `mixSum`, `readOut`, `ModulusBlind`, and `ClaimedReadOutUniqueness`, with no proved bridge to `Basic.lean` or `PrimitivePassage.PState`); VERIFIED_FINITE (`artifacts/weight_profile.json`)`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 65 ▶](textbook_u65_thirteen_codes_and_why_they_are_not_an_alphabet) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** The declared weight profiles compare proportions by cross-multiplication. Their arithmetic results concern admitted decorations; no bridge to the regime's observations is established here.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 65 ▶](textbook_u65_thirteen_codes_and_why_they_are_not_an_alphabet) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 
@@ -97,13 +99,26 @@ flowchart LR
 
 # Unit 64. A profile without division
 
-**Claim.** On a finite list of positions `l : List Nat` and natural-number weight assignments `w v u : Nat → Nat`, the cross-multiplied relation `SameProfile l w v := ∀ p ∈ l, w p * total l v = v p * total l w` is reflexive and symmetric on all assignments, transitive whenever the middle assignment has positive total `0 < total l v` (`profile_equivalence_positive`), equivalent under positive totals to scaling onto a common positive ray `a * w p = b * v p` (`profile_iff_ray`), preserves support (`w p = 0 ↔ v p = 0`) and pairwise order (`w p ≤ w q ↔ v p ≤ v q`) under positive totals, forgets the overall scale `total l w` (`profile_forgets_total`), makes the profile of any decorated presentation `Presents l m c w` identical to the profile of `w` (`presentation_profile_redundant`, `presentations_agree_on_profile`), determines an unsigned pre-square decoration `c : Nat → Nat` uniquely on `l` from `Presents l sq c w` (`unsigned_decoration_determined`), fails to determine a signed pre-square decoration `c : Nat → Int` under both `SignedSquarePresents [0, 1] c unitIntWeights` and the two-input read-out `mixSum (c 0) (c 1)` (`signed_square_presentations_split`), makes the squared linear read-out `readOut a b x y * readOut a b x y` constant across `ModulusBlind` inputs if and only if `a * b = 0` (`descent_iff_subsingleton_support`), and refutes the scalar uniqueness schema `ClaimedReadOutUniqueness` (`WeightProfile.profile_equivalence_positive`, `WeightProfile.zero_scale_boundary`, `WeightProfile.profile_iff_ray`, `WeightProfile.profile_support`, `WeightProfile.profile_order`, `WeightProfile.profile_forgets_total`, `WeightProfile.presentation_profile_redundant`, `WeightProfile.presentations_agree_on_profile`, `WeightProfile.unsigned_decoration_determined`, `WeightProfile.signed_square_presentations_split`, `WeightProfile.descent_iff_subsingleton_support`, `WeightProfile.decoratedCarrierShape_exists`, `WeightProfile.claimedReadOutUniqueness_false`, `WeightProfile.finite_scope_summary`).
+**Claim.** The declared weight profiles compare proportions by cross-multiplication. Their arithmetic results concern admitted decorations; no bridge to the regime's observations is established here.
+
 **Status:** FROZEN (all arithmetic theorems on `SameProfile`, `Presents`, `SignedSquarePresents`, `ModulusBlind` descent, `decoratedCarrierShape_exists`, and `claimedReadOutUniqueness_false`); ADMITTED (the definitions `Weights`, `CarrierList`, `total`, `SameProfile`, `Presents`, `sq`, `sqInt`, `SignedSquarePresents`, `mixSum`, `readOut`, `ModulusBlind`, and `ClaimedReadOutUniqueness`, with no proved bridge to `Basic.lean` or `PrimitivePassage.PState`); VERIFIED_FINITE (`artifacts/weight_profile.json`).
 **Lean:** `lean4/Derivation/WeightProfile.lean` lines 57–522.
 **Axioms:** `propext`, `Quot.sound` on 25 of 31 public theorem reports; `propext` on `WeightProfile.duplicate_list_not_carrier` and `WeightProfile.sq_mul`; `none` on `WeightProfile.profile_refl`, `WeightProfile.profile_symm`, `WeightProfile.profile_order`, and `WeightProfile.decoratedCarrierShape_exists` (`artifacts/lean_axioms.txt` lines 858–888).
 **Depends on:** Unit 00 (the standing rule that declared data are admitted, not derived; `WeightProfile.lean` imports `Derivation.Compression` for linear build ordering only and references zero declarations from earlier system modules).
 
 ---
+
+## First pass
+
+To compare 2:3 with 4:6, multiply across: 2 × 6 = 3 × 4. Division is unnecessary.
+
+The lesson formalizes this style of comparison using natural-number weights, with separate signed integer decorations later. Zero-scale cases need separate attention because the same arithmetic test may lose information there.
+
+Keep the arithmetic statement separate from any proposed interpretation of what the weights measure.
+
+## Detailed claim and formal anchors
+
+On a finite list of positions `l : List Nat` and natural-number weight assignments `w v u : Nat → Nat`, the cross-multiplied relation `SameProfile l w v := ∀ p ∈ l, w p * total l v = v p * total l w` is reflexive and symmetric on all assignments, transitive whenever the middle assignment has positive total `0 < total l v` (`profile_equivalence_positive`), equivalent under positive totals to scaling onto a common positive ray `a * w p = b * v p` (`profile_iff_ray`), preserves support (`w p = 0 ↔ v p = 0`) and pairwise order (`w p ≤ w q ↔ v p ≤ v q`) under positive totals, forgets the overall scale `total l w` (`profile_forgets_total`), makes the profile of any decorated presentation `Presents l m c w` identical to the profile of `w` (`presentation_profile_redundant`, `presentations_agree_on_profile`), determines an unsigned pre-square decoration `c : Nat → Nat` uniquely on `l` from `Presents l sq c w` (`unsigned_decoration_determined`), fails to determine a signed pre-square decoration `c : Nat → Int` under both `SignedSquarePresents [0, 1] c unitIntWeights` and the two-input read-out `mixSum (c 0) (c 1)` (`signed_square_presentations_split`), makes the squared linear read-out `readOut a b x y * readOut a b x y` constant across `ModulusBlind` inputs if and only if `a * b = 0` (`descent_iff_subsingleton_support`), and refutes the scalar uniqueness schema `ClaimedReadOutUniqueness` (`WeightProfile.profile_equivalence_positive`, `WeightProfile.zero_scale_boundary`, `WeightProfile.profile_iff_ray`, `WeightProfile.profile_support`, `WeightProfile.profile_order`, `WeightProfile.profile_forgets_total`, `WeightProfile.presentation_profile_redundant`, `WeightProfile.presentations_agree_on_profile`, `WeightProfile.unsigned_decoration_determined`, `WeightProfile.signed_square_presentations_split`, `WeightProfile.descent_iff_subsingleton_support`, `WeightProfile.decoratedCarrierShape_exists`, `WeightProfile.claimedReadOutUniqueness_false`, `WeightProfile.finite_scope_summary`).
 
 ## Question
 

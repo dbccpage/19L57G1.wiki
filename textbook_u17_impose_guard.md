@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U17`) — Read This First
-> **Core Claim:** The event `impose i j` records a separation demand only when `i < j` and `j < r.data`. So a demand never names a datum against itself, never names a datum that is not there, and is always written with the smaller index first. This is a definition, chosen by the external constructor; nothing derives it. **Status:** admitted. **Lean:** `Derivation.stepE`, case `.impose` (`lean4/Derivation/Basic.lean` lines 159-162). **Axioms:** `propext` in the definition (through `insertNew`).
+> **Core idea:** The event impose i j records a separation demand only when i < j and j < r.data.
 >
-> - **Evidence Status:** `admitted`
-> - **Formal Anchor:** `Derivation.stepE`, case `.impose` (`lean4/Derivation/Basic.lean` lines
-> - **15-Second Takeaway:** - `impose d d` is rejected on every regime (book, derived). - An `impose` succeeds exactly when the guard holds (book, derived). - The invariant "every demand has `i < j`" is...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** The event impose i j records a separation demand only when i < j and j < r.data.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act III · Witnessed Separation, Minimality & Irreflexivity (Units 17–26) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act02_separation_and_minimality.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act02_separation_and_minimality.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** A demand is the caller saying "tell these two apart". What stops the caller from demanding that ⟨A⟩ be told apart from ⟨A⟩? Or from naming a fourth datum when three are... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** A demand form with two boxes, "first" and "second", that the clerk will only accept if the first number is smaller than the second and both numbers are on the register. The... |
-| **3. Result** | `0:07–0:11` | **Established:** - `impose d d` is rejected on every regime (book, derived). - An `impose` succeeds exactly when the guard holds (book, derived). - The invariant "every demand has `i < j`" is... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - That the guard is the right one. It is a definition. A different constructor might allow `impose j i` and sort on insertion, or allow a self-demand and let it be... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** A demand is the caller saying "tell these two apart". What stops the caller from demanding that ⟨A⟩ be told apart from ⟨A⟩? |
+| **2. Move** | `0:03–0:07` | **Mechanism:** A demand form with two boxes, "first" and "second", that the clerk will only accept if the first number is smaller than the second and both numbers are on the register. |
+| **3. Result** | `0:07–0:11` | **Established:** The event impose i j records a separation demand only when i < j and j < r.data. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** In reading F the data are `⟨⟩, ⟨A⟩, ⟨AB⟩` at indices 0, 1, 2. List every pair the guard accepts, and say which of them the derivation actually demands. Then: a history `[admitDatum, impose 0 1, admitDatum]`, from `genesis`. Is it admissible?...
+**Challenge:** In reading F the data are ⟨⟩, ⟨A⟩, ⟨AB⟩ at indices 0, 1, 2. List every pair the guard accepts, and say which of them the derivation actually demands. Then: a history [admitDatum, impose 0 1, admitDatum], from genesis. Is it admissible?
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`admitted`):** Accepted pairs: `(0, 1)`, `(0, 2)`, `(1, 2)`, the pairs with `i < j < 3`. The derivation demands only `(1, 2)` (`R2F.reqs`), the pair of the two retained tokens; the genesis datum is never required of anything. The history is not admissible: after one `admitDatum` the regime...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | A demand is the caller saying "tell these two apart". What stops the caller from demanding that ⟨A⟩ be told apart from ⟨A⟩? Or from naming a fourth datum when three are... |
-| **2. The Move (`15–30s`)** | A demand form with two boxes, "first" and "second", that the clerk will only accept if the first number is smaller than the second and both numbers are on the register. The... |
-| **3. What Holds (`30–45s`)** | - `impose d d` is rejected on every regime (book, derived). - An `impose` succeeds exactly when the guard holds (book, derived). - The invariant "every demand has `i < j`" is... |
-| **4. Where It Stops (`45–60s`)** | - That the guard is the right one. It is a definition. A different constructor might allow `impose j i` and sort on insertion, or allow a self-demand and let it be... |
+| **1. The Question (`0–15s`)** | A demand is the caller saying "tell these two apart". What stops the caller from demanding that ⟨A⟩ be told apart from ⟨A⟩? |
+| **2. The Move (`15–30s`)** | A demand form with two boxes, "first" and "second", that the clerk will only accept if the first number is smaller than the second and both numbers are on the register. |
+| **3. What Holds (`30–45s`)** | The event impose i j records a separation demand only when i < j and j < r.data. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U17)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: admitted"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U17)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - `impose d d` is rejected on every regime (book, derived). - An `impose` succeeds exactly when the guard holds (book, derived). - The invariant "every demand has `i < j`" is...
-2. **What it does not support:** - That the guard is the right one. It is a definition. A different constructor might allow `impose j i` and sort on insertion, or allow a self-demand and let it be...
-3. **Narrowest defensible claim:** The event `impose i j` records a separation demand only when `i < j` and `j < r.data`. So a demand never names a datum against itself, never names a datum that is not there, and is always written with the smaller index first. This is a definition, chosen by the external constructor; nothing derives it. **Status:** admitted. **Lean:** `Derivation.stepE`, case `.impose` (`lean4/Derivation/Basic.lean` lines 159-162). **Axioms:** `propext` in the definition (through `insertNew`). (Status: `admitted`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 18 ▶](textbook_u18_cost1_insufficient) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** The event impose i j records a separation demand only when i < j and j < r.data.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 18 ▶](textbook_u18_cost1_insufficient) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

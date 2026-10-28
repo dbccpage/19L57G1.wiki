@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`I16`) — Read This First
-> **Core Claim:** Under extension of a single regime by admissions (`applyDelta`), a collapsed pair can become separated (`uncollapse_by_delta`); on a well-formed regime, a delta keeps a collapsed pair `d, d'` collapsed unless one of its items is a `.newInst f args` mentioning `d` or `d'` (`uncollapse_only_by_mention`, `uncollapse_only_by_mention_delta`), while mentioning is not sufficient when a rule already derives every plug (`mention_not_sufficient`). Conversely, a separated pair can be collapsed again by admitting a rule (`recollapse_by_rule`) or an instance (`recollapse_by_instance`), which alters an existing view rather than only adding views (`recollapse_changes_views`) and fails `validResponse` when it collapses the target (`recollapse_not_validResponse`) or a protected requirement (`recollapse_breaks_requirement`). Under a family of regimes (`collapsedIn`), adding `r'` uncollapses a pair iff `r'` separates it (`uncollapse_family_sep_iff`), raw indices depend on presentation (`family_index_dependence`), carrying correspondence maps repairs the dependence and prevents a renamed copy from uncollapsing (`family_index_repaired`, `collapsedInR_rename_cons`), and `separable r` is a constructive apartness whose indistinguishability relation is `collapsed r` (`separable_isApart`, `collapsed_iff_indist`).
+> **Core idea:** Read the complete statement below for its definitions, hypotheses, and scope.
 >
-> - **Evidence Status:** `derived`
-> - **Formal Anchor:** `ResearchUncollapse.uncollapse_by_delta`,
-> - **15-Second Takeaway:** It shows that under single-regime extension (`applyDelta`), a well-formed regime uncollapses `d, d'` only when an admitted `.newInst f args` mentions `d` or `d'`, that mentioning is not sufficient when a rule...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** Read the complete statement below for its definitions, hypotheses, and scope.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Part 2 · Act XII · Discovery Tax n(n-1)/2, Uncollapse & Verdict Boundary (Institutions 12+) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act11_probing_uncollapse_verdict.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act11_probing_uncollapse_verdict.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 05 (`correspondence_matters`, `knows_rename`) and Unit 11 (`apart_persists`). From the sealed Genesis spine (`lean4/Derivation/Basic.lean`, `Mention.lean`, `Inertia.lean`, `Apartness.lean`, `Ignition.lean`): - `Regime` has fields `data : Nat`, `forms : List Nat`, `insts : List... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** **Step 1. Reading (E): `uncollapse_only_by_mention` and `uncollapse_only_by_mention_delta`.** Case-split on the admitted item `it : Item`: - `.newDatum`: by `collapsed_fresh_datum` (using `hwf` to ensure existing instances only mention `< r.data`), `collapsed` is preserved. |
-| **3. Result** | `0:07–0:11` | **Established:** It shows that under single-regime extension (`applyDelta`), a well-formed regime uncollapses `d, d'` only when an admitted `.newInst f args` mentions `d` or `d'`, that mentioning is not sufficient when a rule... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `decide`, `by_cases` on `derivable` / `wfCtx` | `uncollapse_by_delta`, `separable_of_not_collapsed`, `separable_isApart`, `collapsed_iff_indist` | decidable instances on finite regime... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 05 (correspondence_matters, knows_rename) and Unit 11 (apart_persists). |
+| **2. Move** | `0:03–0:07` | **Mechanism:** **Step 1. |
+| **3. Result** | `0:07–0:11` | **Established:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -41,27 +43,27 @@
 **Challenge:** Before reading the proof of `I16`, ask: does `Unit 16. Uncollapse, recollapse, and families of regimes` follow from the mark ⟨⟩ alone, or does it depend on the admitted representation and hypotheses listed below?
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived`):** Under extension of a single regime by admissions (`applyDelta`), a collapsed pair can become separated (`uncollapse_by_delta`); on a well-formed regime, a delta keeps a collapsed pair `d, d'` collapsed unless one of its items is a `.newInst f args` mentioning `d` or `d'` (`uncollapse_only_by_mention`, `uncollapse_only_by_mention_delta`), while mentioning is not sufficient when a rule already derives every plug (`mention_not_sufficient`). Conversely, a separated pair can be collapsed again by admitting a rule (`recollapse_by_rule`) or an instance (`recollapse_by_instance`), which alters an existing view rather than only adding views (`recollapse_changes_views`) and fails `validResponse` when it collapses the target (`recollapse_not_validResponse`) or a protected requirement (`recollapse_breaks_requirement`). Under a family of regimes (`collapsedIn`), adding `r'` uncollapses a pair iff `r'` separates it (`uncollapse_family_sep_iff`), raw indices depend on presentation (`family_index_dependence`), carrying correspondence maps repairs the dependence and prevents a renamed copy from uncollapsing (`family_index_repaired`, `collapsedInR_rename_cons`), and `separable r` is a constructive apartness whose indistinguishability relation is `collapsed r` (`separable_isApart`, `collapsed_iff_indist`). — Status: **derived**. In Genesis, every derived step holds relative to the explicitly admitted definitions and carries zero authority over the physical universe.
+> **Answer guide:** Check the complete claim and classification below. A definition is an admission; a theorem depends on its stated hypotheses.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 05 (`correspondence_matters`, `knows_rename`) and Unit 11 (`apart_persists`). From the sealed Genesis spine (`lean4/Derivation/Basic.lean`, `Mention.lean`, `Inertia.lean`, `Apartness.lean`, `Ignition.lean`): - `Regime` has fields `data : Nat`, `forms : List Nat`, `insts : List... |
-| **2. The Move (`15–30s`)** | **Step 1. Reading (E): `uncollapse_only_by_mention` and `uncollapse_only_by_mention_delta`.** Case-split on the admitted item `it : Item`: - `.newDatum`: by `collapsed_fresh_datum` (using `hwf` to ensure existing instances only mention `< r.data`), `collapsed` is preserved. |
-| **3. What Holds (`30–45s`)** | It shows that under single-regime extension (`applyDelta`), a well-formed regime uncollapses `d, d'` only when an admitted `.newInst f args` mentions `d` or `d'`, that mentioning is not sufficient when a rule... |
-| **4. Where It Stops (`45–60s`)** | **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `decide`, `by_cases` on `derivable` / `wfCtx` | `uncollapse_by_delta`, `separable_of_not_collapsed`, `separable_isApart`, `collapsed_iff_indist` | decidable instances on finite regime... |
+| **1. The Question (`0–15s`)** | Unit 05 (correspondence_matters, knows_rename) and Unit 11 (apart_persists). |
+| **2. The Move (`15–30s`)** | **Step 1. |
+| **3. What Holds (`30–45s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(I16)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(I16)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** It shows that under single-regime extension (`applyDelta`), a well-formed regime uncollapses `d, d'` only when an admitted `.newInst f args` mentions `d` or `d'`, that mentioning is not sufficient when a rule...
-2. **What it does not support:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `decide`, `by_cases` on `derivable` / `wfCtx` | `uncollapse_by_delta`, `separable_of_not_collapsed`, `separable_isApart`, `collapsed_iff_indist` | decidable instances on finite regime...
-3. **Narrowest defensible claim:** Under extension of a single regime by admissions (`applyDelta`), a collapsed pair can become separated (`uncollapse_by_delta`); on a well-formed regime, a delta keeps a collapsed pair `d, d'` collapsed unless one of its items is a `.newInst f args` mentioning `d` or `d'` (`uncollapse_only_by_mention`, `uncollapse_only_by_mention_delta`), while mentioning is not sufficient when a rule already derives every plug (`mention_not_sufficient`). Conversely, a separated pair can be collapsed again by admitting a rule (`recollapse_by_rule`) or an instance (`recollapse_by_instance`), which alters an existing view rather than only adding views (`recollapse_changes_views`) and fails `validResponse` when it collapses the target (`recollapse_not_validResponse`) or a protected requirement (`recollapse_breaks_requirement`). Under a family of regimes (`collapsedIn`), adding `r'` uncollapses a pair iff `r'` separates it (`uncollapse_family_sep_iff`), raw indices depend on presentation (`family_index_dependence`), carrying correspondence maps repairs the dependence and prevents a renamed copy from uncollapsing (`family_index_repaired`, `collapsedInR_rename_cons`), and `separable r` is a constructive apartness whose indistinguishability relation is `collapsed r` (`separable_isApart`, `collapsed_iff_indist`). (Status: `derived`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Inst 17 ▶](textbook_i17_the_interpreter_boundary_at_verdict_level) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** Read the complete statement below for its definitions, hypotheses, and scope.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Inst 17 ▶](textbook_i17_the_interpreter_boundary_at_verdict_level) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

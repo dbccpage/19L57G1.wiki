@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U48`) — Read This First
-> **Core Claim:** `Constitution` replaces the supplied stream of Unit 45 by a generated one. A policy datum (`Policy`: idle, tower, close) sits beside the world; a fixed interpreter `nextFamily` maps the pair to the complete family of next event blocks (empty, one tower block, or every accepted repair and extension of every violated requirement: `closeBlocks_complete_repair`, `closeBlocks_complete_aug`); a quiescent world generates the empty family (`nextFamily_stop`); the driver `towerGen` appends the tower family's unique member at each stage and reproduces the supplied stream exactly (`driver_reproduces_tower`). The fresh name is the carrier length, fresh along the tower (`freshName_fresh_on_tower`) and not in general (`freshName_not_fresh_generally`). The driver is assessed on a nine-level ladder (`tower_driver_autonomy`) whose level 4, internal triggering, is stated as not attained. The kernel's guards are written as a six-bit descriptor (`ConstitutionDesc`); a fixed family interpreter `interpStep` executes any descriptor; the all-on descriptor executes to exactly the sealed step (`interp_describe`); the family is completely enumerated (`allDescs_complete`, 64 members). **Status:** derived relative to the fixed interpreter and its metatheoretic iteration; the interpreter is not a member of the family it interprets, the module's named irreducible obligation and the one OPEN row of the dependency map. **Lean:** `lean4/Derivation/Constitution.lean` lines 44-391, imports `Completion`. **Axioms:** `budget_replenishment_represented` and
+> **Core idea:** A stored policy and fixed interpreter generate the declared next-event families. The tower driver reproduces its supplied stream, while the interpreter and its iteration remain part of the declared apparatus.
 >
-> - **Evidence Status:** `derived`
-> - **Formal Anchor:** `lean4/Derivation/Constitution.lean` lines 44-391,
-> - **15-Second Takeaway:** - The tower family is a singleton; the closure family contains every accepted repair and every accepted extension of every violated requirement; a quiescent world's closure family is empty (Genesis). - The...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** A stored policy and fixed interpreter generate the declared next-event families. The tower driver reproduces its supplied stream, while the interpreter and its iteration remain part of the declared apparatus.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act VI · Represented Kernel, Rule 1 & Every-Stage Horizon (Units 44–50) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act05_represented_kernel_horizon.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act05_represented_kernel_horizon.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 45's productive run was fed by `histUpTo`, a list of events written down in the metatheory. Can the next events be computed from the represented state instead, with no hidden choice... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** In Unit 45 someone had to hand the kernel its next events. Here the kernel reads its own state and a policy datum, and a fixed rule produces the complete list of... |
-| **3. Result** | `0:07–0:11` | **Established:** - The tower family is a singleton; the closure family contains every accepted repair and every accepted extension of every violated requirement; a quiescent world's closure family is empty (Genesis). - The... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - Internal triggering (level 4): no represented transition invokes `nextFamily`; the recursion of `towerGen` is Lean's. - Lawfulness at every stage: `gen_three_quiescent` is stage 3; Unit 50 shows in this model every... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 45's productive run was fed by histUpTo, a list of events written down in the metatheory. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** A policy tells the interpreter which next-event family to produce. A driver then selects or appends the specified block according to its declared rule. Read those roles separately. |
+| **3. Result** | `0:07–0:11` | **Established:** A stored policy and fixed interpreter generate the declared next-event families. The tower driver reproduces its supplied stream, while the interpreter and its iteration remain part of the declared apparatus. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** Write out `nextFamily ⟨(genWorld 1).w, .close⟩` by hand. First find the world at stage 1 (use `tower_gen_two` cut after the first block), then its violated requirements. Then say why `nextFamily_stop` applies, or does not, and what `closeBlocks` would contain if it did...
+**Challenge:** Write out nextFamily ⟨(genWorld 1).w, .close⟩ by hand. First find the world at stage 1 (use tower_gen_two cut after the first block), then its violated requirements.
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived`):** After `[admitTok 0, setBudget 1, admitTok 1, require 0 1, addView [1]]` the world has data `[0, 1]`, views `[[1]]`, requirements `[(0, 1)]`, budget 0. The column `[1]` contains `1` and not `0`, so `(0, 1)` is satisfied and no requirement is violated; the world is quiescent, so...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 45's productive run was fed by `histUpTo`, a list of events written down in the metatheory. Can the next events be computed from the represented state instead, with no hidden choice... |
-| **2. The Move (`15–30s`)** | In Unit 45 someone had to hand the kernel its next events. Here the kernel reads its own state and a policy datum, and a fixed rule produces the complete list of... |
-| **3. What Holds (`30–45s`)** | - The tower family is a singleton; the closure family contains every accepted repair and every accepted extension of every violated requirement; a quiescent world's closure family is empty (Genesis). - The... |
-| **4. Where It Stops (`45–60s`)** | - Internal triggering (level 4): no represented transition invokes `nextFamily`; the recursion of `towerGen` is Lean's. - Lawfulness at every stage: `gen_three_quiescent` is stage 3; Unit 50 shows in this model every... |
+| **1. The Question (`0–15s`)** | Unit 45's productive run was fed by histUpTo, a list of events written down in the metatheory. |
+| **2. The Move (`15–30s`)** | A policy tells the interpreter which next-event family to produce. A driver then selects or appends the specified block according to its declared rule. Read those roles separately. |
+| **3. What Holds (`30–45s`)** | A stored policy and fixed interpreter generate the declared next-event families. The tower driver reproduces its supplied stream, while the interpreter and its iteration remain part of the declared apparatus. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U48)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U48)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - The tower family is a singleton; the closure family contains every accepted repair and every accepted extension of every violated requirement; a quiescent world's closure family is empty (Genesis). - The...
-2. **What it does not support:** - Internal triggering (level 4): no represented transition invokes `nextFamily`; the recursion of `towerGen` is Lean's. - Lawfulness at every stage: `gen_three_quiescent` is stage 3; Unit 50 shows in this model every...
-3. **Narrowest defensible claim:** `Constitution` replaces the supplied stream of Unit 45 by a generated one. A policy datum (`Policy`: idle, tower, close) sits beside the world; a fixed interpreter `nextFamily` maps the pair to the complete family of next event blocks (empty, one tower block, or every accepted repair and extension of every violated requirement: `closeBlocks_complete_repair`, `closeBlocks_complete_aug`); a quiescent world generates the empty family (`nextFamily_stop`); the driver `towerGen` appends the tower family's unique member at each stage and reproduces the supplied stream exactly (`driver_reproduces_tower`). The fresh name is the carrier length, fresh along the tower (`freshName_fresh_on_tower`) and not in general (`freshName_not_fresh_generally`). The driver is assessed on a nine-level ladder (`tower_driver_autonomy`) whose level 4, internal triggering, is stated as not attained. The kernel's guards are written as a six-bit descriptor (`ConstitutionDesc`); a fixed family interpreter `interpStep` executes any descriptor; the all-on descriptor executes to exactly the sealed step (`interp_describe`); the family is completely enumerated (`allDescs_complete`, 64 members). **Status:** derived relative to the fixed interpreter and its metatheoretic iteration; the interpreter is not a member of the family it interprets, the module's named irreducible obligation and the one OPEN row of the dependency map. **Lean:** `lean4/Derivation/Constitution.lean` lines 44-391, imports `Completion`. **Axioms:** `budget_replenishment_represented` and (Status: `derived`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 49 ▶](textbook_u49_minimal_among_what) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** A stored policy and fixed interpreter generate the declared next-event families. The tower driver reproduces its supplied stream, while the interpreter and its iteration remain part of the declared apparatus.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 49 ▶](textbook_u49_minimal_among_what) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 
@@ -97,24 +99,9 @@ flowchart LR
 
 # Unit 48. Generating the stream from the state, and describing the kernel to itself: the one thing that stays outside
 
-**Claim.** `Constitution` replaces the supplied stream of Unit 45 by a
-generated one. A policy datum (`Policy`: idle, tower, close) sits beside
-the world; a fixed interpreter `nextFamily` maps the pair to the
-complete family of next event blocks (empty, one tower block, or every
-accepted repair and extension of every violated requirement:
-`closeBlocks_complete_repair`, `closeBlocks_complete_aug`); a quiescent
-world generates the empty family (`nextFamily_stop`); the driver
-`towerGen` appends the tower family's unique member at each stage and
-reproduces the supplied stream exactly (`driver_reproduces_tower`). The
-fresh name is the carrier length, fresh along the tower
-(`freshName_fresh_on_tower`) and not in general
-(`freshName_not_fresh_generally`). The driver is assessed on a
-nine-level ladder (`tower_driver_autonomy`) whose level 4, internal
-triggering, is stated as not attained. The kernel's guards are written
-as a six-bit descriptor (`ConstitutionDesc`); a fixed family interpreter
-`interpStep` executes any descriptor; the all-on descriptor executes to
-exactly the sealed step (`interp_describe`); the family is completely
-enumerated (`allDescs_complete`, 64 members). **Status:** derived
+**Claim.** A stored policy and fixed interpreter generate the declared next-event families. The tower driver reproduces its supplied stream, while the interpreter and its iteration remain part of the declared apparatus.
+
+**Status:** derived
 relative to the fixed interpreter and its metatheoretic iteration; the
 interpreter is not a member of the family it interprets, the module's
 named irreducible obligation and the one OPEN row of the dependency
@@ -125,6 +112,41 @@ thirteen `{propext, Quot.sound}`. **Depends on:** Unit 45 (`histUpTo`,
 `worldAt`, `blockEvents`, `worldAt_growth`,
 `worldAt_three_quiescent`), Unit 46 (`augFamily`,
 `augFamily_retains_ties`).
+
+## First pass
+
+A policy tells the interpreter which next-event family to produce. A driver then selects or appends the specified block according to its declared rule.
+
+Read those roles separately. Storing the policy does not derive the interpreter, and the tower's fresh-name rule is proved fresh only along its specified run.
+
+## Detailed claim and formal anchors
+
+`Constitution` replaces the supplied stream of Unit 45 by a
+generated one.
+
+A policy datum (`Policy`: idle, tower, close) sits beside
+the world; a fixed interpreter `nextFamily` maps the pair to the
+complete family of next event blocks (empty, one tower block, or every
+accepted repair and extension of every violated requirement:
+`closeBlocks_complete_repair`, `closeBlocks_complete_aug`); a quiescent
+world generates the empty family (`nextFamily_stop`); the driver
+`towerGen` appends the tower family's unique member at each stage and
+reproduces the supplied stream exactly (`driver_reproduces_tower`).
+
+The
+fresh name is the carrier length, fresh along the tower
+(`freshName_fresh_on_tower`) and not in general
+(`freshName_not_fresh_generally`).
+
+The driver is assessed on a
+nine-level ladder (`tower_driver_autonomy`) whose level 4, internal
+triggering, is stated as not attained.
+
+The kernel's guards are written
+as a six-bit descriptor (`ConstitutionDesc`); a fixed family interpreter
+`interpStep` executes any descriptor; the all-on descriptor executes to
+exactly the sealed step (`interp_describe`); the family is completely
+enumerated (`allDescs_complete`, 64 members).
 
 ## Question
 

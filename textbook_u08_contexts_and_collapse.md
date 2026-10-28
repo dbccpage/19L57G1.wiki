@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U08`) — Read This First
-> **Core Claim:** Genesis declares what it means for the system to tell two data apart: there is a well-formed context that is derivable when plugged with one datum and not when plugged with the other. Two data with no such context are *collapsed*. These are definitions, chosen by the external constructor. **Status:** admitted. **Lean:** `Derivation.Ctx`, `plug`, `derivable`, `wfCtx`, `collapsed`, `separable` (`lean4/Derivation/Basic.lean` lines 74-125). **Axioms:** `propext` in the definitions (through `List.getD`). **Depends on:** `Regime`, `Inst` (Unit 01); `derivable` was first met in Unit 01.
+> **Core idea:** A context is a test with an empty slot. Two admitted data are separable when some well-formed context succeeds for one and fails for the other.
 >
-> - **Evidence Status:** `admitted`
-> - **Formal Anchor:** `Derivation.Ctx`, `plug`,
-> - **15-Second Takeaway:** Nothing general in this unit: it introduces definitions. The book's Lean shows in this model concrete instances (a context is or is not well formed; a plugging computes; a specific pair is...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** A context is a test with an empty slot. Two admitted data are separable when some well-formed context succeeds for one and fails for the other.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act II · Token Erasure & Observational Collapse (Units 05–16) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act01_tokens_erasure_collapse.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act01_tokens_erasure_collapse.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Challenge 3 will demand that ⟨A⟩ and ⟨AB⟩ be "internally separable". The metatheory can tell them apart by looking at the strings. What could the *system* do that counts as telling them... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** A form with a hole is a stencil: "___ is marked", or "___ is linked to datum 1". Holding the stencil over a datum gives a sentence; the system either derives that... |
-| **3. Result** | `0:07–0:11` | **Established:** Nothing general in this unit: it introduces definitions. The book's Lean shows in this model concrete instances (a context is or is not well formed; a plugging computes; a specific pair is... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - That this is the right sense of "telling apart". It is the declared sense. Other senses exist (negative information, token comparison, counting), and the derivation uses none of them. - That... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Challenge 3 will demand that ⟨A⟩ and ⟨AB⟩ be "internally separable". The metatheory can tell them apart by looking at the strings. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** Start with a unary form called marked. The context marked(_) has one hole. With no uniform rule and only marked(0) admitted, plugging in 0 succeeds and plugging in 1 fails. |
+| **3. Result** | `0:07–0:11` | **Established:** A context is a test with an empty slot. Two admitted data are separable when some well-formed context succeeds for one and fails for the other. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** In the regime `⟨2, [2], [(0, [0, 1])], [], []⟩` (two data, one binary form, one instance linking datum 0 to datum 1), list the well-formed contexts and find a witness that 0 and 1 are separable.
+**Challenge:** In the regime ⟨2, [2], [(0, [0, 1])], [], []⟩ (two data, one binary form, one instance linking datum 0 to datum 1), list the well-formed contexts and find a witness that 0 and 1 are separable.
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`admitted`):** Arity 2 over 2 data gives `3² − 2² = 5` contexts: slot tuples over `{hole, 0, 1}` with at least one hole: `[none, none]`, `[none, some 0]`, `[none, some 1]`, `[some 0, none]`, `[some 1, none]`. Take `⟨0, [none, some 1]⟩`. Plugging 0 gives `(0, [0, 1])`...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Challenge 3 will demand that ⟨A⟩ and ⟨AB⟩ be "internally separable". The metatheory can tell them apart by looking at the strings. What could the *system* do that counts as telling them... |
-| **2. The Move (`15–30s`)** | A form with a hole is a stencil: "___ is marked", or "___ is linked to datum 1". Holding the stencil over a datum gives a sentence; the system either derives that... |
-| **3. What Holds (`30–45s`)** | Nothing general in this unit: it introduces definitions. The book's Lean shows in this model concrete instances (a context is or is not well formed; a plugging computes; a specific pair is... |
-| **4. Where It Stops (`45–60s`)** | - That this is the right sense of "telling apart". It is the declared sense. Other senses exist (negative information, token comparison, counting), and the derivation uses none of them. - That... |
+| **1. The Question (`0–15s`)** | Challenge 3 will demand that ⟨A⟩ and ⟨AB⟩ be "internally separable". The metatheory can tell them apart by looking at the strings. |
+| **2. The Move (`15–30s`)** | Start with a unary form called marked. The context marked(_) has one hole. With no uniform rule and only marked(0) admitted, plugging in 0 succeeds and plugging in 1 fails. |
+| **3. What Holds (`30–45s`)** | A context is a test with an empty slot. Two admitted data are separable when some well-formed context succeeds for one and fails for the other. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U08)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: admitted"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U08)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** Nothing general in this unit: it introduces definitions. The book's Lean shows in this model concrete instances (a context is or is not well formed; a plugging computes; a specific pair is...
-2. **What it does not support:** - That this is the right sense of "telling apart". It is the declared sense. Other senses exist (negative information, token comparison, counting), and the derivation uses none of them. - That...
-3. **Narrowest defensible claim:** Genesis declares what it means for the system to tell two data apart: there is a well-formed context that is derivable when plugged with one datum and not when plugged with the other. Two data with no such context are *collapsed*. These are definitions, chosen by the external constructor. **Status:** admitted. **Lean:** `Derivation.Ctx`, `plug`, `derivable`, `wfCtx`, `collapsed`, `separable` (`lean4/Derivation/Basic.lean` lines 74-125). **Axioms:** `propext` in the definitions (through `List.getD`). **Depends on:** `Regime`, `Inst` (Unit 01); `derivable` was first met in Unit 01. (Status: `admitted`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 09 ▶](textbook_u09_separable_not_collapsed) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** A context is a test with an empty slot. Two admitted data are separable when some well-formed context succeeds for one and fails for the other.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 09 ▶](textbook_u09_separable_not_collapsed) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 
@@ -97,15 +99,33 @@ flowchart LR
 
 # Unit 08. Contexts, profiles, collapse and separability
 
-**Claim.** Genesis declares what it means for the system to tell two data
-apart: there is a well-formed context that is derivable when plugged with
-one datum and not when plugged with the other. Two data with no such
-context are *collapsed*. These are definitions, chosen by the external
-constructor. **Status:** admitted. **Lean:** `Derivation.Ctx`, `plug`,
+**Claim.** A context is a test with an empty slot. Two admitted data are separable when some well-formed context succeeds for one and fails for the other.
+
+**Status:** admitted. **Lean:** `Derivation.Ctx`, `plug`,
 `derivable`, `wfCtx`, `collapsed`, `separable`
 (`lean4/Derivation/Basic.lean` lines 74-125). **Axioms:** `propext` in
 the definitions (through `List.getD`). **Depends on:** `Regime`, `Inst`
 (Unit 01); `derivable` was first met in Unit 01.
+
+## First pass
+
+Start with a unary form called marked. The context marked(_) has one hole.
+
+With no uniform rule and only marked(0) admitted, plugging in 0 succeeds and plugging in 1 fails. This context witnesses separation.
+
+A profile collects all successful contexts for one datum. Equal profiles mean observational collapse at this stage; the datum indices remain distinct.
+
+## Detailed claim and formal anchors
+
+Genesis declares what it means for the system to tell two data
+apart: there is a well-formed context that is derivable when plugged with
+one datum and not when plugged with the other.
+
+Two data with no such
+context are *collapsed*.
+
+These are definitions, chosen by the external
+constructor.
 
 ## Question
 
@@ -132,9 +152,19 @@ fills every hole with that datum, producing an instance. A context is a
 question the system can be asked about any datum: "is this instance, with
 you in the holes, derivable?"
 
+### Profile: collect the successful tests
+
 The **profile** of a datum is the set of well-formed contexts whose
-plugging with it is derivable. Two data are **collapsed** when every
-well-formed context answers the same for both. They are **separable**
+plugging with it is derivable.
+
+### Collapse: all available tests agree
+
+Two data are **collapsed** when every
+well-formed context answers the same for both.
+
+### Separation: one test disagrees
+
+They are **separable**
 when some well-formed context answers differently; that context is the
 **witness**.
 
@@ -147,8 +177,7 @@ A form with a hole is a stencil: "___ is marked", or "___ is linked to
 datum 1". Holding the stencil over a datum gives a sentence; the system
 either derives that sentence or does not. Two data are told apart when
 some stencil gives a derived sentence for one and not for the other. If
-every stencil treats them the same, they are, for the system, the same
-datum twice over, however different their tokens look from outside.
+every stencil treats them the same, they have the same observable profile at that stage. Their admitted indices can still be distinct.
 
 This is the only sense of "different" the derivation ever grants the
 system. The paper calls it "behavioral separation by positive

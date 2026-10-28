@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U00`) — Read This First
-> **Core Claim:** Before any theorem can be proved about ⟨⟩, a formal language must be admitted from outside. The mark does not supply one.
+> **Core idea:** Before any theorem can be proved about ⟨⟩, a formal language must be admitted from outside. The mark does not supply one.
 >
-> - **Evidence Status:** `admitted`
-> - **Formal Anchor:** none
-> - **15-Second Takeaway:** It establishes no mathematical fact. It fixes the reading of every later unit. It does not claim that Genesis's representation is the only one, or the best. Other representations of the same...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** Before any theorem can be proved about ⟨⟩, a formal language must be admitted from outside. The mark does not supply one.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act I · The Mark & Inertia (Units 00–04) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act00_pre_genesis_mark.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act00_pre_genesis_mark.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** The seed gives exactly one object-language inscription: ``` <> ``` and instructs that it be treated "as one opaque atomic datum" (`prompt/seed_prompt.md` §1). The book writes it ⟨⟩. **Why this mark.** Any... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** A mark alone shows in this model nothing. To prove anything, we need a language in which statements are made, and a declared notion of when a statement follows. Neither can be... |
-| **3. Result** | `0:07–0:11` | **Established:** It establishes no mathematical fact. It fixes the reading of every later unit. It does not claim that Genesis's representation is the only one, or the best. Other representations of the same... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** This whole unit is about what sits outside. Two parties are outside, and the book counts both as admitted, never as derived: the external constructor (the metatheory and the chosen representation) and... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** The seed gives exactly one object-language inscription: and instructs that it be treated "as one opaque atomic datum" (prompt/seed_prompt.md §1). The book writes it ⟨⟩. **Why this mark.** Any mark would do. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** A mark alone proves nothing. To prove anything, we need a language in which statements are made, and a declared notion of when a statement follows. Neither can be read off ⟨⟩. |
+| **3. Result** | `0:07–0:11` | **Established:** Before any theorem can be proved about ⟨⟩, a formal language must be admitted from outside. The mark does not supply one. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** This whole unit is about what sits outside. |
 
 ---
 
@@ -41,27 +43,27 @@
 **Challenge:** Before reading the proof of `U00`, ask: does `Unit 00. The mark and the external constructor` follow from the mark ⟨⟩ alone, or does it depend on the admitted representation and hypotheses listed below?
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`admitted`):** Before any theorem can be proved about ⟨⟩, a formal language must be admitted from outside. The mark does not supply one. — Status: **admitted**. In Genesis, every derived step holds relative to the explicitly admitted definitions and carries zero authority over the physical universe.
+> **Answer guide:** Check the complete claim and classification below. A definition is an admission; a theorem depends on its stated hypotheses.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | The seed gives exactly one object-language inscription: ``` <> ``` and instructs that it be treated "as one opaque atomic datum" (`prompt/seed_prompt.md` §1). The book writes it ⟨⟩. **Why this mark.** Any... |
-| **2. The Move (`15–30s`)** | A mark alone shows in this model nothing. To prove anything, we need a language in which statements are made, and a declared notion of when a statement follows. Neither can be... |
-| **3. What Holds (`30–45s`)** | It establishes no mathematical fact. It fixes the reading of every later unit. It does not claim that Genesis's representation is the only one, or the best. Other representations of the same... |
-| **4. Where It Stops (`45–60s`)** | This whole unit is about what sits outside. Two parties are outside, and the book counts both as admitted, never as derived: the external constructor (the metatheory and the chosen representation) and... |
+| **1. The Question (`0–15s`)** | The seed gives exactly one object-language inscription: and instructs that it be treated "as one opaque atomic datum" (prompt/seed_prompt.md §1). The book writes it ⟨⟩. **Why this mark.** Any mark would do. |
+| **2. The Move (`15–30s`)** | A mark alone proves nothing. To prove anything, we need a language in which statements are made, and a declared notion of when a statement follows. Neither can be read off ⟨⟩. |
+| **3. What Holds (`30–45s`)** | Before any theorem can be proved about ⟨⟩, a formal language must be admitted from outside. The mark does not supply one. |
+| **4. Where It Stops (`45–60s`)** | This whole unit is about what sits outside. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U00)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: admitted"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U00)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** It establishes no mathematical fact. It fixes the reading of every later unit. It does not claim that Genesis's representation is the only one, or the best. Other representations of the same...
-2. **What it does not support:** This whole unit is about what sits outside. Two parties are outside, and the book counts both as admitted, never as derived: the external constructor (the metatheory and the chosen representation) and...
-3. **Narrowest defensible claim:** Before any theorem can be proved about ⟨⟩, a formal language must be admitted from outside. The mark does not supply one. (Status: `admitted`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 01 ▶](textbook_u01_genesis_underivable) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** Before any theorem can be proved about ⟨⟩, a formal language must be admitted from outside. The mark does not supply one.
+2. **What it does not support:** This whole unit is about what sits outside.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 01 ▶](textbook_u01_genesis_underivable) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

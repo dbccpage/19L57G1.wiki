@@ -2,11 +2,24 @@
 
 ## The implemented relation
 
+Two regimes may differ only in the names of their indices. To compare
+them, try renaming data and forms, then check whether the arities,
+instances, rules, and requirements match.
+
+A **bijection** is a renaming that uses every target exactly once. An
+**isomorphism witness** supplies the two bijections and the required
+preservation checks.
+
 An isomorphism is a pair of bijections: one on datum indices and one on form indices. It preserves form arities and maps instances, uniform rules, and requirements onto the corresponding sets. Requirement pairs are treated without an orientation distinction for that transport. Presentation-token strings are intentionally forgotten.
 
 This is the declared relation used to quotient search branches. It is not “all states that seem similar” and not every possible observer equivalence.
 
 ## Canonicalization
+
+A **canonical key** gives each regime a comparison key under the declared
+renamings. Search can then retain one representative for matching keys.
+The following algorithms compute or check that key within their stated
+scope.
 
 `canonical` computes a serialization minimum over color-class-preserving bijection pairs. The refinement colors are intended to be invariant under isomorphism. `canonical_bruteforce` provides a separate minimum over all bijection pairs for finite cross-checks. `find_iso` returns an explicit witness when one is found in its declared search.
 

@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U18`) — Read This First
-> **Core Claim:** On any regime with no forms and no instances, no delta of zero or one item is a valid response to a separation demand. Every such delta either fails to apply (an instance or a rule with no form to attach to) or applies and leaves the instance list empty, and with no instances the pair stays collapsed. So the least cost of meeting the Challenge 3 demand, measured in items, is at least two. **Status:** derived. **Lean:** `Derivation.cost1_insufficient_general` (`lean4/Derivation/Minimality.lean` lines 98-142), instantiated as `cost1_insufficient` (reading L) and `cost1_insufficient_F` (reading F). **Axioms:** `propext`. **Depends on:** `Item`, `applyItem`, `applyDelta`, `validResponse` (`Basic.lean` lines 171-200, introduced here); `collapsed_of_no_insts` (Unit 10); `separable_not_collapsed` (Unit 09).
+> **Core idea:** On any regime with no forms and no instances, no delta of zero or one item is a valid response to a separation demand.
 >
-> - **Evidence Status:** `derived`
-> - **Formal Anchor:** `Derivation.cost1_insufficient_general` (`lean4/Derivation/Minimality.lean`
-> - **15-Second Takeaway:** - On every form-less, instance-less regime, for every pair and every delta of length at most one, the delta is not a valid response (Genesis, derived, absolute over the item grammar). -...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** On any regime with no forms and no instances, no delta of zero or one item is a valid response to a separation demand.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act III · Witnessed Separation, Minimality & Irreflexivity (Units 17–26) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act02_separation_and_minimality.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act02_separation_and_minimality.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 16 showed the demand is unmet. Now the system may be augmented. What is the least that must be admitted? Could a single admission do it: one new form, or one... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Separation needs a sentence that is true of one datum and not the other. A sentence needs a form to be a sentence *of*, and an instance to be *admitted*. A single... |
-| **3. Result** | `0:07–0:11` | **Established:** - On every form-less, instance-less regime, for every pair and every delta of length at most one, the delta is not a valid response (Genesis, derived, absolute over the item grammar). -... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - That two items suffice. That is Unit 19 (`deltaBL_valid`) and, for the cheapest, Unit 22; the paper's "minimum cost is exactly 2" combines this unit's floor with those witnesses (`CL-3-MIN-TWO`). -... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 16 showed the demand is unmet. Now the system may be augmented. What is the least that must be admitted? |
+| **2. Move** | `0:03–0:07` | **Mechanism:** Separation needs a sentence that is true of one datum and not the other. A sentence needs a form to be a sentence *of*, and an instance to be *admitted*. |
+| **3. Result** | `0:07–0:11` | **Established:** On any regime with no forms and no instances, no delta of zero or one item is a valid response to a separation demand. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** Take the regime `⟨2, [], [], [], [(0, 1)]⟩` and the one-item delta `[.newForm 0]`. Does it apply? Which branch of the proof handles it, and what does `happ` look like there? Then take `[.newInst 0 [0, 1]]`: which part of the...
+**Challenge:** Take the regime ⟨2, [], [], [], [(0, 1)]⟩ and the one-item delta [.newForm 0]. Does it apply? Which branch of the proof handles it, and what does happ look like there?
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived`):** `[.newForm 0]` does not apply: the guard is `1 ≤ 0`, false, so `applyItem` returns `none`. In the proof, the `newForm a` case does `split at happ`; the second branch has `happ : none = some s`, closed by `cases happ`. For `[.newInst 0 [0, 1]]`, the first...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 16 showed the demand is unmet. Now the system may be augmented. What is the least that must be admitted? Could a single admission do it: one new form, or one... |
-| **2. The Move (`15–30s`)** | Separation needs a sentence that is true of one datum and not the other. A sentence needs a form to be a sentence *of*, and an instance to be *admitted*. A single... |
-| **3. What Holds (`30–45s`)** | - On every form-less, instance-less regime, for every pair and every delta of length at most one, the delta is not a valid response (Genesis, derived, absolute over the item grammar). -... |
-| **4. Where It Stops (`45–60s`)** | - That two items suffice. That is Unit 19 (`deltaBL_valid`) and, for the cheapest, Unit 22; the paper's "minimum cost is exactly 2" combines this unit's floor with those witnesses (`CL-3-MIN-TWO`). -... |
+| **1. The Question (`0–15s`)** | Unit 16 showed the demand is unmet. Now the system may be augmented. What is the least that must be admitted? |
+| **2. The Move (`15–30s`)** | Separation needs a sentence that is true of one datum and not the other. A sentence needs a form to be a sentence *of*, and an instance to be *admitted*. |
+| **3. What Holds (`30–45s`)** | On any regime with no forms and no instances, no delta of zero or one item is a valid response to a separation demand. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U18)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U18)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - On every form-less, instance-less regime, for every pair and every delta of length at most one, the delta is not a valid response (Genesis, derived, absolute over the item grammar). -...
-2. **What it does not support:** - That two items suffice. That is Unit 19 (`deltaBL_valid`) and, for the cheapest, Unit 22; the paper's "minimum cost is exactly 2" combines this unit's floor with those witnesses (`CL-3-MIN-TWO`). -...
-3. **Narrowest defensible claim:** On any regime with no forms and no instances, no delta of zero or one item is a valid response to a separation demand. Every such delta either fails to apply (an instance or a rule with no form to attach to) or applies and leaves the instance list empty, and with no instances the pair stays collapsed. So the least cost of meeting the Challenge 3 demand, measured in items, is at least two. **Status:** derived. **Lean:** `Derivation.cost1_insufficient_general` (`lean4/Derivation/Minimality.lean` lines 98-142), instantiated as `cost1_insufficient` (reading L) and `cost1_insufficient_F` (reading F). **Axioms:** `propext`. **Depends on:** `Item`, `applyItem`, `applyDelta`, `validResponse` (`Basic.lean` lines 171-200, introduced here); `collapsed_of_no_insts` (Unit 10); `separable_not_collapsed` (Unit 09). (Status: `derived`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 19 ▶](textbook_u19_link_separates) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** On any regime with no forms and no instances, no delta of zero or one item is a valid response to a separation demand.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 19 ▶](textbook_u19_link_separates) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

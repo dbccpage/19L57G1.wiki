@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U35`) — Read This First
-> **Core Claim:** On any well-formed regime whose imposed demands are all met, every supplied demand on two distinct admitted data has a valid response: one fresh unary form, and one instance of it on the second datum (`mark_progress`). The response applies, separates the target, and keeps every imposed demand separated. This is response *existence* and nothing more: it does not say where demands come from, and it does not say how long the process runs. **Status:** derived. **Lean:** `Derivation.mark_progress` (`lean4/Derivation/Progress.lean` lines 75-193), with `derivable_extend` (45-68), `getD_concat_self` (27-31), `getD_append_lt` (34-41), `old_inst_form_lt` (22-24). **Axioms:** `propext, Quot.sound` (`derivable_extend`: `propext`). **Depends on:** `Regime.wf`, `wfCtx`, `derivable`, `separable`, `validResponse` (Units 08, 09, 18); `applyItem` and its guards (Unit 11); the unary mark (Unit 22); the mention lemma for the counterexample (Unit 30).
+> **Core idea:** Read the complete statement below for its definitions, hypotheses, and scope.
 >
-> - **Evidence Status:** `derived`
-> - **Formal Anchor:** `Derivation.mark_progress` (`lean4/Derivation/Progress.lean` lines 75-193),
-> - **15-Second Takeaway:** - The fresh-mark delta applies to any well-formed regime (Genesis). - It separates any two distinct admitted data (Genesis). - It keeps every imposed demand that was met (Genesis). - Therefore it...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** Read the complete statement below for its definitions, hypotheses, and scope.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act IV · Quotients, Pair Counting & Transport (Units 27–36) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act03_quotients_counting_transport.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act03_quotients_counting_transport.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Units 21 and 22 found the cheapest response to one demand on one regime. The engine then keeps going: it imposes demand after demand and answers each. Could it get stuck, with... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Whatever has been said so far, and whatever has been demanded and met, there is always one more thing you can say that tells two named objects apart: invent a brand-new one-place... |
-| **3. Result** | `0:07–0:11` | **Established:** - The fresh-mark delta applies to any well-formed regime (Genesis). - It separates any two distinct admitted data (Genesis). - It keeps every imposed demand that was met (Genesis). - Therefore it... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - Anything about *which* demand comes next, or that one comes at all. The paper's §10.7 summary says "every supplied demand has a response" without the hypotheses; the audit records that as... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Units 21 and 22 found the cheapest response to one demand on one regime. The engine then keeps going: it imposes demand after demand and answers each. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **3. Result** | `0:07–0:11` | **Established:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** `mark_progress` puts the instance on `j`, the second datum of the demand. Would the theorem hold with the instance on `i` instead? Would it hold with the instance on some third datum `k`, admitted and different from both?
+**Challenge:** mark_progress puts the instance on j, the second datum of the demand. Would the theorem hold with the instance on i instead? Would it hold with the instance on some third datum k, admitted and different from both?
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived`):** On `i`: yes, by the same proof with the roles of `i` and `j` exchanged in the witness argument (plugging `i` is the new instance, plugging `j` is not); the check script confirms it on every pair. On a third datum `k`: no. The fresh context then has...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Units 21 and 22 found the cheapest response to one demand on one regime. The engine then keeps going: it imposes demand after demand and answers each. Could it get stuck, with... |
-| **2. The Move (`15–30s`)** | Whatever has been said so far, and whatever has been demanded and met, there is always one more thing you can say that tells two named objects apart: invent a brand-new one-place... |
-| **3. What Holds (`30–45s`)** | - The fresh-mark delta applies to any well-formed regime (Genesis). - It separates any two distinct admitted data (Genesis). - It keeps every imposed demand that was met (Genesis). - Therefore it... |
-| **4. Where It Stops (`45–60s`)** | - Anything about *which* demand comes next, or that one comes at all. The paper's §10.7 summary says "every supplied demand has a response" without the hypotheses; the audit records that as... |
+| **1. The Question (`0–15s`)** | Units 21 and 22 found the cheapest response to one demand on one regime. The engine then keeps going: it imposes demand after demand and answers each. |
+| **2. The Move (`15–30s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **3. What Holds (`30–45s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U35)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U35)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - The fresh-mark delta applies to any well-formed regime (Genesis). - It separates any two distinct admitted data (Genesis). - It keeps every imposed demand that was met (Genesis). - Therefore it...
-2. **What it does not support:** - Anything about *which* demand comes next, or that one comes at all. The paper's §10.7 summary says "every supplied demand has a response" without the hypotheses; the audit records that as...
-3. **Narrowest defensible claim:** On any well-formed regime whose imposed demands are all met, every supplied demand on two distinct admitted data has a valid response: one fresh unary form, and one instance of it on the second datum (`mark_progress`). The response applies, separates the target, and keeps every imposed demand separated. This is response *existence* and nothing more: it does not say where demands come from, and it does not say how long the process runs. **Status:** derived. **Lean:** `Derivation.mark_progress` (`lean4/Derivation/Progress.lean` lines 75-193), with `derivable_extend` (45-68), `getD_concat_self` (27-31), `getD_append_lt` (34-41), `old_inst_form_lt` (22-24). **Axioms:** `propext, Quot.sound` (`derivable_extend`: `propext`). **Depends on:** `Regime.wf`, `wfCtx`, `derivable`, `separable`, `validResponse` (Units 08, 09, 18); `applyItem` and its guards (Unit 11); the unary mark (Unit 22); the mention lemma for the counterexample (Unit 30). (Status: `derived`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 36 ▶](textbook_u36_lists_that_mean_sets) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** Read the complete statement below for its definitions, hypotheses, and scope.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 36 ▶](textbook_u36_lists_that_mean_sets) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

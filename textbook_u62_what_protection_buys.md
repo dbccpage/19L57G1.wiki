@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U62`) — Read This First
-> **Core Claim:** 
+> **Core idea:** Protected separation is sufficient for stability across every event replay in the declared passage machine. Stability along a trace and membership in the protection store are separate conditions.
 >
-> - **Evidence Status:** `derived`
-> - **Formal Anchor:** see unit
-> - **15-Second Takeaway:** 1. **Sufficiency of protected separation (`protSep_trace_stable`):** If `protSep s i j = true`, then `(i, j)` remains separated after every finite replay `h : List PEvent` (`TraceStableSep s i j`). 2. **Refutation...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** Protected separation is sufficient for stability across every event replay in the declared passage machine. Stability along a trace and membership in the protection store are separate conditions.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act IX · Carrier Attachment, Boundary d² = 0, Compression & Profiles (Units 59–64) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act08_attachment_ladder_compression.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act08_attachment_ladder_compression.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** In `PrimitivePassage` (Unit 51), a state `s : PState` with a declared observation `s.obs = some cols` separates two occurrence indices `(i, j)` when `sepP cols i j = true` (some column... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** When an observer column `c` separates two items `i` and `j` (putting one inside `c` and leaving the other outside `c`), a later `.refineCol` event can add the missing item to `c`... |
-| **3. Result** | `0:07–0:11` | **Established:** 1. **Sufficiency of protected separation (`protSep_trace_stable`):** If `protSep s i j = true`, then `(i, j)` remains separated after every finite replay `h : List PEvent` (`TraceStableSep s i j`). 2. **Refutation... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** 1. **`openExactStabilityCharacterization` (OPEN):** Whether `TraceStableSep s i j` implies `protSep s i j = true` on all live (`s.halted = false`), funded (`0 < s.budget`) states with `SepHere s i j` is... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** Protection records a promise about a pair. An observation records which pairs the current views distinguish. Protected separation combines the recorded protection with a currently observed distinction. |
+| **3. Result** | `0:07–0:11` | **Established:** Protected separation is sufficient for stability across every event replay in the declared passage machine. Stability along a trace and membership in the protection store are separate conditions. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** Consider the 9-event genesis-reachable live state $s_{\mathrm{live}} = \mathrm{replayP}\;\mathrm{histLive}\;\mathrm{genesisP}$ where $$\mathrm{histLive} = [\mathrm{admitOcc}\;0,\; \mathrm{admitOcc}\;1,\; \mathrm{admitOcc}\;2,\; \mathrm{assertWit}\;1\;2,\; \mathrm{admitWit}\;1\;2,\; \mathrm{protect}\;1\;2,\; \mathrm{declareObs},\; \mathrm{setBudget}\;1,\; \mathrm{addCol}\;[1]].$$ 1. Write down all 9 fields of $s_{\mathrm{live}}$, and check `sepP`, `protSep`, and `obstP` at $s_{\mathrm{live}}$ for the pairs $(0, 1)$...
+**Challenge:** Read the complete statement below for its definitions, hypotheses, and scope.
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived`):** 1. **Fields and pair status of $s_{\mathrm{live}} = \mathrm{replayP}\;\mathrm{histLive}\;\mathrm{genesisP}$:** - The 9 fields of $s_{\mathrm{live}}$ are: $$\mathrm{occ} = [0, 1, 2],\; \mathrm{asserted} = [(1, 2)],\; \mathrm{wit} = [(1, 2)],\; \mathrm{prot} = [(1, 2)],\; \mathrm{obs} = \mathrm{some}\;[[1]],\; \mathrm{budget} = 0,\; \mathrm{licensed} = \mathrm{true},\; \mathrm{refusals} = [],\; \mathrm{halted} = \mathrm{false}.$$...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | In `PrimitivePassage` (Unit 51), a state `s : PState` with a declared observation `s.obs = some cols` separates two occurrence indices `(i, j)` when `sepP cols i j = true` (some column... |
-| **2. The Move (`15–30s`)** | When an observer column `c` separates two items `i` and `j` (putting one inside `c` and leaving the other outside `c`), a later `.refineCol` event can add the missing item to `c`... |
-| **3. What Holds (`30–45s`)** | 1. **Sufficiency of protected separation (`protSep_trace_stable`):** If `protSep s i j = true`, then `(i, j)` remains separated after every finite replay `h : List PEvent` (`TraceStableSep s i j`). 2. **Refutation... |
-| **4. Where It Stops (`45–60s`)** | 1. **`openExactStabilityCharacterization` (OPEN):** Whether `TraceStableSep s i j` implies `protSep s i j = true` on all live (`s.halted = false`), funded (`0 < s.budget`) states with `SepHere s i j` is... |
+| **1. The Question (`0–15s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. The Move (`15–30s`)** | Protection records a promise about a pair. An observation records which pairs the current views distinguish. Protected separation combines the recorded protection with a currently observed distinction. |
+| **3. What Holds (`30–45s`)** | Protected separation is sufficient for stability across every event replay in the declared passage machine. Stability along a trace and membership in the protection store are separate conditions. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U62)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U62)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** 1. **Sufficiency of protected separation (`protSep_trace_stable`):** If `protSep s i j = true`, then `(i, j)` remains separated after every finite replay `h : List PEvent` (`TraceStableSep s i j`). 2. **Refutation...
-2. **What it does not support:** 1. **`openExactStabilityCharacterization` (OPEN):** Whether `TraceStableSep s i j` implies `protSep s i j = true` on all live (`s.halted = false`), funded (`0 < s.budget`) states with `SepHere s i j` is...
-3. **Narrowest defensible claim:**  (Status: `derived`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 63 ▶](textbook_u63_where_new_occurrences_come_from) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** Protected separation is sufficient for stability across every event replay in the declared passage machine. Stability along a trace and membership in the protection store are separate conditions.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 63 ▶](textbook_u63_where_new_occurrences_come_from) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 
@@ -97,9 +99,10 @@ flowchart LR
 
 # Unit 62: What protection buys
 
+**Claim.** Protected separation is sufficient for stability across every event replay in the declared passage machine. Stability along a trace and membership in the protection store are separate conditions.
+
 | field | value |
 |---|---|
-| **Claim** | On the passage state machine (`PrimitivePassage.PState`, `step`, `replayP`), protected separation `protSep s i j = true` is sufficient for trace stability `TraceStableSep s i j` across every event replay (`protSep_trace_stable`, via `prot_mono`, `sep_preserved`, `protSep_persists`, `protSep_replays`). The converse over all `PState` (and over genesis-reachable `PState`) is false: on a halted state every replay is inert (`replay_halted`), so an unprotected separation is trace-stable (`halted_stable_not_protected`, `Textbook.U62.reachable_halted_stable_not_protected`). On a live unfunded state (`budget = 0`), an unprotected separation is stable over the syntactic fragment `RestrictedTrace` that omits `admitOcc`, `setBudget`, and `setLicense` (`unfunded_restricted_stable_not_protected`), but can be broken under the full grammar once `setBudget` funds a refinement (`Textbook.U62.reachable_unfunded_restricted_but_not_trace_stable`). Whenever a live funded state carries an accepted refinement witness that merges the pair on its separating column, that single step destroys `SepHere` (`separation_breakable`, instantiated at `sUnprot` by `unprotected_separation_unstable`). Whether `TraceStableSep` implies `protSep = true` on all live funded states is open (`openExactStabilityCharacterization : Prop`). On any declared state (`s.obs = some cols`), quiescence (`∀ i j, obstP s i j = false`) holds if and only if every retained protected pair is separated (`quiescent_iff_protected_separated`, `quiescence_is_protected_separation`), making every retained protected pair of a quiescent declared state trace-stable (`quiescent_retained_protected_trace_stable`). |
 | **Mark** | `CONDITIONAL` for `sepP_append`, `sepP_refine`, `prot_mono`, `sep_preserved`, `protSep_persists`, `protSep_replays`, `protSep_trace_stable`, `trace_stable_restricted_stable`, `replay_halted`, `restricted_step_inert_unfunded`, `restricted_replay_inert_unfunded`, `separation_breakable`, `quiescent_iff_protected_separated`, `quiescence_is_protected_separation`, `quiescent_retained_protected_trace_stable`; `REFUTED` for the converse of sufficiency (`halted_stable_not_protected` and `Textbook.U62.reachable_halted_stable_not_protected`); `VERIFIED_FINITE` for `unfunded_restricted_stable_not_protected`, `unprotected_separation_unstable`, and `Textbook.U62.reachable_unfunded_restricted_but_not_trace_stable`; `OPEN` (`ADMITTED` as a `Prop` definition, unproved) for `openExactStabilityCharacterization`. |
 | **Role** | Audit-repaired trace-stability and quiescence analysis on `PrimitivePassage` (`lean4/Derivation/StableContent.lean`, `code/derivation/stable_content.py`), superseding the withdrawn draft claim `CL-PD2-STABLE-CONTENT` with `CL-PD2-TRACE-STABILITY`. |
 | **AuthorityEffect** | `None`. No state fields or transition rules are added to `PrimitivePassage.PState` or `PrimitivePassage.step`. |
@@ -107,6 +110,28 @@ flowchart LR
 | **Axioms** | `[propext, Quot.sound]` on all 18 theorems in `StableContent` and both book theorems in `Textbook.U62`. |
 
 ---
+
+## First pass
+
+Protection records a promise about a pair. An observation records which pairs the current views distinguish.
+
+Protected separation combines the recorded protection with a currently observed distinction. The sufficiency theorem preserves that combination across every event replay in this machine.
+
+A distinction can also survive without being stored as protected. Survival alone does not put a pair into the protection store.
+
+## Detailed claim and formal anchors
+
+On the passage state machine (`PrimitivePassage.PState`, `step`, `replayP`), protected separation `protSep s i j = true` is sufficient for trace stability `TraceStableSep s i j` across every event replay (`protSep_trace_stable`, via `prot_mono`, `sep_preserved`, `protSep_persists`, `protSep_replays`).
+
+The converse over all `PState` (and over genesis-reachable `PState`) is false: on a halted state every replay is inert (`replay_halted`), so an unprotected separation is trace-stable (`halted_stable_not_protected`, `Textbook.U62.reachable_halted_stable_not_protected`).
+
+On a live unfunded state (`budget = 0`), an unprotected separation is stable over the syntactic fragment `RestrictedTrace` that omits `admitOcc`, `setBudget`, and `setLicense` (`unfunded_restricted_stable_not_protected`), but can be broken under the full grammar once `setBudget` funds a refinement (`Textbook.U62.reachable_unfunded_restricted_but_not_trace_stable`).
+
+Whenever a live funded state carries an accepted refinement witness that merges the pair on its separating column, that single step destroys `SepHere` (`separation_breakable`, instantiated at `sUnprot` by `unprotected_separation_unstable`).
+
+Whether `TraceStableSep` implies `protSep = true` on all live funded states is open (`openExactStabilityCharacterization : Prop`).
+
+On any declared state (`s.obs = some cols`), quiescence (`∀ i j, obstP s i j = false`) holds if and only if every retained protected pair is separated (`quiescent_iff_protected_separated`, `quiescence_is_protected_separation`), making every retained protected pair of a quiescent declared state trace-stable (`quiescent_retained_protected_trace_stable`).
 
 ## Question
 

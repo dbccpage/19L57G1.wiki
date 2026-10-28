@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U69`) — Read This First
-> **Core Claim:** 
+> **Core idea:** A witnessed difference records a difference map, a zero test, and a pair whose difference is nonzero. This common interface does not supply every law of an observer or native relation.
 >
-> - **Evidence Status:** `derived`
-> - **Formal Anchor:** see unit
-> - **15-Second Takeaway:** - **The replacement kernel and its realizations**: `WitnessedDiff` satisfies `kernelApart_irrefl`, `kernel_endpoints_ne`, `no_kernel_on_subsingleton`, `toSetting_A`, `toNativeKernel`, `ofSetting_exact` (under `[∀ x y, Decidable (S.r x y)]`), and `ofSetting_ret_irrelevant`. - **Observer-to-kernel pair correspondence and non-uniqueness**: `kernel_from_obs_iff_pair`...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** A witnessed difference records a difference map, a zero test, and a pair whose difference is nonzero. This common interface does not supply every law of an observer or native relation.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67+) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Units 67 and 68 showed that the native difference programme and the arriving observer stratum (`DiffObs`) are incomparable at signature grade in one direction (`d2_not_obs_complement`) and reconstructible in the other (`ObsDescent`). What... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Think of `WitnessedDiff` as a distance or difference table `delta(x, y)` together with a label `Zero(v)` telling which table entries count as zero, plus two pinned rows/columns `(a, b)` where the table... |
-| **3. Result** | `0:07–0:11` | **Established:** - **The replacement kernel and its realizations**: `WitnessedDiff` satisfies `kernelApart_irrefl`, `kernel_endpoints_ne`, `no_kernel_on_subsingleton`, `toSetting_A`, `toNativeKernel`, `ofSetting_exact` (under `[∀ x y, Decidable (S.r x y)]`), and `ofSetting_ret_irrelevant`. - **Observer-to-kernel pair correspondence and non-uniqueness**: `kernel_from_obs_iff_pair`... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - **What `kernel_licenses_entry` does and does not connect**: The module header says "the kernel enters the sealed passage at the pre-retention state." In Lean, `kernel_licenses_entry (K : WitnessedDiff X R)` has type... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Units 67 and 68 showed that the native difference programme and the arriving observer stratum (DiffObs) are incomparable at signature grade in one direction (d2_not_obs_complement) and reconstructible in the other (ObsDescent). |
+| **2. Move** | `0:03–0:07` | **Mechanism:** Read the record as a checklist: a way to compare two items, a test for zero, and one pair that fails that zero test. The record establishes that particular witnessed distinction. |
+| **3. Result** | `0:07–0:11` | **Established:** A witnessed difference records a difference map, a zero test, and a pair whose difference is nonzero. This common interface does not supply every law of an observer or native relation. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** Using `Textbook.U69.boolKernel_deltaOnto` and `Textbook.U69.unitValKernel_not_deltaOnto` as models, explain why every `VHom boolKernel K'` is completely determined by its carrier map `f : Bool → X'`, whereas `VHom unitValKernel boolKernel` admits two distinct morphisms sharing `f = id`. Which specific value in `Nat` lies...
+**Challenge:** Using Textbook.U69.boolKernel_deltaOnto and Textbook.U69.unitValKernel_not_deltaOnto as models, explain why every VHom boolKernel K' is completely determined by its carrier map f : Bool → X', whereas VHom unitValKernel boolKernel admits two distinct morphisms sharing f = id.
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived`):** Because `boolKernel.delta : Bool → Bool → Bool` takes both `false` (at `(false, false)`) and `true` (at `(false, true)`), `boolKernel` satisfies `DeltaOnto` (`Textbook.U69.boolKernel_deltaOnto`). By `vhom_unique_of_onto` (`Textbook.U69.boolKernel_vhom_unique`), any two morphisms `h₁, h₂ : VHom boolKernel K'` with `h₁.f = h₂.f` must agree on every `v : Bool` because `hᵢ.g...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Units 67 and 68 showed that the native difference programme and the arriving observer stratum (`DiffObs`) are incomparable at signature grade in one direction (`d2_not_obs_complement`) and reconstructible in the other (`ObsDescent`). What... |
-| **2. The Move (`15–30s`)** | Think of `WitnessedDiff` as a distance or difference table `delta(x, y)` together with a label `Zero(v)` telling which table entries count as zero, plus two pinned rows/columns `(a, b)` where the table... |
-| **3. What Holds (`30–45s`)** | - **The replacement kernel and its realizations**: `WitnessedDiff` satisfies `kernelApart_irrefl`, `kernel_endpoints_ne`, `no_kernel_on_subsingleton`, `toSetting_A`, `toNativeKernel`, `ofSetting_exact` (under `[∀ x y, Decidable (S.r x y)]`), and `ofSetting_ret_irrelevant`. - **Observer-to-kernel pair correspondence and non-uniqueness**: `kernel_from_obs_iff_pair`... |
-| **4. Where It Stops (`45–60s`)** | - **What `kernel_licenses_entry` does and does not connect**: The module header says "the kernel enters the sealed passage at the pre-retention state." In Lean, `kernel_licenses_entry (K : WitnessedDiff X R)` has type... |
+| **1. The Question (`0–15s`)** | Units 67 and 68 showed that the native difference programme and the arriving observer stratum (DiffObs) are incomparable at signature grade in one direction (d2_not_obs_complement) and reconstructible in the other (ObsDescent). |
+| **2. The Move (`15–30s`)** | Read the record as a checklist: a way to compare two items, a test for zero, and one pair that fails that zero test. The record establishes that particular witnessed distinction. |
+| **3. What Holds (`30–45s`)** | A witnessed difference records a difference map, a zero test, and a pair whose difference is nonzero. This common interface does not supply every law of an observer or native relation. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U69)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U69)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - **The replacement kernel and its realizations**: `WitnessedDiff` satisfies `kernelApart_irrefl`, `kernel_endpoints_ne`, `no_kernel_on_subsingleton`, `toSetting_A`, `toNativeKernel`, `ofSetting_exact` (under `[∀ x y, Decidable (S.r x y)]`), and `ofSetting_ret_irrelevant`. - **Observer-to-kernel pair correspondence and non-uniqueness**: `kernel_from_obs_iff_pair`...
-2. **What it does not support:** - **What `kernel_licenses_entry` does and does not connect**: The module header says "the kernel enters the sealed passage at the pre-retention state." In Lean, `kernel_licenses_entry (K : WitnessedDiff X R)` has type...
-3. **Narrowest defensible claim:**  (Status: `derived`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 70 ▶](textbook_u70_can_a_pair_be_chosen_in_a_way_every_relabelling_respects) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** A witnessed difference records a difference map, a zero test, and a pair whose difference is nonzero. This common interface does not supply every law of an observer or native relation.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 70 ▶](textbook_u70_can_a_pair_be_chosen_in_a_way_every_relabelling_respects) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 
@@ -97,7 +99,19 @@ flowchart LR
 
 # Unit 69: The Common Kernel of a Witnessed Difference
 
-**Claim**: `CL-PD2-CONTACT-KERNEL`, `CL-PD2-CONTACT-COUNTERMODELS`, `CL-PD2-CONTACT-ENTRY` (`FROZEN` / `VERIFIED_FINITE` / `CONDITIONAL` / `REFUTED` / `OPEN`) — `lean4/Derivation/ContactKernel.lean`, `code/run_primitive_contact.py`, `artifacts/primitive_contact.json`  
+**Claim.** A witnessed difference records a difference map, a zero test, and a pair whose difference is nonzero. This common interface does not supply every law of an observer or native relation.
+
+## First pass
+
+Read the record as a checklist: a way to compare two items, a test for zero, and one pair that fails that zero test.
+
+The record establishes that particular witnessed distinction. Symmetry, transitivity, and other stronger laws must be supplied separately.
+
+The lesson compares constructions into this common interface. Sharing the interface does not make the source constructions identical.
+
+## Detailed claim and formal anchors
+
+`CL-PD2-CONTACT-KERNEL`, `CL-PD2-CONTACT-COUNTERMODELS`, `CL-PD2-CONTACT-ENTRY` (`FROZEN` / `VERIFIED_FINITE` / `CONDITIONAL` / `REFUTED` / `OPEN`) — `lean4/Derivation/ContactKernel.lean`, `code/run_primitive_contact.py`, `artifacts/primitive_contact.json`
 **Prerequisites**: Unit 44 (`DiffInterface`: `DiffObs`, `ZeroRel`), Unit 51 (`PrimitiveCore`: `Setting`, candidates `W`–`F`, `Cotrans`, `Located`, `located_of_decidable`, `imp_a_d`, `e_empty_iff_d`), Unit 52 (`PrimitiveCats`: `PtdRel`, `Hom`, `Initial`, `d2Obj`, `d2_initial`, `d2_map_injective`, `SymObj`, `IrreflObj`), Unit 53 (`PrimitiveContact`: `NativeKernel`), Unit 54 (`PrimitivePassage`: `preRetained`, `inducedSetting`, `obstP`, `kernel_enters_preretained`, `obst_requires_observation`), Unit 56 (`Apartness`: `triSymRel`, `symm_without_cotrans_breaks_trans`), Unit 67 (`ObsDescent`: `collapseAllObs`), Unit 68 (`ContactBridge`: `obsApart`)
 
 ## Question

@@ -2,11 +2,27 @@
 
 ## Declared grammar
 
-A delta is a canonically sorted tuple of `NewDatum`, `NewForm(arity)`, `NewInst(form, args)`, or `NewRuleAll(form)` items. Forms and data introduced in the same delta are available at the appropriate admission positions. `delta_events` converts this proposal into events; it does not mean evaluation alone has admitted it.
+A **delta** is a proposed batch of additions. It may introduce a datum,
+a form, an instance, or a uniform rule. For example, a new unary form
+and one instance can provide a test that separates two previously
+collapsed data.
+
+The implementation stores the batch as a canonically sorted tuple of
+`NewDatum`, `NewForm(arity)`, `NewInst(form, args)`, or `NewRuleAll(form)`
+items. Forms and data introduced in the same delta are available at the
+appropriate admission positions.
+
+`delta_events` turns the proposal into an event sequence. Evaluating a
+proposal does not execute that sequence or admit the proposed items.
 
 `Bounds(max_items=2, max_arity=2)` declares the default candidate search space. A valid response must separate the requested target and satisfy every prior imposed requirement after replay. The search does not define correctness by an external score.
 
 ## Measures
+
+First count the additions. If two successful proposals have the same
+item count, `mu1` keeps the tie. `mu2` then compares the sum of the new
+forms' arities: fewer total argument slots win among equal item counts.
+This second preference is declared separately.
 
 | Measure | Order | Consequence |
 | --- | --- | --- |

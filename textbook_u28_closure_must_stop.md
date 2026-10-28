@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U28`) — Read This First
-> **Core Claim:** A run whose measure strictly increases every round and never exceeds `B` has at most `B + 1` states (`strict_bounded_length`). The demands of a regime with `n` data are the pairs `i < j < n`, and there are exactly `n(n-1)/2` of them, stated without division as `2 * length = n * (n - 1)` (`allPairs_length`). So a run in which every round adds one demand over a fixed set of `n` data makes at most `n(n-1)/2` rounds (`no_supply_round_bound`). **Status:** derived for the two counting laws; conditional for the round bound, whose hypotheses are about an arbitrary measure. The connection to Genesis's own rounds is proved later, under the declared round shape, in `Rounds.lean` (Unit 34).
+> **Core idea:** A run whose measure strictly increases every round and never exceeds B has at most B + 1 states (strict_bounded_length).
 >
-> - **Evidence Status:** `derived for the`
-> - **Formal Anchor:** `Derivation.index_le_strict_mono` (`lean4/Derivation/Counting.lean`
-> - **15-Second Takeaway:** - A strictly climbing measure dominates its index, and a climbing, bounded measure bounds the run length by `B + 1` (Genesis, derived). - There are exactly `n(n-1)/2` demands available over `n`...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** A run whose measure strictly increases every round and never exceeds B has at most B + 1 states (strict_bounded_length).
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act IV · Quotients, Pair Counting & Transport (Units 27–36) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act03_quotients_counting_transport.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act03_quotients_counting_transport.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Genesis's engine answers a separation demand, then looks for the next collapsed pair and demands that one too. With the supply move switched off, so that no new datum ever arrives from... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** A counter that must go up every step and has a ceiling cannot be stepped more times than the ceiling allows. That is the whole of the termination law, and it is... |
-| **3. Result** | `0:07–0:11` | **Established:** - A strictly climbing measure dominates its index, and a climbing, bounded measure bounds the run length by `B + 1` (Genesis, derived). - There are exactly `n(n-1)/2` demands available over `n`... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - In this module: that Genesis's closed rounds have a climbing, bounded measure. `no_supply_round_bound` assumes it. `Rounds.lean` shows in this model it under the declared round shape (`round_reqs_succ`, `round_data_eq`, `closedRun_round_bound_from_empty`, Unit 34)... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Genesis's engine answers a separation demand, then looks for the next collapsed pair and demands that one too. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** A counter that must go up every step and has a ceiling cannot be stepped more times than the ceiling allows. |
+| **3. Result** | `0:07–0:11` | **Established:** A run whose measure strictly increases every round and never exceeds B has at most B + 1 states (strict_bounded_length). |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** Why does Genesis state the pair count as `2 * (allPairs n).length = n * (n - 1)` rather than `(allPairs n).length = n * (n - 1) / 2`? Check both forms for `n = 5`.
+**Challenge:** Why does Genesis state the pair count as 2 * (allPairs n).length = n * (n 1) rather than (allPairs n).length = n * (n - 1) / 2? Check both forms for n = 5.
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived for the`):** In `Nat`, division rounds down, so `n * (n - 1) / 2` equals the pair count only because `n (n - 1)` is even, and a proof by that route would have to establish the parity first. The multiplicative form carries the same content and needs only...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Genesis's engine answers a separation demand, then looks for the next collapsed pair and demands that one too. With the supply move switched off, so that no new datum ever arrives from... |
-| **2. The Move (`15–30s`)** | A counter that must go up every step and has a ceiling cannot be stepped more times than the ceiling allows. That is the whole of the termination law, and it is... |
-| **3. What Holds (`30–45s`)** | - A strictly climbing measure dominates its index, and a climbing, bounded measure bounds the run length by `B + 1` (Genesis, derived). - There are exactly `n(n-1)/2` demands available over `n`... |
-| **4. Where It Stops (`45–60s`)** | - In this module: that Genesis's closed rounds have a climbing, bounded measure. `no_supply_round_bound` assumes it. `Rounds.lean` shows in this model it under the declared round shape (`round_reqs_succ`, `round_data_eq`, `closedRun_round_bound_from_empty`, Unit 34)... |
+| **1. The Question (`0–15s`)** | Genesis's engine answers a separation demand, then looks for the next collapsed pair and demands that one too. |
+| **2. The Move (`15–30s`)** | A counter that must go up every step and has a ceiling cannot be stepped more times than the ceiling allows. |
+| **3. What Holds (`30–45s`)** | A run whose measure strictly increases every round and never exceeds B has at most B + 1 states (strict_bounded_length). |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U28)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived for the"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U28)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - A strictly climbing measure dominates its index, and a climbing, bounded measure bounds the run length by `B + 1` (Genesis, derived). - There are exactly `n(n-1)/2` demands available over `n`...
-2. **What it does not support:** - In this module: that Genesis's closed rounds have a climbing, bounded measure. `no_supply_round_bound` assumes it. `Rounds.lean` shows in this model it under the declared round shape (`round_reqs_succ`, `round_data_eq`, `closedRun_round_bound_from_empty`, Unit 34)...
-3. **Narrowest defensible claim:** A run whose measure strictly increases every round and never exceeds `B` has at most `B + 1` states (`strict_bounded_length`). The demands of a regime with `n` data are the pairs `i < j < n`, and there are exactly `n(n-1)/2` of them, stated without division as `2 * length = n * (n - 1)` (`allPairs_length`). So a run in which every round adds one demand over a fixed set of `n` data makes at most `n(n-1)/2` rounds (`no_supply_round_bound`). **Status:** derived for the two counting laws; conditional for the round bound, whose hypotheses are about an arbitrary measure. The connection to Genesis's own rounds is proved later, under the declared round shape, in `Rounds.lean` (Unit 34). (Status: `derived for the`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 29 ▶](textbook_u29_renaming_changes_nothing_seen) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** A run whose measure strictly increases every round and never exceeds B has at most B + 1 states (strict_bounded_length).
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 29 ▶](textbook_u29_renaming_changes_nothing_seen) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

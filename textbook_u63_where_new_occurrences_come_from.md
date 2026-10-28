@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U63`) — Read This First
-> **Core Claim:** On the nine-field primitive-passage ledger `PState`, every block emitted by the internal controller `nextFamilyP` is either a single same-level repair `[.refineCol v p]` or a funded column creation `[.setBudget 1, .addCol c]` whose newly mentioned positions lie strictly below `s.occ.length`, and replaying any finite trace over the internal fragment `IsInternal` (or over `IsResponseEvent`) leaves the four graph stores (`occ`, `asserted`, `wit`, `prot`) untouched; by contrast, the attached-continuation block `Attachment.upBlock s p` grows `occ`, `asserted`, `wit`, and `prot` by one entry each when replayed from a live store-bounded state with `p < s.occ.length`, packaged as an inert `ProposalRecord` whose family transports under renaming, retains equal-cost non-isomorphic branches on `tri`, and whose carrier-growth demand is not forced by internal pair obstruction (`GraphGenesis.graph_growth_is_supplied`, `GraphGenesis.nextFamilyP_block_fixes_graph`, `GraphGenesis.internal_family_cannot_grow_carrier`, `GraphGenesis.proposal_confers_no_execution`, `GraphGenesis.upProposal_executes`, `GraphGenesis.proposal_transports`, `GraphGenesis.proposal_family_retains_ties`, `GraphGenesis.obstruction_resolved_in_carrier`, `GraphGenesis.family_never_grows_carrier`, `GraphGenesis.growth_demand_not_obstruction_consequence`).
+> **Core idea:** The declared internal response fragment leaves the graph stores fixed. The separately supplied attachment block grows those stores under its execution hypotheses.
 >
-> - **Evidence Status:** `FROZEN (the field-invariance theorems, the `nextFamilyP` graph-fixing theorem, the `ProposalRecord` packaging of `upBlock`, the renaming transport theorem, the tie witness on `tri`, and the separation of carrier growth from internal obstruction); ADMITTED (the predicates `MentionsOnlyExisting`, `IsInternal`, `IsResponseEvent`, `GraphStoresFixed`, and the structure `ProposalRecord` with its unconstrained `.cost : Nat` field); VERIFIED_FINITE (`artifacts/graph_genesis.json`); OPEN (whether any response family other than the fixed `nextFamilyP` could grow the carrier)`
-> - **Formal Anchor:** `lean4/Derivation/GraphGenesis.lean` lines 59–720
-> - **15-Second Takeaway:** - **Exact internal and response event classifications (`IsInternal_exact`, `internal_is_response`):** `IsInternal` holds on `.refineCol`, `.addCol`, `.declareObs`, `.refuse` and is `false` on the other 7 constructors; `IsResponseEvent` adds `.setBudget`. - **`nextFamilyP` emits only response...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** The declared internal response fragment leaves the graph stores fixed. The separately supplied attachment block grows those stores under its execution hypotheses.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act IX · Carrier Attachment, Boundary d² = 0, Compression & Profiles (Units 59–64) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act08_attachment_ladder_compression.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act08_attachment_ladder_compression.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 54 gave the nine-field primitive-passage ledger `PState` and its internal response family `nextFamilyP : PState → List (List PEvent)`, while Unit 59 gave the attached-continuation block `Attachment.upBlock s p : List... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Think of the ledger `PState` as having four columns that record the objects in the room and their declared links (`occ`, `asserted`, `wit`, `prot`), alongside two columns that record how the room... |
-| **3. Result** | `0:07–0:11` | **Established:** - **Exact internal and response event classifications (`IsInternal_exact`, `internal_is_response`):** `IsInternal` holds on `.refineCol`, `.addCol`, `.declareObs`, `.refuse` and is `false` on the other 7 constructors; `IsResponseEvent` adds `.setBudget`. - **`nextFamilyP` emits only response... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - **No link to `Basic.lean` (`Regime`, `Event`, `replayE`):** `GraphGenesis.lean` works exclusively on `PrimitivePassage.PState` and `PEvent`. - **`obs` and `budget` movement is not asserted by `refineCol_only_obs` or `addCol_only_obs`:** Those theorems prove that the... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** Track the occurrence list and edge stores separately from the observation columns. An internal observation repair can change the columns while leaving the graph unchanged. |
+| **3. Result** | `0:07–0:11` | **Established:** The declared internal response fragment leaves the graph stores fixed. The separately supplied attachment block grows those stores under its execution hypotheses. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** Consider the concrete witness state `blindPair` (`occ = [0, 1]`, `asserted = [(0, 1)]`, `wit = [(0, 1)]`, `prot = [(0, 1)]`, `obs = some []`, `budget = 0`, `licensed = true`, `refusals = []`, `halted = false`). 1. Verify that all...
+**Challenge:** Consider the concrete witness state blindPair (occ = [0, 1], asserted = [(0, 1)], wit = [(0, 1)], prot = [(0, 1)], obs = some [], budget = 0, licensed = true, refusals = [], halted = false).
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`FROZEN (the field-invariance theorems, the `nextFamilyP` graph-fixing theorem, the `ProposalRecord` packaging of `upBlock`, the renaming transport theorem, the tie witness on `tri`, and the separation of carrier growth from internal obstruction); ADMITTED (the predicates `MentionsOnlyExisting`, `IsInternal`, `IsResponseEvent`, `GraphStoresFixed`, and the structure `ProposalRecord` with its unconstrained `.cost : Nat` field); VERIFIED_FINITE (`artifacts/graph_genesis.json`); OPEN (whether any response family other than the fixed `nextFamilyP` could grow the carrier)`):** 1. **Four obstruction conditions at `blindPair`:** - `(0, 1) ∈ blindPair.wit` is `true`, `(0, 1) ∈ blindPair.prot` is `true`, `blindPair.obs = some []` is declared, and `sepP [] 0 1 = false`. Hence `obstP blindPair 0 1 = true`. 2. **Blocks in `nextFamilyP blindPair` and replay of `b₀`:**...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 54 gave the nine-field primitive-passage ledger `PState` and its internal response family `nextFamilyP : PState → List (List PEvent)`, while Unit 59 gave the attached-continuation block `Attachment.upBlock s p : List... |
-| **2. The Move (`15–30s`)** | Think of the ledger `PState` as having four columns that record the objects in the room and their declared links (`occ`, `asserted`, `wit`, `prot`), alongside two columns that record how the room... |
-| **3. What Holds (`30–45s`)** | - **Exact internal and response event classifications (`IsInternal_exact`, `internal_is_response`):** `IsInternal` holds on `.refineCol`, `.addCol`, `.declareObs`, `.refuse` and is `false` on the other 7 constructors; `IsResponseEvent` adds `.setBudget`. - **`nextFamilyP` emits only response... |
-| **4. Where It Stops (`45–60s`)** | - **No link to `Basic.lean` (`Regime`, `Event`, `replayE`):** `GraphGenesis.lean` works exclusively on `PrimitivePassage.PState` and `PEvent`. - **`obs` and `budget` movement is not asserted by `refineCol_only_obs` or `addCol_only_obs`:** Those theorems prove that the... |
+| **1. The Question (`0–15s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. The Move (`15–30s`)** | Track the occurrence list and edge stores separately from the observation columns. An internal observation repair can change the columns while leaving the graph unchanged. |
+| **3. What Holds (`30–45s`)** | The declared internal response fragment leaves the graph stores fixed. The separately supplied attachment block grows those stores under its execution hypotheses. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U63)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: FROZEN (the field-invariance"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U63)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - **Exact internal and response event classifications (`IsInternal_exact`, `internal_is_response`):** `IsInternal` holds on `.refineCol`, `.addCol`, `.declareObs`, `.refuse` and is `false` on the other 7 constructors; `IsResponseEvent` adds `.setBudget`. - **`nextFamilyP` emits only response...
-2. **What it does not support:** - **No link to `Basic.lean` (`Regime`, `Event`, `replayE`):** `GraphGenesis.lean` works exclusively on `PrimitivePassage.PState` and `PEvent`. - **`obs` and `budget` movement is not asserted by `refineCol_only_obs` or `addCol_only_obs`:** Those theorems prove that the...
-3. **Narrowest defensible claim:** On the nine-field primitive-passage ledger `PState`, every block emitted by the internal controller `nextFamilyP` is either a single same-level repair `[.refineCol v p]` or a funded column creation `[.setBudget 1, .addCol c]` whose newly mentioned positions lie strictly below `s.occ.length`, and replaying any finite trace over the internal fragment `IsInternal` (or over `IsResponseEvent`) leaves the four graph stores (`occ`, `asserted`, `wit`, `prot`) untouched; by contrast, the attached-continuation block `Attachment.upBlock s p` grows `occ`, `asserted`, `wit`, and `prot` by one entry each when replayed from a live store-bounded state with `p < s.occ.length`, packaged as an inert `ProposalRecord` whose family transports under renaming, retains equal-cost non-isomorphic branches on `tri`, and whose carrier-growth demand is not forced by internal pair obstruction (`GraphGenesis.graph_growth_is_supplied`, `GraphGenesis.nextFamilyP_block_fixes_graph`, `GraphGenesis.internal_family_cannot_grow_carrier`, `GraphGenesis.proposal_confers_no_execution`, `GraphGenesis.upProposal_executes`, `GraphGenesis.proposal_transports`, `GraphGenesis.proposal_family_retains_ties`, `GraphGenesis.obstruction_resolved_in_carrier`, `GraphGenesis.family_never_grows_carrier`, `GraphGenesis.growth_demand_not_obstruction_consequence`). (Status: `FROZEN (the field-invariance theorems, the `nextFamilyP` graph-fixing theorem, the `ProposalRecord` packaging of `upBlock`, the renaming transport theorem, the tie witness on `tri`, and the separation of carrier growth from internal obstruction); ADMITTED (the predicates `MentionsOnlyExisting`, `IsInternal`, `IsResponseEvent`, `GraphStoresFixed`, and the structure `ProposalRecord` with its unconstrained `.cost : Nat` field); VERIFIED_FINITE (`artifacts/graph_genesis.json`); OPEN (whether any response family other than the fixed `nextFamilyP` could grow the carrier)`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 64 ▶](textbook_u64_a_profile_without_division) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** The declared internal response fragment leaves the graph stores fixed. The separately supplied attachment block grows those stores under its execution hypotheses.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 64 ▶](textbook_u64_a_profile_without_division) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 
@@ -97,13 +99,24 @@ flowchart LR
 
 # Unit 63. Where new occurrences come from
 
-**Claim.** On the nine-field primitive-passage ledger `PState`, every block emitted by the internal controller `nextFamilyP` is either a single same-level repair `[.refineCol v p]` or a funded column creation `[.setBudget 1, .addCol c]` whose newly mentioned positions lie strictly below `s.occ.length`, and replaying any finite trace over the internal fragment `IsInternal` (or over `IsResponseEvent`) leaves the four graph stores (`occ`, `asserted`, `wit`, `prot`) untouched; by contrast, the attached-continuation block `Attachment.upBlock s p` grows `occ`, `asserted`, `wit`, and `prot` by one entry each when replayed from a live store-bounded state with `p < s.occ.length`, packaged as an inert `ProposalRecord` whose family transports under renaming, retains equal-cost non-isomorphic branches on `tri`, and whose carrier-growth demand is not forced by internal pair obstruction (`GraphGenesis.graph_growth_is_supplied`, `GraphGenesis.nextFamilyP_block_fixes_graph`, `GraphGenesis.internal_family_cannot_grow_carrier`, `GraphGenesis.proposal_confers_no_execution`, `GraphGenesis.upProposal_executes`, `GraphGenesis.proposal_transports`, `GraphGenesis.proposal_family_retains_ties`, `GraphGenesis.obstruction_resolved_in_carrier`, `GraphGenesis.family_never_grows_carrier`, `GraphGenesis.growth_demand_not_obstruction_consequence`).
+**Claim.** The declared internal response fragment leaves the graph stores fixed. The separately supplied attachment block grows those stores under its execution hypotheses.
+
 **Status:** FROZEN (the field-invariance theorems, the `nextFamilyP` graph-fixing theorem, the `ProposalRecord` packaging of `upBlock`, the renaming transport theorem, the tie witness on `tri`, and the separation of carrier growth from internal obstruction); ADMITTED (the predicates `MentionsOnlyExisting`, `IsInternal`, `IsResponseEvent`, `GraphStoresFixed`, and the structure `ProposalRecord` with its unconstrained `.cost : Nat` field); VERIFIED_FINITE (`artifacts/graph_genesis.json`); OPEN (whether any response family other than the fixed `nextFamilyP` could grow the carrier).
 **Lean:** `lean4/Derivation/GraphGenesis.lean` lines 59–720.
 **Axioms:** `propext`, `Quot.sound` on 26 of 28 public theorem reports; `none` on `GraphGenesis.IsInternal_exact` and `GraphGenesis.internal_is_response` (`artifacts/lean_axioms.txt` lines 793–820).
 **Depends on:** Unit 54 (`PrimitivePassage.PState`, `PEvent`, `step`, `replayP`, `obstP`, `sepP`, `nextFamilyP`, `extensionProposals`, `repairFamily`, `nextFamilyP_nonempty`, `extension_always_available`, `extension_resolves`, `obst_requires_observation`), Unit 55 (`HigherStructure.pstep_budget`), Unit 59 (`Attachment.upFamily`, `upBlock`, `up_iff_legal`, `up_executes`, `halted_up_inert`, `act_up_comm`, `treeAt`, `WFStores`).
 
 ---
+
+## First pass
+
+Track the occurrence list and edge stores separately from the observation columns. An internal observation repair can change the columns while leaving the graph unchanged.
+
+Growing the graph requires the supplied attachment construction. Packaging it as a proposal does not grant execution or make its growth demand follow from an internal pair obstruction.
+
+## Detailed claim and formal anchors
+
+On the nine-field primitive-passage ledger `PState`, every block emitted by the internal controller `nextFamilyP` is either a single same-level repair `[.refineCol v p]` or a funded column creation `[.setBudget 1, .addCol c]` whose newly mentioned positions lie strictly below `s.occ.length`, and replaying any finite trace over the internal fragment `IsInternal` (or over `IsResponseEvent`) leaves the four graph stores (`occ`, `asserted`, `wit`, `prot`) untouched; by contrast, the attached-continuation block `Attachment.upBlock s p` grows `occ`, `asserted`, `wit`, and `prot` by one entry each when replayed from a live store-bounded state with `p < s.occ.length`, packaged as an inert `ProposalRecord` whose family transports under renaming, retains equal-cost non-isomorphic branches on `tri`, and whose carrier-growth demand is not forced by internal pair obstruction (`GraphGenesis.graph_growth_is_supplied`, `GraphGenesis.nextFamilyP_block_fixes_graph`, `GraphGenesis.internal_family_cannot_grow_carrier`, `GraphGenesis.proposal_confers_no_execution`, `GraphGenesis.upProposal_executes`, `GraphGenesis.proposal_transports`, `GraphGenesis.proposal_family_retains_ties`, `GraphGenesis.obstruction_resolved_in_carrier`, `GraphGenesis.family_never_grows_carrier`, `GraphGenesis.growth_demand_not_obstruction_consequence`).
 
 ## Question
 

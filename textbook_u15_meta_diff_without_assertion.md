@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U15`) — Read This First
-> **Core Claim:** Metatheoretic inequality does not bring an asserted difference with it: on the two-element carrier `Bool`, the empty relation asserts nothing about `(false, true)`, and yet `false ≠ true`. So A3 does not imply A1. A difference that exists outside the object language is not thereby admitted inside it. **Status:** derived (a countermodel proved in Lean).
+> **Core idea:** Metatheoretic inequality does not bring an asserted difference with it: on the two-element carrier Bool, the empty relation asserts nothing about (false, true), and yet false ≠ true. So A3 does not imply A1.
 >
-> - **Evidence Status:** `derived (a countermodel proved in Lean)`
-> - **Formal Anchor:** `PrimDiff.meta_diff_without_assertion`
-> - **15-Second Takeaway:** - A3 does not imply A1: on `Bool`, the empty relation has `false ≠ true` without `r false true` (Genesis, derived, axiom-free). - The same on any type at any two distinct...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** Metatheoretic inequality does not bring an asserted difference with it: on the two-element carrier Bool, the empty relation asserts nothing about (false, true), and yet false ≠ true. So A3 does not imply A1.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act II · Token Erasure & Observational Collapse (Units 05–16) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act01_tokens_erasure_collapse.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act01_tokens_erasure_collapse.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 14 showed that A3 is the metatheory's `≠`. The metatheory can tell `false` from `true`. Does that fact, by itself, put a difference *into* a relation on `Bool`? If it did... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** You, outside, can see that two marks on the page are two. The page says nothing. Seeing is not writing. Unless a sentence asserting the difference is admitted, the system holds no... |
-| **3. Result** | `0:07–0:11` | **Established:** - A3 does not imply A1: on `Bool`, the empty relation has `false ≠ true` without `r false true` (Genesis, derived, axiom-free). - The same on any type at any two distinct... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - That A1 does not imply A3. That is the other countermodel, the one-point self-difference `selfdiff_consistent` (Unit 23). Together the two give the paper's orthogonality; this unit alone gives one direction. -... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 14 showed that A3 is the metatheory's ≠. The metatheory can tell false from true. Does that fact, by itself, put a difference *into* a relation on Bool? |
+| **2. Move** | `0:03–0:07` | **Mechanism:** You, outside, can see that two marks on the page are two. The page says nothing. Seeing is not writing. |
+| **3. Result** | `0:07–0:11` | **Established:** Metatheoretic inequality does not bring an asserted difference with it: on the two-element carrier Bool, the empty relation asserts nothing about (false, true), and yet false ≠ true. So A3 does not imply A1. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** Take the carrier `Fin 3` and the relation that asserts exactly the pair `(0, 2)`. At the designated pair `(0, 1)`: does A3 hold? A1? Is the relation irreflexive? Now at the designated pair `(0, 2)`: which of A1, A1i, A3 hold?...
+**Challenge:** Take the carrier Fin 3 and the relation that asserts exactly the pair (0, 2). At the designated pair (0, 1): does A3 hold? A1? Is the relation irreflexive? Now at the designated pair (0, 2): which of A1, A1i, A3 hold?
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived (a countermodel proved in Lean)`):** At `(0, 1)`: A3 holds (`0 ≠ 1`); A1 fails (`(0, 1)` is not asserted); the relation is irreflexive (its only pair is off the diagonal). So this is again A3 without A1, this unit's direction, now with a non-empty relation. At `(0, 2)`: A1 holds, the relation...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 14 showed that A3 is the metatheory's `≠`. The metatheory can tell `false` from `true`. Does that fact, by itself, put a difference *into* a relation on `Bool`? If it did... |
-| **2. The Move (`15–30s`)** | You, outside, can see that two marks on the page are two. The page says nothing. Seeing is not writing. Unless a sentence asserting the difference is admitted, the system holds no... |
-| **3. What Holds (`30–45s`)** | - A3 does not imply A1: on `Bool`, the empty relation has `false ≠ true` without `r false true` (Genesis, derived, axiom-free). - The same on any type at any two distinct... |
-| **4. Where It Stops (`45–60s`)** | - That A1 does not imply A3. That is the other countermodel, the one-point self-difference `selfdiff_consistent` (Unit 23). Together the two give the paper's orthogonality; this unit alone gives one direction. -... |
+| **1. The Question (`0–15s`)** | Unit 14 showed that A3 is the metatheory's ≠. The metatheory can tell false from true. Does that fact, by itself, put a difference *into* a relation on Bool? |
+| **2. The Move (`15–30s`)** | You, outside, can see that two marks on the page are two. The page says nothing. Seeing is not writing. |
+| **3. What Holds (`30–45s`)** | Metatheoretic inequality does not bring an asserted difference with it: on the two-element carrier Bool, the empty relation asserts nothing about (false, true), and yet false ≠ true. So A3 does not imply A1. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U15)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived (a countermodel prov"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U15)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - A3 does not imply A1: on `Bool`, the empty relation has `false ≠ true` without `r false true` (Genesis, derived, axiom-free). - The same on any type at any two distinct...
-2. **What it does not support:** - That A1 does not imply A3. That is the other countermodel, the one-point self-difference `selfdiff_consistent` (Unit 23). Together the two give the paper's orthogonality; this unit alone gives one direction. -...
-3. **Narrowest defensible claim:** Metatheoretic inequality does not bring an asserted difference with it: on the two-element carrier `Bool`, the empty relation asserts nothing about `(false, true)`, and yet `false ≠ true`. So A3 does not imply A1. A difference that exists outside the object language is not thereby admitted inside it. **Status:** derived (a countermodel proved in Lean). (Status: `derived (a countermodel proved in Lean)`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 16 ▶](textbook_u16_demand_not_met) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** Metatheoretic inequality does not bring an asserted difference with it: on the two-element carrier Bool, the empty relation asserts nothing about (false, true), and yet false ≠ true. So A3 does not imply A1.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 16 ▶](textbook_u16_demand_not_met) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

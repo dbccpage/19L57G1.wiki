@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`I12`) — Read This First
-> **Core Claim:** When an adaptive protocol `π : Transcript → Option (Nat × Nat)` probes an actor `p : Nat → Nat` by asking whether `p x = p y`, the resulting transcript `run π p k` has at most `k` entries, is consistent with `p`, and is identical for any two actors `p, p'` that give the same boolean answer `decide (p x = p y)` on every asked pair (`run_congr`). Moreover, on any finite carrier `D`, tabulating every member of an institution `Q` into a finite list of pairs `encode D Q : List (List (Nat × Nat))` and decoding back via `decode` preserves signatures, the canonical representative `pQ D Q`, knowledge of every question, and information (`encoding_faithful`); and knowing any `q : Nat → Nat` is equivalent to knowing its canonical representative `pQ D [q] : D → D` (`knows_iff_knows_pQ`).
+> **Core idea:** Read the complete statement below for its definitions, hypotheses, and scope.
 >
-> - **Evidence Status:** `derived (probe grammar admitted; `run_congr` and table fidelity`
-> - **Formal Anchor:** `Acquisition.Transcript`, `Acquisition.Protocol`,
-> - **15-Second Takeaway:** It shows that an adaptive protocol `π` running for `k` steps produces a consistent transcript of length at most `k`, and cannot distinguish two actors `p` and `p'` that agree on every...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** Read the complete statement below for its definitions, hypotheses, and scope.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Part 2 · Act XII · Discovery Tax n(n-1)/2, Uncollapse & Verdict Boundary (Institutions 12+) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act11_probing_uncollapse_verdict.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act11_probing_uncollapse_verdict.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 00 (`SigEq`), Unit 01 (`pQ`, `pQ_spec`, `pQ_exact`), Unit 02 (`Knows`, `knows_iff_determined`, `knows_iff_sigList`), and Unit 03 (`sigList`, `sigEq_iff_sigList`, `information`, `classCount`). ### 1. Transcripts, adaptive protocols, and `run` ```lean -- Lean (research), research/actor_institution/lean/ResearchActorInstitution/Acquisition.lean... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** **Step 1. `run_length_le` and `run_consistent` by induction on `k`.** At `k = 0`, `run π p 0 = []` has length `0 ≤ 0` and vacuously satisfies `Consistent`. At `k + 1`... |
-| **3. Result** | `0:07–0:11` | **Established:** It shows that an adaptive protocol `π` running for `k` steps produces a consistent transcript of length at most `k`, and cannot distinguish two actors `p` and `p'` that agree on every... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `Protocol` (`Transcript → Option (Nat × Nat)`) | `run` | metatheory function choosing the next probe from... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 00 (SigEq), Unit 01 (pQ, pQ_spec, pQ_exact), Unit 02 (Knows, knows_iff_determined, knows_iff_sigList), and Unit 03 (sigList, sigEq_iff_sigList, information, classCount). ### 1. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** **Step 1. run_length_le and run_consistent by induction on k.** At k = 0, run π p 0 = [] has length 0 ≤ 0 and vacuously satisfies Consistent. |
+| **3. Result** | `0:07–0:11` | **Established:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -41,27 +43,27 @@
 **Challenge:** Before reading the proof of `I12`, ask: does `Unit 12. Probing an actor, and finite question tables` follow from the mark ⟨⟩ alone, or does it depend on the admitted representation and hypotheses listed below?
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived (probe grammar admitted; `run_congr` and table fidelity`):** When an adaptive protocol `π : Transcript → Option (Nat × Nat)` probes an actor `p : Nat → Nat` by asking whether `p x = p y`, the resulting transcript `run π p k` has at most `k` entries, is consistent with `p`, and is identical for any two actors `p, p'` that give the same boolean answer `decide (p x = p y)` on every asked pair (`run_congr`). Moreover, on any finite carrier `D`, tabulating every member of an institution `Q` into a finite list of pairs `encode D Q : List (List (Nat × Nat))` and decoding back via `decode` preserves signatures, the canonical representative `pQ D Q`, knowledge of every question, and information (`encoding_faithful`); and knowing any `q : Nat → Nat` is equivalent to knowing its canonical representative `pQ D [q] : D → D` (`knows_iff_knows_pQ`). — Status: **derived (probe grammar admitted; `run_congr` and table fidelity**. In Genesis, every derived step holds relative to the explicitly admitted definitions and carries zero authority over the physical universe.
+> **Answer guide:** Check the complete claim and classification below. A definition is an admission; a theorem depends on its stated hypotheses.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 00 (`SigEq`), Unit 01 (`pQ`, `pQ_spec`, `pQ_exact`), Unit 02 (`Knows`, `knows_iff_determined`, `knows_iff_sigList`), and Unit 03 (`sigList`, `sigEq_iff_sigList`, `information`, `classCount`). ### 1. Transcripts, adaptive protocols, and `run` ```lean -- Lean (research), research/actor_institution/lean/ResearchActorInstitution/Acquisition.lean... |
-| **2. The Move (`15–30s`)** | **Step 1. `run_length_le` and `run_consistent` by induction on `k`.** At `k = 0`, `run π p 0 = []` has length `0 ≤ 0` and vacuously satisfies `Consistent`. At `k + 1`... |
-| **3. What Holds (`30–45s`)** | It shows that an adaptive protocol `π` running for `k` steps produces a consistent transcript of length at most `k`, and cannot distinguish two actors `p` and `p'` that agree on every... |
-| **4. Where It Stops (`45–60s`)** | **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `Protocol` (`Transcript → Option (Nat × Nat)`) | `run` | metatheory function choosing the next probe from... |
+| **1. The Question (`0–15s`)** | Unit 00 (SigEq), Unit 01 (pQ, pQ_spec, pQ_exact), Unit 02 (Knows, knows_iff_determined, knows_iff_sigList), and Unit 03 (sigList, sigEq_iff_sigList, information, classCount). ### 1. |
+| **2. The Move (`15–30s`)** | **Step 1. run_length_le and run_consistent by induction on k.** At k = 0, run π p 0 = [] has length 0 ≤ 0 and vacuously satisfies Consistent. |
+| **3. What Holds (`30–45s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(I12)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived (probe grammar admit"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(I12)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** It shows that an adaptive protocol `π` running for `k` steps produces a consistent transcript of length at most `k`, and cannot distinguish two actors `p` and `p'` that agree on every...
-2. **What it does not support:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `Protocol` (`Transcript → Option (Nat × Nat)`) | `run` | metatheory function choosing the next probe from...
-3. **Narrowest defensible claim:** When an adaptive protocol `π : Transcript → Option (Nat × Nat)` probes an actor `p : Nat → Nat` by asking whether `p x = p y`, the resulting transcript `run π p k` has at most `k` entries, is consistent with `p`, and is identical for any two actors `p, p'` that give the same boolean answer `decide (p x = p y)` on every asked pair (`run_congr`). Moreover, on any finite carrier `D`, tabulating every member of an institution `Q` into a finite list of pairs `encode D Q : List (List (Nat × Nat))` and decoding back via `decode` preserves signatures, the canonical representative `pQ D Q`, knowledge of every question, and information (`encoding_faithful`); and knowing any `q : Nat → Nat` is equivalent to knowing its canonical representative `pQ D [q] : D → D` (`knows_iff_knows_pQ`). (Status: `derived (probe grammar admitted; `run_congr` and table fidelity`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Inst 13 ▶](textbook_i13_the_probe_lower_bound) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** Read the complete statement below for its definitions, hypotheses, and scope.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Inst 13 ▶](textbook_i13_the_probe_lower_bound) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

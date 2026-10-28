@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U59`) — Read This First
-> **Core Claim:** On the passage state `PState` (Unit 54), a one-edge supply block `upBlock s p` admits the canonical fresh token `freshTok s` (one past the maximum token in `s.occ`, fresh on every occurrence list by `freshTok_fresh`, whereas `s.occ.length` collides on non-initial lists by `length_not_fresh_countermodel`) and then asserts, retains and protects the directed pair `(p, s.occ.length)` from parent position `p` to the new position. The complete proposal family `upFamily s` lists one block per existing position, and membership in `upFamily s` coincides with the declared one-edge grammar (`up_iff_legal`). On a live, store-bounded state (`WFStores s`, `s.halted = false`, `p < s.occ.length`), replaying `upBlock s p` reaches the closed form `upS4 s p` (`up_exec_eq`), extends the occurrence, asserted, retained and protected stores by one each, and preserves `WFStores` (`up_executes`); on a halted state every block is inert (`halted_up_inert`); an out-of-range parent meets a typed refusal (`attachChecked_refuses`) rather than silent clamping (`clamp_rewrote_input`). Iterating along any `LawfulPolicy` (a parent selector bounded by `choose (k + 1) ≤ k`) from genesis produces the closed-form state `treeState π n` (`treeAt_spec`) with `V − E = 1` (`attach_residue`), ascending edges (`parent_lt`), a unique parent per non-root position (`parent_unique`, `parent_exists`), and root reachability (`all_reach`); yet equal block cost does not force the resulting graph shape (`path4_star4_not_isomorphic`, `equal_cost_non_isomorphic_extensions`). A positional `Renaming n` (a bijection below `n`, identity at or above `n`) satisfies the six group laws under `idRen`, `invRen` and `compRen` (`comp_id`, `id_comp`, `comp_assoc`, `inv_comp`, `comp_inv`, `inv_inv`), acts on states (`act_id` unconditionally; `act_comp` and `act_inv` on `n ≤ s.occ.length`), preserves `WFStores` at `n = s.occ.length` (`wf_act`), transports blocks and the family (`upBlock_transport`, `upFamily_transport`, `upFamily_orbit_closed`), and commutes with block replay coherently under composition (`act_up_comm`, `act_up_comm_comp`, `act_up_comm_twostep`, packaged in `equivariance_summary`). A collapsing map is not a renaming (`collapse_not_a_renaming`), its raw pair pushforward produces ill-formed self-pairs (`collapse_pushforward_ill_formed`), and equal carrier size does not make two states renaming-related (`equal_size_not_renaming_related`). **Status:** FROZEN (general theorems); CONDITIONAL (`up_exec_eq`, `up_executes`, `act_up_comm`, `act_comp`, `act_inv`, `wf_act`, `equivariance_summary`, under their stated store-bound, liveness and scope hypotheses); VERIFIED_FINITE / REFUTED (the countermodels on clamp, length-as-token, 4-vertex shape, non-bijective collapse, equal size and equal cost). **Lean:** `lean4/Derivation/Attachment.lean` lines 61-1172 and `lean4/Derivation/RenamingStructure.lean` lines 48-482. **Axioms:** 54 reports for `Attachment` (`propext, Quot.sound` for 43, `propext` for 7, none for 4) and 28 reports for `RenamingStructure` (`propext, Quot.sound` for 23, `propext` for 1, none for 4). **Depends on:** Unit 54 (`PState`, `PEvent`, `step`, `replayP`, `genesisP`, `step_halted`), Unit 55 (`HigherStructure`).
+> **Core idea:** A declared attachment block adds one fresh occurrence and an edge from an existing position. Under its liveness and store-bound hypotheses, replay preserves the stated store conditions.
 >
-> - **Evidence Status:** `FROZEN (general theorems); CONDITIONAL (`up_exec_eq`, `up_executes`, `act_up_comm`, `act_comp`, `act_inv`, `wf_act`, `equivariance_summary`, under their stated store-bound, liveness and scope hypotheses); VERIFIED_FINITE / REFUTED (the countermodels on clamp, length-as-token, 4-vertex shape, non-bijective collapse, equal size and equal cost)`
-> - **Formal Anchor:** `lean4/Derivation/Attachment.lean` lines 61-1172 and `lean4/Derivation/RenamingStructure.lean` lines 48-482
-> - **15-Second Takeaway:** - In `Attachment`: `par_le` (69), `clamp_rewrote_input` (84), `le_natMax_of_mem` (101), `freshTok_fresh` (119), `up_iff_legal` (153), `up_exec_eq` (187), `up_executes` (252), `attachChecked_refuses` (312), `unlawful_refused` (325), `length_not_fresh_countermodel` (345), `halted_up_inert` (354), `Renaming.f_inj` (375), `Renaming.gbound` (381), `Renaming.gfix` (391), `Renaming.fbound_iff`...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** A declared attachment block adds one fresh occurrence and an edge from an existing position. Under its liveness and store-bound hypotheses, replay preserves the stated store conditions.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act IX · Carrier Attachment, Boundary d² = 0, Compression & Profiles (Units 59–64) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act08_attachment_ladder_compression.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act08_attachment_ladder_compression.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** When the passage kernel is driven to grow its carrier one occurrence at a time by attaching a new position to an existing parent position, what does the kernel guarantee (freshness, store... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** To grow a graph one vertex and one edge at a time inside `PState`, two confusions have to be avoided up front. First, tokens are not positions. `s.occ` is a list of... |
-| **3. Result** | `0:07–0:11` | **Established:** - In `Attachment`: `par_le` (69), `clamp_rewrote_input` (84), `le_natMax_of_mem` (101), `freshTok_fresh` (119), `up_iff_legal` (153), `up_exec_eq` (187), `up_executes` (252), `attachChecked_refuses` (312), `unlawful_refused` (325), `length_not_fresh_countermodel` (345), `halted_up_inert` (354), `Renaming.f_inj` (375), `Renaming.gbound` (381), `Renaming.gfix` (391), `Renaming.fbound_iff`... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - That `up_iff_legal` characterizes every possible one-edge extension of `PState`. Audit finding (`Attachment` §11): `LegalOneEdgeExtension` is defined using the same `upBlock` (`∃ p < s.occ.length, b = upBlock s p`), so completeness... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** An occurrence has both a token and a position in a list. They serve different purposes. The fresh token is chosen above every token already present. |
+| **3. Result** | `0:07–0:11` | **Established:** A declared attachment block adds one fresh occurrence and an edge from an existing position. Under its liveness and store-bound hypotheses, replay preserves the stated store conditions. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** LawfulPolicy.choose : Nat → Nat, treeAt : LawfulPolicy → Nat → PState, and Renaming.f, g : Nat → Nat are functions on all of Nat in the metatheory. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** In `Attachment`, `act_occ_mem` and `freshTok_act` assume `hn : n = s.occ.length`, whereas in `RenamingStructure`, `act_comp` and `act_inv` assume the weaker inequality `hn : n ≤ s.occ.length`. Explain why `act_up_comm_twostep` needs `act_comp` under `n ≤ s.occ.length` rather than `n = s.occ.length`, even though...
+**Challenge:** In Attachment, act_occ_mem and freshTok_act assume hn : n = s.occ.length, whereas in RenamingStructure, act_comp and act_inv assume the weaker inequality hn : n ≤ s.occ.length.
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`FROZEN (general theorems); CONDITIONAL (`up_exec_eq`, `up_executes`, `act_up_comm`, `act_comp`, `act_inv`, `wf_act`, `equivariance_summary`, under their stated store-bound, liveness and scope hypotheses); VERIFIED_FINITE / REFUTED (the countermodels on clamp, length-as-token, 4-vertex shape, non-bijective collapse, equal size and equal cost)`):** In `act_up_comm_twostep`, the starting state `s` has `s.occ.length = n`, so at the source of the square `n = s.occ.length` holds. However, the left-hand side of `act_up_comm_twostep` applies `act σ (act τ (replayP (upBlock s p) s))` to the *extended* state `t = replayP (upBlock s p) s`.
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | When the passage kernel is driven to grow its carrier one occurrence at a time by attaching a new position to an existing parent position, what does the kernel guarantee (freshness, store... |
-| **2. The Move (`15–30s`)** | To grow a graph one vertex and one edge at a time inside `PState`, two confusions have to be avoided up front. First, tokens are not positions. `s.occ` is a list of... |
-| **3. What Holds (`30–45s`)** | - In `Attachment`: `par_le` (69), `clamp_rewrote_input` (84), `le_natMax_of_mem` (101), `freshTok_fresh` (119), `up_iff_legal` (153), `up_exec_eq` (187), `up_executes` (252), `attachChecked_refuses` (312), `unlawful_refused` (325), `length_not_fresh_countermodel` (345), `halted_up_inert` (354), `Renaming.f_inj` (375), `Renaming.gbound` (381), `Renaming.gfix` (391), `Renaming.fbound_iff`... |
-| **4. Where It Stops (`45–60s`)** | - That `up_iff_legal` characterizes every possible one-edge extension of `PState`. Audit finding (`Attachment` §11): `LegalOneEdgeExtension` is defined using the same `upBlock` (`∃ p < s.occ.length, b = upBlock s p`), so completeness... |
+| **1. The Question (`0–15s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. The Move (`15–30s`)** | An occurrence has both a token and a position in a list. They serve different purposes. The fresh token is chosen above every token already present. |
+| **3. What Holds (`30–45s`)** | A declared attachment block adds one fresh occurrence and an edge from an existing position. Under its liveness and store-bound hypotheses, replay preserves the stated store conditions. |
+| **4. Where It Stops (`45–60s`)** | LawfulPolicy.choose : Nat → Nat, treeAt : LawfulPolicy → Nat → PState, and Renaming.f, g : Nat → Nat are functions on all of Nat in the metatheory. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U59)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: FROZEN (general theorems); C"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U59)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - In `Attachment`: `par_le` (69), `clamp_rewrote_input` (84), `le_natMax_of_mem` (101), `freshTok_fresh` (119), `up_iff_legal` (153), `up_exec_eq` (187), `up_executes` (252), `attachChecked_refuses` (312), `unlawful_refused` (325), `length_not_fresh_countermodel` (345), `halted_up_inert` (354), `Renaming.f_inj` (375), `Renaming.gbound` (381), `Renaming.gfix` (391), `Renaming.fbound_iff`...
-2. **What it does not support:** - That `up_iff_legal` characterizes every possible one-edge extension of `PState`. Audit finding (`Attachment` §11): `LegalOneEdgeExtension` is defined using the same `upBlock` (`∃ p < s.occ.length, b = upBlock s p`), so completeness...
-3. **Narrowest defensible claim:** On the passage state `PState` (Unit 54), a one-edge supply block `upBlock s p` admits the canonical fresh token `freshTok s` (one past the maximum token in `s.occ`, fresh on every occurrence list by `freshTok_fresh`, whereas `s.occ.length` collides on non-initial lists by `length_not_fresh_countermodel`) and then asserts, retains and protects the directed pair `(p, s.occ.length)` from parent position `p` to the new position. The complete proposal family `upFamily s` lists one block per existing position, and membership in `upFamily s` coincides with the declared one-edge grammar (`up_iff_legal`). On a live, store-bounded state (`WFStores s`, `s.halted = false`, `p < s.occ.length`), replaying `upBlock s p` reaches the closed form `upS4 s p` (`up_exec_eq`), extends the occurrence, asserted, retained and protected stores by one each, and preserves `WFStores` (`up_executes`); on a halted state every block is inert (`halted_up_inert`); an out-of-range parent meets a typed refusal (`attachChecked_refuses`) rather than silent clamping (`clamp_rewrote_input`). Iterating along any `LawfulPolicy` (a parent selector bounded by `choose (k + 1) ≤ k`) from genesis produces the closed-form state `treeState π n` (`treeAt_spec`) with `V − E = 1` (`attach_residue`), ascending edges (`parent_lt`), a unique parent per non-root position (`parent_unique`, `parent_exists`), and root reachability (`all_reach`); yet equal block cost does not force the resulting graph shape (`path4_star4_not_isomorphic`, `equal_cost_non_isomorphic_extensions`). A positional `Renaming n` (a bijection below `n`, identity at or above `n`) satisfies the six group laws under `idRen`, `invRen` and `compRen` (`comp_id`, `id_comp`, `comp_assoc`, `inv_comp`, `comp_inv`, `inv_inv`), acts on states (`act_id` unconditionally; `act_comp` and `act_inv` on `n ≤ s.occ.length`), preserves `WFStores` at `n = s.occ.length` (`wf_act`), transports blocks and the family (`upBlock_transport`, `upFamily_transport`, `upFamily_orbit_closed`), and commutes with block replay coherently under composition (`act_up_comm`, `act_up_comm_comp`, `act_up_comm_twostep`, packaged in `equivariance_summary`). A collapsing map is not a renaming (`collapse_not_a_renaming`), its raw pair pushforward produces ill-formed self-pairs (`collapse_pushforward_ill_formed`), and equal carrier size does not make two states renaming-related (`equal_size_not_renaming_related`). **Status:** FROZEN (general theorems); CONDITIONAL (`up_exec_eq`, `up_executes`, `act_up_comm`, `act_comp`, `act_inv`, `wf_act`, `equivariance_summary`, under their stated store-bound, liveness and scope hypotheses); VERIFIED_FINITE / REFUTED (the countermodels on clamp, length-as-token, 4-vertex shape, non-bijective collapse, equal size and equal cost). **Lean:** `lean4/Derivation/Attachment.lean` lines 61-1172 and `lean4/Derivation/RenamingStructure.lean` lines 48-482. **Axioms:** 54 reports for `Attachment` (`propext, Quot.sound` for 43, `propext` for 7, none for 4) and 28 reports for `RenamingStructure` (`propext, Quot.sound` for 23, `propext` for 1, none for 4). **Depends on:** Unit 54 (`PState`, `PEvent`, `step`, `replayP`, `genesisP`, `step_halted`), Unit 55 (`HigherStructure`). (Status: `FROZEN (general theorems); CONDITIONAL (`up_exec_eq`, `up_executes`, `act_up_comm`, `act_comp`, `act_inv`, `wf_act`, `equivariance_summary`, under their stated store-bound, liveness and scope hypotheses); VERIFIED_FINITE / REFUTED (the countermodels on clamp, length-as-token, 4-vertex shape, non-bijective collapse, equal size and equal cost)`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 60 ▶](textbook_u60_one_guard_for_every_dimension_and_boundary_cancellation) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** A declared attachment block adds one fresh occurrence and an edge from an existing position. Under its liveness and store-bound hypotheses, replay preserves the stated store conditions.
+2. **What it does not support:** LawfulPolicy.choose : Nat → Nat, treeAt : LawfulPolicy → Nat → PState, and Renaming.f, g : Nat → Nat are functions on all of Nat in the metatheory.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 60 ▶](textbook_u60_one_guard_for_every_dimension_and_boundary_cancellation) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 
@@ -97,7 +99,31 @@ flowchart LR
 
 # Unit 59. Growing the carrier by one, and renaming the supply
 
-**Claim.** On the passage state `PState` (Unit 54), a one-edge supply block `upBlock s p` admits the canonical fresh token `freshTok s` (one past the maximum token in `s.occ`, fresh on every occurrence list by `freshTok_fresh`, whereas `s.occ.length` collides on non-initial lists by `length_not_fresh_countermodel`) and then asserts, retains and protects the directed pair `(p, s.occ.length)` from parent position `p` to the new position. The complete proposal family `upFamily s` lists one block per existing position, and membership in `upFamily s` coincides with the declared one-edge grammar (`up_iff_legal`). On a live, store-bounded state (`WFStores s`, `s.halted = false`, `p < s.occ.length`), replaying `upBlock s p` reaches the closed form `upS4 s p` (`up_exec_eq`), extends the occurrence, asserted, retained and protected stores by one each, and preserves `WFStores` (`up_executes`); on a halted state every block is inert (`halted_up_inert`); an out-of-range parent meets a typed refusal (`attachChecked_refuses`) rather than silent clamping (`clamp_rewrote_input`). Iterating along any `LawfulPolicy` (a parent selector bounded by `choose (k + 1) ≤ k`) from genesis produces the closed-form state `treeState π n` (`treeAt_spec`) with `V − E = 1` (`attach_residue`), ascending edges (`parent_lt`), a unique parent per non-root position (`parent_unique`, `parent_exists`), and root reachability (`all_reach`); yet equal block cost does not force the resulting graph shape (`path4_star4_not_isomorphic`, `equal_cost_non_isomorphic_extensions`). A positional `Renaming n` (a bijection below `n`, identity at or above `n`) satisfies the six group laws under `idRen`, `invRen` and `compRen` (`comp_id`, `id_comp`, `comp_assoc`, `inv_comp`, `comp_inv`, `inv_inv`), acts on states (`act_id` unconditionally; `act_comp` and `act_inv` on `n ≤ s.occ.length`), preserves `WFStores` at `n = s.occ.length` (`wf_act`), transports blocks and the family (`upBlock_transport`, `upFamily_transport`, `upFamily_orbit_closed`), and commutes with block replay coherently under composition (`act_up_comm`, `act_up_comm_comp`, `act_up_comm_twostep`, packaged in `equivariance_summary`). A collapsing map is not a renaming (`collapse_not_a_renaming`), its raw pair pushforward produces ill-formed self-pairs (`collapse_pushforward_ill_formed`), and equal carrier size does not make two states renaming-related (`equal_size_not_renaming_related`). **Status:** FROZEN (general theorems); CONDITIONAL (`up_exec_eq`, `up_executes`, `act_up_comm`, `act_comp`, `act_inv`, `wf_act`, `equivariance_summary`, under their stated store-bound, liveness and scope hypotheses); VERIFIED_FINITE / REFUTED (the countermodels on clamp, length-as-token, 4-vertex shape, non-bijective collapse, equal size and equal cost). **Lean:** `lean4/Derivation/Attachment.lean` lines 61-1172 and `lean4/Derivation/RenamingStructure.lean` lines 48-482. **Axioms:** 54 reports for `Attachment` (`propext, Quot.sound` for 43, `propext` for 7, none for 4) and 28 reports for `RenamingStructure` (`propext, Quot.sound` for 23, `propext` for 1, none for 4). **Depends on:** Unit 54 (`PState`, `PEvent`, `step`, `replayP`, `genesisP`, `step_halted`), Unit 55 (`HigherStructure`).
+**Claim.** A declared attachment block adds one fresh occurrence and an edge from an existing position. Under its liveness and store-bound hypotheses, replay preserves the stated store conditions.
+
+**Status:** FROZEN (general theorems); CONDITIONAL (`up_exec_eq`, `up_executes`, `act_up_comm`, `act_comp`, `act_inv`, `wf_act`, `equivariance_summary`, under their stated store-bound, liveness and scope hypotheses); VERIFIED_FINITE / REFUTED (the countermodels on clamp, length-as-token, 4-vertex shape, non-bijective collapse, equal size and equal cost). **Lean:** `lean4/Derivation/Attachment.lean` lines 61-1172 and `lean4/Derivation/RenamingStructure.lean` lines 48-482. **Axioms:** 54 reports for `Attachment` (`propext, Quot.sound` for 43, `propext` for 7, none for 4) and 28 reports for `RenamingStructure` (`propext, Quot.sound` for 23, `propext` for 1, none for 4). **Depends on:** Unit 54 (`PState`, `PEvent`, `step`, `replayP`, `genesisP`, `step_halted`), Unit 55 (`HigherStructure`).
+
+## First pass
+
+An occurrence has both a token and a position in a list. They serve different purposes.
+
+The fresh token is chosen above every token already present. The new position is the old list length. The chosen parent must already be a valid position.
+
+Read this lesson in three passes: execute one attachment, compare equal-cost tree shapes, then study how a bijective renaming transports attachments.
+
+## Detailed claim and formal anchors
+
+On the passage state `PState` (Unit 54), a one-edge supply block `upBlock s p` admits the canonical fresh token `freshTok s` (one past the maximum token in `s.occ`, fresh on every occurrence list by `freshTok_fresh`, whereas `s.occ.length` collides on non-initial lists by `length_not_fresh_countermodel`) and then asserts, retains and protects the directed pair `(p, s.occ.length)` from parent position `p` to the new position.
+
+The complete proposal family `upFamily s` lists one block per existing position, and membership in `upFamily s` coincides with the declared one-edge grammar (`up_iff_legal`).
+
+On a live, store-bounded state (`WFStores s`, `s.halted = false`, `p < s.occ.length`), replaying `upBlock s p` reaches the closed form `upS4 s p` (`up_exec_eq`), extends the occurrence, asserted, retained and protected stores by one each, and preserves `WFStores` (`up_executes`); on a halted state every block is inert (`halted_up_inert`); an out-of-range parent meets a typed refusal (`attachChecked_refuses`) rather than silent clamping (`clamp_rewrote_input`).
+
+Iterating along any `LawfulPolicy` (a parent selector bounded by `choose (k + 1) ≤ k`) from genesis produces the closed-form state `treeState π n` (`treeAt_spec`) with `V − E = 1` (`attach_residue`), ascending edges (`parent_lt`), a unique parent per non-root position (`parent_unique`, `parent_exists`), and root reachability (`all_reach`); yet equal block cost does not force the resulting graph shape (`path4_star4_not_isomorphic`, `equal_cost_non_isomorphic_extensions`).
+
+A positional `Renaming n` (a bijection below `n`, identity at or above `n`) satisfies the six group laws under `idRen`, `invRen` and `compRen` (`comp_id`, `id_comp`, `comp_assoc`, `inv_comp`, `comp_inv`, `inv_inv`), acts on states (`act_id` unconditionally; `act_comp` and `act_inv` on `n ≤ s.occ.length`), preserves `WFStores` at `n = s.occ.length` (`wf_act`), transports blocks and the family (`upBlock_transport`, `upFamily_transport`, `upFamily_orbit_closed`), and commutes with block replay coherently under composition (`act_up_comm`, `act_up_comm_comp`, `act_up_comm_twostep`, packaged in `equivariance_summary`).
+
+A collapsing map is not a renaming (`collapse_not_a_renaming`), its raw pair pushforward produces ill-formed self-pairs (`collapse_pushforward_ill_formed`), and equal carrier size does not make two states renaming-related (`equal_size_not_renaming_related`).
 
 ## Question
 

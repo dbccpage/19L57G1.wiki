@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U05`) — Read This First
-> **Core Claim:** The seed does not say whether the initial inscription ⟨⟩ is admitted at genesis. Genesis carries two readings, L and F, each as its own recorded history, and shows in this model that each history replays exactly to its Challenge-3 regime. Which reading is right is not decided by anything in the system. **Status:** open (the choice); derived (each replay).
+> **Core idea:** The seed does not say whether the initial inscription ⟨⟩ is admitted at genesis.
 >
-> - **Evidence Status:** `open (the choice); derived (each replay)`
-> - **Formal Anchor:** `Derivation.historyL_replays`, `Derivation.historyF_replays`
-> - **15-Second Takeaway:** - Each reading's recorded history replays exactly to its Challenge-3 regime (Genesis, `historyL_replays`, `historyF_replays`, derived). - The two regimes differ, by one datum (book Lean, derived). - Reading F's demand is ill...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** The seed does not say whether the initial inscription ⟨⟩ is admitted at genesis.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act II · Token Erasure & Observational Collapse (Units 05–16) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act01_tokens_erasure_collapse.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act01_tokens_erasure_collapse.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** The seed's first sentence of substance is: "The only initial object-language inscription is: `<>`" (`prompt/seed_prompt.md` §1). Is ⟨⟩ thereby *admitted*, so that the ledger starts with one datum? Or is it only... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Two bookkeepers read the same instructions. One starts with an empty notebook; the other writes ⟨⟩ on the first line because the instructions mentioned it. Both then follow identical instructions. They end... |
-| **3. Result** | `0:07–0:11` | **Established:** - Each reading's recorded history replays exactly to its Challenge-3 regime (Genesis, `historyL_replays`, `historyF_replays`, derived). - The two regimes differ, by one datum (book Lean, derived). - Reading F's demand is ill... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - Which reading the seed intends. No theorem decides it, and the paper marks the matter **[unresolved]** for ⟨A⟩ at Challenge 1 (then resolved by convergence) and carries both readings for ⟨⟩... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** The seed's first sentence of substance is: "The only initial object-language inscription is: <>" (prompt/seed_prompt.md §1). Is ⟨⟩ thereby *admitted*, so that the ledger starts with one datum? |
+| **2. Move** | `0:03–0:07` | **Mechanism:** Two bookkeepers read the same instructions. One starts with an empty notebook; the other writes ⟨⟩ on the first line because the instructions mentioned it. Both then follow identical instructions. |
+| **3. Result** | `0:07–0:11` | **Established:** The seed does not say whether the initial inscription ⟨⟩ is admitted at genesis. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -41,27 +43,27 @@
 **Challenge:** Reading F's history admits ⟨⟩ *after* its supply. Write a third history, "F-first", that admits ⟨⟩ before any supply, and say whether it reaches the same regime as F. Then say whether the question "is ⟨⟩ admitted?" is affected.
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`open (the choice); derived (each replay)`):** ```python F_FIRST = (AdmitDatum("<>"), Supply("<>"), Supply("<a>"), Supply("<a>"), Supply("<ab>"), AdmitDatum("<a>"), AdmitDatum("<ab>")) replay(F_FIRST) == replay(GENESIS_F) # True ``` Supplies change nothing (Unit 03), so moving an admission across a supply changes nothing, and F-first reaches the same ledger as F. The question is not affected: F-first is still reading F...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | The seed's first sentence of substance is: "The only initial object-language inscription is: `<>`" (`prompt/seed_prompt.md` §1). Is ⟨⟩ thereby *admitted*, so that the ledger starts with one datum? Or is it only... |
-| **2. The Move (`15–30s`)** | Two bookkeepers read the same instructions. One starts with an empty notebook; the other writes ⟨⟩ on the first line because the instructions mentioned it. Both then follow identical instructions. They end... |
-| **3. What Holds (`30–45s`)** | - Each reading's recorded history replays exactly to its Challenge-3 regime (Genesis, `historyL_replays`, `historyF_replays`, derived). - The two regimes differ, by one datum (book Lean, derived). - Reading F's demand is ill... |
-| **4. Where It Stops (`45–60s`)** | - Which reading the seed intends. No theorem decides it, and the paper marks the matter **[unresolved]** for ⟨A⟩ at Challenge 1 (then resolved by convergence) and carries both readings for ⟨⟩... |
+| **1. The Question (`0–15s`)** | The seed's first sentence of substance is: "The only initial object-language inscription is: <>" (prompt/seed_prompt.md §1). Is ⟨⟩ thereby *admitted*, so that the ledger starts with one datum? |
+| **2. The Move (`15–30s`)** | Two bookkeepers read the same instructions. One starts with an empty notebook; the other writes ⟨⟩ on the first line because the instructions mentioned it. Both then follow identical instructions. |
+| **3. What Holds (`30–45s`)** | The seed does not say whether the initial inscription ⟨⟩ is admitted at genesis. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U05)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: open (the choice); derived ("]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U05)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - Each reading's recorded history replays exactly to its Challenge-3 regime (Genesis, `historyL_replays`, `historyF_replays`, derived). - The two regimes differ, by one datum (book Lean, derived). - Reading F's demand is ill...
-2. **What it does not support:** - Which reading the seed intends. No theorem decides it, and the paper marks the matter **[unresolved]** for ⟨A⟩ at Challenge 1 (then resolved by convergence) and carries both readings for ⟨⟩...
-3. **Narrowest defensible claim:** The seed does not say whether the initial inscription ⟨⟩ is admitted at genesis. Genesis carries two readings, L and F, each as its own recorded history, and shows in this model that each history replays exactly to its Challenge-3 regime. Which reading is right is not decided by anything in the system. **Status:** open (the choice); derived (each replay). (Status: `open (the choice); derived (each replay)`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 06 ▶](textbook_u06_readmission_designates) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** The seed does not say whether the initial inscription ⟨⟩ is admitted at genesis.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 06 ▶](textbook_u06_readmission_designates) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

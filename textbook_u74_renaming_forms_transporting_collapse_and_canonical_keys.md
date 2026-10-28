@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U74`) — Read This First
-> **Core Claim:** In the parked form-renaming and isomorphism modules (`lean4/Derivation/FormRenaming.lean`, `FormTransport.lean`, `IsoCollapse.lean`, `IsoCanon.lean`, `IsoBridge.lean`, and their five `*Compat.lean` companions), permuting a regime's form-arity list via `permForms` and relabelling instance and rule form indices via `renameForms` preserves form arities (`renameForms_arity`), has a two-sided inverse on fixed-form-length fibres (`renameForms_gf`), and transports `wfCtx`, `derivable`, and observational collapse (`collapsed_renameForms`, `collapsed_renameDataForm`). Across the membership-based isomorphism relation `Minimality.Iso`, `Iso.symm` and `Iso.trans` establish symmetry and transitivity, `Iso.collapsed_transport` transports observational collapse along `h.dmap`, `relabel_iso` establishes that the combined datum-and-form relabelling action produces an isomorphic regime when requirements are ordered, `iso_of_relabel_eq` establishes the canonical-key soundness kernel, and `Iso.of_components` bridges componentwise membership equality to `Iso`. Finally, `lean4/Derivation.lean` (62 modules, 1 482 axiom reports) together with `lean4/ParkedAudit.lean` (12 parked modules, 48 axiom reports) and `ci/check_declaration_axioms.py` (which also audits `Type`-valued definitions such as `Iso.symm`, `Iso.trans`, `relabel_iso`, `iso_of_relabel_eq`, and `Iso.of_components`) account for all 75 modules in `lean4/Derivation/` and all 1 530 lines of `artifacts/lean_axioms.txt`.
+> **Core idea:** Form renaming transports the stated observations. The bridge from record relabeling to isomorphism requires ordered requirements; list equality, membership equality, and Python search results remain distinct.
 >
-> - **Evidence Status:** ``FROZEN` / `CONDITIONAL` (ordered requirements `∀ q ∈ r.reqs, q.1 ≤ q.2` required for `relabel_iso`, `iso_of_relabel_eq`, `Iso.of_components`, and `isoRefl`)`
-> - **Formal Anchor:** `Derivation.renameForms_arity`, `Derivation.renameForms_gf`, `Derivation.collapsed_renameForms`, `Derivation.collapsed_renameDataForm`, `Derivation.Iso.symm`, `Derivation.Iso.collapsed_transport`, `Derivation.Iso.trans`, `Derivation.relabel_iso`, `Derivation.iso_of_relabel_eq`, `Derivation.Iso.of_components`
-> - **15-Second Takeaway:** 1. **What it supports:** - **Form renaming and transport (`FormRenaming.lean`, `FormTransport.lean`):** `permForms` and `renameForms` preserve form count and arities (`permForms_length`, `renameForms_arity`), invert on fixed-form-length fibres (`renameForms_gf`), and preserve context well-formedness (`wfCtx_renameForms`), derivability...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** Form renaming transports the stated observations. The bridge from record relabeling to isomorphism requires ordered requirements; list equality, membership equality, and Python search results remain distinct.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67+) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Units 29 and 31 showed how to relabel **datum** indices while leaving form indices fixed. What happens when we also permute **form** indices? How does observational collapse transport across both the record-level... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Think of a regime as a ledger with two kinds of ID numbers: **datum IDs** ($0, 1, \dots, n-1$) for the items being compared, and **form IDs** ($0, 1, \dots, m-1$) for... |
-| **3. Result** | `0:07–0:11` | **Established:** 1. **What it supports:** - **Form renaming and transport (`FormRenaming.lean`, `FormTransport.lean`):** `permForms` and `renameForms` preserve form count and arities (`permForms_length`, `renameForms_arity`), invert on fixed-form-length fibres (`renameForms_gf`), and preserve context well-formedness (`wfCtx_renameForms`), derivability... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** 1. **No transition-step lift under form renaming (`FormTransport.md` §4):** `FormTransport.lean` transports `wfCtx`, `derivable`, and `collapsed`, and explicitly notes that lifting `validResponse`, `respond`, and `TransStep` to form renamings is not established there. 2. |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Units 29 and 31 showed how to relabel **datum** indices while leaving form indices fixed. What happens when we also permute **form** indices? |
+| **2. Move** | `0:03–0:07` | **Mechanism:** A form index names a relation shape; a datum index names an item. Renaming either index must also update every place that refers to it. |
+| **3. Result** | `0:07–0:11` | **Established:** Form renaming transports the stated observations. The bridge from record relabeling to isomorphism requires ordered requirements; list equality, membership equality, and Python search results remain distinct. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** Consider the regime `r_unord` with `data = 3`, `forms = [1]`, `insts = [(0, [0])]`, `rules = []`, and `reqs = [(2, 0)]`. 1. What does `relabel` do to `r_unord.reqs` under the identity datum bijection $\pi = \text{id}$ and identity form bijection...
+**Challenge:** Consider the regime r_unord with data = 3, forms = [1], insts = [(0, [0])], rules = [], and reqs = [(2, 0)].
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (``FROZEN` / `CONDITIONAL` (ordered requirements `∀ q ∈ r.reqs, q.1 ≤ q.2` required for `relabel_iso`, `iso_of_relabel_eq`, `Iso.of_components`, and `isoRefl`)`):** 1. Under $\pi = \text{id}$, `relabel` maps each requirement $q \in r\_\text{unord}.\text{reqs}$ by `mapReq id q`, which by `mapReq_eq_sortPair` equals `sortPair (q.1, q.2)`. For $q = (2, 0)$, $\min(2, 0) = 0$ and $\max(2, 0) = 2$, so `(relabel r_unord id id).reqs = [(0, 2)]`. 2. In `Iso...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Units 29 and 31 showed how to relabel **datum** indices while leaving form indices fixed. What happens when we also permute **form** indices? How does observational collapse transport across both the record-level... |
-| **2. The Move (`15–30s`)** | Think of a regime as a ledger with two kinds of ID numbers: **datum IDs** ($0, 1, \dots, n-1$) for the items being compared, and **form IDs** ($0, 1, \dots, m-1$) for... |
-| **3. What Holds (`30–45s`)** | 1. **What it supports:** - **Form renaming and transport (`FormRenaming.lean`, `FormTransport.lean`):** `permForms` and `renameForms` preserve form count and arities (`permForms_length`, `renameForms_arity`), invert on fixed-form-length fibres (`renameForms_gf`), and preserve context well-formedness (`wfCtx_renameForms`), derivability... |
-| **4. Where It Stops (`45–60s`)** | 1. **No transition-step lift under form renaming (`FormTransport.md` §4):** `FormTransport.lean` transports `wfCtx`, `derivable`, and `collapsed`, and explicitly notes that lifting `validResponse`, `respond`, and `TransStep` to form renamings is not established there. 2. |
+| **1. The Question (`0–15s`)** | Units 29 and 31 showed how to relabel **datum** indices while leaving form indices fixed. What happens when we also permute **form** indices? |
+| **2. The Move (`15–30s`)** | A form index names a relation shape; a datum index names an item. Renaming either index must also update every place that refers to it. |
+| **3. What Holds (`30–45s`)** | Form renaming transports the stated observations. The bridge from record relabeling to isomorphism requires ordered requirements; list equality, membership equality, and Python search results remain distinct. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U74)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: `FROZEN` / `CONDITIONAL` (or"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U74)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** 1. **What it supports:** - **Form renaming and transport (`FormRenaming.lean`, `FormTransport.lean`):** `permForms` and `renameForms` preserve form count and arities (`permForms_length`, `renameForms_arity`), invert on fixed-form-length fibres (`renameForms_gf`), and preserve context well-formedness (`wfCtx_renameForms`), derivability...
-2. **What it does not support:** 1. **No transition-step lift under form renaming (`FormTransport.md` §4):** `FormTransport.lean` transports `wfCtx`, `derivable`, and `collapsed`, and explicitly notes that lifting `validResponse`, `respond`, and `TransStep` to form renamings is not established there. 2.
-3. **Narrowest defensible claim:** In the parked form-renaming and isomorphism modules (`lean4/Derivation/FormRenaming.lean`, `FormTransport.lean`, `IsoCollapse.lean`, `IsoCanon.lean`, `IsoBridge.lean`, and their five `*Compat.lean` companions), permuting a regime's form-arity list via `permForms` and relabelling instance and rule form indices via `renameForms` preserves form arities (`renameForms_arity`), has a two-sided inverse on fixed-form-length fibres (`renameForms_gf`), and transports `wfCtx`, `derivable`, and observational collapse (`collapsed_renameForms`, `collapsed_renameDataForm`). Across the membership-based isomorphism relation `Minimality.Iso`, `Iso.symm` and `Iso.trans` establish symmetry and transitivity, `Iso.collapsed_transport` transports observational collapse along `h.dmap`, `relabel_iso` establishes that the combined datum-and-form relabelling action produces an isomorphic regime when requirements are ordered, `iso_of_relabel_eq` establishes the canonical-key soundness kernel, and `Iso.of_components` bridges componentwise membership equality to `Iso`. Finally, `lean4/Derivation.lean` (62 modules, 1 482 axiom reports) together with `lean4/ParkedAudit.lean` (12 parked modules, 48 axiom reports) and `ci/check_declaration_axioms.py` (which also audits `Type`-valued definitions such as `Iso.symm`, `Iso.trans`, `relabel_iso`, `iso_of_relabel_eq`, and `Iso.of_components`) account for all 75 modules in `lean4/Derivation/` and all 1 530 lines of `artifacts/lean_axioms.txt`. (Status: ``FROZEN` / `CONDITIONAL` (ordered requirements `∀ q ∈ r.reqs, q.1 ≤ q.2` required for `relabel_iso`, `iso_of_relabel_eq`, `Iso.of_components`, and `isoRefl`)`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Inst 00 (Part 2) ▶](textbook_i00_presentations_and_families) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** Form renaming transports the stated observations. The bridge from record relabeling to isomorphism requires ordered requirements; list equality, membership equality, and Python search results remain distinct.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Inst 00 (Part 2) ▶](textbook_i00_presentations_and_families) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 
@@ -97,14 +99,32 @@ flowchart LR
 
 # Unit 74 — Renaming Forms, Transporting Collapse, and Canonical Keys
 
-**Claim.** In the parked form-renaming and isomorphism modules (`lean4/Derivation/FormRenaming.lean`, `FormTransport.lean`, `IsoCollapse.lean`, `IsoCanon.lean`, `IsoBridge.lean`, and their five `*Compat.lean` companions), permuting a regime's form-arity list via `permForms` and relabelling instance and rule form indices via `renameForms` preserves form arities (`renameForms_arity`), has a two-sided inverse on fixed-form-length fibres (`renameForms_gf`), and transports `wfCtx`, `derivable`, and observational collapse (`collapsed_renameForms`, `collapsed_renameDataForm`). Across the membership-based isomorphism relation `Minimality.Iso`, `Iso.symm` and `Iso.trans` establish symmetry and transitivity, `Iso.collapsed_transport` transports observational collapse along `h.dmap`, `relabel_iso` establishes that the combined datum-and-form relabelling action produces an isomorphic regime when requirements are ordered, `iso_of_relabel_eq` establishes the canonical-key soundness kernel, and `Iso.of_components` bridges componentwise membership equality to `Iso`. Finally, `lean4/Derivation.lean` (62 modules, 1 482 axiom reports) together with `lean4/ParkedAudit.lean` (12 parked modules, 48 axiom reports) and `ci/check_declaration_axioms.py` (which also audits `Type`-valued definitions such as `Iso.symm`, `Iso.trans`, `relabel_iso`, `iso_of_relabel_eq`, and `Iso.of_components`) account for all 75 modules in `lean4/Derivation/` and all 1 530 lines of `artifacts/lean_axioms.txt`.
+**Claim.** Form renaming transports the stated observations. The bridge from record relabeling to isomorphism requires ordered requirements; list equality, membership equality, and Python search results remain distinct.
 
-- **Status:** `FROZEN` / `CONDITIONAL` (ordered requirements `∀ q ∈ r.reqs, q.1 ≤ q.2` required for `relabel_iso`, `iso_of_relabel_eq`, `Iso.of_components`, and `isoRefl`)
+**Status:** `FROZEN` / `CONDITIONAL` (ordered requirements `∀ q ∈ r.reqs, q.1 ≤ q.2` required for `relabel_iso`, `iso_of_relabel_eq`, `Iso.of_components`, and `isoRefl`)
 - **Lean:** `Derivation.renameForms_arity`, `Derivation.renameForms_gf`, `Derivation.collapsed_renameForms`, `Derivation.collapsed_renameDataForm`, `Derivation.Iso.symm`, `Derivation.Iso.collapsed_transport`, `Derivation.Iso.trans`, `Derivation.relabel_iso`, `Derivation.iso_of_relabel_eq`, `Derivation.Iso.of_components`
 - **Axioms:** Within `{propext, Quot.sound}` (`mapInstForm_gf` and `plug_mapCtxForm` are `none`; `Regime.ext'`, `permForms_getD`, `renameForms_arity`, `collapsed_congr`, `mapReq_eq_sortPair`, `sortPair_*`, `relabel_*` use `propext`; the remaining declarations use `{propext, Quot.sound}`)
 - **Depends on:** Unit 07 (`Erasure`), Unit 29 (`CountTransport`), Unit 31 (`TransitionTransport`), Unit 59 (`RenamingStructure`)
 
 ---
+
+## First pass
+
+A form index names a relation shape; a datum index names an item. Renaming either index must also update every place that refers to it.
+
+First check that a context remains well formed. Then check that plugging and derivability are preserved. Only then compare collapse.
+
+The later bridge uses its ordered-requirement hypothesis. A bounded Python search and a Lean transport theorem have different scopes; a search budget refusal establishes no inequality.
+
+## Detailed claim and formal anchors
+
+In the parked form-renaming and isomorphism modules (`lean4/Derivation/FormRenaming.lean`, `FormTransport.lean`, `IsoCollapse.lean`, `IsoCanon.lean`, `IsoBridge.lean`, and their five `*Compat.lean` companions), permuting a regime's form-arity list via `permForms` and relabelling instance and rule form indices via `renameForms` preserves form arities (`renameForms_arity`), has a two-sided inverse on fixed-form-length fibres (`renameForms_gf`), and transports `wfCtx`, `derivable`, and observational collapse (`collapsed_renameForms`, `collapsed_renameDataForm`).
+
+Across the membership-based isomorphism relation `Minimality.Iso`, `Iso.symm` and `Iso.trans` establish symmetry and transitivity, `Iso.collapsed_transport` transports observational collapse along `h.dmap`, `relabel_iso` establishes that the combined datum-and-form relabelling action produces an isomorphic regime when requirements are ordered, `iso_of_relabel_eq` establishes the canonical-key soundness kernel, and `Iso.of_components` bridges componentwise membership equality to `Iso`.
+
+Finally, `lean4/Derivation.lean` (62 direct module imports, 1 482 axiom reports) together with `lean4/ParkedAudit.lean` (12 parked modules, 48 axiom reports) and `ci/check_declaration_axioms.py` (which also audits `Type`-valued definitions such as `Iso.symm`, `Iso.trans`, `relabel_iso`, `iso_of_relabel_eq`, and `Iso.of_components`) account for all 75 modules in `lean4/Derivation/` and all 1 530 lines of `artifacts/lean_axioms.txt`.
+
+-
 
 ## Question
 

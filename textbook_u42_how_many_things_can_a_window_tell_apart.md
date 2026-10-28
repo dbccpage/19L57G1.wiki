@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U42`) — Read This First
-> **Core Claim:** Two modules. `Pigeonhole` is apparatus: a duplicate-free list of naturals below `B` has at most `B` entries (`nodup_length_le`), and a map from `B + 1` indices into `B` values collides (`pigeonhole`), both proved inside `{propext, Quot.sound}`. The point of the module is *how*: the usual route through `n == n` at `Nat` carries `Classical.choice` on this toolchain, so the proof uses `decide (x = B)` and a hand-written index list instead of `List.range`. `CapacityBound` spends that pigeonhole on Unit 41's chain. Colour the indices with `k` colours and let a view `v` depend only on the colours in the radius-`d` window (`ViewLocal`). Then the window has at most `k^(2d + 1)` distinguishable colourings, so once `n ≥ k^(2d + 1) + 2d + 2` two deep points have equal views (`capacity_bound`). The bound `B = k^(2d + 1)` is derived from locality, not assumed, and does not grow with `n`. Two fixtures show the theorem has content: one colour collapses everything (`capacity_at_one_colour`), and at `k = 2, d = 0, n = 3`, below the threshold 4, a parity view separates every deep pair (`local_view_can_separate`). **Status:** derived; the Pigeonhole module is declared metatheory apparatus. Not claimed: tightness of `k^(2d + 1)`, anything for non-local views, anything about Genesis's own profile colouring. **Lean:** `lean4/Derivation/Pigeonhole.lean` lines 51-230; `lean4/Derivation/CapacityBound.lean` lines 59-252. **Axioms:** `{propext, Quot.sound}`; `local_view_blind` and `upto_length` none.
+> **Core idea:** Two modules.
 >
-> - **Evidence Status:** `derived; the Pigeonhole module`
-> - **Formal Anchor:** `lean4/Derivation/Pigeonhole.lean` lines
-> - **15-Second Takeaway:** - The counting lemma and the pigeonhole for `Nat`, inside `{propext, Quot.sound}` (Genesis). - `encode` is bounded by `k^length` and injective at fixed length (Genesis). - A local view cannot separate equal...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** Two modules.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act V · Refusal Rungs, Demand Generator & Capacity Bounds (Units 37–43) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act04_refusal_generator_capacity.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act04_refusal_generator_capacity.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 41 proved that structural observation at any fixed radius is outrun. But a repair strategy could *colour* the chain, marking elements, and let the observer read colours in its window. With... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Give the observer coloured pens, `k` colours, and let them colour the chain however they like, then look at a window of `2d + 1` elements and report what they see. They... |
-| **3. Result** | `0:07–0:11` | **Established:** - The counting lemma and the pigeonhole for `Nat`, inside `{propext, Quot.sound}` (Genesis). - `encode` is bounded by `k^length` and injective at fixed length (Genesis). - A local view cannot separate equal... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - That `k^(2d + 1)` is tight: no lower bound on distinguishable windows is proved, and the module says so. The exhaustive searches show the threshold is attained at five small `(k... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 41 proved that structural observation at any fixed radius is outrun. But a repair strategy could *colour* the chain, marking elements, and let the observer read colours in its window. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** Give the observer coloured pens, k colours, and let them colour the chain however they like, then look at a window of 2d + 1 elements and report what they see. |
+| **3. Result** | `0:07–0:11` | **Established:** Two modules. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** With three colours and radius 0, how many deep points does the chain need before two must share a view, and what is the threshold `n`? Give a colouring of `0..4` whose radius-0 view separates all deep points of the chain of...
+**Challenge:** With three colours and radius 0, how many deep points does the chain need before two must share a view, and what is the threshold n?
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived; the Pigeonhole module`):** At radius 0 the window is the point itself, so there are `3^1 = 3` possible views; four deep points force a collision. The deep interior at radius 0 is `1..n − 1`, with `n − 1` points, so four deep points first occur at `n = 5`...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 41 proved that structural observation at any fixed radius is outrun. But a repair strategy could *colour* the chain, marking elements, and let the observer read colours in its window. With... |
-| **2. The Move (`15–30s`)** | Give the observer coloured pens, `k` colours, and let them colour the chain however they like, then look at a window of `2d + 1` elements and report what they see. They... |
-| **3. What Holds (`30–45s`)** | - The counting lemma and the pigeonhole for `Nat`, inside `{propext, Quot.sound}` (Genesis). - `encode` is bounded by `k^length` and injective at fixed length (Genesis). - A local view cannot separate equal... |
-| **4. Where It Stops (`45–60s`)** | - That `k^(2d + 1)` is tight: no lower bound on distinguishable windows is proved, and the module says so. The exhaustive searches show the threshold is attained at five small `(k... |
+| **1. The Question (`0–15s`)** | Unit 41 proved that structural observation at any fixed radius is outrun. But a repair strategy could *colour* the chain, marking elements, and let the observer read colours in its window. |
+| **2. The Move (`15–30s`)** | Give the observer coloured pens, k colours, and let them colour the chain however they like, then look at a window of 2d + 1 elements and report what they see. |
+| **3. What Holds (`30–45s`)** | Two modules. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U42)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived; the Pigeonhole modu"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U42)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - The counting lemma and the pigeonhole for `Nat`, inside `{propext, Quot.sound}` (Genesis). - `encode` is bounded by `k^length` and injective at fixed length (Genesis). - A local view cannot separate equal...
-2. **What it does not support:** - That `k^(2d + 1)` is tight: no lower bound on distinguishable windows is proved, and the module says so. The exhaustive searches show the threshold is attained at five small `(k...
-3. **Narrowest defensible claim:** Two modules. `Pigeonhole` is apparatus: a duplicate-free list of naturals below `B` has at most `B` entries (`nodup_length_le`), and a map from `B + 1` indices into `B` values collides (`pigeonhole`), both proved inside `{propext, Quot.sound}`. The point of the module is *how*: the usual route through `n == n` at `Nat` carries `Classical.choice` on this toolchain, so the proof uses `decide (x = B)` and a hand-written index list instead of `List.range`. `CapacityBound` spends that pigeonhole on Unit 41's chain. Colour the indices with `k` colours and let a view `v` depend only on the colours in the radius-`d` window (`ViewLocal`). Then the window has at most `k^(2d + 1)` distinguishable colourings, so once `n ≥ k^(2d + 1) + 2d + 2` two deep points have equal views (`capacity_bound`). The bound `B = k^(2d + 1)` is derived from locality, not assumed, and does not grow with `n`. Two fixtures show the theorem has content: one colour collapses everything (`capacity_at_one_colour`), and at `k = 2, d = 0, n = 3`, below the threshold 4, a parity view separates every deep pair (`local_view_can_separate`). **Status:** derived; the Pigeonhole module is declared metatheory apparatus. Not claimed: tightness of `k^(2d + 1)`, anything for non-local views, anything about Genesis's own profile colouring. **Lean:** `lean4/Derivation/Pigeonhole.lean` lines 51-230; `lean4/Derivation/CapacityBound.lean` lines 59-252. **Axioms:** `{propext, Quot.sound}`; `local_view_blind` and `upto_length` none. (Status: `derived; the Pigeonhole module`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 43 ▶](textbook_u43_no_bounded_local_repair_clears_a_growing_demand) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** Two modules.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 43 ▶](textbook_u43_no_bounded_local_repair_clears_a_growing_demand) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

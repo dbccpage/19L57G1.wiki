@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U34`) — Read This First
-> **Core Claim:** Under the declared round shape, one engine round grows the demand count by exactly one (`round_reqs_succ`) over a fixed datum count (`round_data_eq`), so a closed run from an empty demand store on `n` data makes at most `n(n-1)/2` rounds, stated without division as `2 * rounds ≤ n * (n - 1)` (`closedRun_round_bound_from_empty`). The round shape, `ClosedRun`, is declared: each round imposes a *fresh* target and answers with a delta admitting *no* fresh datum. That the exported rounds have this shape is computational. **Status:** derived under the declared round shape (R8, discharged 2026-08-18). **Lean:** `Derivation.nodup_subset_length` (`lean4/Derivation/Rounds.lean` line 145), `mem_allPairs` (205), `allPairs_nodup` (264), `Round` (283), `ClosedRun` (291-299), `applyDelta_data_eq` (328), `respond_anatomy` (355-378), `round_reqs_succ` (380-386), `round_data_eq` (389-395), `closedRun_data_eq` (398), `closedRun_reqs_length` (405-413), `closedRun_reqs_nodup` (415), `closedRun_reqs_wf` (425), `closedRun_round_bound` (452-470), `closedRun_round_bound_from_empty` (472-481). **Axioms:** `propext` for the round lemmas; `propext, Quot.sound` for the run bounds. **Depends on:** the impose guard and `insertNew` (Unit 11); `respond` (Unit 31); `allPairs`, `allPairs_length` and the abstract counting laws (Unit 28).
+> **Core idea:** Read the complete statement below for its definitions, hypotheses, and scope.
 >
-> - **Evidence Status:** `derived under the declared round`
-> - **Formal Anchor:** `Derivation.nodup_subset_length`
-> - **15-Second Takeaway:** - One round, under freshness, grows the demand count by exactly one (Genesis, derived). - One round, under no fresh datum, keeps the datum count (Genesis, derived). - A closed run keeps...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** Read the complete statement below for its definitions, hypotheses, and scope.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act IV · Quotients, Pair Counting & Transport (Units 27–36) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act03_quotients_counting_transport.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act03_quotients_counting_transport.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 28 proved two counting laws about an arbitrary measure, and said their connection to the engine would come later. Here it is. What is a "round" as a Lean object, which... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** A closed room has a fixed set of objects. Each round of the game puts one new "tell these two apart" demand on the table, and the players answer without bringing in... |
-| **3. Result** | `0:07–0:11` | **Established:** - One round, under freshness, grows the demand count by exactly one (Genesis, derived). - One round, under no fresh datum, keeps the datum count (Genesis, derived). - A closed run keeps... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - That the engine's rounds have the declared shape. `ClosedRun`'s two side conditions are hypotheses. The module header says what deriving them would take: formalizing collapsed-pair selection and acceptance. The check and... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 28 proved two counting laws about an arbitrary measure, and said their connection to the engine would come later. Here it is. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** A closed room has a fixed set of objects. |
+| **3. Result** | `0:07–0:11` | **Established:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** `round_reqs_succ` uses `insertNew_of_not_mem`, and `closedRun_reqs_nodup` keeps the demands duplicate-free. Suppose the freshness hypothesis were dropped from `ClosedRun.cons`. Which of the four run-level facts (`closedRun_reqs_length`, `closedRun_data_eq`, `closedRun_reqs_nodup`, `closedRun_reqs_wf`) would survive, and would the final bound still be true?
+**Challenge:** round_reqs_succ uses insertNew_of_not_mem, and closedRun_reqs_nodup keeps the demands duplicate-free. Suppose the freshness hypothesis were dropped from ClosedRun.cons. Which of the four run-level facts (closedRun_reqs_length, closedRun_data_eq, closedRun_reqs_nodup, closedRun_reqs_wf) would survive, and would the final bound still be true?
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived under the declared round`):** `closedRun_data_eq` and `closedRun_reqs_wf` would survive: the datum count never depended on freshness, and a repeated demand is still ordered and bounded. `closedRun_reqs_nodup` would survive too, for a different reason: `insertNew` never inserts a duplicate, so the list stays duplicate-free whether or not the target was fresh. What fails...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 28 proved two counting laws about an arbitrary measure, and said their connection to the engine would come later. Here it is. What is a "round" as a Lean object, which... |
-| **2. The Move (`15–30s`)** | A closed room has a fixed set of objects. Each round of the game puts one new "tell these two apart" demand on the table, and the players answer without bringing in... |
-| **3. What Holds (`30–45s`)** | - One round, under freshness, grows the demand count by exactly one (Genesis, derived). - One round, under no fresh datum, keeps the datum count (Genesis, derived). - A closed run keeps... |
-| **4. Where It Stops (`45–60s`)** | - That the engine's rounds have the declared shape. `ClosedRun`'s two side conditions are hypotheses. The module header says what deriving them would take: formalizing collapsed-pair selection and acceptance. The check and... |
+| **1. The Question (`0–15s`)** | Unit 28 proved two counting laws about an arbitrary measure, and said their connection to the engine would come later. Here it is. |
+| **2. The Move (`15–30s`)** | A closed room has a fixed set of objects. |
+| **3. What Holds (`30–45s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U34)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived under the declared r"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U34)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - One round, under freshness, grows the demand count by exactly one (Genesis, derived). - One round, under no fresh datum, keeps the datum count (Genesis, derived). - A closed run keeps...
-2. **What it does not support:** - That the engine's rounds have the declared shape. `ClosedRun`'s two side conditions are hypotheses. The module header says what deriving them would take: formalizing collapsed-pair selection and acceptance. The check and...
-3. **Narrowest defensible claim:** Under the declared round shape, one engine round grows the demand count by exactly one (`round_reqs_succ`) over a fixed datum count (`round_data_eq`), so a closed run from an empty demand store on `n` data makes at most `n(n-1)/2` rounds, stated without division as `2 * rounds ≤ n * (n - 1)` (`closedRun_round_bound_from_empty`). The round shape, `ClosedRun`, is declared: each round imposes a *fresh* target and answers with a delta admitting *no* fresh datum. That the exported rounds have this shape is computational. **Status:** derived under the declared round shape (R8, discharged 2026-08-18). **Lean:** `Derivation.nodup_subset_length` (`lean4/Derivation/Rounds.lean` line 145), `mem_allPairs` (205), `allPairs_nodup` (264), `Round` (283), `ClosedRun` (291-299), `applyDelta_data_eq` (328), `respond_anatomy` (355-378), `round_reqs_succ` (380-386), `round_data_eq` (389-395), `closedRun_data_eq` (398), `closedRun_reqs_length` (405-413), `closedRun_reqs_nodup` (415), `closedRun_reqs_wf` (425), `closedRun_round_bound` (452-470), `closedRun_round_bound_from_empty` (472-481). **Axioms:** `propext` for the round lemmas; `propext, Quot.sound` for the run bounds. **Depends on:** the impose guard and `insertNew` (Unit 11); `respond` (Unit 31); `allPairs`, `allPairs_length` and the abstract counting laws (Unit 28). (Status: `derived under the declared round`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 35 ▶](textbook_u35_a_demand_can_always_be_met) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** Read the complete statement below for its definitions, hypotheses, and scope.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 35 ▶](textbook_u35_a_demand_can_always_be_met) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

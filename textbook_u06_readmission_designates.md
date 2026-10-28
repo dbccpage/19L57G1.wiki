@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U06`) — Read This First
-> **Core Claim:** Admitting a token that is already admitted changes nothing: it points at the existing datum. This is a declared convention of the model, not a theorem. Its Lean form is the token-aware step `stepT`.
+> **Core idea:** Admitting a token that is already admitted changes nothing: it points at the existing datum. This is a declared convention of the model, not a theorem. Its Lean form is the token-aware step stepT.
 >
-> - **Evidence Status:** `admitted`
-> - **Formal Anchor:** `Derivation.stepT`
-> - **15-Second Takeaway:** - In the token-aware model, re-admission of a present token is the identity, and admission of an absent token appends it (book Lean, from the definition; derived). - The counting model by...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** Admitting a token that is already admitted changes nothing: it points at the existing datum. This is a declared convention of the model, not a theorem. Its Lean form is the token-aware step stepT.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act II · Token Erasure & Observational Collapse (Units 05–16) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act01_tokens_erasure_collapse.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act01_tokens_erasure_collapse.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Challenge 2 "supplies and retains" ⟨A⟩, which Challenge 1 already supplied, and which one sub-reading already admitted. What happens when an admitted token is admitted again? Does the ledger gain a second... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Challenge 2 "supplies and retains" ⟨A⟩, which Challenge 1 already supplied, and which one sub-reading already admitted. What happens when an admitted token is admitted again? |
 | **2. Move** | `0:03–0:07` | **Mechanism:** A guest list. When a name is called out that is already on the list, the host does not write it a second time; the call refers to the guest already listed. |
-| **3. Result** | `0:07–0:11` | **Established:** - In the token-aware model, re-admission of a present token is the identity, and admission of an absent token appends it (book Lean, from the definition; derived). - The counting model by... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - That dedup on presentation identity is the right convention. It is declared. A model that admitted a repeated token as a second datum is coherent too; Genesis did not choose it... |
+| **3. Result** | `0:07–0:11` | **Established:** Admitting a token that is already admitted changes nothing: it points at the existing datum. This is a declared convention of the model, not a theorem. Its Lean form is the token-aware step stepT. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** Change one line of the gloss so that a repeated token becomes a second datum. Then say what `replay([AdmitDatum("<a>"), AdmitDatum("<a>")]).data` would be, and whether `historyL_replays` (Unit 05) would still be true of reading L's history.
+**Challenge:** Change one line of the gloss so that a repeated token becomes a second datum. Then say what replay([AdmitDatum("<a>"), AdmitDatum("<a>")]).data would be, and whether historyL_replays (Unit 05) would still be true of reading L's history.
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`admitted`):** The gloss becomes: ``` admit(token) on ledger L: return L with token appended (always) ``` Then `.data` would be `('<a>', '<a>')`, two data with the same token. Reading L's history has no repeated admission (its repeated event is a *supply* of ⟨A⟩, which changes nothing), so it would...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Challenge 2 "supplies and retains" ⟨A⟩, which Challenge 1 already supplied, and which one sub-reading already admitted. What happens when an admitted token is admitted again? Does the ledger gain a second... |
+| **1. The Question (`0–15s`)** | Challenge 2 "supplies and retains" ⟨A⟩, which Challenge 1 already supplied, and which one sub-reading already admitted. What happens when an admitted token is admitted again? |
 | **2. The Move (`15–30s`)** | A guest list. When a name is called out that is already on the list, the host does not write it a second time; the call refers to the guest already listed. |
-| **3. What Holds (`30–45s`)** | - In the token-aware model, re-admission of a present token is the identity, and admission of an absent token appends it (book Lean, from the definition; derived). - The counting model by... |
-| **4. Where It Stops (`45–60s`)** | - That dedup on presentation identity is the right convention. It is declared. A model that admitted a repeated token as a second datum is coherent too; Genesis did not choose it... |
+| **3. What Holds (`30–45s`)** | Admitting a token that is already admitted changes nothing: it points at the existing datum. This is a declared convention of the model, not a theorem. Its Lean form is the token-aware step stepT. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U06)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: admitted"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U06)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - In the token-aware model, re-admission of a present token is the identity, and admission of an absent token appends it (book Lean, from the definition; derived). - The counting model by...
-2. **What it does not support:** - That dedup on presentation identity is the right convention. It is declared. A model that admitted a repeated token as a second datum is coherent too; Genesis did not choose it...
-3. **Narrowest defensible claim:** Admitting a token that is already admitted changes nothing: it points at the existing datum. This is a declared convention of the model, not a theorem. Its Lean form is the token-aware step `stepT`. (Status: `admitted`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 07 ▶](textbook_u07_erasure) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** Admitting a token that is already admitted changes nothing: it points at the existing datum. This is a declared convention of the model, not a theorem. Its Lean form is the token-aware step stepT.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 07 ▶](textbook_u07_erasure) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

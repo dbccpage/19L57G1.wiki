@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U29`) — Read This First
-> **Core Claim:** Observational collapse is invariant under a renaming of the datum indices. For a renaming `σ`, a bijection on `Nat` that keeps the admitted range in both directions, `collapsed (renameRegime σ.f r) (σ.f d) (σ.f d') ↔ collapsed r d d'`; so the number of collapsed pairs over any list of candidate pairs is the same before and after (`collapsedCount_rename`). The bijection hypothesis is doing work: under the constant map the transport is false (`non_injective_does_not_transport`). **Status:** derived. **Lean:** `Derivation.DRen` (`lean4/Derivation/CountTransport.lean` line 50), `mapInst` (79), `mapCtx` (83), `renameRegime` (90), `plug_mapCtx` (125), `derivable_rename` (137), `wfCtx_rename` (154), `collapsed_rename` (204-220), `collapsedCount_rename` (239-253), `cmRegime` (286), `cm_separable` (292), `non_injective_does_not_transport` (300-305). **Axioms:** `propext, Quot.sound` throughout. **Depends on:** contexts, plugging and collapse (Unit 08); the witness theorem (Unit 09); the engine's quotient by isomorphism (Unit 21).
+> **Core idea:** Observational collapse is invariant under a renaming of the datum indices.
 >
-> - **Evidence Status:** `derived`
-> - **Formal Anchor:** `Derivation.DRen` (`lean4/Derivation/CountTransport.lean`
-> - **15-Second Takeaway:** - Plugging, derivability and well-formedness each transport along a renaming (Genesis, derived; the first needs no hypothesis, the second injectivity, the third the bounds). - Collapse transports, as an `iff`, needing only...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** Observational collapse is invariant under a renaming of the datum indices.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act IV · Quotients, Pair Counting & Transport (Units 27–36) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act03_quotients_counting_transport.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act03_quotients_counting_transport.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** The engine quotients its branch tree by isomorphism, and an isomorphism renames the data. Does anything a context can see depend on which index a datum happens to carry? If the count... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Indices are the metatheory's names for data. A context does not read names; it reads which instances are present. If you rename every datum consistently, inside the instances and inside the contexts... |
-| **3. Result** | `0:07–0:11` | **Established:** - Plugging, derivability and well-formedness each transport along a renaming (Genesis, derived; the first needs no hypothesis, the second injectivity, the third the bounds). - Collapse transports, as an `iff`, needing only... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - That `collapsed` is decidable, or any enumeration of well-formed contexts. `collapsedCount_rename` takes the decision procedure as a parameter with a proof that it agrees with `collapsed`; Python supplies it (`collapsed_pairs`). This... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** The engine quotients its branch tree by isomorphism, and an isomorphism renames the data. Does anything a context can see depend on which index a datum happens to carry? |
+| **2. Move** | `0:03–0:07` | **Mechanism:** Indices are the metatheory's names for data. A context does not read names; it reads which instances are present. |
+| **3. Result** | `0:07–0:11` | **Established:** Observational collapse is invariant under a renaming of the datum indices. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** `collapsed_rename` needs only that `σ` is a bijection, yet `DRen` also carries the two bound fields. Which proof uses them, and why would the theorem be false, or unstatable, without them?
+**Challenge:** collapsed_rename needs only that σ is a bijection, yet DRen also carries the two bound fields. Which proof uses them, and why would the theorem be false, or unstatable, without them?
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived`):** `wfCtx_rename` uses them. Well-formedness requires every filled slot to name a datum below `r.data`. After renaming, a slot `some x` with `x < r.data` becomes `some (σ.f x)`, and `fbound` is what keeps it below `r.data`; in the other direction `gbound` does the same for the pulled-back context.
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | The engine quotients its branch tree by isomorphism, and an isomorphism renames the data. Does anything a context can see depend on which index a datum happens to carry? If the count... |
-| **2. The Move (`15–30s`)** | Indices are the metatheory's names for data. A context does not read names; it reads which instances are present. If you rename every datum consistently, inside the instances and inside the contexts... |
-| **3. What Holds (`30–45s`)** | - Plugging, derivability and well-formedness each transport along a renaming (Genesis, derived; the first needs no hypothesis, the second injectivity, the third the bounds). - Collapse transports, as an `iff`, needing only... |
-| **4. Where It Stops (`45–60s`)** | - That `collapsed` is decidable, or any enumeration of well-formed contexts. `collapsedCount_rename` takes the decision procedure as a parameter with a proof that it agrees with `collapsed`; Python supplies it (`collapsed_pairs`). This... |
+| **1. The Question (`0–15s`)** | The engine quotients its branch tree by isomorphism, and an isomorphism renames the data. Does anything a context can see depend on which index a datum happens to carry? |
+| **2. The Move (`15–30s`)** | Indices are the metatheory's names for data. A context does not read names; it reads which instances are present. |
+| **3. What Holds (`30–45s`)** | Observational collapse is invariant under a renaming of the datum indices. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U29)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U29)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - Plugging, derivability and well-formedness each transport along a renaming (Genesis, derived; the first needs no hypothesis, the second injectivity, the third the bounds). - Collapse transports, as an `iff`, needing only...
-2. **What it does not support:** - That `collapsed` is decidable, or any enumeration of well-formed contexts. `collapsedCount_rename` takes the decision procedure as a parameter with a proof that it agrees with `collapsed`; Python supplies it (`collapsed_pairs`). This...
-3. **Narrowest defensible claim:** Observational collapse is invariant under a renaming of the datum indices. For a renaming `σ`, a bijection on `Nat` that keeps the admitted range in both directions, `collapsed (renameRegime σ.f r) (σ.f d) (σ.f d') ↔ collapsed r d d'`; so the number of collapsed pairs over any list of candidate pairs is the same before and after (`collapsedCount_rename`). The bijection hypothesis is doing work: under the constant map the transport is false (`non_injective_does_not_transport`). **Status:** derived. **Lean:** `Derivation.DRen` (`lean4/Derivation/CountTransport.lean` line 50), `mapInst` (79), `mapCtx` (83), `renameRegime` (90), `plug_mapCtx` (125), `derivable_rename` (137), `wfCtx_rename` (154), `collapsed_rename` (204-220), `collapsedCount_rename` (239-253), `cmRegime` (286), `cm_separable` (292), `non_injective_does_not_transport` (300-305). **Axioms:** `propext, Quot.sound` throughout. **Depends on:** contexts, plugging and collapse (Unit 08); the witness theorem (Unit 09); the engine's quotient by isomorphism (Unit 21). (Status: `derived`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 30 ▶](textbook_u30_mention_lemma) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** Observational collapse is invariant under a renaming of the datum indices.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 30 ▶](textbook_u30_mention_lemma) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

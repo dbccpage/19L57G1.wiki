@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U47`) — Read This First
-> **Core Claim:** `NoOutside` extends the one-step support factorization of Unit 45 to whole histories (`support_replay`), to the repair family (`support_repairFamily`), to the obstruction certificate (`support_obstructed`) and to the quiescence verdict (`support_quiescent`), and bundles the four as the effectual-outside dichotomy (`effectual_outside_dichotomy`): two worlds that agree on the represented support and receive the same history agree on every operational result, so whatever changes a result already differs in the support, and what changes no result has no operational authority. The invariance ceiling is restated for list-valued constructions (`equivariant_family_invariant`). The evaluator panel, a free argument in Unit 45, becomes a field of an extended state `CWorld` admitted by an event; base events act as the sealed step and never touch the panel (`stepC_conservative`), admission never touches the base (`admitEvaluator_base_inert`), and the certificate is a function of the replayed state (`certNegC`). Joint non-separation by a panel is an equivalence (`panel_equiv`), the negative certificate is exactly non-emptiness plus joint non-separation (`certNeg_iff_panelEquiv`), and the ceiling of Unit 45 carries over verbatim (`certC_ceiling`).
+> **Core idea:** For the fixed kernel, matching operational support and the same history give matching operational results. A replayed evaluator panel certifies agreement only relative to that panel.
 >
-> - **Evidence Status:** `derived for the fixed kernel; the "outside" is the one`
-> - **Formal Anchor:** `lean4/Derivation/NoOutside.lean` lines 32-268,
-> - **15-Second Takeaway:** - Support factorization along any history, and for the repair family, the certificate and the verdict (Genesis). - The dichotomy, as the conjunction of those four (Genesis; at the story in the...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** For the fixed kernel, matching operational support and the same history give matching operational results. A replayed evaluator panel certifies agreement only relative to that panel.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act VI · Represented Kernel, Rule 1 & Every-Stage Horizon (Units 44–50) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act05_represented_kernel_horizon.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act05_represented_kernel_horizon.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 45 proved that one step of the kernel reads only the represented support, and it certified pairs with a panel handed in from outside the state. Two things were left. Does... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Unit 45 kept a notebook field in the state that nothing reads. This module checks that it stays unread along any run, however long, and that the things a user asks of... |
-| **3. Result** | `0:07–0:11` | **Established:** - Support factorization along any history, and for the repair family, the certificate and the verdict (Genesis). - The dichotomy, as the conjunction of those four (Genesis; at the story in the... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - That nothing outside `World` matters. The theorems quantify over worlds, and worlds differ outside `supp` in `notes` alone. The paper records the absolute statement as unformulable in this calculus. - Anything... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 45 proved that one step of the kernel reads only the represented support, and it certified pairs with a panel handed in from outside the state. Two things were left. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** The support contains the fields that the transition reads. The notes field is omitted because it does not affect those transitions. |
+| **3. Result** | `0:07–0:11` | **Established:** For the fixed kernel, matching operational support and the same history give matching operational results. A replayed evaluator panel certifies agreement only relative to that panel. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** Admit a third evaluator `[[1]]` to `cstory`. Does the pair `(0, 1)` become certified either way? Then admit `[[2]]` instead. What are the two certificates on `(0, 1)` now, and which theorem of this unit says the base of the story played...
+**Challenge:** Admit a third evaluator [[1]] to cstory. Does the pair (0, 1) become certified either way? Then admit [[2]] instead.
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived for the fixed kernel; the "outside" is the one`):** With `[[1]]` added the panel is `[[[0]], [[0, 1]], [[1]]]`. On `(0, 1)` the evaluators `[[0]]` and `[[1]]` separate and `[[0, 1]]` does not, so `certPosC` is false (not every evaluator separates) and `certNegC` is false (not every evaluator fails to separate). With `[[2]]` added instead the panel...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 45 proved that one step of the kernel reads only the represented support, and it certified pairs with a panel handed in from outside the state. Two things were left. Does... |
-| **2. The Move (`15–30s`)** | Unit 45 kept a notebook field in the state that nothing reads. This module checks that it stays unread along any run, however long, and that the things a user asks of... |
-| **3. What Holds (`30–45s`)** | - Support factorization along any history, and for the repair family, the certificate and the verdict (Genesis). - The dichotomy, as the conjunction of those four (Genesis; at the story in the... |
-| **4. Where It Stops (`45–60s`)** | - That nothing outside `World` matters. The theorems quantify over worlds, and worlds differ outside `supp` in `notes` alone. The paper records the absolute statement as unformulable in this calculus. - Anything... |
+| **1. The Question (`0–15s`)** | Unit 45 proved that one step of the kernel reads only the represented support, and it certified pairs with a panel handed in from outside the state. Two things were left. |
+| **2. The Move (`15–30s`)** | The support contains the fields that the transition reads. The notes field is omitted because it does not affect those transitions. |
+| **3. What Holds (`30–45s`)** | For the fixed kernel, matching operational support and the same history give matching operational results. A replayed evaluator panel certifies agreement only relative to that panel. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U47)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived for the fixed kernel"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U47)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - Support factorization along any history, and for the repair family, the certificate and the verdict (Genesis). - The dichotomy, as the conjunction of those four (Genesis; at the story in the...
-2. **What it does not support:** - That nothing outside `World` matters. The theorems quantify over worlds, and worlds differ outside `supp` in `notes` alone. The paper records the absolute statement as unformulable in this calculus. - Anything...
-3. **Narrowest defensible claim:** `NoOutside` extends the one-step support factorization of Unit 45 to whole histories (`support_replay`), to the repair family (`support_repairFamily`), to the obstruction certificate (`support_obstructed`) and to the quiescence verdict (`support_quiescent`), and bundles the four as the effectual-outside dichotomy (`effectual_outside_dichotomy`): two worlds that agree on the represented support and receive the same history agree on every operational result, so whatever changes a result already differs in the support, and what changes no result has no operational authority. The invariance ceiling is restated for list-valued constructions (`equivariant_family_invariant`). The evaluator panel, a free argument in Unit 45, becomes a field of an extended state `CWorld` admitted by an event; base events act as the sealed step and never touch the panel (`stepC_conservative`), admission never touches the base (`admitEvaluator_base_inert`), and the certificate is a function of the replayed state (`certNegC`). Joint non-separation by a panel is an equivalence (`panel_equiv`), the negative certificate is exactly non-emptiness plus joint non-separation (`certNeg_iff_panelEquiv`), and the ceiling of Unit 45 carries over verbatim (`certC_ceiling`). (Status: `derived for the fixed kernel; the "outside" is the one`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 48 ▶](textbook_u48_generating_the_stream_from_the_state) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** For the fixed kernel, matching operational support and the same history give matching operational results. A replayed evaluator panel certifies agreement only relative to that panel.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 48 ▶](textbook_u48_generating_the_stream_from_the_state) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 
@@ -97,25 +99,8 @@ flowchart LR
 
 # Unit 47. Putting the viewer on the books: certification as a replayed, panel-relative quotient
 
-**Claim.** `NoOutside` extends the one-step support factorization of
-Unit 45 to whole histories (`support_replay`), to the repair family
-(`support_repairFamily`), to the obstruction certificate
-(`support_obstructed`) and to the quiescence verdict
-(`support_quiescent`), and bundles the four as the effectual-outside
-dichotomy (`effectual_outside_dichotomy`): two worlds that agree on the
-represented support and receive the same history agree on every
-operational result, so whatever changes a result already differs in the
-support, and what changes no result has no operational authority. The
-invariance ceiling is restated for list-valued constructions
-(`equivariant_family_invariant`). The evaluator panel, a free argument
-in Unit 45, becomes a field of an extended state `CWorld` admitted by an
-event; base events act as the sealed step and never touch the panel
-(`stepC_conservative`), admission never touches the base
-(`admitEvaluator_base_inert`), and the certificate is a function of the
-replayed state (`certNegC`). Joint non-separation by a panel is an
-equivalence (`panel_equiv`), the negative certificate is exactly
-non-emptiness plus joint non-separation (`certNeg_iff_panelEquiv`), and
-the ceiling of Unit 45 carries over verbatim (`certC_ceiling`).
+**Claim.** For the fixed kernel, matching operational support and the same history give matching operational results. A replayed evaluator panel certifies agreement only relative to that panel.
+
 **Status:** derived for the fixed kernel; the "outside" is the one
 field `supp` forgets; the absolute form is recorded as unformulable, not
 proved. **Lean:** `lean4/Derivation/NoOutside.lean` lines 32-268,
@@ -124,6 +109,40 @@ imports `Represented`. **Axioms:** `equivariant_family_invariant` and
 **Depends on:** Unit 45 (the kernel, `supp`, `support_determines`,
 `certNegB`, `cert_not_correspondence`), Unit 39 (the single-output
 ceiling).
+
+## First pass
+
+The support contains the fields that the transition reads. The notes field is omitted because it does not affect those transitions.
+
+Putting the evaluator panel into an extended state makes its admission replayable. Agreement with that panel remains a claim about its declared tests, rather than correspondence with an outside interpretation.
+
+## Detailed claim and formal anchors
+
+`NoOutside` extends the one-step support factorization of
+Unit 45 to whole histories (`support_replay`), to the repair family
+(`support_repairFamily`), to the obstruction certificate
+(`support_obstructed`) and to the quiescence verdict
+(`support_quiescent`), and bundles the four as the effectual-outside
+dichotomy (`effectual_outside_dichotomy`): two worlds that agree on the
+represented support and receive the same history agree on every
+operational result, so whatever changes a result already differs in the
+support, and what changes no result has no operational authority.
+
+The
+invariance ceiling is restated for list-valued constructions
+(`equivariant_family_invariant`).
+
+The evaluator panel, a free argument
+in Unit 45, becomes a field of an extended state `CWorld` admitted by an
+event; base events act as the sealed step and never touch the panel
+(`stepC_conservative`), admission never touches the base
+(`admitEvaluator_base_inert`), and the certificate is a function of the
+replayed state (`certNegC`).
+
+Joint non-separation by a panel is an
+equivalence (`panel_equiv`), the negative certificate is exactly
+non-emptiness plus joint non-separation (`certNeg_iff_panelEquiv`), and
+the ceiling of Unit 45 carries over verbatim (`certC_ceiling`).
 
 ## Question
 

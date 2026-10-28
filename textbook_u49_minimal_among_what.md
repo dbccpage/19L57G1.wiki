@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U49`) — Read This First
-> **Core Claim:** `Initiality` declares a comparison class, the 64 descriptors of Unit 48 run by the family interpreter, and a compliance battery of six probes, one per guard, each a single world and event on which the sealed kernel is a no-op. Switching any one guard off fails its probe (`dedup_load_bearing`, `require_guard_load_bearing`, `accept_guard_load_bearing`, `budget_gate_load_bearing`, `license_gate_load_bearing`, `refusal_certificate_load_bearing`); the kernel's descriptor is the unique compliant member (`unique_compliant`, `minimum_unique_in_class`); the panel-extended kernel of Unit 47 projects back onto the kernel along every base event and history (`extension_retract`, `extension_retract_replay`, split by `retract_section`). **Status:** VERIFIED_FINITE, class- and battery-relative; categorical initiality is not claimed and the terminal was renamed to say so. **Lean:** `lean4/Derivation/Initiality.lean` lines 52-169, imports `Constitution` and `NoOutside`. **Axioms:** `retract_section` none; the other ten `{propext, Quot.sound}`.
+> **Core idea:** Among the declared 64 guard-toggle descriptors, exactly one passes the six stated probes. This is uniqueness within a finite comparison class and test battery.
 >
-> - **Evidence Status:** `VERIFIED_FINITE, class- and`
-> - **Formal Anchor:** `lean4/Derivation/Initiality.lean`
-> - **15-Second Takeaway:** - Six separations: each guard off fails its probe while the kernel passes (Genesis); each relaxed machine's outcome, and that a single toggle fails only its own probe (book); on all sixty-four...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** Among the declared 64 guard-toggle descriptors, exactly one passes the six stated probes. This is uniqueness within a finite comparison class and test battery.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act VI · Represented Kernel, Rule 1 & Every-Stage Horizon (Units 44–50) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act05_represented_kernel_horizon.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act05_represented_kernel_horizon.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Is the kernel the most primitive engine of its kind? The question has no answer until "its kind" is a declared set and "primitive" a declared test. This unit declares both as... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Ask whether a guard earns its place by taking it away and watching one test. Six guards, six tests, six failures, each a concrete world on which the relaxed machine does something... |
-| **3. Result** | `0:07–0:11` | **Established:** - Six separations: each guard off fails its probe while the kernel passes (Genesis); each relaxed machine's outcome, and that a single toggle fails only its own probe (book); on all sixty-four... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - Categorical initiality, or minimality in any class other than the sixty-four descriptors; the paper says "underdetermined as an absolute claim". - That a guard is necessary for a sealed theorem. The... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Is the kernel the most primitive engine of its kind? The question has no answer until "its kind" is a declared set and "primitive" a declared test. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** A probe supplies one world and one event, then checks the resulting behavior. Each of the six probes targets one guard. |
+| **3. Result** | `0:07–0:11` | **Established:** Among the declared 64 guard-toggle descriptors, exactly one passes the six stated probes. This is uniqueness within a finite comparison class and test battery. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** Design a seventh probe for the `notes` field: a world and an event on which the kernel is a no-op, so that switching some guard off would fail it. Then explain why no such probe exists inside this class, and what that...
+**Challenge:** Design a seventh probe for the notes field: a world and an event on which the kernel is a no-op, so that switching some guard off would fail it.
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`VERIFIED_FINITE, class- and`):** The kernel appends every note (`step w (.note n)` writes `notes ++ [n]`), so no `note` event is a no-op on any world: a probe needs a no-op to calibrate on. Nor does any bit of the descriptor touch the `notes` branch of `interpStep`, which is `{ w...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Is the kernel the most primitive engine of its kind? The question has no answer until "its kind" is a declared set and "primitive" a declared test. This unit declares both as... |
-| **2. The Move (`15–30s`)** | Ask whether a guard earns its place by taking it away and watching one test. Six guards, six tests, six failures, each a concrete world on which the relaxed machine does something... |
-| **3. What Holds (`30–45s`)** | - Six separations: each guard off fails its probe while the kernel passes (Genesis); each relaxed machine's outcome, and that a single toggle fails only its own probe (book); on all sixty-four... |
-| **4. Where It Stops (`45–60s`)** | - Categorical initiality, or minimality in any class other than the sixty-four descriptors; the paper says "underdetermined as an absolute claim". - That a guard is necessary for a sealed theorem. The... |
+| **1. The Question (`0–15s`)** | Is the kernel the most primitive engine of its kind? The question has no answer until "its kind" is a declared set and "primitive" a declared test. |
+| **2. The Move (`15–30s`)** | A probe supplies one world and one event, then checks the resulting behavior. Each of the six probes targets one guard. |
+| **3. What Holds (`30–45s`)** | Among the declared 64 guard-toggle descriptors, exactly one passes the six stated probes. This is uniqueness within a finite comparison class and test battery. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U49)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: VERIFIED_FINITE, class- and"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U49)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - Six separations: each guard off fails its probe while the kernel passes (Genesis); each relaxed machine's outcome, and that a single toggle fails only its own probe (book); on all sixty-four...
-2. **What it does not support:** - Categorical initiality, or minimality in any class other than the sixty-four descriptors; the paper says "underdetermined as an absolute claim". - That a guard is necessary for a sealed theorem. The...
-3. **Narrowest defensible claim:** `Initiality` declares a comparison class, the 64 descriptors of Unit 48 run by the family interpreter, and a compliance battery of six probes, one per guard, each a single world and event on which the sealed kernel is a no-op. Switching any one guard off fails its probe (`dedup_load_bearing`, `require_guard_load_bearing`, `accept_guard_load_bearing`, `budget_gate_load_bearing`, `license_gate_load_bearing`, `refusal_certificate_load_bearing`); the kernel's descriptor is the unique compliant member (`unique_compliant`, `minimum_unique_in_class`); the panel-extended kernel of Unit 47 projects back onto the kernel along every base event and history (`extension_retract`, `extension_retract_replay`, split by `retract_section`). **Status:** VERIFIED_FINITE, class- and battery-relative; categorical initiality is not claimed and the terminal was renamed to say so. **Lean:** `lean4/Derivation/Initiality.lean` lines 52-169, imports `Constitution` and `NoOutside`. **Axioms:** `retract_section` none; the other ten `{propext, Quot.sound}`. (Status: `VERIFIED_FINITE, class- and`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 50 ▶](textbook_u50_from_stage_3_to_every_stage) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** Among the declared 64 guard-toggle descriptors, exactly one passes the six stated probes. This is uniqueness within a finite comparison class and test battery.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 50 ▶](textbook_u50_from_stage_3_to_every_stage) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 
@@ -97,18 +99,9 @@ flowchart LR
 
 # Unit 49. Minimal among what? A six-probe singleton in a 64-member class
 
-**Claim.** `Initiality` declares a comparison class, the 64 descriptors
-of Unit 48 run by the family interpreter, and a compliance battery of
-six probes, one per guard, each a single world and event on which the
-sealed kernel is a no-op. Switching any one guard off fails its probe
-(`dedup_load_bearing`, `require_guard_load_bearing`,
-`accept_guard_load_bearing`, `budget_gate_load_bearing`,
-`license_gate_load_bearing`, `refusal_certificate_load_bearing`); the
-kernel's descriptor is the unique compliant member (`unique_compliant`,
-`minimum_unique_in_class`); the panel-extended kernel of Unit 47
-projects back onto the kernel along every base event and history
-(`extension_retract`, `extension_retract_replay`, split by
-`retract_section`). **Status:** VERIFIED_FINITE, class- and
+**Claim.** Among the declared 64 guard-toggle descriptors, exactly one passes the six stated probes. This is uniqueness within a finite comparison class and test battery.
+
+**Status:** VERIFIED_FINITE, class- and
 battery-relative; categorical initiality is not claimed and the
 terminal was renamed to say so. **Lean:** `lean4/Derivation/Initiality.lean`
 lines 52-169, imports `Constitution` and `NoOutside`. **Axioms:**
@@ -117,6 +110,29 @@ lines 52-169, imports `Constitution` and `NoOutside`. **Axioms:**
 `kernelDesc`, `allDescs`, `allDescs_complete`), Unit 47 (`CWorld`,
 `stepC`, `replayC`), Unit 45 (the sealed theorems the probes
 instantiate).
+
+## First pass
+
+A probe supplies one world and one event, then checks the resulting behavior. Each of the six probes targets one guard.
+
+Passing all six identifies one descriptor in the declared list of 64. It does not compare every possible controller or establish categorical initiality.
+
+## Detailed claim and formal anchors
+
+`Initiality` declares a comparison class, the 64 descriptors
+of Unit 48 run by the family interpreter, and a compliance battery of
+six probes, one per guard, each a single world and event on which the
+sealed kernel is a no-op.
+
+Switching any one guard off fails its probe
+(`dedup_load_bearing`, `require_guard_load_bearing`,
+`accept_guard_load_bearing`, `budget_gate_load_bearing`,
+`license_gate_load_bearing`, `refusal_certificate_load_bearing`); the
+kernel's descriptor is the unique compliant member (`unique_compliant`,
+`minimum_unique_in_class`); the panel-extended kernel of Unit 47
+projects back onto the kernel along every base event and history
+(`extension_retract`, `extension_retract_replay`, split by
+`retract_section`).
 
 ## Question
 

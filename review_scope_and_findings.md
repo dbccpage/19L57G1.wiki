@@ -53,3 +53,32 @@ The examples and authoring checks ran on **Python 3.12**, not the root job's req
 | Companion repositories can have different Lean/axiom policies | Documents Genesis's actual pins and boundaries without migrating them |
 
 This is a documentation review with explicit evidence ceilings. No new development gates, source repairs, mathematical bridges, publication deposits, or authority promotions were introduced.
+
+## Readability and media review, 2026-10-28
+
+This later pass checks the 267-page Wiki's Markdown structure and focuses
+editorial and source-semantic review on the reader guides, textbook
+introductions, generated summaries, and twelve Manim scenes. Earlier
+snapshot counts and receipts above remain dated records.
+
+Units 08 and 44–74 now separate a short introduction, reading steps,
+detailed claims, and formal anchors. Institution 02 adds a small factoring
+example, and Institution 17 separates its introduction from the detailed
+statement. The glossary and core guides introduce terms before their
+reference tables. Fifteen seconds describes an overview video's duration,
+not a deadline for understanding a lesson.
+
+Corrections include the source types and direction of factorization in
+Unit 71; thirteen effect classes versus the separate 64-descriptor
+interpreter family; tuple-valued mu2 cost; actor re-indexing versus output
+relabeling; renamed lesson links; and the direct-import versus import-closure
+census. Full explanations and validation scope are recorded in the source
+file `textbook/media/REVIEW_2026-10-28.md` at this edition's source snapshot.
+
+Fresh local checks passed: the 80-job Lean build, 95 textbook Python
+checks, 71 book Lean checks, nine generator/source regression checks,
+and text geometry at 90 settled states across all twelve animations.
+All twelve MP4/GIF pairs were rendered and checked against the
+fifteen-second limit. Geometry and sampled visual inspection do not
+certify every interpolation frame or reading comprehension. The full
+twelve-family gate contract was not rerun.

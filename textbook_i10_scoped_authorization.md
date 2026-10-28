@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`I10`) — Read This First
-> **Core Claim:** An authorization rule `A : List Nat → Institution → (Nat → Nat) → Bool` is `ScopedSound` when it authorizes only claims known by the institution on the carrier. The Boolean knowledge test `knowsB` is the largest scoped-sound rule; every scoped-sound rule refuses every claim that has a residual pair; and `knowsB` authorizes two claims (`fun _ => 0` and `fun _ => 1`) that disagree at every datum of any nonempty carrier, so authorization is relative to the institution's partition rather than an external target. Moreover, a report alone never certifies itself (`reports_do_not_certify`), and a report grounded on a carrier can fail to be grounded when a new datum is admitted (`grounded_here_not_there`).
+> **Core idea:** An authorization rule A : List Nat → Institution → (Nat → Nat) → Bool is ScopedSound when it authorizes only claims known by the institution on the carrier.
 >
-> - **Evidence Status:** `derived (`ScopedSound` consequences conditional on `ScopedSound A`)`
-> - **Formal Anchor:** `Policy.Rule`, `Policy.ScopedSound`, `Policy.knowsB_scoped_sound`,
-> - **15-Second Takeaway:** It shows that `knowsB` is the largest rule satisfying `ScopedSound`, that every `ScopedSound` rule refuses every claim with a residual pair, and that `knowsB` authorizes everywhere-disagreeing constant claims on every nonempty carrier.
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** An authorization rule A : List Nat → Institution → (Nat → Nat) → Bool is ScopedSound when it authorizes only claims known by the institution on the carrier.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Part 2 · Act XI · Actors, Institutions, Synergy & Policy (Institutions 00–11) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act10_institutions_synergy_policy.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act10_institutions_synergy_policy.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 02 (`Knows`, `knows_const`), Unit 03 (`knowsB`), Unit 08 (`Corr`, `determination_not_truth`, `truth_from_admitted_target`), and Unit 09 (`residuals`, `residuals_nil_iff`, `Grounded`, `knows_iff_knowsB`). ### 1. Reports do not certify themselves, nor ahead of the carrier ```lean... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** **Step 1. `knowsB_scoped_sound` and `scoped_sound_le_knowsB`.** By Unit 09's `knows_iff_knowsB`, `Knows D Q s ↔ knowsB D Q s = true`. Reading that equivalence right to left gives `ScopedSound knowsB`; reading it left... |
-| **3. Result** | `0:07–0:11` | **Established:** It shows that `knowsB` is the largest rule satisfying `ScopedSound`, that every `ScopedSound` rule refuses every claim with a residual pair, and that `knowsB` authorizes everywhere-disagreeing constant claims on every nonempty carrier. |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `Rule` (`List Nat → Institution → (Nat → Nat) → Bool`) | `ScopedSound` | higher-order type of... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 02 (Knows, knows_const), Unit 03 (knowsB), Unit 08 (Corr, determination_not_truth, truth_from_admitted_target), and Unit 09 (residuals, residuals_nil_iff, Grounded, knows_iff_knowsB). ### 1. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** **Step 1. knowsB_scoped_sound and scoped_sound_le_knowsB.** By Unit 09's knows_iff_knowsB, Knows D Q s ↔ knowsB D Q s = true. |
+| **3. Result** | `0:07–0:11` | **Established:** An authorization rule A : List Nat → Institution → (Nat → Nat) → Bool is ScopedSound when it authorizes only claims known by the institution on the carrier. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -41,27 +43,27 @@
 **Challenge:** Before reading the proof of `I10`, ask: does `Unit 10. Scoped authorization and the five-link chain` follow from the mark ⟨⟩ alone, or does it depend on the admitted representation and hypotheses listed below?
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived (`ScopedSound` consequences conditional on `ScopedSound A`)`):** An authorization rule `A : List Nat → Institution → (Nat → Nat) → Bool` is `ScopedSound` when it authorizes only claims known by the institution on the carrier. The Boolean knowledge test `knowsB` is the largest scoped-sound rule; every scoped-sound rule refuses every claim that has a residual pair; and `knowsB` authorizes two claims (`fun _ => 0` and `fun _ => 1`) that disagree at every datum of any nonempty carrier, so authorization is relative to the institution's partition rather than an external target. Moreover, a report alone never certifies itself (`reports_do_not_certify`), and a report grounded on a carrier can fail to be grounded when a new datum is admitted (`grounded_here_not_there`). — Status: **derived (`ScopedSound` consequences conditional on `ScopedSound A`)**. In Genesis, every derived step holds relative to the explicitly admitted definitions and carries zero authority over the physical universe.
+> **Answer guide:** Check the complete claim and classification below. A definition is an admission; a theorem depends on its stated hypotheses.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 02 (`Knows`, `knows_const`), Unit 03 (`knowsB`), Unit 08 (`Corr`, `determination_not_truth`, `truth_from_admitted_target`), and Unit 09 (`residuals`, `residuals_nil_iff`, `Grounded`, `knows_iff_knowsB`). ### 1. Reports do not certify themselves, nor ahead of the carrier ```lean... |
-| **2. The Move (`15–30s`)** | **Step 1. `knowsB_scoped_sound` and `scoped_sound_le_knowsB`.** By Unit 09's `knows_iff_knowsB`, `Knows D Q s ↔ knowsB D Q s = true`. Reading that equivalence right to left gives `ScopedSound knowsB`; reading it left... |
-| **3. What Holds (`30–45s`)** | It shows that `knowsB` is the largest rule satisfying `ScopedSound`, that every `ScopedSound` rule refuses every claim with a residual pair, and that `knowsB` authorizes everywhere-disagreeing constant claims on every nonempty carrier. |
-| **4. Where It Stops (`45–60s`)** | **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `Rule` (`List Nat → Institution → (Nat → Nat) → Bool`) | `ScopedSound` | higher-order type of... |
+| **1. The Question (`0–15s`)** | Unit 02 (Knows, knows_const), Unit 03 (knowsB), Unit 08 (Corr, determination_not_truth, truth_from_admitted_target), and Unit 09 (residuals, residuals_nil_iff, Grounded, knows_iff_knowsB). ### 1. |
+| **2. The Move (`15–30s`)** | **Step 1. knowsB_scoped_sound and scoped_sound_le_knowsB.** By Unit 09's knows_iff_knowsB, Knows D Q s ↔ knowsB D Q s = true. |
+| **3. What Holds (`30–45s`)** | An authorization rule A : List Nat → Institution → (Nat → Nat) → Bool is ScopedSound when it authorizes only claims known by the institution on the carrier. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(I10)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived (`ScopedSound` conse"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(I10)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** It shows that `knowsB` is the largest rule satisfying `ScopedSound`, that every `ScopedSound` rule refuses every claim with a residual pair, and that `knowsB` authorizes everywhere-disagreeing constant claims on every nonempty carrier.
-2. **What it does not support:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `Rule` (`List Nat → Institution → (Nat → Nat) → Bool`) | `ScopedSound` | higher-order type of...
-3. **Narrowest defensible claim:** An authorization rule `A : List Nat → Institution → (Nat → Nat) → Bool` is `ScopedSound` when it authorizes only claims known by the institution on the carrier. The Boolean knowledge test `knowsB` is the largest scoped-sound rule; every scoped-sound rule refuses every claim that has a residual pair; and `knowsB` authorizes two claims (`fun _ => 0` and `fun _ => 1`) that disagree at every datum of any nonempty carrier, so authorization is relative to the institution's partition rather than an external target. Moreover, a report alone never certifies itself (`reports_do_not_certify`), and a report grounded on a carrier can fail to be grounded when a new datum is admitted (`grounded_here_not_there`). (Status: `derived (`ScopedSound` consequences conditional on `ScopedSound A`)`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Inst 11 ▶](textbook_i11_same_and_apart_outcomes) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** An authorization rule A : List Nat → Institution → (Nat → Nat) → Bool is ScopedSound when it authorizes only claims known by the institution on the carrier.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Inst 11 ▶](textbook_i11_same_and_apart_outcomes) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

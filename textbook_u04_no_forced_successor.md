@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U04`) — Read This First
-> **Core Claim:** In the admitted grammar, a ledger changes only when an event is applied to it. There is no rule inside the model that produces a "next" ledger from the current one. **Status:** admitted (a property of the declared grammar, `paper/paper.md` §4, third bullet). **Lean:** none in Genesis; the book's Lean records three small consequences of the grammar's shape (status **derived (book Lean)**).
+> **Core idea:** In the admitted grammar, a ledger changes only when an event is applied to it.
 >
-> - **Evidence Status:** `admitted (a property of the`
-> - **Formal Anchor:** none in
-> - **15-Second Takeaway:** In Genesis: nothing new in this unit. `supply_no_op` (Unit 03) is the one theorem the paper cites for the bare-supply case. In the book's Lean, against Genesis's definitions: the grammar has exactly...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** In the admitted grammar, a ledger changes only when an event is applied to it.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act I · The Mark & Inertia (Units 00–04) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act00_pre_genesis_mark.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act00_pre_genesis_mark.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
 | **1. Setup** | `0:00–0:03` | **Starting Ledger:** Starting from any ledger, is there anything in the model that forces the next ledger? Or does every change need someone outside to supply an event? |
-| **2. Move** | `0:03–0:07` | **Mechanism:** The ledger is a notebook. Six kinds of entry can be written in it, and each entry is written by a hand outside the notebook. The notebook never writes in itself. Left... |
-| **3. Result** | `0:07–0:11` | **Established:** In Genesis: nothing new in this unit. `supply_no_op` (Unit 03) is the one theorem the paper cites for the bare-supply case. In the book's Lean, against Genesis's definitions: the grammar has exactly... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - That "no successor is forced" is a theorem about a forcing predicate. There is no predicate `forced` in Genesis, so there is nothing to prove about it. The paper says so... |
+| **2. Move** | `0:03–0:07` | **Mechanism:** The ledger is a notebook. Six kinds of entry can be written in it, and each entry is written by a hand outside the notebook. The notebook never writes in itself. |
+| **3. Result** | `0:07–0:11` | **Established:** In the admitted grammar, a ledger changes only when an event is applied to it. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** Suppose someone proposes a new function for Genesis: ```python def next_ledger(r): return step(r, AdmitDatum("fresh")) ``` and says: "Now the ledger has a successor; the system forces admission of a fresh datum." Is this a successor forced *by the system*? Point to the...
+**Challenge:** Suppose someone proposes a new function for Genesis: and says: "Now the ledger has a successor; the system forces admission of a fresh datum." Is this a successor forced *by the system*? Point to the event.
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`admitted (a property of the`):** No. The function still calls `step(r, e)` with an event, `AdmitDatum("fresh")`, and the event is chosen by whoever wrote `next_ledger`. The choice of event has been moved from the history into the program text, but it is still a choice made outside the ledger, and the ledger still...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
 | **1. The Question (`0–15s`)** | Starting from any ledger, is there anything in the model that forces the next ledger? Or does every change need someone outside to supply an event? |
-| **2. The Move (`15–30s`)** | The ledger is a notebook. Six kinds of entry can be written in it, and each entry is written by a hand outside the notebook. The notebook never writes in itself. Left... |
-| **3. What Holds (`30–45s`)** | In Genesis: nothing new in this unit. `supply_no_op` (Unit 03) is the one theorem the paper cites for the bare-supply case. In the book's Lean, against Genesis's definitions: the grammar has exactly... |
-| **4. Where It Stops (`45–60s`)** | - That "no successor is forced" is a theorem about a forcing predicate. There is no predicate `forced` in Genesis, so there is nothing to prove about it. The paper says so... |
+| **2. The Move (`15–30s`)** | The ledger is a notebook. Six kinds of entry can be written in it, and each entry is written by a hand outside the notebook. The notebook never writes in itself. |
+| **3. What Holds (`30–45s`)** | In the admitted grammar, a ledger changes only when an event is applied to it. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U04)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: admitted (a property of the"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U04)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** In Genesis: nothing new in this unit. `supply_no_op` (Unit 03) is the one theorem the paper cites for the bare-supply case. In the book's Lean, against Genesis's definitions: the grammar has exactly...
-2. **What it does not support:** - That "no successor is forced" is a theorem about a forcing predicate. There is no predicate `forced` in Genesis, so there is nothing to prove about it. The paper says so...
-3. **Narrowest defensible claim:** In the admitted grammar, a ledger changes only when an event is applied to it. There is no rule inside the model that produces a "next" ledger from the current one. **Status:** admitted (a property of the declared grammar, `paper/paper.md` §4, third bullet). **Lean:** none in Genesis; the book's Lean records three small consequences of the grammar's shape (status **derived (book Lean)**). (Status: `admitted (a property of the`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 05 ▶](textbook_u05_two_readings) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** In the admitted grammar, a ledger changes only when an event is applied to it.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 05 ▶](textbook_u05_two_readings) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

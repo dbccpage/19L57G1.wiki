@@ -2,32 +2,34 @@
 
 [◀ Unit 57](textbook_u57_the_interpreter_is_not_in_its_own_family) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 59 ▶](textbook_u59_growing_the_carrier_by_one_and_renaming_the_supply)
 
-`Part 1 (Frozen Derivation)` · **Act VIII · Thirteen Codes, Trace Idempotence & Interpreter Boundary (Units 57–58, 65–66)** · Progress: `[█████████░░░]` (`59 / 75`) · `AuthorityEffect: None`
+`Part 1 (Frozen Derivation)` · **Act VIII · Effect Classes, Repeated Events & Interpreter Boundary (Units 57–58, 65–66)** · Progress: `[█████████░░░]` (`59 / 75`) · `AuthorityEffect: None`
 
 ---
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U58`) — Read This First
-> **Core Claim:** Unit 49 showed the kernel's descriptor unique among 64 guard-toggle descriptors under six probes, and its scope note said that uniqueness was relative to that class. `ControllerCategory` widens the class: a *controller* is one enable bit per event kind of the passage dynamics (Unit 54), the supply event always on; an enabled event runs the sealed `step`, a disabled one is inert. There are 1024 controllers (`allKinds_complete`), the all-on one is the sealed step (`interpK_full`), and 128 of them enable the three response kinds (`live_census`). Every live controller resolves the funded obstruction `OBST5` by the two-rule block (`tworule_executable_of_live`); disabling `addCol`, `setBudget` or `refineCol` leaves an obstruction standing on a state where that kind is load-bearing, over the kernel's own battery of blocks (`dead_without_addcol`, `dead_without_budget`, `dead_without_refine`). Two live controllers, all-on and refusal-free, agree on every refusal-free event at every state (`nonrefuse_agree`) and differ at a certified obstruction (`refuse_distinguishes`): probe compliance does not pin a controller. A *simulation* between controllers is a state map commuting with the controlled step; the category laws hold (`comp_id`, `id_comp`, `comp_assoc`); refusal erasure is a simulation from the all-on to the refusal-free controller (`erase_sim`). But the halted state absorbs every event, so every constant map to a halted state is a simulation between any two controllers: every pair is connected (`every_pair_connected`), no pair
+> **Core idea:** Controller uniqueness depends on the comparison and simulation requirements. The stated strict-controller result gives agreement along replay; unrestricted simulations allow many alternatives.
 >
-> - **Evidence Status:** `derived`
-> - **Formal Anchor:** see unit
-> - **15-Second Takeaway:** - `allKinds_length` (133), `mem_bools` (135), `allKinds_complete` (139), `interpK_full` (157): the class and its all-on member. - `live_census` (172), `fullK_live` (175), `obst5_certified` (183), `tworule_executable_of_live` (190). - `obst0_certified`, `lobst_certified` (218-219), the three `battery_*_nonempty` (223-225)...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** Controller uniqueness depends on the comparison and simulation requirements. The stated strict-controller result gives agreement along replay; unrestricted simulations allow many alternatives.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
 
-![Act VIII · Thirteen Codes, Trace Idempotence & Interpreter Boundary (Units 57–58, 65–66) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act07_interpreter_controller_boundary.gif)
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
+
+![Act VIII · Effect Classes, Repeated Events & Interpreter Boundary (Units 57–58, 65–66) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act07_interpreter_controller_boundary.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act07_interpreter_controller_boundary.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 49 proved one descriptor unique. Was that a fact about the kernel, or a fact about the small class it was compared in? Put the kernel in a class that varies... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Imagine 1024 switchboards. Each has ten switches, one per kind of request the kernel can receive; a request whose switch is off is ignored, one whose switch is on is handled exactly... |
-| **3. Result** | `0:07–0:11` | **Established:** - `allKinds_length` (133), `mem_bools` (135), `allKinds_complete` (139), `interpK_full` (157): the class and its all-on member. - `live_census` (172), `fullK_live` (175), `obst5_certified` (183), `tworule_executable_of_live` (190). - `obst0_certified`, `lobst_certified` (218-219), the three `battery_*_nonempty` (223-225)... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - That "live" is the same as "clears every obstruction", or even "clears `OBST5`". The Lean shows in this model sufficiency of the three bits at `OBST5` and necessity of each bit... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 49 proved one descriptor unique. Was that a fact about the kernel, or a fact about the small class it was compared in? |
+| **2. Move** | `0:03–0:07` | **Mechanism:** A controller enables or disables specified kinds of event. A simulation is a state map that commutes with the controlled transition. |
+| **3. Result** | `0:07–0:11` | **Established:** Controller uniqueness depends on the comparison and simulation requirements. The stated strict-controller result gives agreement along replay; unrestricted simulations allow many alternatives. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Sim.f : PState → PState ranges over every function Lean can name, including the constants and the twist. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** `HALTED1` is `genesisP` with `occ := [0]` and `halted := true`. Write down a third halted state, find every theorem in the module whose statement or proof names `HALTED1`, say which of them would have to be re-proved if the module had...
+**Challenge:** HALTED1 is genesisP with occ := [0] and halted := true.
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived`):** Any state with `halted := true` and different from both, for instance `genesisP` with `budget := 7` and `halted := true`. Five declarations name `HALTED1`: `halted0_ne_halted1`, `const_sims_distinct`, `sims_never_unique`, `no_initial_ctrl` and `no_initial_live_ctrl`. Only the first two have proofs that look at the state: `halted0_ne_halted1` is a `decide` on the...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 49 proved one descriptor unique. Was that a fact about the kernel, or a fact about the small class it was compared in? Put the kernel in a class that varies... |
-| **2. The Move (`15–30s`)** | Imagine 1024 switchboards. Each has ten switches, one per kind of request the kernel can receive; a request whose switch is off is ignored, one whose switch is on is handled exactly... |
-| **3. What Holds (`30–45s`)** | - `allKinds_length` (133), `mem_bools` (135), `allKinds_complete` (139), `interpK_full` (157): the class and its all-on member. - `live_census` (172), `fullK_live` (175), `obst5_certified` (183), `tworule_executable_of_live` (190). - `obst0_certified`, `lobst_certified` (218-219), the three `battery_*_nonempty` (223-225)... |
-| **4. Where It Stops (`45–60s`)** | - That "live" is the same as "clears every obstruction", or even "clears `OBST5`". The Lean shows in this model sufficiency of the three bits at `OBST5` and necessity of each bit... |
+| **1. The Question (`0–15s`)** | Unit 49 proved one descriptor unique. Was that a fact about the kernel, or a fact about the small class it was compared in? |
+| **2. The Move (`15–30s`)** | A controller enables or disables specified kinds of event. A simulation is a state map that commutes with the controlled transition. |
+| **3. What Holds (`30–45s`)** | Controller uniqueness depends on the comparison and simulation requirements. The stated strict-controller result gives agreement along replay; unrestricted simulations allow many alternatives. |
+| **4. Where It Stops (`45–60s`)** | Sim.f : PState → PState ranges over every function Lean can name, including the constants and the twist. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U58)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U58)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - `allKinds_length` (133), `mem_bools` (135), `allKinds_complete` (139), `interpK_full` (157): the class and its all-on member. - `live_census` (172), `fullK_live` (175), `obst5_certified` (183), `tworule_executable_of_live` (190). - `obst0_certified`, `lobst_certified` (218-219), the three `battery_*_nonempty` (223-225)...
-2. **What it does not support:** - That "live" is the same as "clears every obstruction", or even "clears `OBST5`". The Lean shows in this model sufficiency of the three bits at `OBST5` and necessity of each bit...
-3. **Narrowest defensible claim:** Unit 49 showed the kernel's descriptor unique among 64 guard-toggle descriptors under six probes, and its scope note said that uniqueness was relative to that class. `ControllerCategory` widens the class: a *controller* is one enable bit per event kind of the passage dynamics (Unit 54), the supply event always on; an enabled event runs the sealed `step`, a disabled one is inert. There are 1024 controllers (`allKinds_complete`), the all-on one is the sealed step (`interpK_full`), and 128 of them enable the three response kinds (`live_census`). Every live controller resolves the funded obstruction `OBST5` by the two-rule block (`tworule_executable_of_live`); disabling `addCol`, `setBudget` or `refineCol` leaves an obstruction standing on a state where that kind is load-bearing, over the kernel's own battery of blocks (`dead_without_addcol`, `dead_without_budget`, `dead_without_refine`). Two live controllers, all-on and refusal-free, agree on every refusal-free event at every state (`nonrefuse_agree`) and differ at a certified obstruction (`refuse_distinguishes`): probe compliance does not pin a controller. A *simulation* between controllers is a state map commuting with the controlled step; the category laws hold (`comp_id`, `id_comp`, `comp_assoc`); refusal erasure is a simulation from the all-on to the refusal-free controller (`erase_sim`). But the halted state absorbs every event, so every constant map to a halted state is a simulation between any two controllers: every pair is connected (`every_pair_connected`), no pair (Status: `derived`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 59 ▶](textbook_u59_growing_the_carrier_by_one_and_renaming_the_supply) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** Controller uniqueness depends on the comparison and simulation requirements. The stated strict-controller result gives agreement along replay; unrestricted simulations allow many alternatives.
+2. **What it does not support:** Sim.f : PState → PState ranges over every function Lean can name, including the constants and the twist.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 59 ▶](textbook_u59_growing_the_carrier_by_one_and_renaming_the_supply) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 
@@ -97,39 +99,9 @@ flowchart LR
 
 # Unit 58. Is the controller unique? Simulations, the absorbing halt, and uniqueness only along replay
 
-**Claim.** Unit 49 showed the kernel's descriptor unique among 64
-guard-toggle descriptors under six probes, and its scope note said that
-uniqueness was relative to that class. `ControllerCategory` widens the
-class: a *controller* is one enable bit per event kind of the passage
-dynamics (Unit 54), the supply event always on; an enabled event runs
-the sealed `step`, a disabled one is inert. There are 1024 controllers
-(`allKinds_complete`), the all-on one is the sealed step
-(`interpK_full`), and 128 of them enable the three response kinds
-(`live_census`). Every live controller resolves the funded obstruction
-`OBST5` by the two-rule block (`tworule_executable_of_live`); disabling
-`addCol`, `setBudget` or `refineCol` leaves an obstruction standing on a
-state where that kind is load-bearing, over the kernel's own battery of
-blocks (`dead_without_addcol`, `dead_without_budget`,
-`dead_without_refine`). Two live controllers, all-on and refusal-free,
-agree on every refusal-free event at every state (`nonrefuse_agree`)
-and differ at a certified obstruction (`refuse_distinguishes`): probe
-compliance does not pin a controller. A *simulation* between
-controllers is a state map commuting with the controlled step; the
-category laws hold (`comp_id`, `id_comp`, `comp_assoc`); refusal
-erasure is a simulation from the all-on to the refusal-free controller
-(`erase_sim`). But the halted state absorbs every event, so every
-constant map to a halted state is a simulation between any two
-controllers: every pair is connected (`every_pair_connected`), no pair
-has a unique simulation (`sims_never_unique`), and no controller is
-initial, in the whole class or among the live ones (`no_initial_ctrl`,
-`no_initial_live_ctrl`). Demanding that a simulation fix genesis and
-preserve liveness excludes the constants (`const_not_strict`) but not
-non-uniqueness: a twist keyed to a step-invariant that genesis lacks is
-a second strict simulation (`strict_not_unique`). What survives is
-agreement on the replay orbit: any two strict simulations from the
-all-on to the refusal-free controller agree on every state replayed
-from genesis (`strict_agree_on_reachable`, via `sim_pinned` and
-`reachable_no_dup`). **Status:** FROZEN; VERIFIED_FINITE (the 1024
+**Claim.** Controller uniqueness depends on the comparison and simulation requirements. The stated strict-controller result gives agreement along replay; unrestricted simulations allow many alternatives.
+
+**Status:** FROZEN; VERIFIED_FINITE (the 1024
 census, the 128, the three batteries); REFUTED (initiality; strict
 global uniqueness); CONDITIONAL (the orbit agreement, for the one
 hom-set the theorem names). **Lean:**
@@ -139,6 +111,62 @@ hom-set the theorem names). **Lean:**
 the `setRef` field lemmas). **Depends on:** Unit 54 (`PState`, `PEvent`,
 `step`, `replayP`, `genesisP`, `obstP`, `nextFamilyP`, `step_halted`),
 Unit 49 (the six-toggle uniqueness and its scope note).
+
+## First pass
+
+A controller enables or disables specified kinds of event. A simulation is a state map that commutes with the controlled transition.
+
+A constant map into an absorbing halted state can satisfy a weak simulation condition. Read the additional strictness requirements before interpreting uniqueness, and keep agreement on the reachable replay orbit separate from agreement on every state.
+
+## Detailed claim and formal anchors
+
+Unit 49 showed the kernel's descriptor unique among 64
+guard-toggle descriptors under six probes, and its scope note said that
+uniqueness was relative to that class. `ControllerCategory` widens the
+class: a *controller* is one enable bit per event kind of the passage
+dynamics (Unit 54), the supply event always on; an enabled event runs
+the sealed `step`, a disabled one is inert.
+
+There are 1024 controllers
+(`allKinds_complete`), the all-on one is the sealed step
+(`interpK_full`), and 128 of them enable the three response kinds
+(`live_census`).
+
+Every live controller resolves the funded obstruction
+`OBST5` by the two-rule block (`tworule_executable_of_live`); disabling
+`addCol`, `setBudget` or `refineCol` leaves an obstruction standing on a
+state where that kind is load-bearing, over the kernel's own battery of
+blocks (`dead_without_addcol`, `dead_without_budget`,
+`dead_without_refine`).
+
+Two live controllers, all-on and refusal-free,
+agree on every refusal-free event at every state (`nonrefuse_agree`)
+and differ at a certified obstruction (`refuse_distinguishes`): probe
+compliance does not pin a controller.
+
+A *simulation* between
+controllers is a state map commuting with the controlled step; the
+category laws hold (`comp_id`, `id_comp`, `comp_assoc`); refusal
+erasure is a simulation from the all-on to the refusal-free controller
+(`erase_sim`).
+
+But the halted state absorbs every event, so every
+constant map to a halted state is a simulation between any two
+controllers: every pair is connected (`every_pair_connected`), no pair
+has a unique simulation (`sims_never_unique`), and no controller is
+initial, in the whole class or among the live ones (`no_initial_ctrl`,
+`no_initial_live_ctrl`).
+
+Demanding that a simulation fix genesis and
+preserve liveness excludes the constants (`const_not_strict`) but not
+non-uniqueness: a twist keyed to a step-invariant that genesis lacks is
+a second strict simulation (`strict_not_unique`).
+
+What survives is
+agreement on the replay orbit: any two strict simulations from the
+all-on to the refusal-free controller agree on every state replayed
+from genesis (`strict_agree_on_reachable`, via `sim_pinned` and
+`reachable_no_dup`).
 
 ## Question
 

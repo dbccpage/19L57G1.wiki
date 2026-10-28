@@ -2,11 +2,26 @@
 
 ## Contexts, plugging, and derivability
 
-A context is `(form, slots)` where at least one slot is `None`. Other slots name admitted datum indices. Plugging a datum fills **every hole with that same datum**. This is not a free substitution of a different datum into each hole.
+A **context** is a test with an empty slot. For example, “___ is linked
+to datum 1” keeps its second slot fixed and lets us test different data
+in the first slot.
+
+Its representation is `(form, slots)`, with at least one slot set to
+`None`. Other slots name admitted datum indices. A well-formed context
+uses an admitted form, the right number of slots, and valid filled indices.
+Plugging a datum fills **every hole with that same datum**.
 
 The implemented `derivable` predicate checks whether an instance is explicitly admitted or its form has an admitted uniform rule. It does not run a hidden theorem prover or import an external interpretation.
 
-For datum `d`, `profile(r, d)` is the set of contexts whose plugging is derivable. Two data are internally separable exactly when these profiles differ. `witness(r, i, j)` returns the first distinguishing context in deterministic enumeration order, or `None` when the pair is collapsed.
+## Profiles, collapse, and separation
+
+For datum `d`, `profile(r, d)` collects the contexts that succeed after
+plugging in `d`. Two data are **collapsed** when their profiles are equal.
+They are **separable** when the profiles differ.
+
+`witness(r, i, j)` returns the first distinguishing context in the declared
+enumeration order. It returns `None` when the pair is collapsed. Agreement
+of profiles does not equate the admitted datum indices.
 
 ## A small example
 

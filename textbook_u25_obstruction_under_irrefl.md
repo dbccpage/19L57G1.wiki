@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U25`) — Read This First
-> **Core Claim:** Identify two points `a`, `b` of a relation by a map `c` with `c a = c b`. If `r a b` was asserted, the identification *collides*: an asserted edge has both ends sent to one point. A collision becomes an *obstruction* only relative to a protected law the pushed-forward relation violates; with irreflexivity protected, every such collision is an obstruction, because the pushforward now asserts `c a` against itself. With no law protected, the same collision is admissible. **Status:** conditional (on the protected law). **Lean:** `PrimDiff.obstruction_under_irrefl` (`lean4/Derivation/PrimDiff.lean` lines 220-227), with `Push` (165-167), `CollapseCollision` (172-176), `FidelityObstruction` (178-183), `collision_not_irrefl` (199-203), `bare_collapse_admissible` (205-212). **Axioms:** none. **Depends on:** `Irrefl` (Unit 24), Unit 23 (the bare self-difference).
+> **Core idea:** Identify two points a, b of a relation by a map c with c a = c b.
 >
-> - **Evidence Status:** `conditional (on the protected law)`
-> - **Formal Anchor:** `PrimDiff.obstruction_under_irrefl` (`lean4/Derivation/PrimDiff.lean` lines
-> - **15-Second Takeaway:** - Identifying a witnessed pair always collides, law or no law (Genesis, derived). - A collision makes the pushforward non-irreflexive (Genesis, derived). - Hence, relative to `Irrefl`, collapsing a witnessed pair is...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** Identify two points a, b of a relation by a map c with c a = c b.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act III · Witnessed Separation, Minimality & Irreflexivity (Units 17–26) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act02_separation_and_minimality.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act02_separation_and_minimality.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 24 made an asserted pair into two things, given the law. What happens when something tries to make them one again, by identifying the two points? Is that forbidden, and if... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Two entries in the ledger are recorded as different. Someone proposes to merge them into one. Three readings of what happens: 1. **Bare.** The merge goes through. The merged ledger now says... |
-| **3. Result** | `0:07–0:11` | **Established:** - Identifying a witnessed pair always collides, law or no law (Genesis, derived). - A collision makes the pushforward non-irreflexive (Genesis, derived). - Hence, relative to `Irrefl`, collapsing a witnessed pair is... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - That any particular law *should* be protected. `Irrefl` is studied because it is the weakest found with consequences (Unit 24); its adoption is a declaration (Unit 26). - That the engine's... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 24 made an asserted pair into two things, given the law. What happens when something tries to make them one again, by identifying the two points? |
+| **2. Move** | `0:03–0:07` | **Mechanism:** Two entries in the ledger are recorded as different. Someone proposes to merge them into one. Three readings of what happens: **Bare.** The merge goes through. |
+| **3. Result** | `0:07–0:11` | **Established:** Identify two points a, b of a relation by a map c with c a = c b. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** Take `S2` (both orientations asserted on `Bool`) and the merge to one point. Is it a collision? An obstruction under `Irrefl`? What is the pushforward, and does the pushforward "remember" that two edges were merged, or one?
+**Challenge:** Take S2 (both orientations asserted on Bool) and the merge to one point. Is it a collision? An obstruction under Irrefl? What is the pushforward, and does the pushforward "remember" that two edges were merged, or one?
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`conditional (on the protected law)`):** Yes and yes: `(false, true)` is an asserted edge whose ends are identified, so `obstruction_under_irrefl (Or.inl D2_witness) rfl` applies with `c := fun _ => ()`. The pushforward is the relation on `Unit` holding of `((), ())`, the self-difference of Unit 23. It does not remember how many...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 24 made an asserted pair into two things, given the law. What happens when something tries to make them one again, by identifying the two points? Is that forbidden, and if... |
-| **2. The Move (`15–30s`)** | Two entries in the ledger are recorded as different. Someone proposes to merge them into one. Three readings of what happens: 1. **Bare.** The merge goes through. The merged ledger now says... |
-| **3. What Holds (`30–45s`)** | - Identifying a witnessed pair always collides, law or no law (Genesis, derived). - A collision makes the pushforward non-irreflexive (Genesis, derived). - Hence, relative to `Irrefl`, collapsing a witnessed pair is... |
-| **4. Where It Stops (`45–60s`)** | - That any particular law *should* be protected. `Irrefl` is studied because it is the weakest found with consequences (Unit 24); its adoption is a declaration (Unit 26). - That the engine's... |
+| **1. The Question (`0–15s`)** | Unit 24 made an asserted pair into two things, given the law. What happens when something tries to make them one again, by identifying the two points? |
+| **2. The Move (`15–30s`)** | Two entries in the ledger are recorded as different. Someone proposes to merge them into one. Three readings of what happens: **Bare.** The merge goes through. |
+| **3. What Holds (`30–45s`)** | Identify two points a, b of a relation by a map c with c a = c b. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U25)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: conditional (on the protecte"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U25)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - Identifying a witnessed pair always collides, law or no law (Genesis, derived). - A collision makes the pushforward non-irreflexive (Genesis, derived). - Hence, relative to `Irrefl`, collapsing a witnessed pair is...
-2. **What it does not support:** - That any particular law *should* be protected. `Irrefl` is studied because it is the weakest found with consequences (Unit 24); its adoption is a declaration (Unit 26). - That the engine's...
-3. **Narrowest defensible claim:** Identify two points `a`, `b` of a relation by a map `c` with `c a = c b`. If `r a b` was asserted, the identification *collides*: an asserted edge has both ends sent to one point. A collision becomes an *obstruction* only relative to a protected law the pushed-forward relation violates; with irreflexivity protected, every such collision is an obstruction, because the pushforward now asserts `c a` against itself. With no law protected, the same collision is admissible. **Status:** conditional (on the protected law). **Lean:** `PrimDiff.obstruction_under_irrefl` (`lean4/Derivation/PrimDiff.lean` lines 220-227), with `Push` (165-167), `CollapseCollision` (172-176), `FidelityObstruction` (178-183), `collision_not_irrefl` (199-203), `bare_collapse_admissible` (205-212). **Axioms:** none. **Depends on:** `Irrefl` (Unit 24), Unit 23 (the bare self-difference). (Status: `conditional (on the protected law)`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 26 ▶](textbook_u26_irrefl_law_not_entailed) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** Identify two points a, b of a relation by a map c with c a = c b.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 26 ▶](textbook_u26_irrefl_law_not_entailed) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

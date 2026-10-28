@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U23`) — Read This First
-> **Core Claim:** There is a relation on a one-point carrier that holds of the point and itself. So a bare asserted pair `r a b` does not entail that `a` and `b` are metatheoretically distinct: A1 (assertion) does not imply A3 (inequality). Requiring the relation to be symmetric does not change this. **Status:** derived (a countermodel). **Lean:** `PrimDiff.selfdiff_consistent` (`lean4/Derivation/PrimDiff.lean` lines 46-49), `PrimDiff.symm_selfdiff_consistent` (53-58). **Axioms:** none.
+> **Core idea:** There is a relation on a one-point carrier that holds of the point and itself.
 >
-> - **Evidence Status:** `derived (a countermodel)`
-> - **Formal Anchor:** `PrimDiff.selfdiff_consistent` (`lean4/Derivation/PrimDiff.lean` lines
-> - **15-Second Takeaway:** - A1 does not imply A3; symmetry with A1 does not imply A3 (Genesis, derived, by countermodel). - The countermodel is not irreflexive, so A1 does not imply A1i either (book; also...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** There is a relation on a one-point carrier that holds of the point and itself.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act III · Witnessed Separation, Minimality & Irreflexivity (Units 17–26) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act02_separation_and_minimality.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act02_separation_and_minimality.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** The derivation reached a regime holding one asserted sentence about one datum (Unit 22). Suppose, more abstractly, that a structure asserts a difference between `a` and `b`: an edge `r a b`. |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Writing "x differs from y" in a ledger does not create two things. If x and y are the same thing, the ledger now says that thing differs from itself, and nothing... |
-| **3. Result** | `0:07–0:11` | **Established:** - A1 does not imply A3; symmetry with A1 does not imply A3 (Genesis, derived, by countermodel). - The countermodel is not irreflexive, so A1 does not imply A1i either (book; also... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - That any Genesis regime *is* a self-difference. The regimes of Units 19 to 22 are the metatheory's objects, and their indices are distinct by metatheory. The point is that this distinctness... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** The derivation reached a regime holding one asserted sentence about one datum (Unit 22). Suppose, more abstractly, that a structure asserts a difference between a and b: an edge r a b. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** Writing "x differs from y" in a ledger does not create two things. |
+| **3. Result** | `0:07–0:11` | **Established:** There is a relation on a one-point carrier that holds of the point and itself. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** Give a countermodel to "A1 → A3" on the two-element carrier `Bool`, with `a = b = true`, and say which of its edges you needed and which you did not.
+**Challenge:** Give a countermodel to "A1 → A3" on the two-element carrier Bool, with a = b = true, and say which of its edges you needed and which you did not.
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived (a countermodel)`):** Take the relation that holds exactly of `(true, true)`, with the designated pair `(true, true)`. A1 holds (the pair is asserted); A3 fails (`true = true`). The only edge needed is the self-pair at the designated point; whether `(false, false)`, `(false, true)` or `(true, false)` are asserted is...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | The derivation reached a regime holding one asserted sentence about one datum (Unit 22). Suppose, more abstractly, that a structure asserts a difference between `a` and `b`: an edge `r a b`. |
-| **2. The Move (`15–30s`)** | Writing "x differs from y" in a ledger does not create two things. If x and y are the same thing, the ledger now says that thing differs from itself, and nothing... |
-| **3. What Holds (`30–45s`)** | - A1 does not imply A3; symmetry with A1 does not imply A3 (Genesis, derived, by countermodel). - The countermodel is not irreflexive, so A1 does not imply A1i either (book; also... |
-| **4. Where It Stops (`45–60s`)** | - That any Genesis regime *is* a self-difference. The regimes of Units 19 to 22 are the metatheory's objects, and their indices are distinct by metatheory. The point is that this distinctness... |
+| **1. The Question (`0–15s`)** | The derivation reached a regime holding one asserted sentence about one datum (Unit 22). Suppose, more abstractly, that a structure asserts a difference between a and b: an edge r a b. |
+| **2. The Move (`15–30s`)** | Writing "x differs from y" in a ledger does not create two things. |
+| **3. What Holds (`30–45s`)** | There is a relation on a one-point carrier that holds of the point and itself. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U23)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived (a countermodel)"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U23)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - A1 does not imply A3; symmetry with A1 does not imply A3 (Genesis, derived, by countermodel). - The countermodel is not irreflexive, so A1 does not imply A1i either (book; also...
-2. **What it does not support:** - That any Genesis regime *is* a self-difference. The regimes of Units 19 to 22 are the metatheory's objects, and their indices are distinct by metatheory. The point is that this distinctness...
-3. **Narrowest defensible claim:** There is a relation on a one-point carrier that holds of the point and itself. So a bare asserted pair `r a b` does not entail that `a` and `b` are metatheoretically distinct: A1 (assertion) does not imply A3 (inequality). Requiring the relation to be symmetric does not change this. **Status:** derived (a countermodel). **Lean:** `PrimDiff.selfdiff_consistent` (`lean4/Derivation/PrimDiff.lean` lines 46-49), `PrimDiff.symm_selfdiff_consistent` (53-58). **Axioms:** none. (Status: `derived (a countermodel)`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 24 ▶](textbook_u24_irrefl_witness_ne) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** There is a relation on a one-point carrier that holds of the point and itself.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 24 ▶](textbook_u24_irrefl_witness_ne) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

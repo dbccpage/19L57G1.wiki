@@ -147,7 +147,7 @@
 - [U68: What an observer buys from an apartness...](textbook_u68_what_an_observer_buys_from_an_apartness_and_what_it_costs_back)
 - [U69: The Common Kernel of a Witnessed Differ...](textbook_u69_the_common_kernel_of_a_witnessed_difference)
 - [U70: Can a Pair Be Chosen in a Way Every Rel...](textbook_u70_can_a_pair_be_chosen_in_a_way_every_relabelling_respects)
-- [U71: Unit 71 — When Are Two Presentations th...](textbook_u71_when_are_two_presentations_the_same_and_what_a_failed_comparison_forces)
+- [U71: When do two presentations preserve the...](textbook_u71_when_are_two_presentations_the_same_and_what_a_failed_comparison_forces)
 - [U72: Unit 72 — Round-Trip Coherence, Quotien...](textbook_u72_round_trip_coherence_quotient_retention_and_the_fidelity_closure)
 - [U73: Unit 73 — A Side Can Be Imposed, Not Ch...](textbook_u73_a_side_can_be_imposed_but_not_chosen_symmetrically_and_composition_without_an_operator)
 - [U74: Unit 74 — Renaming Forms, Transporting...](textbook_u74_renaming_forms_transporting_collapse_and_canonical_keys)

@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U52`) — Read This First
-> **Core Claim:** `PrimitiveCats` packages a witnessed pointed relation as an object (`PtdRel`: carrier, relation, two points, one asserted edge) and point-and-edge-preserving maps as morphisms (`Hom`), shows in this model the category laws, and settles: the oriented two-point object `d2Obj` is initial among all objects (`d2_initial`), with no irreflexivity required of the target, so initiality characterises the bare-witness reading W of Unit 51 and does not select A; the symmetric object `s2Obj` is initial exactly against symmetric targets (`s2_initial_sym`) and has no map at all into `d2Obj` (`s2_no_hom_to_d2`); two initial objects are isomorphic (`initials_iso`) and need not be the same presentation (`two_initials_not_identical`); a three-point object admits two maps into `d2Obj` and is not initial (`larger_not_initial`); every pointed endomorphism of either two-point object fixes both points (`pointed_rigid`) while the swap is an unpointed automorphism of `S2` only. For presentations of the three-point source the two maximal cuts are incomparable and nothing is weakly terminal (`no_terminal_pres`); for the two-point source unrestricted terminality fails at a free point (`no_terminal_pres2`) and uniqueness survives against surjective presentations (`phom2_unique_of_epi`). **Status:** FROZEN; `s2_initial_sym` and `phom2_unique_of_epi` CONDITIONAL on their hypotheses; terminality of `idPres2` among surjective presentations neither proved nor refuted. **Lean:** `lean4/Derivation/PrimitiveCats.lean` lines 36-721, imports `PrimDiff`. **Axioms:** 49 exported reports within `{propext, Quot.sound}`; the initiality proofs use `Quot.sound` through
+> **Core idea:** The oriented two-point witnessed object is initial for the declared point-and-edge-preserving maps. Initiality concerns those maps and does not select irreflexivity among the candidate readings.
 >
-> - **Evidence Status:** `FROZEN; `s2_initial_sym` and `phom2_unique_of_epi` CONDITIONAL on their`
-> - **Formal Anchor:** `lean4/Derivation/PrimitiveCats.lean`
-> - **15-Second Takeaway:** - `d2Obj` is initial among all witnessed pointed relations; the irreflexive restriction is a corollary (`d2_initial_irrefl` is `d2_initial P`, hypothesis unused). - The unique map is injective into irreflexive targets and not...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** The oriented two-point witnessed object is initial for the declared point-and-edge-preserving maps. Initiality concerns those maps and does not select irreflexivity among the candidate readings.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act VII · Nine Readings of Difference, Initial D2 & Apartness (Units 51–56) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act06_primitive_difference_apartness.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act06_primitive_difference_apartness.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 51 ordered the readings of a difference by implication. Here the question changes shape: among all the ways of realising one witnessed pair, is there a *first* one, a realisation that... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** The oriented pair is the smallest thing that is a witnessed pointed relation at all: to map it into any target you send its two points to the target's two points, and... |
-| **3. Result** | `0:07–0:11` | **Established:** - `d2Obj` is initial among all witnessed pointed relations; the irreflexive restriction is a corollary (`d2_initial_irrefl` is `d2_initial P`, hypothesis unused). - The unique map is injective into irreflexive targets and not... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - "Every witnessed structure on a larger carrier admits two distinct morphisms out" (paper, item 4) is not what Lean shows in this model: `ptd_on_every_larger_carrier n` produces `wideObj n` on `Fin (n+2)`... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 51 ordered the readings of a difference by implication. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** An object contains two distinguished points and an asserted edge. A permitted map must carry both points and that edge to their designated targets. |
+| **3. Result** | `0:07–0:11` | **Established:** The oriented two-point witnessed object is initial for the declared point-and-edge-preserving maps. Initiality concerns those maps and does not select irreflexivity among the candidate readings. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** `s2Obj` and `d2Obj` have the same carrier and the same points. Explain, using only the four fields of `Hom`, why there is exactly one map `d2Obj → s2Obj` and no map `s2Obj → d2Obj`, and say which single field makes the difference.
+**Challenge:** s2Obj and d2Obj have the same carrier and the same points. Explain, using only the four fields of Hom, why there is exactly one map d2Obj → s2Obj and no map s2Obj → d2Obj, and say which single field makes the difference.
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`FROZEN; `s2_initial_sym` and `phom2_unique_of_epi` CONDITIONAL on their`):** A map either way is a function `Bool → Bool` with `f false = false` and `f true = true` by `ha` and `hb`, so `f` is the identity in both directions; only `hr` can fail. From `d2Obj` the only edge is `false → true`, and `S2 false...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 51 ordered the readings of a difference by implication. Here the question changes shape: among all the ways of realising one witnessed pair, is there a *first* one, a realisation that... |
-| **2. The Move (`15–30s`)** | The oriented pair is the smallest thing that is a witnessed pointed relation at all: to map it into any target you send its two points to the target's two points, and... |
-| **3. What Holds (`30–45s`)** | - `d2Obj` is initial among all witnessed pointed relations; the irreflexive restriction is a corollary (`d2_initial_irrefl` is `d2_initial P`, hypothesis unused). - The unique map is injective into irreflexive targets and not... |
-| **4. Where It Stops (`45–60s`)** | - "Every witnessed structure on a larger carrier admits two distinct morphisms out" (paper, item 4) is not what Lean shows in this model: `ptd_on_every_larger_carrier n` produces `wideObj n` on `Fin (n+2)`... |
+| **1. The Question (`0–15s`)** | Unit 51 ordered the readings of a difference by implication. |
+| **2. The Move (`15–30s`)** | An object contains two distinguished points and an asserted edge. A permitted map must carry both points and that edge to their designated targets. |
+| **3. What Holds (`30–45s`)** | The oriented two-point witnessed object is initial for the declared point-and-edge-preserving maps. Initiality concerns those maps and does not select irreflexivity among the candidate readings. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U52)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: FROZEN; `s2_initial_sym` and"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U52)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - `d2Obj` is initial among all witnessed pointed relations; the irreflexive restriction is a corollary (`d2_initial_irrefl` is `d2_initial P`, hypothesis unused). - The unique map is injective into irreflexive targets and not...
-2. **What it does not support:** - "Every witnessed structure on a larger carrier admits two distinct morphisms out" (paper, item 4) is not what Lean shows in this model: `ptd_on_every_larger_carrier n` produces `wideObj n` on `Fin (n+2)`...
-3. **Narrowest defensible claim:** `PrimitiveCats` packages a witnessed pointed relation as an object (`PtdRel`: carrier, relation, two points, one asserted edge) and point-and-edge-preserving maps as morphisms (`Hom`), shows in this model the category laws, and settles: the oriented two-point object `d2Obj` is initial among all objects (`d2_initial`), with no irreflexivity required of the target, so initiality characterises the bare-witness reading W of Unit 51 and does not select A; the symmetric object `s2Obj` is initial exactly against symmetric targets (`s2_initial_sym`) and has no map at all into `d2Obj` (`s2_no_hom_to_d2`); two initial objects are isomorphic (`initials_iso`) and need not be the same presentation (`two_initials_not_identical`); a three-point object admits two maps into `d2Obj` and is not initial (`larger_not_initial`); every pointed endomorphism of either two-point object fixes both points (`pointed_rigid`) while the swap is an unpointed automorphism of `S2` only. For presentations of the three-point source the two maximal cuts are incomparable and nothing is weakly terminal (`no_terminal_pres`); for the two-point source unrestricted terminality fails at a free point (`no_terminal_pres2`) and uniqueness survives against surjective presentations (`phom2_unique_of_epi`). **Status:** FROZEN; `s2_initial_sym` and `phom2_unique_of_epi` CONDITIONAL on their hypotheses; terminality of `idPres2` among surjective presentations neither proved nor refuted. **Lean:** `lean4/Derivation/PrimitiveCats.lean` lines 36-721, imports `PrimDiff`. **Axioms:** 49 exported reports within `{propext, Quot.sound}`; the initiality proofs use `Quot.sound` through (Status: `FROZEN; `s2_initial_sym` and `phom2_unique_of_epi` CONDITIONAL on their`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 53 ▶](textbook_u53_the_fixed_interface_a_collision_meets) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** The oriented two-point witnessed object is initial for the declared point-and-edge-preserving maps. Initiality concerns those maps and does not select irreflexivity among the candidate readings.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 53 ▶](textbook_u53_the_fixed_interface_a_collision_meets) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 
@@ -97,7 +99,27 @@ flowchart LR
 
 # Unit 52. The two-point witness is initial, and that is all initiality says
 
-**Claim.** `PrimitiveCats` packages a witnessed pointed relation as an
+**Claim.** The oriented two-point witnessed object is initial for the declared point-and-edge-preserving maps. Initiality concerns those maps and does not select irreflexivity among the candidate readings.
+
+**Status:**
+FROZEN; `s2_initial_sym` and `phom2_unique_of_epi` CONDITIONAL on their
+hypotheses; terminality of `idPres2` among surjective presentations
+neither proved nor refuted. **Lean:** `lean4/Derivation/PrimitiveCats.lean`
+lines 36-721, imports `PrimDiff`. **Axioms:** 49 exported reports within
+`{propext, Quot.sound}`; the initiality proofs use `Quot.sound` through
+`funext`. **Depends on:** Units 23-24 (`D2`, `S2`, irreflexivity,
+`irrefl_witness_ne`, `oriented_rigid`, `swap_is_S2_automorphism`), Unit 51
+(readings W and A, `imp_a_d`, `nimp_w_d`).
+
+## First pass
+
+An object contains two distinguished points and an asserted edge. A permitted map must carry both points and that edge to their designated targets.
+
+Initial means there is exactly one permitted map from this object to each target object. The target need not be irreflexive, so this statement alone does not choose reading A.
+
+## Detailed claim and formal anchors
+
+`PrimitiveCats` packages a witnessed pointed relation as an
 object (`PtdRel`: carrier, relation, two points, one asserted edge) and
 point-and-edge-preserving maps as morphisms (`Hom`), proves the category
 laws, and settles: the oriented two-point object `d2Obj` is initial among
@@ -110,19 +132,13 @@ and need not be the same presentation (`two_initials_not_identical`); a
 three-point object admits two maps into `d2Obj` and is not initial
 (`larger_not_initial`); every pointed endomorphism of either two-point
 object fixes both points (`pointed_rigid`) while the swap is an unpointed
-automorphism of `S2` only. For presentations of the three-point source the
+automorphism of `S2` only.
+
+For presentations of the three-point source the
 two maximal cuts are incomparable and nothing is weakly terminal
 (`no_terminal_pres`); for the two-point source unrestricted terminality
 fails at a free point (`no_terminal_pres2`) and uniqueness survives
-against surjective presentations (`phom2_unique_of_epi`). **Status:**
-FROZEN; `s2_initial_sym` and `phom2_unique_of_epi` CONDITIONAL on their
-hypotheses; terminality of `idPres2` among surjective presentations
-neither proved nor refuted. **Lean:** `lean4/Derivation/PrimitiveCats.lean`
-lines 36-721, imports `PrimDiff`. **Axioms:** 49 exported reports within
-`{propext, Quot.sound}`; the initiality proofs use `Quot.sound` through
-`funext`. **Depends on:** Units 23-24 (`D2`, `S2`, irreflexivity,
-`irrefl_witness_ne`, `oriented_rigid`, `swap_is_S2_automorphism`), Unit 51
-(readings W and A, `imp_a_d`, `nimp_w_d`).
+against surjective presentations (`phom2_unique_of_epi`).
 
 ## Question
 

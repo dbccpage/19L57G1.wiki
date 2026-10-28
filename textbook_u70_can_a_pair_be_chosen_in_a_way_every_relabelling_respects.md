@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U70`) — Read This First
-> **Core Claim:** 
+> **Core idea:** A selector required to respect every permitted relabeling may be blocked by symmetry. The obstruction depends on the stated action and selection requirements.
 >
-> - **Evidence Status:** `derived`
-> - **Formal Anchor:** see unit
-> - **15-Second Takeaway:** - **Bijection and presentation-isomorphism calculus**: `Bij.fwd_injective`, `zeroRel_transport`, `refl_car`, `trans_car`, `symm_car_left`, `symm_car_right`, `symm_symm_car`, `viable_transport`, `mapPair_refl`, `mapPair_trans`, `mapPair_symm_left`, and `mapPair_symm_right`. - **Section-level fixed-point obstructions**: `no_natural_section_of_fixed_point_free`, `fixed_pair_of_natural_section`, and `no_natural_section_of_endo` (plus Book `natural_section_iff_fixed_pair`). - **Two-element and...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** A selector required to respect every permitted relabeling may be blocked by symmetry. The obstruction depends on the stated action and selection requirements.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67+) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 69 established that for a fixed observer `O`, same-data kernels (`SameDataKernel O`) correspond one-to-one with admissible pairs (`NonZeroPair O`), and that `no_equivariant_pair_valued_map` rules out a total map `DiffObs Bool Bool →... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Suppose an observer `O` has several admissible (non-zero) pairs, and we also have a symmetry or relabelling `F : PresIso O O` of that observer's presentation. 1. **Selecting a pair vs. selecting... |
-| **3. Result** | `0:07–0:11` | **Established:** - **Bijection and presentation-isomorphism calculus**: `Bij.fwd_injective`, `zeroRel_transport`, `refl_car`, `trans_car`, `symm_car_left`, `symm_car_right`, `symm_symm_car`, `viable_transport`, `mapPair_refl`, `mapPair_trans`, `mapPair_symm_left`, and `mapPair_symm_right`. - **Section-level fixed-point obstructions**: `no_natural_section_of_fixed_point_free`, `fixed_pair_of_natural_section`, and `no_natural_section_of_endo` (plus Book `natural_section_iff_fixed_pair`). - **Two-element and... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - **Endomorphisms only, and empty cross-object arrows in the two-object fixtures**: In `no_natural_section_of_endo`, the obstruction uses only a declared endomorphism `h : D.Hom a a` at a single object `a`; arrows between... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** Imagine two points exchanged by a swap. A choice that treats both presentations alike must still choose after the swap. |
+| **3. Result** | `0:07–0:11` | **Established:** A selector required to respect every permitted relabeling may be blocked by symmetry. The obstruction depends on the stated action and selection requirements. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** On `card4Obs` (`Card4 = {e1, e2, e3, e4}` with equality as zero relation), `twIso` swaps `e1 ↔ e2` and fixes `e3` and `e4`. Using `Textbook.U70.twIso_moves_e1_e2` and `Textbook.U70.twIso_fixes_card4PairSwap`, list all admissible pairs `p : NonZeroPair card4Obs` that are fixed by `twIso.mapPair`, and explain...
+**Challenge:** On card4Obs (Card4 = {e1, e2, e3, e4} with equality as zero relation), twIso swaps e1 ↔ e2 and fixes e3 and e4.
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived`):** An admissible pair `(x, y)` of `card4Obs` satisfies `x ≠ y` (there are $4 \times 3 = 12$ such pairs). For `twIso.mapPair` to fix `(x, y)`, we need `(tw x, tw y) = (x, y)`, meaning both `x` and `y` must be fixed points of `tw`. Since `tw`...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 69 established that for a fixed observer `O`, same-data kernels (`SameDataKernel O`) correspond one-to-one with admissible pairs (`NonZeroPair O`), and that `no_equivariant_pair_valued_map` rules out a total map `DiffObs Bool Bool →... |
-| **2. The Move (`15–30s`)** | Suppose an observer `O` has several admissible (non-zero) pairs, and we also have a symmetry or relabelling `F : PresIso O O` of that observer's presentation. 1. **Selecting a pair vs. selecting... |
-| **3. What Holds (`30–45s`)** | - **Bijection and presentation-isomorphism calculus**: `Bij.fwd_injective`, `zeroRel_transport`, `refl_car`, `trans_car`, `symm_car_left`, `symm_car_right`, `symm_symm_car`, `viable_transport`, `mapPair_refl`, `mapPair_trans`, `mapPair_symm_left`, and `mapPair_symm_right`. - **Section-level fixed-point obstructions**: `no_natural_section_of_fixed_point_free`, `fixed_pair_of_natural_section`, and `no_natural_section_of_endo` (plus Book `natural_section_iff_fixed_pair`). - **Two-element and... |
-| **4. Where It Stops (`45–60s`)** | - **Endomorphisms only, and empty cross-object arrows in the two-object fixtures**: In `no_natural_section_of_endo`, the obstruction uses only a declared endomorphism `h : D.Hom a a` at a single object `a`; arrows between... |
+| **1. The Question (`0–15s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. The Move (`15–30s`)** | Imagine two points exchanged by a swap. A choice that treats both presentations alike must still choose after the swap. |
+| **3. What Holds (`30–45s`)** | A selector required to respect every permitted relabeling may be blocked by symmetry. The obstruction depends on the stated action and selection requirements. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U70)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U70)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - **Bijection and presentation-isomorphism calculus**: `Bij.fwd_injective`, `zeroRel_transport`, `refl_car`, `trans_car`, `symm_car_left`, `symm_car_right`, `symm_symm_car`, `viable_transport`, `mapPair_refl`, `mapPair_trans`, `mapPair_symm_left`, and `mapPair_symm_right`. - **Section-level fixed-point obstructions**: `no_natural_section_of_fixed_point_free`, `fixed_pair_of_natural_section`, and `no_natural_section_of_endo` (plus Book `natural_section_iff_fixed_pair`). - **Two-element and...
-2. **What it does not support:** - **Endomorphisms only, and empty cross-object arrows in the two-object fixtures**: In `no_natural_section_of_endo`, the obstruction uses only a declared endomorphism `h : D.Hom a a` at a single object `a`; arrows between...
-3. **Narrowest defensible claim:**  (Status: `derived`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 71 ▶](textbook_u71_when_are_two_presentations_the_same_and_what_a_failed_comparison_forces) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** A selector required to respect every permitted relabeling may be blocked by symmetry. The obstruction depends on the stated action and selection requirements.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 71 ▶](textbook_u71_when_are_two_presentations_the_same_and_what_a_failed_comparison_forces) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 
@@ -97,7 +99,19 @@ flowchart LR
 
 # Unit 70: Can a Pair Be Chosen in a Way Every Relabelling Respects?
 
-**Claim**: `CL-PN-NATURAL-SELECTION`, `CL-PN-HETEROGENEOUS-TRANSPORT` (`FROZEN` / `VERIFIED_FINITE` / `OPEN`) — `lean4/Derivation/PresentationNaturality.lean`  
+**Claim.** A selector required to respect every permitted relabeling may be blocked by symmetry. The obstruction depends on the stated action and selection requirements.
+
+## First pass
+
+Imagine two points exchanged by a swap. A choice that treats both presentations alike must still choose after the swap.
+
+If the chosen point must also be unchanged by the swap, neither point works: each is moved to the other.
+
+Separate the carrier, the allowed relabelings, and the required kind of choice before reading the general obstruction.
+
+## Detailed claim and formal anchors
+
+`CL-PN-NATURAL-SELECTION`, `CL-PN-HETEROGENEOUS-TRANSPORT` (`FROZEN` / `VERIFIED_FINITE` / `OPEN`) — `lean4/Derivation/PresentationNaturality.lean`
 **Prerequisites**: Unit 44 (`DiffInterface`: `DiffObs`, `ZeroRel`, `kernelObs`), Unit 69 (`ContactKernel`: `NonZeroPair`, `boolEqObs`, `swapObs`, `no_equivariant_pair_valued_map`)
 
 ## Question

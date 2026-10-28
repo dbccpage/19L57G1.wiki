@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U31`) — Read This First
-> **Core Claim:** One engine round, "impose the challenged pair, then apply the response", is carried by every datum renaming: a step of `r` becomes a step of the renamed regime with the renamed pair, the renamed response and the renamed child (`transStep_rename_fwd`), and every step of the renamed regime arises that way (`transStep_image_total`). The relation is congruent. A *selection* from it need not be: on the regression regime the index-least collapsed pair is `(0, 1)` before and after the renaming, yet the renaming carries `(0, 1)` to `(2, 3)` (`least_pair_selection_not_congruent`). **Status:** derived (R7, discharged 2026-08-18 at the relation level; the class-set form stays computational). **Lean:** `Derivation.padF` (`lean4/Derivation/TransitionTransport.lean` line 53), `DRen.pad` (97), `mapReq` (109), `renameRegimeR` (117), `mapReq_cases` (121), `collapsed_renameR` (214), `respond` (677), `validResponse_rename` (751), `TransStep` (820), `transStep_rename_fwd` (828), `transStep_image_total` (866), `validCount_rename` (937), `regRegime` (972), `regSwap` (1000), `one_unary_form_ctx_char` (1010), `reg_collapsed_01` (1045), `reg_renamed_collapsed_01` (1051), `least_pair_selection_not_congruent` (1064-1068). **Axioms:** `propext, Quot.sound`. **Depends on:** demands and the impose guard (Unit 11); valid responses and `respond` (Units 18, 19); the quotient by isomorphism and challenge orbits (Unit 21); collapse transport under renaming (Unit 29).
+> **Core idea:** Read the complete statement below for its definitions, hypotheses, and scope.
 >
-> - **Evidence Status:** `derived (R7,`
-> - **Formal Anchor:** `Derivation.padF`
-> - **15-Second Takeaway:** - Validity, the response composite and the one-round transition each transport along a datum renaming, with the child renamed by the padded map (Genesis, derived). - The renamed transition relation is exactly...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** Read the complete statement below for its definitions, hypotheses, and scope.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act IV · Quotients, Pair Counting & Transport (Units 27–36) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act03_quotients_counting_transport.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act03_quotients_counting_transport.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 29 showed that renaming the data leaves collapse alone. The engine does more than observe collapse: it picks a collapsed pair, imposes it as a demand, enumerates the cheapest valid responses... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Two regimes that differ only by the names of their data are the same situation. Whatever the engine can do from one, it can do from the other, with the names swapped... |
-| **3. Result** | `0:07–0:11` | **Established:** - Validity, the response composite and the one-round transition each transport along a datum renaming, with the child renamed by the padded map (Genesis, derived). - The renamed transition relation is exactly... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - The class-set statement: that the *set of canonical keys* of all children, across every challenge orbit, is equal under renaming. That needs the soundness of `canonical` (`CL-ISO-SOUND`, Python) to turn "children... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 29 showed that renaming the data leaves collapse alone. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** Two regimes that differ only by the names of their data are the same situation. |
+| **3. Result** | `0:07–0:11` | **Established:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** `transStep_rename_fwd` needs `hreq : ∀ q ∈ r.reqs, q.1 < q.2 ∧ q.2 < r.data`, while Unit 29's `collapsed_rename` needed nothing about `reqs`. Name the conjunct of `TransStep` that forces the hypothesis, and say why the forward direction could fail without it.
+**Challenge:** transStep_rename_fwd needs hreq : ∀ q ∈ r.reqs, q.1 < q.2 ∧ q.2 < r.data, while Unit 29's collapsed_rename needed nothing about reqs. Name the conjunct of TransStep that forces the hypothesis, and say why the forward direction could fail without it.
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived (R7,`):** The validity conjunct. `validResponse r i j δ` requires every demand of `r` to remain separable in the child, and its transport `validResponse_rename` must match the demands of `r` with the demands of the renamed regime one by one under `mapReq`. If a demand `q` were not ordered...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 29 showed that renaming the data leaves collapse alone. The engine does more than observe collapse: it picks a collapsed pair, imposes it as a demand, enumerates the cheapest valid responses... |
-| **2. The Move (`15–30s`)** | Two regimes that differ only by the names of their data are the same situation. Whatever the engine can do from one, it can do from the other, with the names swapped... |
-| **3. What Holds (`30–45s`)** | - Validity, the response composite and the one-round transition each transport along a datum renaming, with the child renamed by the padded map (Genesis, derived). - The renamed transition relation is exactly... |
-| **4. Where It Stops (`45–60s`)** | - The class-set statement: that the *set of canonical keys* of all children, across every challenge orbit, is equal under renaming. That needs the soundness of `canonical` (`CL-ISO-SOUND`, Python) to turn "children... |
+| **1. The Question (`0–15s`)** | Unit 29 showed that renaming the data leaves collapse alone. |
+| **2. The Move (`15–30s`)** | Two regimes that differ only by the names of their data are the same situation. |
+| **3. What Holds (`30–45s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U31)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived (R7,"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U31)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - Validity, the response composite and the one-round transition each transport along a datum renaming, with the child renamed by the padded map (Genesis, derived). - The renamed transition relation is exactly...
-2. **What it does not support:** - The class-set statement: that the *set of canonical keys* of all children, across every challenge orbit, is equal under renaming. That needs the soundness of `canonical` (`CL-ISO-SOUND`, Python) to turn "children...
-3. **Narrowest defensible claim:** One engine round, "impose the challenged pair, then apply the response", is carried by every datum renaming: a step of `r` becomes a step of the renamed regime with the renamed pair, the renamed response and the renamed child (`transStep_rename_fwd`), and every step of the renamed regime arises that way (`transStep_image_total`). The relation is congruent. A *selection* from it need not be: on the regression regime the index-least collapsed pair is `(0, 1)` before and after the renaming, yet the renaming carries `(0, 1)` to `(2, 3)` (`least_pair_selection_not_congruent`). **Status:** derived (R7, discharged 2026-08-18 at the relation level; the class-set form stays computational). **Lean:** `Derivation.padF` (`lean4/Derivation/TransitionTransport.lean` line 53), `DRen.pad` (97), `mapReq` (109), `renameRegimeR` (117), `mapReq_cases` (121), `collapsed_renameR` (214), `respond` (677), `validResponse_rename` (751), `TransStep` (820), `transStep_rename_fwd` (828), `transStep_image_total` (866), `validCount_rename` (937), `regRegime` (972), `regSwap` (1000), `one_unary_form_ctx_char` (1010), `reg_collapsed_01` (1045), `reg_renamed_collapsed_01` (1051), `least_pair_selection_not_congruent` (1064-1068). **Axioms:** `propext, Quot.sound`. **Depends on:** demands and the impose guard (Unit 11); valid responses and `respond` (Units 18, 19); the quotient by isomorphism and challenge orbits (Unit 21); collapse transport under renaming (Unit 29). (Status: `derived (R7,`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 32 ▶](textbook_u32_same_proof_one_more_datum) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** Read the complete statement below for its definitions, hypotheses, and scope.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 32 ▶](textbook_u32_same_proof_one_more_datum) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

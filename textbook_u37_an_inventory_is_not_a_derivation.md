@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U37`) — Read This First
-> **Core Claim:** On the two-point carrier `Bool`, every decidable irreflexive relation is one of exactly four: the empty relation, `D2`, `D2rev` or `S2` (`bool_irrefl_full_classification`). Around that census the module files nine *slots* of existing objects (`carrier`, `local_state`, `support`, `defect`, `reversal`, `closure`, `residual`, `maps`, `terminal`), and in each slot it shows in this model that a tempting uniqueness claim fails: two witness assignments exist as data, two reversal maps agree on `D2` and differ elsewhere, two residuals disagree on `D2`, two local states satisfy the irreflexivity law. The slot names are a *declared* classification; the theorems are derived; nothing here authorizes a response to a demand.
+> **Core idea:** On the two-point carrier Bool, every decidable irreflexive relation is one of exactly four: the empty relation, D2, D2rev or S2 (bool_irrefl_full_classification).
 >
-> - **Evidence Status:** `derived (census and residuals), declared metatheory (the slot`
-> - **Formal Anchor:** `ObserverInventory.bool_irrefl_full_classification`
-> - **15-Second Takeaway:** - Every decidable irreflexive relation on `Bool` is one of four named ones (Genesis, derived); the four are pairwise distinct (Genesis for one pair, book for three more). - In the witness...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** On the two-point carrier Bool, every decidable irreflexive relation is one of exactly four: the empty relation, D2, D2rev or S2 (bool_irrefl_full_classification).
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act V · Refusal Rungs, Demand Generator & Capacity Bounds (Units 37–43) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act04_refusal_generator_capacity.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act04_refusal_generator_capacity.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Units 23 to 25 proved facts *about* `D2` under irreflexivity. A reader may now want to know what else is on the table. On two points, how many irreflexive relations are there... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Suppose you have two dots and may draw arrows between them, but never from a dot to itself. You can draw nothing, an arrow one way, an arrow the other way, or... |
-| **3. Result** | `0:07–0:11` | **Established:** - Every decidable irreflexive relation on `Bool` is one of four named ones (Genesis, derived); the four are pairwise distinct (Genesis for one pair, book for three more). - In the witness... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - That the nine slots are the right carving, or a complete one. The paper's header says so: "a declared classification of existing objects", "nothing below treats the carving as derived". -... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Units 23 to 25 proved facts *about* D2 under irreflexivity. A reader may now want to know what else is on the table. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** Suppose you have two dots and may draw arrows between them, but never from a dot to itself. |
+| **3. Result** | `0:07–0:11` | **Established:** On the two-point carrier Bool, every decidable irreflexive relation is one of exactly four: the empty relation, D2, D2rev or S2 (bool_irrefl_full_classification). |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** The census says `r = EmptyRel ∨ r = D2 ∨ r = D2rev ∨ r = S2`. State and prove the two book-style inequalities it does not include: `EmptyRel ≠ D2rev` and `D2 ≠ S2`. Then say why the census theorem...
+**Challenge:** The census says r = EmptyRel ∨ r = D2 ∨ r = D2rev ∨ r = S2. State and prove the two book-style inequalities it does not include: EmptyRel ≠ D2rev and D2 ≠ S2.
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived (census and residuals), declared metatheory (the slot`):** `EmptyRel ≠ D2rev`: if equal, `D2rev true false`, which holds by `⟨rfl, rfl⟩`, would transport to `EmptyRel true false`, a proof of `False`. `D2 ≠ S2`: if equal, `S2 true false`, which holds as `Or.inr D2_witness`, would transport to `D2 true false`, whose first conjunct `true = false`...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Units 23 to 25 proved facts *about* `D2` under irreflexivity. A reader may now want to know what else is on the table. On two points, how many irreflexive relations are there... |
-| **2. The Move (`15–30s`)** | Suppose you have two dots and may draw arrows between them, but never from a dot to itself. You can draw nothing, an arrow one way, an arrow the other way, or... |
-| **3. What Holds (`30–45s`)** | - Every decidable irreflexive relation on `Bool` is one of four named ones (Genesis, derived); the four are pairwise distinct (Genesis for one pair, book for three more). - In the witness... |
-| **4. Where It Stops (`45–60s`)** | - That the nine slots are the right carving, or a complete one. The paper's header says so: "a declared classification of existing objects", "nothing below treats the carving as derived". -... |
+| **1. The Question (`0–15s`)** | Units 23 to 25 proved facts *about* D2 under irreflexivity. A reader may now want to know what else is on the table. |
+| **2. The Move (`15–30s`)** | Suppose you have two dots and may draw arrows between them, but never from a dot to itself. |
+| **3. What Holds (`30–45s`)** | On the two-point carrier Bool, every decidable irreflexive relation is one of exactly four: the empty relation, D2, D2rev or S2 (bool_irrefl_full_classification). |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U37)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived (census and residual"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U37)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - Every decidable irreflexive relation on `Bool` is one of four named ones (Genesis, derived); the four are pairwise distinct (Genesis for one pair, book for three more). - In the witness...
-2. **What it does not support:** - That the nine slots are the right carving, or a complete one. The paper's header says so: "a declared classification of existing objects", "nothing below treats the carving as derived". -...
-3. **Narrowest defensible claim:** On the two-point carrier `Bool`, every decidable irreflexive relation is one of exactly four: the empty relation, `D2`, `D2rev` or `S2` (`bool_irrefl_full_classification`). Around that census the module files nine *slots* of existing objects (`carrier`, `local_state`, `support`, `defect`, `reversal`, `closure`, `residual`, `maps`, `terminal`), and in each slot it shows in this model that a tempting uniqueness claim fails: two witness assignments exist as data, two reversal maps agree on `D2` and differ elsewhere, two residuals disagree on `D2`, two local states satisfy the irreflexivity law. The slot names are a *declared* classification; the theorems are derived; nothing here authorizes a response to a demand. (Status: `derived (census and residuals), declared metatheory (the slot`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 38 ▶](textbook_u38_refusal_as_a_source_of_difference) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** On the two-point carrier Bool, every decidable irreflexive relation is one of exactly four: the empty relation, D2, D2rev or S2 (bool_irrefl_full_classification).
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 38 ▶](textbook_u38_refusal_as_a_source_of_difference) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

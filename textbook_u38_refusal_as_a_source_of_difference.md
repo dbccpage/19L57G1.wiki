@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U38`) — Read This First
-> **Core Claim:** When a token already admitted is offered again, a system may *refuse* it, and there are several ways to record the refusal. Genesis declares five disciplines on a reduced state (admitted tokens, tagged positions, a refusal counter) and shows in this model, rung by rung, what each one can tell apart. Silent refusal and a history-only marker leave the same state (`silent_eq_meta`, `markers_invisible`). Counting refusals changes the state but never grows the carrier past one token (`nonreify_carrier_bound`). Admitting the repeat as a second, untagged datum is exactly occurrence admission (`reifyUntagged_eq_occurrence`), and its two-datum state is swap-invariant. Admitting it with a position tag gives a two-datum state the swap moves (`tagged_state_not_swap_invariant`), with a designated occurrence; and that tag's separating content is one unary form plus one instance, no less (`tagged_translation_separable`, `untagged_translation_collapsed`).
+> **Core idea:** When a token already admitted is offered again, a system may *refuse* it, and there are several ways to record the refusal.
 >
-> - **Evidence Status:** `derived, per discipline and per concrete history; the`
-> - **Formal Anchor:** `Refusal.stepR` (`lean4/Derivation/Refusal.lean` lines 65-78),
-> - **15-Second Takeaway:** - The silent and marker disciplines have the same stepper, and markers are invisible to every replay (Genesis, derived). - The counting discipline changes the state and preserves `AtMostTokR` one step at...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** When a token already admitted is offered again, a system may *refuse* it, and there are several ways to record the refusal.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act V · Refusal Rungs, Demand Generator & Capacity Bounds (Units 37–43) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act04_refusal_generator_capacity.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act04_refusal_generator_capacity.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 11 proved that one token, admitted and re-admitted under the dedup discipline, never yields a second datum. Unit 13 proved that a second datum needs a second token. Both assume the... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Someone knocks a second time. You can ignore it; you can note in your diary that you ignored it; you can keep a tally on the door; you can let them in... |
-| **3. Result** | `0:07–0:11` | **Established:** - The silent and marker disciplines have the same stepper, and markers are invisible to every replay (Genesis, derived). - The counting discipline changes the state and preserves `AtMostTokR` one step at... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - The hierarchy as a single theorem quantified over histories and modes. The paper's R9 lists it as unresolved; every Lean fact is per mode, per step, or per concrete history. -... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 11 proved that one token, admitted and re-admitted under the dedup discipline, never yields a second datum. Unit 13 proved that a second datum needs a second token. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** Someone knocks a second time. |
+| **3. Result** | `0:07–0:11` | **Established:** When a token already admitted is offered again, a system may *refuse* it, and there are several ways to record the refusal. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** Under `reifyTagged`, replay `[admitTok 0, admitTok 1, admitTok 0]`. What is the state? Which positions does `swapState` exchange, and is the result equal to the state? What does this say about `swapState` as a test of symmetry on three-element states?
+**Challenge:** Under reifyTagged, replay [admitTok 0, admitTok 1, admitTok 0]. What is the state? Which positions does swapState exchange, and is the result equal to the state? What does this say about swapState as a test of symmetry on three-element states?
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived, per discipline and per concrete history; the`):** The state is `⟨[0, 1, 0], [2], 0⟩`: tokens `0`, `1` fresh at positions `0` and `1`, the repeat of `0` at position `2`, tagged. `swapState` maps tags `0 ↔ 1` and leaves other indices alone, so the tag `2` is fixed and the result equals the state.
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 11 proved that one token, admitted and re-admitted under the dedup discipline, never yields a second datum. Unit 13 proved that a second datum needs a second token. Both assume the... |
-| **2. The Move (`15–30s`)** | Someone knocks a second time. You can ignore it; you can note in your diary that you ignored it; you can keep a tally on the door; you can let them in... |
-| **3. What Holds (`30–45s`)** | - The silent and marker disciplines have the same stepper, and markers are invisible to every replay (Genesis, derived). - The counting discipline changes the state and preserves `AtMostTokR` one step at... |
-| **4. Where It Stops (`45–60s`)** | - The hierarchy as a single theorem quantified over histories and modes. The paper's R9 lists it as unresolved; every Lean fact is per mode, per step, or per concrete history. -... |
+| **1. The Question (`0–15s`)** | Unit 11 proved that one token, admitted and re-admitted under the dedup discipline, never yields a second datum. Unit 13 proved that a second datum needs a second token. |
+| **2. The Move (`15–30s`)** | Someone knocks a second time. |
+| **3. What Holds (`30–45s`)** | When a token already admitted is offered again, a system may *refuse* it, and there are several ways to record the refusal. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U38)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived, per discipline and "]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U38)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - The silent and marker disciplines have the same stepper, and markers are invisible to every replay (Genesis, derived). - The counting discipline changes the state and preserves `AtMostTokR` one step at...
-2. **What it does not support:** - The hierarchy as a single theorem quantified over histories and modes. The paper's R9 lists it as unresolved; every Lean fact is per mode, per step, or per concrete history. -...
-3. **Narrowest defensible claim:** When a token already admitted is offered again, a system may *refuse* it, and there are several ways to record the refusal. Genesis declares five disciplines on a reduced state (admitted tokens, tagged positions, a refusal counter) and shows in this model, rung by rung, what each one can tell apart. Silent refusal and a history-only marker leave the same state (`silent_eq_meta`, `markers_invisible`). Counting refusals changes the state but never grows the carrier past one token (`nonreify_carrier_bound`). Admitting the repeat as a second, untagged datum is exactly occurrence admission (`reifyUntagged_eq_occurrence`), and its two-datum state is swap-invariant. Admitting it with a position tag gives a two-datum state the swap moves (`tagged_state_not_swap_invariant`), with a designated occurrence; and that tag's separating content is one unary form plus one instance, no less (`tagged_translation_separable`, `untagged_translation_collapsed`). (Status: `derived, per discipline and per concrete history; the`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 39 ▶](textbook_u39_refusal_routes_and_their_prices) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** When a token already admitted is offered again, a system may *refuse* it, and there are several ways to record the refusal.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 39 ▶](textbook_u39_refusal_routes_and_their_prices) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

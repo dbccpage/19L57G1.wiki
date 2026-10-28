@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U54`) — Read This First
-> **Core Claim:** `PrimitivePassage` replays a difference through a small machine and shows in this model, store by store, when it becomes an *obstruction* and what the machine must then offer. A state `PState` holds nine stores: occurrences, asserted pairs, retained pairs, protected pairs, an optional declared observation, a budget, a licence flag, a refusal record and a halt flag. A difference is *obstructed* exactly when four gates hold at once: retained, protected, an observation declared, and that observation blind to the pair (`obstP_factors`); no three gates entail the fourth (`gate_zero_independent`, `gate_declared_independent`, `gate_protection_independent`, `gate_retention_independent`, witnessed by five named states). Assertion is not retention (`assertion_not_retained`), retention needs an assertion (`retention_requires_assertion`) and persists (`retention_persists`), and without protection nothing obstructs (`no_protection_no_obstruction`). At an obstruction with an in-bounds protected pair the machine never runs dry: repair the observation at the same level, or create a column (`two_rule`, via `extension_always_available`). Proposing is free; executing needs a licence and a budget (`proposal_not_execution`, `budget_gates_execution`); an executed extension clears the obstruction (`extension_resolves`); a refusal records and moves nothing (`refusal_object_inert`) while a halt absorbs everything (`terminal_absorbing`); and the represented next family is empty exactly when nothing is obstructed (`nextFamilyP_stop`, `nextFamilyP_nonempty`).
+> **Core idea:** The declared passage machine keeps assertion, retention, protection, observation, and execution distinct. Under the stated obstruction hypotheses it offers an observation repair or a funded column creation.
 >
-> - **Evidence Status:** `derived`
-> - **Formal Anchor:** see unit
-> - **15-Second Takeaway:** - `obstP_factors` (line 218): for every state and pair, `obstP s i j = (retainedP && protectedP && declaredP && zeroDeclP)`. Near-definitional, and to be cited together with the next item. -...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** The declared passage machine keeps assertion, retention, protection, observation, and execution distinct. Under the stated obstruction hypotheses it offers an observation repair or a funded column creation.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act VII · Nine Readings of Difference, Initial D2 & Apartness (Units 51–56) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act06_primitive_difference_apartness.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act06_primitive_difference_apartness.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** A difference has been asserted between two occurrences. At what point in a replayed history does it become something the machine must answer, and when it does, what is the machine forced... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Think of a filing room with labelled trays. Someone claims two things are different: the claim goes in the "asserted" tray. Nothing more happens by itself. Only an explicit act of the... |
-| **3. Result** | `0:07–0:11` | **Established:** - `obstP_factors` (line 218): for every state and pair, `obstP s i j = (retainedP && protectedP && declaredP && zeroDeclP)`. Near-definitional, and to be cited together with the next item. -... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - That the declared convention was forced. `zeroDeclP` reading `true` before a declaration, and `obstP` reading `false` there, are choices. The module prices them (`obst_policies_differ`) and the ledger entry `CL-PD2-PACKET-05R` records that... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** A difference has been asserted between two occurrences. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** Assert a pair first; retain it separately; then record protection and declare the observer. These steps have different fields and effects. |
+| **3. Result** | `0:07–0:11` | **Established:** The declared passage machine keeps assertion, retention, protection, observation, and execution distinct. Under the stated obstruction hypotheses it offers an observation repair or a funded column creation. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** The positions Nat, the Option type, and the quantifier over every cols : List (List Nat) in the zero laws are metatheory. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** Start from `gateWitnessAll` but with `obs := some [[0, 1]]`: one column holding both positions. Decide, by hand, each of the four gates for the pair `(0, 1)`, then `obstP`. Then list the extension proposals and the repair family, and say which...
+**Challenge:** Start from gateWitnessAll but with obs := some [[0, 1]]: one column holding both positions. Decide, by hand, each of the four gates for the pair (0, 1), then obstP.
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived`):** The column `[0, 1]` contains both positions, so it separates nothing: `sepCol [0, 1] 0 1 = (true != true) = false`, hence `zeroP [[0, 1]] 0 1 = true`. The four gates read retained `true`, protected `true`, declared `true`, zero `true`, so `obstP = true`: the pair...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | A difference has been asserted between two occurrences. At what point in a replayed history does it become something the machine must answer, and when it does, what is the machine forced... |
-| **2. The Move (`15–30s`)** | Think of a filing room with labelled trays. Someone claims two things are different: the claim goes in the "asserted" tray. Nothing more happens by itself. Only an explicit act of the... |
-| **3. What Holds (`30–45s`)** | - `obstP_factors` (line 218): for every state and pair, `obstP s i j = (retainedP && protectedP && declaredP && zeroDeclP)`. Near-definitional, and to be cited together with the next item. -... |
-| **4. Where It Stops (`45–60s`)** | - That the declared convention was forced. `zeroDeclP` reading `true` before a declaration, and `obstP` reading `false` there, are choices. The module prices them (`obst_policies_differ`) and the ledger entry `CL-PD2-PACKET-05R` records that... |
+| **1. The Question (`0–15s`)** | A difference has been asserted between two occurrences. |
+| **2. The Move (`15–30s`)** | Assert a pair first; retain it separately; then record protection and declare the observer. These steps have different fields and effects. |
+| **3. What Holds (`30–45s`)** | The declared passage machine keeps assertion, retention, protection, observation, and execution distinct. Under the stated obstruction hypotheses it offers an observation repair or a funded column creation. |
+| **4. Where It Stops (`45–60s`)** | The positions Nat, the Option type, and the quantifier over every cols : List (List Nat) in the zero laws are metatheory. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U54)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U54)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - `obstP_factors` (line 218): for every state and pair, `obstP s i j = (retainedP && protectedP && declaredP && zeroDeclP)`. Near-definitional, and to be cited together with the next item. -...
-2. **What it does not support:** - That the declared convention was forced. `zeroDeclP` reading `true` before a declaration, and `obstP` reading `false` there, are choices. The module prices them (`obst_policies_differ`) and the ledger entry `CL-PD2-PACKET-05R` records that...
-3. **Narrowest defensible claim:** `PrimitivePassage` replays a difference through a small machine and shows in this model, store by store, when it becomes an *obstruction* and what the machine must then offer. A state `PState` holds nine stores: occurrences, asserted pairs, retained pairs, protected pairs, an optional declared observation, a budget, a licence flag, a refusal record and a halt flag. A difference is *obstructed* exactly when four gates hold at once: retained, protected, an observation declared, and that observation blind to the pair (`obstP_factors`); no three gates entail the fourth (`gate_zero_independent`, `gate_declared_independent`, `gate_protection_independent`, `gate_retention_independent`, witnessed by five named states). Assertion is not retention (`assertion_not_retained`), retention needs an assertion (`retention_requires_assertion`) and persists (`retention_persists`), and without protection nothing obstructs (`no_protection_no_obstruction`). At an obstruction with an in-bounds protected pair the machine never runs dry: repair the observation at the same level, or create a column (`two_rule`, via `extension_always_available`). Proposing is free; executing needs a licence and a budget (`proposal_not_execution`, `budget_gates_execution`); an executed extension clears the obstruction (`extension_resolves`); a refusal records and moves nothing (`refusal_object_inert`) while a halt absorbs everything (`terminal_absorbing`); and the represented next family is empty exactly when nothing is obstructed (`nextFamilyP_stop`, `nextFamilyP_nonempty`). (Status: `derived`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 55 ▶](textbook_u55_the_first_graph_is_supplied_its_observer_is_created) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** The declared passage machine keeps assertion, retention, protection, observation, and execution distinct. Under the stated obstruction hypotheses it offers an observation repair or a funded column creation.
+2. **What it does not support:** The positions Nat, the Option type, and the quantifier over every cols : List (List Nat) in the zero laws are metatheory.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 55 ▶](textbook_u55_the_first_graph_is_supplied_its_observer_is_created) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 
@@ -97,29 +99,8 @@ flowchart LR
 
 # Unit 54. From an asserted difference to a response
 
-**Claim.** `PrimitivePassage` replays a difference through a small
-machine and proves, store by store, when it becomes an *obstruction* and
-what the machine must then offer. A state `PState` holds nine stores:
-occurrences, asserted pairs, retained pairs, protected pairs, an optional
-declared observation, a budget, a licence flag, a refusal record and a
-halt flag. A difference is *obstructed* exactly when four gates hold at
-once: retained, protected, an observation declared, and that observation
-blind to the pair (`obstP_factors`); no three gates entail the fourth
-(`gate_zero_independent`, `gate_declared_independent`,
-`gate_protection_independent`, `gate_retention_independent`, witnessed by
-five named states). Assertion is not retention
-(`assertion_not_retained`), retention needs an assertion
-(`retention_requires_assertion`) and persists (`retention_persists`), and
-without protection nothing obstructs (`no_protection_no_obstruction`). At
-an obstruction with an in-bounds protected pair the machine never runs
-dry: repair the observation at the same level, or create a column
-(`two_rule`, via `extension_always_available`). Proposing is free;
-executing needs a licence and a budget (`proposal_not_execution`,
-`budget_gates_execution`); an executed extension clears the obstruction
-(`extension_resolves`); a refusal records and moves nothing
-(`refusal_object_inert`) while a halt absorbs everything
-(`terminal_absorbing`); and the represented next family is empty exactly
-when nothing is obstructed (`nextFamilyP_stop`, `nextFamilyP_nonempty`).
+**Claim.** The declared passage machine keeps assertion, retention, protection, observation, and execution distinct. Under the stated obstruction hypotheses it offers an observation repair or a funded column creation.
+
 **Status:** FROZEN; ADMITTED (the convention that gate 4 reads `true`
 before any observation is declared, `zeroDeclP`, and the policy
 `obst_requires_observation` that an undeclared observation obstructs
@@ -132,6 +113,48 @@ exported reports, all `propext, Quot.sound` except `wit_independent_of_obs`
 and `quotient_no_recovery` (none). **Depends on:** Unit 51 (`Setting`,
 reading A, D), Unit 53 (`nativeKernelWitness`), Unit 03 (replay of a
 history by `foldl`), Unit 44 (a zero relation as an equivalence).
+
+## First pass
+
+Assert a pair first; retain it separately; then record protection and declare the observer. These steps have different fields and effects.
+
+If a retained protected pair is still merged by the observer, inspect the response family. Proposing a response and executing it are separate: execution checks its budget, license, and other guards.
+
+## Detailed claim and formal anchors
+
+`PrimitivePassage` replays a difference through a small
+machine and proves, store by store, when it becomes an *obstruction* and
+what the machine must then offer.
+
+A state `PState` holds nine stores:
+occurrences, asserted pairs, retained pairs, protected pairs, an optional
+declared observation, a budget, a licence flag, a refusal record and a
+halt flag.
+
+A difference is *obstructed* exactly when four gates hold at
+once: retained, protected, an observation declared, and that observation
+blind to the pair (`obstP_factors`); no three gates entail the fourth
+(`gate_zero_independent`, `gate_declared_independent`,
+`gate_protection_independent`, `gate_retention_independent`, witnessed by
+five named states).
+
+Assertion is not retention
+(`assertion_not_retained`), retention needs an assertion
+(`retention_requires_assertion`) and persists (`retention_persists`), and
+without protection nothing obstructs (`no_protection_no_obstruction`).
+
+At
+an obstruction with an in-bounds protected pair the machine never runs
+dry: repair the observation at the same level, or create a column
+(`two_rule`, via `extension_always_available`).
+
+Proposing is free;
+executing needs a licence and a budget (`proposal_not_execution`,
+`budget_gates_execution`); an executed extension clears the obstruction
+(`extension_resolves`); a refusal records and moves nothing
+(`refusal_object_inert`) while a halt absorbs everything
+(`terminal_absorbing`); and the represented next family is empty exactly
+when nothing is obstructed (`nextFamilyP_stop`, `nextFamilyP_nonempty`).
 
 ## Question
 

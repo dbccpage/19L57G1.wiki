@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U21`) — Read This First
-> **Core Claim:** Under the item-count measure `mu1`, the minimum corrective augmentation at Challenge 3 is not unique: the unary mark `deltaU0` and the binary link `deltaBL` are both valid two-item responses, nothing cheaper is valid, and their results `U0` and `BL` are not isomorphic, because an isomorphism preserves arities and the two regimes' only forms have arities 1 and 2. **Status:** derived (reading L; reading F's count is a bounded computation). **Lean:** `Derivation.mu1_minimum_not_unique` (`lean4/Derivation/Minimality.lean` lines 281-294), with `Iso` (176-197), `isoRefl` (199-221), `isoU1U0` (227-248), `U0_not_iso_BL` (250-258). **Axioms:** `propext, Quot.sound`. **Depends on:** Units 18 (cost floor), 19 and 20 (the two-item answers), `U0`/`U1`/`deltaU0` (Minimality lines 38-61, introduced here).
+> **Core idea:** Read the complete statement below for its definitions, hypotheses, and scope.
 >
-> - **Evidence Status:** `derived (reading L; reading F's count is`
-> - **Formal Anchor:** `Derivation.mu1_minimum_not_unique`
-> - **15-Second Takeaway:** - The eight conjuncts above (Genesis, derived, reading L). - `U0 ≇ BL`, `U0 ≇ BD`, `BL ≇ BD` (Genesis, derived); their converses (book, by `isoSymm`). - `U0 ≅ U1` (Genesis, by...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** Read the complete statement below for its definitions, hypotheses, and scope.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act III · Witnessed Separation, Minimality & Irreflexivity (Units 17–26) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act02_separation_and_minimality.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act02_separation_and_minimality.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Units 19 and 20 gave two-item answers to the demand. Is the cheapest answer *the* answer? If two answers tie on cost, are they secretly the same structure under renaming, or genuinely... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Imagine two notebooks answering the same demand. One has a one-place stamp ("marked") pressed on ⟨A⟩. The other has a two-place stamp ("links") pressed on the pair. Rename the pages however you... |
-| **3. Result** | `0:07–0:11` | **Established:** - The eight conjuncts above (Genesis, derived, reading L). - `U0 ≇ BL`, `U0 ≇ BD`, `BL ≇ BD` (Genesis, derived); their converses (book, by `isoSymm`). - `U0 ≅ U1` (Genesis, by... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - Reading F non-uniqueness as a Lean theorem. The Lean is stated over `R2L`; the `{F: 5}` count is the bounded enumeration, and the ledger says so (`CL-3-NONUNIQUE-MU1`, scope made explicit 2026-08-18). |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Units 19 and 20 gave two-item answers to the demand. Is the cheapest answer *the* answer? |
+| **2. Move** | `0:03–0:07` | **Mechanism:** Imagine two notebooks answering the same demand. One has a one-place stamp ("marked") pressed on ⟨A⟩. The other has a two-place stamp ("links") pressed on the pair. |
+| **3. Result** | `0:07–0:11` | **Established:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** Is `Iso U0 BD → False` provable by the arity argument, the instance argument, or both? Write the three-line proof sketch for whichever applies, and say which field of `Iso` is read first.
+**Challenge:** Is Iso U0 BD → False provable by the arity argument, the instance argument, or both? Write the three-line proof sketch for whichever applies, and say which field of Iso is read first.
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived (reading L; reading F's count is`):** The arity argument applies: `U0` has a unary form, `BD` a binary one, and `U0_not_iso_BD` (Minimality lines 259-267) is word for word `U0_not_iso_BL` with `BD` for `BL`. The first field read is `fmap_lt`, to pin `fmap 0 = 0`; then `arity` gives `2 = 1`. The instance argument...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Units 19 and 20 gave two-item answers to the demand. Is the cheapest answer *the* answer? If two answers tie on cost, are they secretly the same structure under renaming, or genuinely... |
-| **2. The Move (`15–30s`)** | Imagine two notebooks answering the same demand. One has a one-place stamp ("marked") pressed on ⟨A⟩. The other has a two-place stamp ("links") pressed on the pair. Rename the pages however you... |
-| **3. What Holds (`30–45s`)** | - The eight conjuncts above (Genesis, derived, reading L). - `U0 ≇ BL`, `U0 ≇ BD`, `BL ≇ BD` (Genesis, derived); their converses (book, by `isoSymm`). - `U0 ≅ U1` (Genesis, by... |
-| **4. Where It Stops (`45–60s`)** | - Reading F non-uniqueness as a Lean theorem. The Lean is stated over `R2L`; the `{F: 5}` count is the bounded enumeration, and the ledger says so (`CL-3-NONUNIQUE-MU1`, scope made explicit 2026-08-18). |
+| **1. The Question (`0–15s`)** | Units 19 and 20 gave two-item answers to the demand. Is the cheapest answer *the* answer? |
+| **2. The Move (`15–30s`)** | Imagine two notebooks answering the same demand. One has a one-place stamp ("marked") pressed on ⟨A⟩. The other has a two-place stamp ("links") pressed on the pair. |
+| **3. What Holds (`30–45s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U21)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived (reading L; reading "]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U21)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - The eight conjuncts above (Genesis, derived, reading L). - `U0 ≇ BL`, `U0 ≇ BD`, `BL ≇ BD` (Genesis, derived); their converses (book, by `isoSymm`). - `U0 ≅ U1` (Genesis, by...
-2. **What it does not support:** - Reading F non-uniqueness as a Lean theorem. The Lean is stated over `R2L`; the `{F: 5}` count is the bounded enumeration, and the ledger says so (`CL-3-NONUNIQUE-MU1`, scope made explicit 2026-08-18).
-3. **Narrowest defensible claim:** Under the item-count measure `mu1`, the minimum corrective augmentation at Challenge 3 is not unique: the unary mark `deltaU0` and the binary link `deltaBL` are both valid two-item responses, nothing cheaper is valid, and their results `U0` and `BL` are not isomorphic, because an isomorphism preserves arities and the two regimes' only forms have arities 1 and 2. **Status:** derived (reading L; reading F's count is a bounded computation). **Lean:** `Derivation.mu1_minimum_not_unique` (`lean4/Derivation/Minimality.lean` lines 281-294), with `Iso` (176-197), `isoRefl` (199-221), `isoU1U0` (227-248), `U0_not_iso_BL` (250-258). **Axioms:** `propext, Quot.sound`. **Depends on:** Units 18 (cost floor), 19 and 20 (the two-item answers), `U0`/`U1`/`deltaU0` (Minimality lines 38-61, introduced here). (Status: `derived (reading L; reading F's count is`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 22 ▶](textbook_u22_mu2_unique) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** Read the complete statement below for its definitions, hypotheses, and scope.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 22 ▶](textbook_u22_mu2_unique) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U53`) — Read This First
-> **Core Claim:** `PrimitiveContact` fixes, before any outside development is read, what the native side puts on the table: `NativeKernel`, the class of settings carrying a pointed witnessed irreflexive relation (reading A of Unit 51), inhabited by `nativeKernelWitness` (Unit 51's `d2Bare`); and two re-exported facts under contact-facing names, `native_kernel_initial` (Unit 52's `d2_initial`) and `native_interface_not_representable` (ContactBridge's `d2_not_obs_complement`: no difference observer's apartness on `Bool` is the oriented witness, because an observer's apartness is symmetric). The rest of the module is protocol record: the sealed pre-contact terminal `CONTACT_INPUT_ABSENT`, the current status `CONTACT_PROCESSED_LEAN_ONLY`, the primary verdict `CONTACT_INCOMPARABLE_WITH_COUNTERMODELS`, and a two-entry history whose length is `rfl`. **Status:** FROZEN (the two re-exports, proved in their home modules); ADMITTED (the interface definition and the status strings, declared policy); VERIFIED_FINITE (`contact_status_count`, and the Python mirror's agreement with the strings). **Lean:** `lean4/Derivation/PrimitiveContact.lean` lines 77-142, imports `PrimitiveCore`, `PrimitiveCats`, `ContactBridge`. **Axioms:** 3 exported reports; `native_kernel_initial` uses `Quot.sound` through `d2_initial`, the other two none. **Depends on:** Unit 51 (`Setting`, A, `imp_a_d`, `e_empty_iff_d`), Unit 52 (`d2Obj`, `d2_initial`), Unit 44 (`DiffObs` and its zero relation); the refutation itself is taught in Unit 67.
+> **Core idea:** The native interface packages a witnessed irreflexive relation and two scoped results. Its contact verdict and protocol history record the comparison; they do not add a new derivation.
 >
-> - **Evidence Status:** `FROZEN (the two re-exports, proved in their`
-> - **Formal Anchor:** `lean4/Derivation/PrimitiveContact.lean` lines 77-142, imports
-> - **15-Second Takeaway:** - The kernel's witness satisfies reading A; every member has its endpoints apart (Unit 51's theorem, applied). - The object of record is initial among all witnessed pointed relations (Unit 52's theorem...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** The native interface packages a witnessed irreflexive relation and two scoped results. Its contact verdict and protocol history record the comparison; they do not add a new derivation.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act VII · Nine Readings of Difference, Initial D2 & Apartness (Units 51–56) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act06_primitive_difference_apartness.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act06_primitive_difference_apartness.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** When a development written elsewhere arrives to be compared with this one, what exactly does the native side bring, and in what form is it held fixed so that the comparison cannot... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** The module is a contract signed in advance. Its first half was written when no outside package existed, and says: the native notion of difference is a witnessed pair with the law... |
-| **3. Result** | `0:07–0:11` | **Established:** - The kernel's witness satisfies reading A; every member has its endpoints apart (Unit 51's theorem, applied). - The object of record is initial among all witnessed pointed relations (Unit 52's theorem... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - Nothing about the arriving development is proved here. The verdict string is a declared constant; its evidence is the theorem corpus of `ObsDescent`, `ContactBridge` and `ContactKernel` (Units 66-67). - "The strongest... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** Separate the mathematical package from its protocol record. The package specifies the native settings and the proved interfaces available for comparison. |
+| **3. Result** | `0:07–0:11` | **Established:** The native interface packages a witnessed irreflexive relation and two scoped results. Its contact verdict and protocol history record the comparison; they do not add a new derivation. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** The refutation is stated for observers on `Bool`. Say, using only `obsApart_symm`, why it also holds for the symmetric pair's opposite: could some observer's apartness be `fun x y => x = true ∧ y = false`? And could one be `S2`?
+**Challenge:** The refutation is stated for observers on Bool. Say, using only obsApart_symm, why it also holds for the symmetric pair's opposite: could some observer's apartness be fun x y => x = true ∧ y = false? And could one be S2?
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`FROZEN (the two re-exports, proved in their`):** No to the first: the same argument runs with the roles exchanged. If apartness were `x = true ∧ y = false`, then `true` would be apart from `false`, so by symmetry `false` would be apart from `true`, giving `false = true`, which is false. Any apartness that...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | When a development written elsewhere arrives to be compared with this one, what exactly does the native side bring, and in what form is it held fixed so that the comparison cannot... |
-| **2. The Move (`15–30s`)** | The module is a contract signed in advance. Its first half was written when no outside package existed, and says: the native notion of difference is a witnessed pair with the law... |
-| **3. What Holds (`30–45s`)** | - The kernel's witness satisfies reading A; every member has its endpoints apart (Unit 51's theorem, applied). - The object of record is initial among all witnessed pointed relations (Unit 52's theorem... |
-| **4. Where It Stops (`45–60s`)** | - Nothing about the arriving development is proved here. The verdict string is a declared constant; its evidence is the theorem corpus of `ObsDescent`, `ContactBridge` and `ContactKernel` (Units 66-67). - "The strongest... |
+| **1. The Question (`0–15s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. The Move (`15–30s`)** | Separate the mathematical package from its protocol record. The package specifies the native settings and the proved interfaces available for comparison. |
+| **3. What Holds (`30–45s`)** | The native interface packages a witnessed irreflexive relation and two scoped results. Its contact verdict and protocol history record the comparison; they do not add a new derivation. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U53)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: FROZEN (the two re-exports, "]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U53)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - The kernel's witness satisfies reading A; every member has its endpoints apart (Unit 51's theorem, applied). - The object of record is initial among all witnessed pointed relations (Unit 52's theorem...
-2. **What it does not support:** - Nothing about the arriving development is proved here. The verdict string is a declared constant; its evidence is the theorem corpus of `ObsDescent`, `ContactBridge` and `ContactKernel` (Units 66-67). - "The strongest...
-3. **Narrowest defensible claim:** `PrimitiveContact` fixes, before any outside development is read, what the native side puts on the table: `NativeKernel`, the class of settings carrying a pointed witnessed irreflexive relation (reading A of Unit 51), inhabited by `nativeKernelWitness` (Unit 51's `d2Bare`); and two re-exported facts under contact-facing names, `native_kernel_initial` (Unit 52's `d2_initial`) and `native_interface_not_representable` (ContactBridge's `d2_not_obs_complement`: no difference observer's apartness on `Bool` is the oriented witness, because an observer's apartness is symmetric). The rest of the module is protocol record: the sealed pre-contact terminal `CONTACT_INPUT_ABSENT`, the current status `CONTACT_PROCESSED_LEAN_ONLY`, the primary verdict `CONTACT_INCOMPARABLE_WITH_COUNTERMODELS`, and a two-entry history whose length is `rfl`. **Status:** FROZEN (the two re-exports, proved in their home modules); ADMITTED (the interface definition and the status strings, declared policy); VERIFIED_FINITE (`contact_status_count`, and the Python mirror's agreement with the strings). **Lean:** `lean4/Derivation/PrimitiveContact.lean` lines 77-142, imports `PrimitiveCore`, `PrimitiveCats`, `ContactBridge`. **Axioms:** 3 exported reports; `native_kernel_initial` uses `Quot.sound` through `d2_initial`, the other two none. **Depends on:** Unit 51 (`Setting`, A, `imp_a_d`, `e_empty_iff_d`), Unit 52 (`d2Obj`, `d2_initial`), Unit 44 (`DiffObs` and its zero relation); the refutation itself is taught in Unit 67. (Status: `FROZEN (the two re-exports, proved in their`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 54 ▶](textbook_u54_from_an_asserted_difference_to_a_response) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** The native interface packages a witnessed irreflexive relation and two scoped results. Its contact verdict and protocol history record the comparison; they do not add a new derivation.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 54 ▶](textbook_u54_from_an_asserted_difference_to_a_response) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 
@@ -97,19 +99,9 @@ flowchart LR
 
 # Unit 53. The fixed interface a collision meets
 
-**Claim.** `PrimitiveContact` fixes, before any outside development is
-read, what the native side puts on the table: `NativeKernel`, the class
-of settings carrying a pointed witnessed irreflexive relation (reading A
-of Unit 51), inhabited by `nativeKernelWitness` (Unit 51's `d2Bare`); and
-two re-exported facts under contact-facing names, `native_kernel_initial`
-(Unit 52's `d2_initial`) and `native_interface_not_representable`
-(ContactBridge's `d2_not_obs_complement`: no difference observer's
-apartness on `Bool` is the oriented witness, because an observer's
-apartness is symmetric). The rest of the module is protocol record: the
-sealed pre-contact terminal `CONTACT_INPUT_ABSENT`, the current status
-`CONTACT_PROCESSED_LEAN_ONLY`, the primary verdict
-`CONTACT_INCOMPARABLE_WITH_COUNTERMODELS`, and a two-entry history whose
-length is `rfl`. **Status:** FROZEN (the two re-exports, proved in their
+**Claim.** The native interface packages a witnessed irreflexive relation and two scoped results. Its contact verdict and protocol history record the comparison; they do not add a new derivation.
+
+**Status:** FROZEN (the two re-exports, proved in their
 home modules); ADMITTED (the interface definition and the status strings,
 declared policy); VERIFIED_FINITE (`contact_status_count`, and the Python
 mirror's agreement with the strings). **Lean:**
@@ -119,6 +111,30 @@ reports; `native_kernel_initial` uses `Quot.sound` through `d2_initial`,
 the other two none. **Depends on:** Unit 51 (`Setting`, A, `imp_a_d`,
 `e_empty_iff_d`), Unit 52 (`d2Obj`, `d2_initial`), Unit 44 (`DiffObs`
 and its zero relation); the refutation itself is taught in Unit 67.
+
+## First pass
+
+Separate the mathematical package from its protocol record. The package specifies the native settings and the proved interfaces available for comparison.
+
+The status labels then record what contact processed and what remains incomparable. A recorded status is not an additional theorem connecting the two sides.
+
+## Detailed claim and formal anchors
+
+`PrimitiveContact` fixes, before any outside development is
+read, what the native side puts on the table: `NativeKernel`, the class
+of settings carrying a pointed witnessed irreflexive relation (reading A
+of Unit 51), inhabited by `nativeKernelWitness` (Unit 51's `d2Bare`); and
+two re-exported facts under contact-facing names, `native_kernel_initial`
+(Unit 52's `d2_initial`) and `native_interface_not_representable`
+(ContactBridge's `d2_not_obs_complement`: no difference observer's
+apartness on `Bool` is the oriented witness, because an observer's
+apartness is symmetric).
+
+The rest of the module is protocol record: the
+sealed pre-contact terminal `CONTACT_INPUT_ABSENT`, the current status
+`CONTACT_PROCESSED_LEAN_ONLY`, the primary verdict
+`CONTACT_INCOMPARABLE_WITH_COUNTERMODELS`, and a two-entry history whose
+length is `rfl`.
 
 ## Question
 

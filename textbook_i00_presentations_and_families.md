@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`I00`) — Read This First
-> **Core Claim:** Before anything can be proved about actors and institutions, three things must be admitted: a presentation is a function from data numbers to values; a family is a list of presentations; the signature of a datum under a family is the list of the members' values at it. Nothing below derives these from the mark.
+> **Core idea:** Read the complete statement below for its definitions, hypotheses, and scope.
 >
-> - **Evidence Status:** `admitted`
-> - **Formal Anchor:** `Compression.sigList`, `Compression.SigEq`
-> - **15-Second Takeaway:** It shows what every word of this part is attached to: presentation, member, family, carrier, signature, merged, told apart, cannot tell apart. It shows that the two readings of "cannot tell apart"...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** Read the complete statement below for its definitions, hypotheses, and scope.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Part 2 · Act XI · Actors, Institutions, Synergy & Policy (Institutions 00–11) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act10_institutions_synergy_policy.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act10_institutions_synergy_policy.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Part 1's Unit 00 (the mark and the external constructor) and Unit 01 (what an admitted definition is). This part begins where part 1's representation has already admitted data numbers: a datum... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Before anything can be proved about actors and institutions, three things must be admitted: a presentation is a function from data numbers to values; a family is a list of presentations; the... |
-| **3. Result** | `0:07–0:11` | **Established:** It shows what every word of this part is attached to: presentation, member, family, carrier, signature, merged, told apart, cannot tell apart. It shows that the two readings of "cannot tell apart"... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `Nat → Nat` | a presentation | metatheory: Lean's function type. The system holds the table on... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Part 1's Unit 00 (the mark and the external constructor) and Unit 01 (what an admitted definition is). |
+| **2. Move** | `0:03–0:07` | **Mechanism:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **3. Result** | `0:07–0:11` | **Established:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** **Metatheory used by this unit.** &#124; Lean &#124; Used for &#124; Status &#124; &#124;---&#124;---&#124;---&#124; &#124; Nat → Nat &#124; a presentation &#124; metatheory: Lean's function type. |
 
 ---
 
@@ -41,27 +43,27 @@
 **Challenge:** Before reading the proof of `I00`, ask: does `Unit 00. A presentation, a family, a signature` follow from the mark ⟨⟩ alone, or does it depend on the admitted representation and hypotheses listed below?
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`admitted`):** Before anything can be proved about actors and institutions, three things must be admitted: a presentation is a function from data numbers to values; a family is a list of presentations; the signature of a datum under a family is the list of the members' values at it. Nothing below derives these from the mark. — Status: **admitted**. In Genesis, every derived step holds relative to the explicitly admitted definitions and carries zero authority over the physical universe.
+> **Answer guide:** Check the complete claim and classification below. A definition is an admission; a theorem depends on its stated hypotheses.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Part 1's Unit 00 (the mark and the external constructor) and Unit 01 (what an admitted definition is). This part begins where part 1's representation has already admitted data numbers: a datum... |
-| **2. The Move (`15–30s`)** | Before anything can be proved about actors and institutions, three things must be admitted: a presentation is a function from data numbers to values; a family is a list of presentations; the... |
-| **3. What Holds (`30–45s`)** | It shows what every word of this part is attached to: presentation, member, family, carrier, signature, merged, told apart, cannot tell apart. It shows that the two readings of "cannot tell apart"... |
-| **4. Where It Stops (`45–60s`)** | **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `Nat → Nat` | a presentation | metatheory: Lean's function type. The system holds the table on... |
+| **1. The Question (`0–15s`)** | Part 1's Unit 00 (the mark and the external constructor) and Unit 01 (what an admitted definition is). |
+| **2. The Move (`15–30s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **3. What Holds (`30–45s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **4. Where It Stops (`45–60s`)** | **Metatheory used by this unit.** &#124; Lean &#124; Used for &#124; Status &#124; &#124;---&#124;---&#124;---&#124; &#124; Nat → Nat &#124; a presentation &#124; metatheory: Lean's function type. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(I00)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: admitted"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(I00)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** It shows what every word of this part is attached to: presentation, member, family, carrier, signature, merged, told apart, cannot tell apart. It shows that the two readings of "cannot tell apart"...
-2. **What it does not support:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `Nat → Nat` | a presentation | metatheory: Lean's function type. The system holds the table on...
-3. **Narrowest defensible claim:** Before anything can be proved about actors and institutions, three things must be admitted: a presentation is a function from data numbers to values; a family is a list of presentations; the signature of a datum under a family is the list of the members' values at it. Nothing below derives these from the mark. (Status: `admitted`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Inst 01 ▶](textbook_i01_representative_exact) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** Read the complete statement below for its definitions, hypotheses, and scope.
+2. **What it does not support:** **Metatheory used by this unit.** &#124; Lean &#124; Used for &#124; Status &#124; &#124;---&#124;---&#124;---&#124; &#124; Nat → Nat &#124; a presentation &#124; metatheory: Lean's function type.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Inst 01 ▶](textbook_i01_representative_exact) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

@@ -8,7 +8,7 @@ This Wiki is an explanatory map and mirrored textbook of the published repositor
 
 > [!IMPORTANT]
 > ### ⚡ New to Genesis? Start with the 15-Second Textbook Entrance
-> **Zero prerequisites required.** Every preconceived notion (sets, numbers, containers, rules) is erased at the door so any patient reader can follow the ledger from the single mark `<>` through all 75 frozen Lean 4 modules and post-freeze research suites—one **15-second soundbite**, **Manim visual (`<= 15s`)**, and **interactive stepping stone** at a time.
+> **No prior study is assumed.** Start with concrete examples, then read the definitions and formal statements in order. The short videos preview groups of lessons; pause them and take as much time as each explanation needs.
 >
 > 👉 **[🚀 Start Here (15-Second Entrance)](textbook_start_here)** · **[📚 Textbook Hub (Units 00–74)](textbook_overview)** · **[🏛️ Part 2: Actors & Institutions (00–17)](textbook_institutions)** · **[🎬 15s Manim Video Gallery](textbook_video_15s)** · **[🌲 Synced Research Trees (115)](textbook_research_trees)**
 
@@ -46,7 +46,7 @@ A proposal is not an admission. A computed minimum is not authorization. An obse
 ## Explore the repository
 
 - [Textbook Hub](textbook_overview) and [Derivation Coverage Matrix](textbook_coverage): all 75 frozen modules (`Units 00–74`) and post-freeze research trees (`Institutions 00–17`) with 15-second soundbites and `<= 15s` Manim animations.
-- [Synced Research Trees](textbook_research_trees): all 115 research directories currently on `main`.
+- [Synced Research Trees](textbook_research_trees): all 115 research directories at this source snapshot.
 - [Repository map](repository_map): every top-level area and complete tracked-file indexes.
 - [Python module reference](python_module_reference): public top-level definitions across the computational modules.
 - [Research tree index](research_tree_index): every tree in the canonical generated research index, with per-tree source, test, Lean, report, and verifier maps.
@@ -55,6 +55,6 @@ A proposal is not an admission. A computed minimum is not authorization. An obse
 
 ## Snapshot and current status
 
-Textbook & Audit edition synced to `main` at [`c9ef6d4842c1`](https://github.com/dbccpage/19L57G1/commit/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6) (2026-10-28); core repository reference pages reflect [`85a83ae7ce64`](https://github.com/dbccpage/19L57G1/commit/85a83ae7ce64dc2123ff218568a4ecd37e566d33) (2026-10-23). All tracked toolchain files pin Lean 4.33.0.
+Textbook & Audit edition generated from source snapshot [`cd3d202c5742`](https://github.com/dbccpage/19L57G1/commit/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf) (2026-10-28); core repository reference pages reflect [`85a83ae7ce64`](https://github.com/dbccpage/19L57G1/commit/85a83ae7ce64dc2123ff218568a4ecd37e566d33) (2026-10-23). All tracked toolchain files pin Lean 4.33.0.
 
 The closeout records three independent axes: research program **CLOSED_WITH_OPEN_OBSTRUCTIONS**, Alpha reference **READY_WITHIN_DECLARED_SCOPE**, and original seed completion gate **UNSATISFIED**. These are attributed closeout dispositions, not a new whole-repository verification run. [Review scope and findings](review_scope_and_findings) explains the dated evidence, documentation discrepancies, and checks actually performed for this Wiki.

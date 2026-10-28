@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U19`) — Read This First
-> **Core Claim:** Admitting one binary form and one instance linking datum 0 to datum 1 produces a regime in which the two data are separable. The witness is the context "hole in the first slot, datum 1 in the second": plugged with 0 it is the admitted link, plugged with 1 it is not. The two-item delta that builds it is a valid response to the demand, so the cost floor of Unit 18 is attained. **Status:** derived. **Lean:** `Derivation.BL_separable` (`lean4/Derivation/Minimality.lean` lines 52-53), with `BL` (line 42), `deltaBL` (line 62), `validResponse_R2L` (67-77) and `deltaBL_valid` (85-86). **Axioms:** `propext, Quot.sound` (by `decide`).
+> **Core idea:** Admitting one binary form and one instance linking datum 0 to datum 1 produces a regime in which the two data are separable.
 >
-> - **Evidence Status:** `derived`
-> - **Formal Anchor:** `Derivation.BL_separable` (`lean4/Derivation/Minimality.lean` lines 52-53),
-> - **15-Second Takeaway:** - `BL` separates 0 from 1, with the named witness (Genesis, derived). - `deltaBL` applies to `R2L`, lands on `BL`, and is a valid response (Genesis, derived). - A second witness exists...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** Admitting one binary form and one instance linking datum 0 to datum 1 produces a regime in which the two data are separable.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act III · Witnessed Separation, Minimality & Irreflexivity (Units 17–26) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act02_separation_and_minimality.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act02_separation_and_minimality.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 18 says two items are the least that could work. Do two items work? What, concretely, is the first sentence the system can hold that is true of one datum and... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** The system has been given a two-place sentence shape and one sentence in it: "0 links to 1". Ask "does ⟨ ⟩ link to 1?" with each datum in the blank. For... |
-| **3. Result** | `0:07–0:11` | **Established:** - `BL` separates 0 from 1, with the named witness (Genesis, derived). - `deltaBL` applies to `R2L`, lands on `BL`, and is a valid response (Genesis, derived). - A second witness exists... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - That `BL` is the only or the cheapest answer. Unit 20 gives a second two-item answer that is not isomorphic to it; Unit 21 shows in this model the non-uniqueness; Unit... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 18 says two items are the least that could work. Do two items work? |
+| **2. Move** | `0:03–0:07` | **Mechanism:** The system has been given a two-place sentence shape and one sentence in it: "0 links to 1". Ask "does ⟨ ⟩ link to 1?" with each datum in the blank. |
+| **3. Result** | `0:07–0:11` | **Established:** Admitting one binary form and one instance linking datum 0 to datum 1 produces a regime in which the two data are separable. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** Change the instance to `(0, [1, 0])`, the mirror link, and keep the same context `⟨0, [none, some 1]⟩`. Is the context still a witness? If not, find one that is, and say why the mirror regime is still a valid response.
+**Challenge:** Change the instance to (0, [1, 0]), the mirror link, and keep the same context ⟨0, [none, some 1]⟩. Is the context still a witness? If not, find one that is, and say why the mirror regime is still a valid response.
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived`):** With instance `(0, [1, 0])`: plug 0 gives `(0, [0, 1])`, not admitted; plug 1 gives `(0, [1, 1])`, not admitted; the context is no longer a witness. The context `⟨0, [some 1, none]⟩` is: plug 0 gives `(0, [1, 0])`, the admitted instance; plug 1 gives `(0...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 18 says two items are the least that could work. Do two items work? What, concretely, is the first sentence the system can hold that is true of one datum and... |
-| **2. The Move (`15–30s`)** | The system has been given a two-place sentence shape and one sentence in it: "0 links to 1". Ask "does ⟨ ⟩ link to 1?" with each datum in the blank. For... |
-| **3. What Holds (`30–45s`)** | - `BL` separates 0 from 1, with the named witness (Genesis, derived). - `deltaBL` applies to `R2L`, lands on `BL`, and is a valid response (Genesis, derived). - A second witness exists... |
-| **4. Where It Stops (`45–60s`)** | - That `BL` is the only or the cheapest answer. Unit 20 gives a second two-item answer that is not isomorphic to it; Unit 21 shows in this model the non-uniqueness; Unit... |
+| **1. The Question (`0–15s`)** | Unit 18 says two items are the least that could work. Do two items work? |
+| **2. The Move (`15–30s`)** | The system has been given a two-place sentence shape and one sentence in it: "0 links to 1". Ask "does ⟨ ⟩ link to 1?" with each datum in the blank. |
+| **3. What Holds (`30–45s`)** | Admitting one binary form and one instance linking datum 0 to datum 1 produces a regime in which the two data are separable. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U19)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U19)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - `BL` separates 0 from 1, with the named witness (Genesis, derived). - `deltaBL` applies to `R2L`, lands on `BL`, and is a valid response (Genesis, derived). - A second witness exists...
-2. **What it does not support:** - That `BL` is the only or the cheapest answer. Unit 20 gives a second two-item answer that is not isomorphic to it; Unit 21 shows in this model the non-uniqueness; Unit...
-3. **Narrowest defensible claim:** Admitting one binary form and one instance linking datum 0 to datum 1 produces a regime in which the two data are separable. The witness is the context "hole in the first slot, datum 1 in the second": plugged with 0 it is the admitted link, plugged with 1 it is not. The two-item delta that builds it is a valid response to the demand, so the cost floor of Unit 18 is attained. **Status:** derived. **Lean:** `Derivation.BL_separable` (`lean4/Derivation/Minimality.lean` lines 52-53), with `BL` (line 42), `deltaBL` (line 62), `validResponse_R2L` (67-77) and `deltaBL_valid` (85-86). **Axioms:** `propext, Quot.sound` (by `decide`). (Status: `derived`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 20 ▶](textbook_u20_loop_separates) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** Admitting one binary form and one instance linking datum 0 to datum 1 produces a regime in which the two data are separable.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 20 ▶](textbook_u20_loop_separates) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

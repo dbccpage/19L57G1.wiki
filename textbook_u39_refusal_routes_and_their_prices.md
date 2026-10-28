@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U39`) — Read This First
-> **Core Claim:** Unit 38 compared five ways of recording a refused repeat. This module widens the comparison to a declared space of 44 *protocols* (result algebra, retention rule, tag, reflection, relation rule, one or two tokens) and asks which of them reach a witnessed, oriented pair from one token, and at what declared price. Lean shows in this model the cores: silent refusal is inert over any history (`silent_repetition_inert`); the traced runner's results never feed back into the state (`trace_erasure`, `histories_collapse`); the judgment variant never grows its carrier (`judgment_carrier_bound`); a priced route with tag and relation closes and is oriented (`priced_bridge_closes`, `priced_bridge_oriented`); the cheaper route with a receipt and a relation rule and no tag closes (`min_witnessed_route_closes`); the bridge's irreflexive *facts* do not entail the irreflexivity *law* (`bridge_facts_not_law`); an equivariant construction sends fixed points to fixed points (`equivariant_output_invariant`); and a declared reflective rule realizes the successor chain for every `n` (`reflective_chain_is_initial_segment`). That the receipt-and-relation route is the *unique minimum* under both cost orders is a finite search over the 44 protocols at a 6-event horizon, not a theorem. **Status:** derived (the cores); bounded computation, exhaustive in class (minimality and uniqueness); declared (the protocol space and the cost orders). **Lean:** `lean4/Derivation/RefusalFrontier.lean` lines 29-47, 60-84, 94-116, 124-162, 179-252, 261-282, 292-370. **Axioms:** within
+> **Core idea:** Unit 38 compared five ways of recording a refused repeat.
 >
-> - **Evidence Status:** `derived (the cores); bounded`
-> - **Formal Anchor:** `lean4/Derivation/RefusalFrontier.lean` lines 29-47, 60-84, 94-116,
-> - **15-Second Takeaway:** - Silent refusal is inert over any history of already-present tokens (Genesis, horizon-free). - The traced result stream never changes the state; one and two presentations erase to one state (Genesis). -...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** Unit 38 compared five ways of recording a refused repeat.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act V · Refusal Rungs, Demand Generator & Capacity Bounds (Units 37–43) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act04_refusal_generator_capacity.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act04_refusal_generator_capacity.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 38 ended with a price: the tag discipline reaches a witnessed pair in two admissions by declaring a unary observable. Is that the cheapest way? Is it the only way? And... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Imagine many door policies for the second knock, each built from a short menu: do you note the knock in a ledger, hand out a receipt, pin a badge on the receipt... |
-| **3. Result** | `0:07–0:11` | **Established:** - Silent refusal is inert over any history of already-present tokens (Genesis, horizon-free). - The traced result stream never changes the state; one and two presentations erase to one state (Genesis). -... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - That the receipt-and-relation route is minimal, or unique, among all protocols. It is minimal and unique among the 44 declared ones at horizon 6 under the two declared orders. Lean verifies... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 38 ended with a price: the tag discipline reaches a witnessed pair in two admissions by declaring a unary observable. Is that the cheapest way? Is it the only way? |
+| **2. Move** | `0:03–0:07` | **Mechanism:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **3. Result** | `0:07–0:11` | **Established:** Unit 38 compared five ways of recording a refused repeat. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** Under `stepM`, write the state after *three* presentations of token `0` and say whether it is swap-invariant under the exchange of positions `1` and `2`. Under `stepRefl` from `reflState 0`, write the state after two steps and answer the same question. What...
+**Challenge:** Under stepM, write the state after *three* presentations of token 0 and say whether it is swap-invariant under the exchange of positions 1 and 2. Under stepRefl from reflState 0, write the state after two steps and answer the same question.
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived (the cores); bounded`):** `stepM` three times gives `⟨[tok 0, receipt 1, receipt 2], [(0, 1), (0, 2)]⟩` (the book's `min_third_presentation`). Exchanging positions `1` and `2` sends the carrier to itself (both are receipts; their indices are their positions, so after relabelling the list reads the same) and the relation `{(0, 1)...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 38 ended with a price: the tag discipline reaches a witnessed pair in two admissions by declaring a unary observable. Is that the cheapest way? Is it the only way? And... |
-| **2. The Move (`15–30s`)** | Imagine many door policies for the second knock, each built from a short menu: do you note the knock in a ledger, hand out a receipt, pin a badge on the receipt... |
-| **3. What Holds (`30–45s`)** | - Silent refusal is inert over any history of already-present tokens (Genesis, horizon-free). - The traced result stream never changes the state; one and two presentations erase to one state (Genesis). -... |
-| **4. Where It Stops (`45–60s`)** | - That the receipt-and-relation route is minimal, or unique, among all protocols. It is minimal and unique among the 44 declared ones at horizon 6 under the two declared orders. Lean verifies... |
+| **1. The Question (`0–15s`)** | Unit 38 ended with a price: the tag discipline reaches a witnessed pair in two admissions by declaring a unary observable. Is that the cheapest way? Is it the only way? |
+| **2. The Move (`15–30s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **3. What Holds (`30–45s`)** | Unit 38 compared five ways of recording a refused repeat. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U39)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived (the cores); bounded"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U39)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - Silent refusal is inert over any history of already-present tokens (Genesis, horizon-free). - The traced result stream never changes the state; one and two presentations erase to one state (Genesis). -...
-2. **What it does not support:** - That the receipt-and-relation route is minimal, or unique, among all protocols. It is minimal and unique among the 44 declared ones at horizon 6 under the two declared orders. Lean verifies...
-3. **Narrowest defensible claim:** Unit 38 compared five ways of recording a refused repeat. This module widens the comparison to a declared space of 44 *protocols* (result algebra, retention rule, tag, reflection, relation rule, one or two tokens) and asks which of them reach a witnessed, oriented pair from one token, and at what declared price. Lean shows in this model the cores: silent refusal is inert over any history (`silent_repetition_inert`); the traced runner's results never feed back into the state (`trace_erasure`, `histories_collapse`); the judgment variant never grows its carrier (`judgment_carrier_bound`); a priced route with tag and relation closes and is oriented (`priced_bridge_closes`, `priced_bridge_oriented`); the cheaper route with a receipt and a relation rule and no tag closes (`min_witnessed_route_closes`); the bridge's irreflexive *facts* do not entail the irreflexivity *law* (`bridge_facts_not_law`); an equivariant construction sends fixed points to fixed points (`equivariant_output_invariant`); and a declared reflective rule realizes the successor chain for every `n` (`reflective_chain_is_initial_segment`). That the receipt-and-relation route is the *unique minimum* under both cost orders is a finite search over the 44 protocols at a 6-event horizon, not a theorem. **Status:** derived (the cores); bounded computation, exhaustive in class (minimality and uniqueness); declared (the protocol space and the cost orders). **Lean:** `lean4/Derivation/RefusalFrontier.lean` lines 29-47, 60-84, 94-116, 124-162, 179-252, 261-282, 292-370. **Axioms:** within (Status: `derived (the cores); bounded`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 40 ▶](textbook_u40_a_demand_that_never_stops) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** Unit 38 compared five ways of recording a refused repeat.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 40 ▶](textbook_u40_a_demand_that_never_stops) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

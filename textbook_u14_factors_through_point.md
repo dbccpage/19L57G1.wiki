@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U14`) — Read This First
-> **Core Claim:** The selection of two elements `a`, `b` of a carrier factors through the one-point carrier exactly when `a = b`. So candidate A3 for "primitive difference", non-factorization through a point, is nothing other than the metatheory's own inequality `a ≠ b`, re-expressed once functions are admitted. **Status:** derived. **Lean:** `PrimDiff.factors_through_point_iff` (`lean4/Derivation/PrimDiff.lean` lines 67-78). **Axioms:** none. **Depends on:** nothing from the regime model; this module imports nothing of it. It needs only the metatheory's types, functions and equality (Unit 00).
+> **Core idea:** The selection of two elements a, b of a carrier factors through the one-point carrier exactly when a = b.
 >
-> - **Evidence Status:** `derived`
-> - **Formal Anchor:** `PrimDiff.factors_through_point_iff` (`lean4/Derivation/PrimDiff.lean`
-> - **15-Second Takeaway:** - For every type and every two elements, factoring through the point is equivalent to equality (Genesis, derived, axiom-free). - Hence A3, as a predicate, is `a ≠ b` (book Lean `A3_is_ne`...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** The selection of two elements a, b of a carrier factors through the one-point carrier exactly when a = b.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act II · Token Erasure & Observational Collapse (Units 05–16) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act01_tokens_erasure_collapse.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act01_tokens_erasure_collapse.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Units 01 to 13 were about regimes. The derivation now steps back and asks a question the regime model presupposed: what is the *weakest* formal object that deserves the name "difference"? `PrimDiff.lean`... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Imagine a pointer that can point at only one thing. "You cannot point at both `a` and `b` with it" means exactly "`a` and `b` are two things". No new notion of... |
-| **3. Result** | `0:07–0:11` | **Established:** - For every type and every two elements, factoring through the point is equivalent to equality (Genesis, derived, axiom-free). - Hence A3, as a predicate, is `a ≠ b` (book Lean `A3_is_ne`... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - That inequality is *available to the object language*. The theorem is about the metatheory's `=` on a Lean type. The system of Units 01 to 13 has no equality on its... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Units 01 to 13 were about regimes. The derivation now steps back and asks a question the regime model presupposed: what is the *weakest* formal object that deserves the name "difference"? |
+| **2. Move** | `0:03–0:07` | **Mechanism:** Imagine a pointer that can point at only one thing. "You cannot point at both a and b with it" means exactly "a and b are two things". |
+| **3. Result** | `0:07–0:11` | **Established:** The selection of two elements a, b of a carrier factors through the one-point carrier exactly when a = b. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** On the carrier `Fin 3` (elements 0, 1, 2), list every map out of the point, say for which pairs `(a, b)` the selection factors, and state what `A3_is_ne 1 2` says. Then: does `factors_through_point_iff` need the carrier to be finite, non-empty...
+**Challenge:** On the carrier Fin 3 (elements 0, 1, 2), list every map out of the point, say for which pairs (a, b) the selection factors, and state what A3_is_ne 1 2 says.
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived`):** Three maps, the constants at 0, 1 and 2 (the check script prints them as `(0,)`, `(1,)`, `(2,)`). The selection factors for `(0, 0)`, `(1, 1)` and `(2, 2)` only; for the six pairs with `a ≠ b` there is no map whose one value is both. `A3_is_ne...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Units 01 to 13 were about regimes. The derivation now steps back and asks a question the regime model presupposed: what is the *weakest* formal object that deserves the name "difference"? `PrimDiff.lean`... |
-| **2. The Move (`15–30s`)** | Imagine a pointer that can point at only one thing. "You cannot point at both `a` and `b` with it" means exactly "`a` and `b` are two things". No new notion of... |
-| **3. What Holds (`30–45s`)** | - For every type and every two elements, factoring through the point is equivalent to equality (Genesis, derived, axiom-free). - Hence A3, as a predicate, is `a ≠ b` (book Lean `A3_is_ne`... |
-| **4. Where It Stops (`45–60s`)** | - That inequality is *available to the object language*. The theorem is about the metatheory's `=` on a Lean type. The system of Units 01 to 13 has no equality on its... |
+| **1. The Question (`0–15s`)** | Units 01 to 13 were about regimes. The derivation now steps back and asks a question the regime model presupposed: what is the *weakest* formal object that deserves the name "difference"? |
+| **2. The Move (`15–30s`)** | Imagine a pointer that can point at only one thing. "You cannot point at both a and b with it" means exactly "a and b are two things". |
+| **3. What Holds (`30–45s`)** | The selection of two elements a, b of a carrier factors through the one-point carrier exactly when a = b. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U14)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U14)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - For every type and every two elements, factoring through the point is equivalent to equality (Genesis, derived, axiom-free). - Hence A3, as a predicate, is `a ≠ b` (book Lean `A3_is_ne`...
-2. **What it does not support:** - That inequality is *available to the object language*. The theorem is about the metatheory's `=` on a Lean type. The system of Units 01 to 13 has no equality on its...
-3. **Narrowest defensible claim:** The selection of two elements `a`, `b` of a carrier factors through the one-point carrier exactly when `a = b`. So candidate A3 for "primitive difference", non-factorization through a point, is nothing other than the metatheory's own inequality `a ≠ b`, re-expressed once functions are admitted. **Status:** derived. **Lean:** `PrimDiff.factors_through_point_iff` (`lean4/Derivation/PrimDiff.lean` lines 67-78). **Axioms:** none. **Depends on:** nothing from the regime model; this module imports nothing of it. It needs only the metatheory's types, functions and equality (Unit 00). (Status: `derived`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 15 ▶](textbook_u15_meta_diff_without_assertion) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** The selection of two elements a, b of a carrier factors through the one-point carrier exactly when a = b.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 15 ▶](textbook_u15_meta_diff_without_assertion) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

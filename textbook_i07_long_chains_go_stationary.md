@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`I07`) — Read This First
-> **Core Claim:** Any extension chain of institutions on a nonempty carrier `D` that contains more than `D.length` institutions has a stationary step at which information does not increase; at any stationary step every member of the newer institution was already known by the older one, so nothing new becomes known; and replacing a subfamily by its canonical representative (`pQ D Q'`) or keeping members already known by one fine member adds no information and no knowledge.
+> **Core idea:** Read the complete statement below for its definitions, hypotheses, and scope.
 >
-> - **Evidence Status:** `derived`
-> - **Formal Anchor:** `Chain.Extends`, `Chain.ExtChain`,
-> - **15-Second Takeaway:** It shows that any extension chain of institutions on a nonempty carrier `D` with `D.length < L.length` has at least one stationary step (`long_chain_stationary`), and that the bound is tight on `range(3)`...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** Read the complete statement below for its definitions, hypotheses, and scope.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Part 2 · Act XI · Actors, Institutions, Synergy & Policy (Institutions 00–11) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act10_institutions_synergy_policy.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act10_institutions_synergy_policy.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 01 (`pQ`, `pQ_exact`), Unit 02 (`Knows`, `knows_iff_determined`, `knows_mono`, `knows_iff_sigList`), and Unit 03 (`information`, `classCount`, `classCount_pos`, `information_le_carrier`, `information_mono`, `information_member_le`, `knows_iff_information_eq`, `count_le_of_determines`). ### 1. Extension chains and stationary steps ```lean -- Lean (research)... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** **Step 1. `stationary_of_bound` by induction on the tail `t`.** For a chain `Q :: t`, assume `D.length < information D Q + t.length`. - Base `t = []`: `D.length < information D... |
-| **3. Result** | `0:07–0:11` | **Established:** It shows that any extension chain of institutions on a nonempty carrier `D` with `D.length < L.length` has at least one stationary step (`long_chain_stationary`), and that the bound is tight on `range(3)`... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | Induction on `t : List Institution` | `stationary_of_bound` | structural induction along the chain of institutions |... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 01 (pQ, pQ_exact), Unit 02 (Knows, knows_iff_determined, knows_mono, knows_iff_sigList), and Unit 03 (information, classCount, classCount_pos, information_le_carrier, information_mono, information_member_le, knows_iff_information_eq, count_le_of_determines). ### 1. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** **Step 1. stationary_of_bound by induction on the tail t.** For a chain Q :: t, assume D.length < information D Q + t.length. |
+| **3. Result** | `0:07–0:11` | **Established:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -41,27 +43,27 @@
 **Challenge:** Before reading the proof of `I07`, ask: does `Unit 07. Long chains go stationary` follow from the mark ⟨⟩ alone, or does it depend on the admitted representation and hypotheses listed below?
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived`):** Any extension chain of institutions on a nonempty carrier `D` that contains more than `D.length` institutions has a stationary step at which information does not increase; at any stationary step every member of the newer institution was already known by the older one, so nothing new becomes known; and replacing a subfamily by its canonical representative (`pQ D Q'`) or keeping members already known by one fine member adds no information and no knowledge. — Status: **derived**. In Genesis, every derived step holds relative to the explicitly admitted definitions and carries zero authority over the physical universe.
+> **Answer guide:** Check the complete claim and classification below. A definition is an admission; a theorem depends on its stated hypotheses.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 01 (`pQ`, `pQ_exact`), Unit 02 (`Knows`, `knows_iff_determined`, `knows_mono`, `knows_iff_sigList`), and Unit 03 (`information`, `classCount`, `classCount_pos`, `information_le_carrier`, `information_mono`, `information_member_le`, `knows_iff_information_eq`, `count_le_of_determines`). ### 1. Extension chains and stationary steps ```lean -- Lean (research)... |
-| **2. The Move (`15–30s`)** | **Step 1. `stationary_of_bound` by induction on the tail `t`.** For a chain `Q :: t`, assume `D.length < information D Q + t.length`. - Base `t = []`: `D.length < information D... |
-| **3. What Holds (`30–45s`)** | It shows that any extension chain of institutions on a nonempty carrier `D` with `D.length < L.length` has at least one stationary step (`long_chain_stationary`), and that the bound is tight on `range(3)`... |
-| **4. Where It Stops (`45–60s`)** | **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | Induction on `t : List Institution` | `stationary_of_bound` | structural induction along the chain of institutions |... |
+| **1. The Question (`0–15s`)** | Unit 01 (pQ, pQ_exact), Unit 02 (Knows, knows_iff_determined, knows_mono, knows_iff_sigList), and Unit 03 (information, classCount, classCount_pos, information_le_carrier, information_mono, information_member_le, knows_iff_information_eq, count_le_of_determines). ### 1. |
+| **2. The Move (`15–30s`)** | **Step 1. stationary_of_bound by induction on the tail t.** For a chain Q :: t, assume D.length < information D Q + t.length. |
+| **3. What Holds (`30–45s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(I07)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(I07)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** It shows that any extension chain of institutions on a nonempty carrier `D` with `D.length < L.length` has at least one stationary step (`long_chain_stationary`), and that the bound is tight on `range(3)`...
-2. **What it does not support:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | Induction on `t : List Institution` | `stationary_of_bound` | structural induction along the chain of institutions |...
-3. **Narrowest defensible claim:** Any extension chain of institutions on a nonempty carrier `D` that contains more than `D.length` institutions has a stationary step at which information does not increase; at any stationary step every member of the newer institution was already known by the older one, so nothing new becomes known; and replacing a subfamily by its canonical representative (`pQ D Q'`) or keeping members already known by one fine member adds no information and no knowledge. (Status: `derived`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Inst 08 ▶](textbook_i08_determination_is_not_truth) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** Read the complete statement below for its definitions, hypotheses, and scope.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Inst 08 ▶](textbook_i08_determination_is_not_truth) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

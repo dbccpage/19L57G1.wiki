@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U40`) — Read This First
-> **Core Claim:** Put Unit 39's reflective chain under a declared observation regime of depth 1, which sees of each element only whether it is tagged, whether some link enters it and whether some link leaves it, and apply the pair-separation closure policy of Units 08 and 28: every pair the regime cannot tell apart is a demand. Lean shows in this model that the chain's elements fall into exactly three profile classes (seed, interior, tip), that the demands are *exactly* the interior pairs (`depth1_obstructions_are_exactly_middle_pairs`, an iff), and so that from length 3 on there is always a live demand with no event consumed but the chain's own declared step (`generation_never_dries`). Lean also shows in this model the fates of three repairs: marking presence changes nothing (`automark_presence_vacuous`); any finite set of marks is outrun (`finite_marks_outrun`); marking with the element's own index separates every pair and so ends generation (`valued_marks_collapse_generation`). Depth-2 observation repairs the pair (1, 3) at length 4 and is outrun by (2, 3) at length 5 (two decided instances). That no declared strategy both fires, repairs and never imports is a computation over five strategies for 15 rounds. **Status:** derived (profile classes, exactness, generation, the three depth-1 fates); derived at two instances (depth 2); bounded computation in class (the exclusion); OPEN (the general-depth statement and the class-general cycle claim). **Lean:** `lean4/Derivation/Generator.lean` lines 35-46, 55-122, 131-172, 183-188, 198-249, 259-271, 277-294. **Axioms:** within
+> **Core idea:** Read the complete statement below for its definitions, hypotheses, and scope.
 >
-> - **Evidence Status:** `derived (profile classes,`
-> - **Formal Anchor:** `lean4/Derivation/Generator.lean` lines 35-46, 55-122, 131-172,
-> - **15-Second Takeaway:** - The chain's tags are `[1, …, n]`; the depth-1 profile of every element is determined by its position class, and the three classes are pairwise distinct (Genesis). - At depth 1...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** Read the complete statement below for its definitions, hypotheses, and scope.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act V · Refusal Rungs, Demand Generator & Capacity Bounds (Units 37–43) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act04_refusal_generator_capacity.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act04_refusal_generator_capacity.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 39 ended with a chain that a declared rule extends forever, and with the warning that nothing was derived by it. This unit asks a different question of the same chain... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Line up the chain's elements and describe each one in three words: badged or not, something points at it or not, it points at something or not. The first element is "no... |
-| **3. Result** | `0:07–0:11` | **Established:** - The chain's tags are `[1, …, n]`; the depth-1 profile of every element is determined by its position class, and the three classes are pairwise distinct (Genesis). - At depth 1... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - That *no* repair strategy at all is endogenous: the exclusion is over five declared strategies and 15 rounds. The paper's residual G1 asks for a repair channel that separates the interior... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 39 ended with a chain that a declared rule extends forever, and with the warning that nothing was derived by it. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** Line up the chain's elements and describe each one in three words: badged or not, something points at it or not, it points at something or not. |
+| **3. Result** | `0:07–0:11` | **Established:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** Under depth 1, how many obstructions does the chain of length `n` have, and which single pair does the per-pair strategy repair at round `n ≥ 4` after all earlier rounds' marks are in place? Then say, with the exactness theorem in...
+**Challenge:** Under depth 1, how many obstructions does the chain of length n have, and which single pair does the per-pair strategy repair at round n ≥ 4 after all earlier rounds' marks are in place?
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived (profile classes,`):** The obstructions are the interior pairs, so there are `C(n − 1, 2)` of them: `0, 0, 1, 3, 6, …` for `n = 1, 2, 3, 4, 5`, matching the check's list at length 4. At round `n ≥ 4` the one unseparated pair is `(1, n...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 39 ended with a chain that a declared rule extends forever, and with the warning that nothing was derived by it. This unit asks a different question of the same chain... |
-| **2. The Move (`15–30s`)** | Line up the chain's elements and describe each one in three words: badged or not, something points at it or not, it points at something or not. The first element is "no... |
-| **3. What Holds (`30–45s`)** | - The chain's tags are `[1, …, n]`; the depth-1 profile of every element is determined by its position class, and the three classes are pairwise distinct (Genesis). - At depth 1... |
-| **4. Where It Stops (`45–60s`)** | - That *no* repair strategy at all is endogenous: the exclusion is over five declared strategies and 15 rounds. The paper's residual G1 asks for a repair channel that separates the interior... |
+| **1. The Question (`0–15s`)** | Unit 39 ended with a chain that a declared rule extends forever, and with the warning that nothing was derived by it. |
+| **2. The Move (`15–30s`)** | Line up the chain's elements and describe each one in three words: badged or not, something points at it or not, it points at something or not. |
+| **3. What Holds (`30–45s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U40)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived (profile classes,"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U40)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - The chain's tags are `[1, …, n]`; the depth-1 profile of every element is determined by its position class, and the three classes are pairwise distinct (Genesis). - At depth 1...
-2. **What it does not support:** - That *no* repair strategy at all is endogenous: the exclusion is over five declared strategies and 15 rounds. The paper's residual G1 asks for a repair channel that separates the interior...
-3. **Narrowest defensible claim:** Put Unit 39's reflective chain under a declared observation regime of depth 1, which sees of each element only whether it is tagged, whether some link enters it and whether some link leaves it, and apply the pair-separation closure policy of Units 08 and 28: every pair the regime cannot tell apart is a demand. Lean shows in this model that the chain's elements fall into exactly three profile classes (seed, interior, tip), that the demands are *exactly* the interior pairs (`depth1_obstructions_are_exactly_middle_pairs`, an iff), and so that from length 3 on there is always a live demand with no event consumed but the chain's own declared step (`generation_never_dries`). Lean also shows in this model the fates of three repairs: marking presence changes nothing (`automark_presence_vacuous`); any finite set of marks is outrun (`finite_marks_outrun`); marking with the element's own index separates every pair and so ends generation (`valued_marks_collapse_generation`). Depth-2 observation repairs the pair (1, 3) at length 4 and is outrun by (2, 3) at length 5 (two decided instances). That no declared strategy both fires, repairs and never imports is a computation over five strategies for 15 rounds. **Status:** derived (profile classes, exactness, generation, the three depth-1 fates); derived at two instances (depth 2); bounded computation in class (the exclusion); OPEN (the general-depth statement and the class-general cycle claim). **Lean:** `lean4/Derivation/Generator.lean` lines 35-46, 55-122, 131-172, 183-188, 198-249, 259-271, 277-294. **Axioms:** within (Status: `derived (profile classes,`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 41 ▶](textbook_u41_looking_farther_does_not_help) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** Read the complete statement below for its definitions, hypotheses, and scope.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 41 ▶](textbook_u41_looking_farther_does_not_help) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

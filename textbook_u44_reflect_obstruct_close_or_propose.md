@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U44`) — Read This First
-> **Core Claim:** `DiffInterface` is a self-contained package, written to an external request of 2026-08-12, that types the pipeline *reflection certificate → retained, protected, observer-zero pair → active obstruction → same-carrier closure step, or an extension proposal*. A difference observer is `δ : X → X → R` with a zero predicate and the three equivalence laws as fields; `ZeroRel` is proved an equivalence (`zeroRel_equivalence`) before the quotient is built. A stage has liveness, retention, protection (`guarded`) and an observer; an active obstruction is the conjunction retained ∧ observer-zero ∧ guarded, and dropping any conjunct blocks it. A `BareReflection` certificate contains an active obstruction on its parent/fresh pair (`bare_reflection_certifies_active_obstruction`). A `ClosureStep` refines the observer over the same carrier: it keeps every old distinction, kills every demanded pair, and creates no new obstruction. An `ExtensionProposal` is data, never applied. A fuel driver reaches `closed` or `proposal` when fuel exceeds a strictly decreasing measure (`drive_terminates`). The tower `mkStage s h` (horizon-capped rank views) realizes every piece at every `n` (`tower_obstruction`, `tower_step_composes`, `closed_measure_zero`, `tower_fuel_terminates`). Three protected points under Boolean views are never closed (`bool_grammar_obstruction`), and five countermodels (freshness, tagging, an edge, a hash, repetition) show a feature without observer-visible difference. **Status:** derived; the abstract theorems are conditional
+> **Core idea:** An active obstruction requires a retained pair, protection, and observer-zero agreement. The declared interface then describes a same-carrier closure or an extension proposal under its stated hypotheses.
 >
-> - **Evidence Status:** `derived; the abstract theorems are conditional`
-> - **Formal Anchor:** see unit
-> - **15-Second Takeaway:** - An admitted observer's zero relation is an equivalence; the quotient is sound (Genesis, core Lean only). - A reflection certificate contains an active obstruction; a closure step preserves distinctions, discharges its...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** An active obstruction requires a retained pair, protection, and observer-zero agreement. The declared interface then describes a same-carrier closure or an extension proposal under its stated hypotheses.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act VI · Represented Kernel, Rule 1 & Every-Stage Horizon (Units 44–50) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act05_represented_kernel_horizon.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act05_represented_kernel_horizon.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** The derivation keeps three things apart: whether a pair is still in play (retained), whether the observer can tell its members apart (observer-zero or not), and whether the system has promised to... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** An observer is a ruler with a proof that "measures the same" is an equivalence. A stage is a scene: which points are in play, which pairs are still owed a distinction... |
-| **3. Result** | `0:07–0:11` | **Established:** - An admitted observer's zero relation is an equivalence; the quotient is sound (Genesis, core Lean only). - A reflection certificate contains an active obstruction; a closure step preserves distinctions, discharges its... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - An abstract decrease theorem: `closure_kills_demanded` and `closure_adds_no_obstruction` are ingredients; finiteness and a removed pair are proved only for the tower's measure. - The completeness half of the quotient (deferred to `ObsDescent`). |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** Read the three tests separately. Is the pair retained? Is it protected? Does the current observer still merge it? Only their conjunction is an active obstruction. |
+| **3. Result** | `0:07–0:11` | **Established:** An active obstruction requires a retained pair, protection, and observer-zero agreement. The declared interface then describes a same-carrier closure or an extension proposal under its stated hypotheses. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** Write down the stage `(s, h) = (5, 2)`: its live points, its active pairs, its measure. Say what `towerNext` does to it, what the measure is afterwards, and how much fuel `drive` needs to report `closed`. Then say why `drive_terminates` promises...
+**Challenge:** Write down the stage (s, h) = (5, 2): its live points, its active pairs, its measure. Say what towerNext does to it, what the measure is afterwards, and how much fuel drive needs to report closed.
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived; the abstract theorems are conditional`):** Live points `0..4`. Under horizon 2 the capped ranks are `0, 1, 2, 2, 2`, so the active pairs are the ordered pairs among `{2, 3, 4}`: six of them, measure 6. `towerNext (5, 2)` returns the step to `(5, 4)`, whose measure is 0 (`closed_measure_zero`), and the...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | The derivation keeps three things apart: whether a pair is still in play (retained), whether the observer can tell its members apart (observer-zero or not), and whether the system has promised to... |
-| **2. The Move (`15–30s`)** | An observer is a ruler with a proof that "measures the same" is an equivalence. A stage is a scene: which points are in play, which pairs are still owed a distinction... |
-| **3. What Holds (`30–45s`)** | - An admitted observer's zero relation is an equivalence; the quotient is sound (Genesis, core Lean only). - A reflection certificate contains an active obstruction; a closure step preserves distinctions, discharges its... |
-| **4. Where It Stops (`45–60s`)** | - An abstract decrease theorem: `closure_kills_demanded` and `closure_adds_no_obstruction` are ingredients; finiteness and a removed pair are proved only for the tower's measure. - The completeness half of the quotient (deferred to `ObsDescent`). |
+| **1. The Question (`0–15s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. The Move (`15–30s`)** | Read the three tests separately. Is the pair retained? Is it protected? Does the current observer still merge it? Only their conjunction is an active obstruction. |
+| **3. What Holds (`30–45s`)** | An active obstruction requires a retained pair, protection, and observer-zero agreement. The declared interface then describes a same-carrier closure or an extension proposal under its stated hypotheses. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U44)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived; the abstract theore"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U44)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - An admitted observer's zero relation is an equivalence; the quotient is sound (Genesis, core Lean only). - A reflection certificate contains an active obstruction; a closure step preserves distinctions, discharges its...
-2. **What it does not support:** - An abstract decrease theorem: `closure_kills_demanded` and `closure_adds_no_obstruction` are ingredients; finiteness and a removed pair are proved only for the tower's measure. - The completeness half of the quotient (deferred to `ObsDescent`).
-3. **Narrowest defensible claim:** `DiffInterface` is a self-contained package, written to an external request of 2026-08-12, that types the pipeline *reflection certificate → retained, protected, observer-zero pair → active obstruction → same-carrier closure step, or an extension proposal*. A difference observer is `δ : X → X → R` with a zero predicate and the three equivalence laws as fields; `ZeroRel` is proved an equivalence (`zeroRel_equivalence`) before the quotient is built. A stage has liveness, retention, protection (`guarded`) and an observer; an active obstruction is the conjunction retained ∧ observer-zero ∧ guarded, and dropping any conjunct blocks it. A `BareReflection` certificate contains an active obstruction on its parent/fresh pair (`bare_reflection_certifies_active_obstruction`). A `ClosureStep` refines the observer over the same carrier: it keeps every old distinction, kills every demanded pair, and creates no new obstruction. An `ExtensionProposal` is data, never applied. A fuel driver reaches `closed` or `proposal` when fuel exceeds a strictly decreasing measure (`drive_terminates`). The tower `mkStage s h` (horizon-capped rank views) realizes every piece at every `n` (`tower_obstruction`, `tower_step_composes`, `closed_measure_zero`, `tower_fuel_terminates`). Three protected points under Boolean views are never closed (`bool_grammar_obstruction`), and five countermodels (freshness, tagging, an edge, a hash, repetition) show a feature without observer-visible difference. **Status:** derived; the abstract theorems are conditional (Status: `derived; the abstract theorems are conditional`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 45 ▶](textbook_u45_a_kernel_with_no_outside) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** An active obstruction requires a retained pair, protection, and observer-zero agreement. The declared interface then describes a same-carrier closure or an extension proposal under its stated hypotheses.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 45 ▶](textbook_u45_a_kernel_with_no_outside) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 
@@ -97,29 +99,9 @@ flowchart LR
 
 # Unit 44. Reflect, obstruct, close, or propose: a typed interface for primitive difference
 
-**Claim.** `DiffInterface` is a self-contained package, written to an
-external request of 2026-08-12, that types the pipeline *reflection
-certificate → retained, protected, observer-zero pair → active
-obstruction → same-carrier closure step, or an extension proposal*. A
-difference observer is `δ : X → X → R` with a zero predicate and the
-three equivalence laws as fields; `ZeroRel` is proved an equivalence
-(`zeroRel_equivalence`) before the quotient is built. A stage has
-liveness, retention, protection (`guarded`) and an observer; an active
-obstruction is the conjunction retained ∧ observer-zero ∧ guarded, and
-dropping any conjunct blocks it. A `BareReflection` certificate contains
-an active obstruction on its parent/fresh pair
-(`bare_reflection_certifies_active_obstruction`). A `ClosureStep`
-refines the observer over the same carrier: it keeps every old
-distinction, kills every demanded pair, and creates no new obstruction.
-An `ExtensionProposal` is data, never applied. A fuel driver reaches
-`closed` or `proposal` when fuel exceeds a strictly decreasing measure
-(`drive_terminates`). The tower `mkStage s h` (horizon-capped rank
-views) realizes every piece at every `n` (`tower_obstruction`,
-`tower_step_composes`, `closed_measure_zero`, `tower_fuel_terminates`).
-Three protected points under Boolean views are never closed
-(`bool_grammar_obstruction`), and five countermodels (freshness, tagging,
-an edge, a hash, repetition) show a feature without observer-visible
-difference. **Status:** derived; the abstract theorems are conditional
+**Claim.** An active obstruction requires a retained pair, protection, and observer-zero agreement. The declared interface then describes a same-carrier closure or an extension proposal under its stated hypotheses.
+
+**Status:** derived; the abstract theorems are conditional
 on declared bundles; the tower driver closes in one step, so the
 concrete termination instance is degenerate; the countermodels' `¬
 Active` conjunct is the removal of protection, by construction.
@@ -129,6 +111,52 @@ only. **Axioms:** 17 theorems use none; `obsQuotient_eq_of_zero`
 `{propext, Quot.sound}`. **Depends on:** nothing in Genesis; the
 closure-policy discipline of Unit 29 (three separate conditions) is the
 reason for the shape.
+
+## First pass
+
+Read the three tests separately. Is the pair retained? Is it protected? Does the current observer still merge it?
+
+Only their conjunction is an active obstruction. A proposal for extending the carrier records possible work; it does not execute that work.
+
+## Detailed claim and formal anchors
+
+`DiffInterface` is a self-contained package, written to an
+external request of 2026-08-12, that types the pipeline *reflection
+certificate → retained, protected, observer-zero pair → active
+obstruction → same-carrier closure step, or an extension proposal*.
+
+A
+difference observer is `δ : X → X → R` with a zero predicate and the
+three equivalence laws as fields; `ZeroRel` is proved an equivalence
+(`zeroRel_equivalence`) before the quotient is built.
+
+A stage has
+liveness, retention, protection (`guarded`) and an observer; an active
+obstruction is the conjunction retained ∧ observer-zero ∧ guarded, and
+dropping any conjunct blocks it.
+
+A `BareReflection` certificate contains
+an active obstruction on its parent/fresh pair
+(`bare_reflection_certifies_active_obstruction`).
+
+A `ClosureStep`
+refines the observer over the same carrier: it keeps every old
+distinction, kills every demanded pair, and creates no new obstruction.
+
+An `ExtensionProposal` is data, never applied.
+
+A fuel driver reaches
+`closed` or `proposal` when fuel exceeds a strictly decreasing measure
+(`drive_terminates`).
+
+The tower `mkStage s h` (horizon-capped rank
+views) realizes every piece at every `n` (`tower_obstruction`,
+`tower_step_composes`, `closed_measure_zero`, `tower_fuel_terminates`).
+
+Three protected points under Boolean views are never closed
+(`bool_grammar_obstruction`), and five countermodels (freshness, tagging,
+an edge, a hash, repetition) show a feature without observer-visible
+difference.
 
 ## Question
 

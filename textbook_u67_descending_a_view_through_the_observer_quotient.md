@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U67`) — Read This First
-> **Core Claim:** Unit 44 introduced the observer record `DiffObs X R` (a typed difference map `delta : X → X → R`, a zero predicate `Zero : R → Prop`, and three proof fields making `ZeroRel O x y := O.Zero (O.delta x y)` an equivalence) together with the quotient `ObsQuotient O` and the soundness half `obsQuotient_eq_of_zero`. `ObsDescent` completes the quotient-descent theory that quotient earns: two points have equal classes if and only if they form a zero-pair (`obsQuotient_exact`, `obsQuotient_mk_eq_iff`), and every quotient class is the class of some point (`obsQuotient_mk_surjective`). A view `f : X → Y` factors through `ObsQuotient.mk O` if and only if it is constant on zero-classes (`ClassConstant`, `descend_exists_iff`), uniquely on the entire quotient because the projection is surjective (`descend_unique`), and a single zero-pair on which `f` disagrees blocks descent (`descend_blocked_of_witness`). The same three facts hold for the binary difference map itself (`DeltaConstant`, `deltaDescend_exists_iff`, `deltaDescend_unique`, `deltaDescend_blocked_of_witness`). Pairing splits componentwise (`classConstant_pair_iff`, `pair_descend_exists_iff`), yielding the flagship witness shape: a class-constant view `f` descends alone while its pairing `(f, g)` with a component that disagrees on a zero-pair is blocked (`view_descends_pair_blocked`). Descending into a further quotient `Quotient S` of the value side reduces to ordinary equality descent for `Quotient.mk S ∘ f` (`classConstant_comp_mk_iff`, `descendMod_exists_iff`, `deltaDescendMod_exists_iff`, `coarsenMap`, `pairSetoid_mk_eq_iff`, `descendMod_exists_of_coarsen`). Two concrete non-kernel observers bound what
+> **Core idea:** A view descends to an observer quotient exactly when it agrees on every pair the observer identifies. One identified pair with different view values blocks descent.
 >
-> - **Evidence Status:** `derived`
-> - **Formal Anchor:** see unit
-> - **15-Second Takeaway:** - Exactness and surjectivity of the observer quotient: `obsQuotient_exact` (83), `obsQuotient_mk_eq_iff` (88), `obsQuotient_mk_surjective` (96). - Unary and binary descent characterization, global uniqueness, and witness blocking: `descend_mk` (113), `descend_exists_iff` (119), `descend_unique` (134), `descend_blocked_of_witness`...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** A view descends to an observer quotient exactly when it agrees on every pair the observer identifies. One identified pair with different view values blocks descent.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67+) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** When an observer declares which pairs have zero difference, what does passing to its quotient allow a downstream view—or the observer's own difference map—to keep, what blocks a view or a pair... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** An observer `O` does two things: it computes a difference value `O.delta x y` for each pair of items, and it applies a test `O.Zero` to decide whether that difference counts as... |
-| **3. Result** | `0:07–0:11` | **Established:** - Exactness and surjectivity of the observer quotient: `obsQuotient_exact` (83), `obsQuotient_mk_eq_iff` (88), `obsQuotient_mk_surjective` (96). - Unary and binary descent characterization, global uniqueness, and witness blocking: `descend_mk` (113), `descend_exists_iff` (119), `descend_unique` (134), `descend_blocked_of_witness`... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - Audit finding 1 (`tag_view_zeroRel`): the theorem states `ZeroRel (kernelObs fun p : K × X => φ p.2) s t ↔ φ s.2 = φ t.2`, proved by `Iff.rfl`. No separate... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** A quotient replaces each group of identified items with one class. Descending a view means computing its answer from that class alone. Suppose the observer groups a and b together. |
+| **3. Result** | `0:07–0:11` | **Established:** A view descends to an observer quotient exactly when it agrees on every pair the observer identifies. One identified pair with different view values blocks descent. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** Why does `DeltaConstant` hold for every kernel observer `kernelObs view`, and what goes wrong if you try to repeat that two-line proof for `collapseAllObs`? Verify your answer against `kernelObs_deltaConstant` in `textbook/checks/u67_lean.py`.
+**Challenge:** Why does DeltaConstant hold for every kernel observer kernelObs view, and what goes wrong if you try to repeat that two-line proof for collapseAllObs? Verify your answer against kernelObs_deltaConstant in textbook/checks/u67_lean.py.
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived`):** For `O = kernelObs view`, `O.delta x y` is defined as the pair `(view x, view y)` and `ZeroRel O x x'` is defined as `view x = view x'`. So given `hx : ZeroRel O x x'` and `hy : ZeroRel O y y'`, we have `view...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | When an observer declares which pairs have zero difference, what does passing to its quotient allow a downstream view—or the observer's own difference map—to keep, what blocks a view or a pair... |
-| **2. The Move (`15–30s`)** | An observer `O` does two things: it computes a difference value `O.delta x y` for each pair of items, and it applies a test `O.Zero` to decide whether that difference counts as... |
-| **3. What Holds (`30–45s`)** | - Exactness and surjectivity of the observer quotient: `obsQuotient_exact` (83), `obsQuotient_mk_eq_iff` (88), `obsQuotient_mk_surjective` (96). - Unary and binary descent characterization, global uniqueness, and witness blocking: `descend_mk` (113), `descend_exists_iff` (119), `descend_unique` (134), `descend_blocked_of_witness`... |
-| **4. Where It Stops (`45–60s`)** | - Audit finding 1 (`tag_view_zeroRel`): the theorem states `ZeroRel (kernelObs fun p : K × X => φ p.2) s t ↔ φ s.2 = φ t.2`, proved by `Iff.rfl`. No separate... |
+| **1. The Question (`0–15s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. The Move (`15–30s`)** | A quotient replaces each group of identified items with one class. Descending a view means computing its answer from that class alone. Suppose the observer groups a and b together. |
+| **3. What Holds (`30–45s`)** | A view descends to an observer quotient exactly when it agrees on every pair the observer identifies. One identified pair with different view values blocks descent. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U67)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U67)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - Exactness and surjectivity of the observer quotient: `obsQuotient_exact` (83), `obsQuotient_mk_eq_iff` (88), `obsQuotient_mk_surjective` (96). - Unary and binary descent characterization, global uniqueness, and witness blocking: `descend_mk` (113), `descend_exists_iff` (119), `descend_unique` (134), `descend_blocked_of_witness`...
-2. **What it does not support:** - Audit finding 1 (`tag_view_zeroRel`): the theorem states `ZeroRel (kernelObs fun p : K × X => φ p.2) s t ↔ φ s.2 = φ t.2`, proved by `Iff.rfl`. No separate...
-3. **Narrowest defensible claim:** Unit 44 introduced the observer record `DiffObs X R` (a typed difference map `delta : X → X → R`, a zero predicate `Zero : R → Prop`, and three proof fields making `ZeroRel O x y := O.Zero (O.delta x y)` an equivalence) together with the quotient `ObsQuotient O` and the soundness half `obsQuotient_eq_of_zero`. `ObsDescent` completes the quotient-descent theory that quotient earns: two points have equal classes if and only if they form a zero-pair (`obsQuotient_exact`, `obsQuotient_mk_eq_iff`), and every quotient class is the class of some point (`obsQuotient_mk_surjective`). A view `f : X → Y` factors through `ObsQuotient.mk O` if and only if it is constant on zero-classes (`ClassConstant`, `descend_exists_iff`), uniquely on the entire quotient because the projection is surjective (`descend_unique`), and a single zero-pair on which `f` disagrees blocks descent (`descend_blocked_of_witness`). The same three facts hold for the binary difference map itself (`DeltaConstant`, `deltaDescend_exists_iff`, `deltaDescend_unique`, `deltaDescend_blocked_of_witness`). Pairing splits componentwise (`classConstant_pair_iff`, `pair_descend_exists_iff`), yielding the flagship witness shape: a class-constant view `f` descends alone while its pairing `(f, g)` with a component that disagrees on a zero-pair is blocked (`view_descends_pair_blocked`). Descending into a further quotient `Quotient S` of the value side reduces to ordinary equality descent for `Quotient.mk S ∘ f` (`classConstant_comp_mk_iff`, `descendMod_exists_iff`, `deltaDescendMod_exists_iff`, `coarsenMap`, `pairSetoid_mk_eq_iff`, `descendMod_exists_of_coarsen`). Two concrete non-kernel observers bound what (Status: `derived`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 68 ▶](textbook_u68_what_an_observer_buys_from_an_apartness_and_what_it_costs_back) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** A view descends to an observer quotient exactly when it agrees on every pair the observer identifies. One identified pair with different view values blocks descent.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 68 ▶](textbook_u68_what_an_observer_buys_from_an_apartness_and_what_it_costs_back) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 
@@ -97,42 +99,9 @@ flowchart LR
 
 # Unit 67. Descending a view through the observer quotient: exactness, the pair obstruction, and the compression dictionary
 
-**Claim.** Unit 44 introduced the observer record `DiffObs X R` (a typed
-difference map `delta : X → X → R`, a zero predicate `Zero : R → Prop`,
-and three proof fields making `ZeroRel O x y := O.Zero (O.delta x y)` an
-equivalence) together with the quotient `ObsQuotient O` and the soundness
-half `obsQuotient_eq_of_zero`. `ObsDescent` completes the quotient-descent
-theory that quotient earns: two points have equal classes if and only if
-they form a zero-pair (`obsQuotient_exact`, `obsQuotient_mk_eq_iff`), and
-every quotient class is the class of some point (`obsQuotient_mk_surjective`).
-A view `f : X → Y` factors through `ObsQuotient.mk O` if and only if it is
-constant on zero-classes (`ClassConstant`, `descend_exists_iff`), uniquely
-on the entire quotient because the projection is surjective (`descend_unique`),
-and a single zero-pair on which `f` disagrees blocks descent
-(`descend_blocked_of_witness`). The same three facts hold for the binary
-difference map itself (`DeltaConstant`, `deltaDescend_exists_iff`,
-`deltaDescend_unique`, `deltaDescend_blocked_of_witness`). Pairing splits
-componentwise (`classConstant_pair_iff`, `pair_descend_exists_iff`), yielding
-the flagship witness shape: a class-constant view `f` descends alone while
-its pairing `(f, g)` with a component that disagrees on a zero-pair is
-blocked (`view_descends_pair_blocked`). Descending into a further quotient
-`Quotient S` of the value side reduces to ordinary equality descent for
-`Quotient.mk S ∘ f` (`classConstant_comp_mk_iff`, `descendMod_exists_iff`,
-`deltaDescendMod_exists_iff`, `coarsenMap`, `pairSetoid_mk_eq_iff`,
-`descendMod_exists_of_coarsen`). Two concrete non-kernel observers bound what
-the interface allows: the integer subtraction observer `intDiffObs`, whose
-difference values keep orientation while its zero relation cannot
-(`value_orientation_survives`), and the all-zero observer `collapseAllObs` on
-`Bool`, whose zero relation identifies everything while its difference map
-still separates `true` from `false`, so neither its difference map nor the
-identity view descends (`collapseAllObs_not_deltaConstant`,
-`collapseAllObs_no_delta_descend`, `collapseAllObs_id_not_classConstant`,
-`collapseAllObs_no_view_descend`). Finally, for a kernel observer
-`kernelObs p` on `Nat`, global quotient descent is equivalent to the
-domain-relative factorization of Unit 61 quantified over every finite list
-domain `D : List Nat` (`classConstant_iff_fiberConstant_all`,
-`descend_iff_factorsOn_all`), and the quantifier `∀ D` cannot be
-dropped (`fiberConstant_fixed_D_not_classConstant`). **Status:** FROZEN (the
+**Claim.** A view descends to an observer quotient exactly when it agrees on every pair the observer identifies. One identified pair with different view values blocks descent.
+
+**Status:** FROZEN (the
 descent theorems and the dictionary); CONDITIONAL (`view_descends_pair_blocked`,
 on a compatible view and a blocking witness); REFUTED (descent of the
 difference map and identity view on `collapseAllObs`; dropping `∀ D` in the
@@ -143,6 +112,64 @@ imports `DiffInterface`, `Compression`. **Axioms:** 37 reports in
 12 use `Quot.sound`, 12 use `propext, Quot.sound`. **Depends on:** Unit 44
 (`DiffObs`, `ZeroRel`, `ObsQuotient`, `obsQuotient_eq_of_zero`, `kernelObs`),
 Unit 61 (`FiberConstant`, `FactorsOn`, `factors_iff_fiberConstant`, `SigEq`).
+
+## First pass
+
+A quotient replaces each group of identified items with one class. Descending a view means computing its answer from that class alone.
+
+Suppose the observer groups a and b together. A view with f(a) = f(b) can assign that shared answer to the class. A view with f(a) ≠ f(b) cannot.
+
+For several classes, the view must agree within every class. For a pair of views, both components must pass this test. The formal sections extend this idea to difference maps and further quotients.
+
+## Detailed claim and formal anchors
+
+Unit 44 introduced the observer record `DiffObs X R` (a typed
+difference map `delta : X → X → R`, a zero predicate `Zero : R → Prop`,
+and three proof fields making `ZeroRel O x y := O.Zero (O.delta x y)` an
+equivalence) together with the quotient `ObsQuotient O` and the soundness
+half `obsQuotient_eq_of_zero`. `ObsDescent` completes the quotient-descent
+theory that quotient earns: two points have equal classes if and only if
+they form a zero-pair (`obsQuotient_exact`, `obsQuotient_mk_eq_iff`), and
+every quotient class is the class of some point (`obsQuotient_mk_surjective`).
+
+A view `f : X → Y` factors through `ObsQuotient.mk O` if and only if it is
+constant on zero-classes (`ClassConstant`, `descend_exists_iff`), uniquely
+on the entire quotient because the projection is surjective (`descend_unique`),
+and a single zero-pair on which `f` disagrees blocks descent
+(`descend_blocked_of_witness`).
+
+The same three facts hold for the binary
+difference map itself (`DeltaConstant`, `deltaDescend_exists_iff`,
+`deltaDescend_unique`, `deltaDescend_blocked_of_witness`).
+
+Pairing splits
+componentwise (`classConstant_pair_iff`, `pair_descend_exists_iff`), yielding
+the flagship witness shape: a class-constant view `f` descends alone while
+its pairing `(f, g)` with a component that disagrees on a zero-pair is
+blocked (`view_descends_pair_blocked`).
+
+Descending into a further quotient
+`Quotient S` of the value side reduces to ordinary equality descent for
+`Quotient.mk S ∘ f` (`classConstant_comp_mk_iff`, `descendMod_exists_iff`,
+`deltaDescendMod_exists_iff`, `coarsenMap`, `pairSetoid_mk_eq_iff`,
+`descendMod_exists_of_coarsen`).
+
+Two concrete non-kernel observers bound what
+the interface allows: the integer subtraction observer `intDiffObs`, whose
+difference values keep orientation while its zero relation cannot
+(`value_orientation_survives`), and the all-zero observer `collapseAllObs` on
+`Bool`, whose zero relation identifies everything while its difference map
+still separates `true` from `false`, so neither its difference map nor the
+identity view descends (`collapseAllObs_not_deltaConstant`,
+`collapseAllObs_no_delta_descend`, `collapseAllObs_id_not_classConstant`,
+`collapseAllObs_no_view_descend`).
+
+Finally, for a kernel observer
+`kernelObs p` on `Nat`, global quotient descent is equivalent to the
+domain-relative factorization of Unit 61 quantified over every finite list
+domain `D : List Nat` (`classConstant_iff_fiberConstant_all`,
+`descend_iff_factorsOn_all`), and the quantifier `∀ D` cannot be
+dropped (`fiberConstant_fixed_D_not_classConstant`).
 
 ## Question
 

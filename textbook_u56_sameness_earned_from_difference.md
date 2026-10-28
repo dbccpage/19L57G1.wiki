@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U56`) — Read This First
-> **Core Claim:** `Apartness` takes a relation `r` read as "apart" and asks what laws on `r` make its negation, *indistinguishable*, behave as sameness should. The answer is three admitted laws, bundled as `IsApart r`: irreflexive, symmetric, cotransitive. Under them `Indist r` is an equivalence (`indist_equivalence`), and each law is spent at exactly one clause: irreflexivity buys reflexivity, symmetry buys symmetry, cotransitivity buys transitivity. Each omission is refuted by a minimal finite countermodel: bare assertion on one point breaks reflexivity (`bare_breaks_refl`); the oriented two-point relation breaks symmetry (`irrefl_alone_breaks_symm`), and no one-point relation can (`subsingleton_indist_total`); one symmetrised edge on three points breaks transitivity (`symm_without_cotrans_breaks_trans`), and no two-point relation can (`two_point_indist_trans`). The oriented relation `D2` and its reverse generate the same apartness and so the same sameness (`orientations_same_apartness`) while remaining different data (`orientations_differ`); the swap fixes the apartness and moves the retained witness (`retained_orientation_not_swap_invariant`). On two points, exactly the identity preserves the oriented witness (`oriented_preserver_unique`), exactly the identity and the swap preserve the apartness (`apart_preserver_pair`), the two constants preserve neither (`collapse_preserves_neither`), and the closure of an admitted family preserves the orientation exactly when every generator does (`clos_oriented_iff`). **Status:** FROZEN (every theorem);
+> **Core idea:** Under admitted irreflexivity, symmetry, and cotransitivity, the negation of apartness is an equivalence relation. Countermodels show why each law matters.
 >
-> - **Evidence Status:** `FROZEN (every theorem);`
-> - **Formal Anchor:** see unit
-> - **15-Second Takeaway:** - `indist_refl` (67), `indist_symm` (71), `indist_trans` (78), `indist_equivalence` (88): under `IsApart r`, `Indist r` is reflexive, symmetric and transitive, each from one field. - `bare_breaks_refl` (101), `irrefl_alone_breaks_symm` (107), `symm_without_cotrans_breaks_trans` (143): the three...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** Under admitted irreflexivity, symmetry, and cotransitivity, the negation of apartness is an equivalence relation. Countermodels show why each law matters.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act VII · Nine Readings of Difference, Initial D2 & Apartness (Units 51–56) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act06_primitive_difference_apartness.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act06_primitive_difference_apartness.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** The derivation starts from asserted difference, never from asserted sameness. If "the same" is to mean anything, it has to be "not different". When does "not different" behave as sameness should, with... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Suppose the only thing you can ever say is "these two are different". You would still like to say "these two are the same", and the only way open is "I cannot... |
-| **3. Result** | `0:07–0:11` | **Established:** - `indist_refl` (67), `indist_symm` (71), `indist_trans` (78), `indist_equivalence` (88): under `IsApart r`, `Indist r` is reflexive, symmetric and transitive, each from one field. - `bare_breaks_refl` (101), `irrefl_alone_breaks_symm` (107), `symm_without_cotrans_breaks_trans` (143): the three... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - That the three laws are the *only* way to earn an equivalence. The module shows they suffice and that each is used; the countermodels show each omission *can* fail. Whether some... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** The derivation starts from asserted difference, never from asserted sameness. If "the same" is to mean anything, it has to be "not different". |
+| **2. Move** | `0:03–0:07` | **Mechanism:** Read apartness as the relation the system positively records. Indistinguishability means that this apartness relation does not hold. Irreflexivity makes each item indistinguishable from itself. Symmetry gives symmetry of indistinguishability. |
+| **3. Result** | `0:07–0:11` | **Established:** Under admitted irreflexivity, symmetry, and cotransitivity, the negation of apartness is an equivalence relation. Countermodels show why each law matters. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Fin 3, Unit, Subsingleton and funext are the metatheory's. Each countermodel is a finite relation written out; the quantifier over all relations in the Python check is the reader's enumeration. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** Take the three-point relation `r = {(0, 1), (1, 0), (1, 2), (2, 1)}`: two symmetric edges sharing the point 1. Decide whether it is irreflexive, symmetric, cotransitive; then compute `Indist r` on the pairs `(0, 2)`, `(2, 0)`, `(0, 1)` and...
+**Challenge:** Take the three-point relation r = {(0, 1), (1, 0), (1, 2), (2, 1)}: two symmetric edges sharing the point 1.
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`FROZEN (every theorem);`):** Irreflexive: yes, no pair `(x, x)` is in `r`. Symmetric: yes, both edges appear both ways. Cotransitive: check every related pair against every third point. For `(0, 1)`: `z = 0` needs `(0, 0)` or `(0, 1)`, the second holds; `z = 1` needs `(0, 1)` or `(1...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | The derivation starts from asserted difference, never from asserted sameness. If "the same" is to mean anything, it has to be "not different". When does "not different" behave as sameness should, with... |
-| **2. The Move (`15–30s`)** | Suppose the only thing you can ever say is "these two are different". You would still like to say "these two are the same", and the only way open is "I cannot... |
-| **3. What Holds (`30–45s`)** | - `indist_refl` (67), `indist_symm` (71), `indist_trans` (78), `indist_equivalence` (88): under `IsApart r`, `Indist r` is reflexive, symmetric and transitive, each from one field. - `bare_breaks_refl` (101), `irrefl_alone_breaks_symm` (107), `symm_without_cotrans_breaks_trans` (143): the three... |
-| **4. Where It Stops (`45–60s`)** | - That the three laws are the *only* way to earn an equivalence. The module shows they suffice and that each is used; the countermodels show each omission *can* fail. Whether some... |
+| **1. The Question (`0–15s`)** | The derivation starts from asserted difference, never from asserted sameness. If "the same" is to mean anything, it has to be "not different". |
+| **2. The Move (`15–30s`)** | Read apartness as the relation the system positively records. Indistinguishability means that this apartness relation does not hold. Irreflexivity makes each item indistinguishable from itself. Symmetry gives symmetry of indistinguishability. |
+| **3. What Holds (`30–45s`)** | Under admitted irreflexivity, symmetry, and cotransitivity, the negation of apartness is an equivalence relation. Countermodels show why each law matters. |
+| **4. Where It Stops (`45–60s`)** | Fin 3, Unit, Subsingleton and funext are the metatheory's. Each countermodel is a finite relation written out; the quantifier over all relations in the Python check is the reader's enumeration. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U56)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: FROZEN (every theorem);"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U56)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - `indist_refl` (67), `indist_symm` (71), `indist_trans` (78), `indist_equivalence` (88): under `IsApart r`, `Indist r` is reflexive, symmetric and transitive, each from one field. - `bare_breaks_refl` (101), `irrefl_alone_breaks_symm` (107), `symm_without_cotrans_breaks_trans` (143): the three...
-2. **What it does not support:** - That the three laws are the *only* way to earn an equivalence. The module shows they suffice and that each is used; the countermodels show each omission *can* fail. Whether some...
-3. **Narrowest defensible claim:** `Apartness` takes a relation `r` read as "apart" and asks what laws on `r` make its negation, *indistinguishable*, behave as sameness should. The answer is three admitted laws, bundled as `IsApart r`: irreflexive, symmetric, cotransitive. Under them `Indist r` is an equivalence (`indist_equivalence`), and each law is spent at exactly one clause: irreflexivity buys reflexivity, symmetry buys symmetry, cotransitivity buys transitivity. Each omission is refuted by a minimal finite countermodel: bare assertion on one point breaks reflexivity (`bare_breaks_refl`); the oriented two-point relation breaks symmetry (`irrefl_alone_breaks_symm`), and no one-point relation can (`subsingleton_indist_total`); one symmetrised edge on three points breaks transitivity (`symm_without_cotrans_breaks_trans`), and no two-point relation can (`two_point_indist_trans`). The oriented relation `D2` and its reverse generate the same apartness and so the same sameness (`orientations_same_apartness`) while remaining different data (`orientations_differ`); the swap fixes the apartness and moves the retained witness (`retained_orientation_not_swap_invariant`). On two points, exactly the identity preserves the oriented witness (`oriented_preserver_unique`), exactly the identity and the swap preserve the apartness (`apart_preserver_pair`), the two constants preserve neither (`collapse_preserves_neither`), and the closure of an admitted family preserves the orientation exactly when every generator does (`clos_oriented_iff`). **Status:** FROZEN (every theorem); (Status: `FROZEN (every theorem);`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 57 ▶](textbook_u57_the_interpreter_is_not_in_its_own_family) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** Under admitted irreflexivity, symmetry, and cotransitivity, the negation of apartness is an equivalence relation. Countermodels show why each law matters.
+2. **What it does not support:** Fin 3, Unit, Subsingleton and funext are the metatheory's. Each countermodel is a finite relation written out; the quantifier over all relations in the Python check is the reader's enumeration.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 57 ▶](textbook_u57_the_interpreter_is_not_in_its_own_family) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 
@@ -97,29 +99,9 @@ flowchart LR
 
 # Unit 56. Sameness earned from difference, and what orientation adds
 
-**Claim.** `Apartness` takes a relation `r` read as "apart" and asks what
-laws on `r` make its negation, *indistinguishable*, behave as sameness
-should. The answer is three admitted laws, bundled as `IsApart r`:
-irreflexive, symmetric, cotransitive. Under them `Indist r` is an
-equivalence (`indist_equivalence`), and each law is spent at exactly
-one clause: irreflexivity buys reflexivity, symmetry buys symmetry,
-cotransitivity buys transitivity. Each omission is refuted by a minimal
-finite countermodel: bare assertion on one point breaks reflexivity
-(`bare_breaks_refl`); the oriented two-point relation breaks symmetry
-(`irrefl_alone_breaks_symm`), and no one-point relation can
-(`subsingleton_indist_total`); one symmetrised edge on three points
-breaks transitivity (`symm_without_cotrans_breaks_trans`), and no
-two-point relation can (`two_point_indist_trans`). The oriented relation
-`D2` and its reverse generate the same apartness and so the same
-sameness (`orientations_same_apartness`) while remaining different data
-(`orientations_differ`); the swap fixes the apartness and moves the
-retained witness (`retained_orientation_not_swap_invariant`). On two
-points, exactly the identity preserves the oriented witness
-(`oriented_preserver_unique`), exactly the identity and the swap preserve
-the apartness (`apart_preserver_pair`), the two constants preserve
-neither (`collapse_preserves_neither`), and the closure of an admitted
-family preserves the orientation exactly when every generator does
-(`clos_oriented_iff`). **Status:** FROZEN (every theorem);
+**Claim.** Under admitted irreflexivity, symmetry, and cotransitivity, the negation of apartness is an equivalence relation. Countermodels show why each law matters.
+
+**Status:** FROZEN (every theorem);
 ADMITTED (the three laws of `IsApart`, each a priced admission);
 VERIFIED_FINITE (the equivalence on every relation of carriers 1-3, the
 censuses to carrier 4). **Lean:** `lean4/Derivation/Apartness.lean`
@@ -128,6 +110,48 @@ lines 55-336, imports `PrimitiveCore`. **Axioms:** 28 exported reports;
 function-equality facts, none otherwise. **Depends on:** Unit 24
 (`irrefl_witness_ne`), Unit 51 (`Cotrans`, `cotrans_auto_on_two`),
 Unit 52 (`D2`, `S2`, the swap), Unit 37 (`Clos`).
+
+## First pass
+
+Read apartness as the relation the system positively records. Indistinguishability means that this apartness relation does not hold.
+
+Irreflexivity makes each item indistinguishable from itself. Symmetry gives symmetry of indistinguishability. Cotransitivity supplies its transitivity. The lesson tests what fails when each assumption is removed.
+
+## Detailed claim and formal anchors
+
+`Apartness` takes a relation `r` read as "apart" and asks what
+laws on `r` make its negation, *indistinguishable*, behave as sameness
+should.
+
+The answer is three admitted laws, bundled as `IsApart r`:
+irreflexive, symmetric, cotransitive.
+
+Under them `Indist r` is an
+equivalence (`indist_equivalence`), and each law is spent at exactly
+one clause: irreflexivity buys reflexivity, symmetry buys symmetry,
+cotransitivity buys transitivity.
+
+Each omission is refuted by a minimal
+finite countermodel: bare assertion on one point breaks reflexivity
+(`bare_breaks_refl`); the oriented two-point relation breaks symmetry
+(`irrefl_alone_breaks_symm`), and no one-point relation can
+(`subsingleton_indist_total`); one symmetrised edge on three points
+breaks transitivity (`symm_without_cotrans_breaks_trans`), and no
+two-point relation can (`two_point_indist_trans`).
+
+The oriented relation
+`D2` and its reverse generate the same apartness and so the same
+sameness (`orientations_same_apartness`) while remaining different data
+(`orientations_differ`); the swap fixes the apartness and moves the
+retained witness (`retained_orientation_not_swap_invariant`).
+
+On two
+points, exactly the identity preserves the oriented witness
+(`oriented_preserver_unique`), exactly the identity and the swap preserve
+the apartness (`apart_preserver_pair`), the two constants preserve
+neither (`collapse_preserves_neither`), and the closure of an admitted
+family preserves the orientation exactly when every generator does
+(`clos_oriented_iff`).
 
 ## Question
 

@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U30`) — Read This First
-> **Core Claim:** Adding instances that mention neither `d` nor `d'` leaves the collapse of the pair `(d, d')` exactly as it was: `collapsed { r with insts := r.insts ++ new } d d' ↔ collapsed r d d'` whenever no instance in `new` mentions `d` or `d'` (R3, the mention lemma). Two corollaries follow by the same argument: admitting a fresh datum (R1, Unit 12) or a fresh form that no instance uses and no rule names (R2) changes no existing pair's collapse. **Status:** derived. **Lean:** `Derivation.mem_plug_of_hole` (`lean4/Derivation/Mention.lean` line 40), `not_mem_of_arg_out_of_range` (47), `exists_out_of_range_slot` (56), `collapsed_append_unmentioning` (88-110), `collapsed_fresh_datum` (124), `getD_append_left` (157), `collapsed_fresh_form` (168-187). **Axioms:** `propext, Quot.sound` for R3 and R1; `propext` for R2. **Depends on:** contexts, plugging, derivability, collapse (Unit 08); `collapsed_of_no_insts` (Unit 10); the fresh-datum corollary already taught (Unit 12); the cost-2 enumeration (Unit 18).
+> **Core idea:** Read the complete statement below for its definitions, hypotheses, and scope.
 >
-> - **Evidence Status:** `derived`
-> - **Formal Anchor:** `Derivation.mem_plug_of_hole`
-> - **15-Second Takeaway:** - Every plugging mentions its datum (Genesis, derived). - R3: appending unmentioning instances preserves the collapse of the named pair, both ways (Genesis, derived). - R1 and R2: a fresh unreferenced datum...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** Read the complete statement below for its definitions, hypotheses, and scope.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act IV · Quotients, Pair Counting & Transport (Units 27–36) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act03_quotients_counting_transport.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act03_quotients_counting_transport.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Genesis's enumeration of two-item responses prunes most candidates before testing them (Unit 18). One pruning rule says: if a candidate adds only instances, and none of them mentions a datum of the... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Genesis's enumeration of two-item responses prunes most candidates before testing them (Unit 18). |
 | **2. Move** | `0:03–0:07` | **Mechanism:** To tell two data apart you need a stencil that lights up for one and not the other. A stencil lights up when the filled-in sentence is one the regime has asserted. |
-| **3. Result** | `0:07–0:11` | **Established:** - Every plugging mentions its datum (Genesis, derived). - R3: appending unmentioning instances preserves the collapse of the named pair, both ways (Genesis, derived). - R1 and R2: a fresh unreferenced datum... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - In Lean, the enclosing claim "the pruned enumeration contains every minimum". That quantifies over the declared cost-2 grammar slice and is the bounded computation `test_pruned_cost2_contains_every_valid_full_delta`, cross-checked against the unpruned space. The... |
+| **3. Result** | `0:07–0:11` | **Established:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** R3 is stated for a pair `(d, d')` that already exists in `r`. Why can it not be used, as it stands, to prune a candidate that admits a fresh datum and an instance mentioning only that fresh datum, and which theorem...
+**Challenge:** R3 is stated for a pair (d, d') that already exists in r.
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived`):** Such a candidate changes `data`, so the regime after it has new well-formed contexts, the ones with a slot naming the fresh datum, and R3 only moves instances over a fixed context space. R1 is the theorem for the datum admission: it shows the fresh datum, unreferenced by...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Genesis's enumeration of two-item responses prunes most candidates before testing them (Unit 18). One pruning rule says: if a candidate adds only instances, and none of them mentions a datum of the... |
+| **1. The Question (`0–15s`)** | Genesis's enumeration of two-item responses prunes most candidates before testing them (Unit 18). |
 | **2. The Move (`15–30s`)** | To tell two data apart you need a stencil that lights up for one and not the other. A stencil lights up when the filled-in sentence is one the regime has asserted. |
-| **3. What Holds (`30–45s`)** | - Every plugging mentions its datum (Genesis, derived). - R3: appending unmentioning instances preserves the collapse of the named pair, both ways (Genesis, derived). - R1 and R2: a fresh unreferenced datum... |
-| **4. Where It Stops (`45–60s`)** | - In Lean, the enclosing claim "the pruned enumeration contains every minimum". That quantifies over the declared cost-2 grammar slice and is the bounded computation `test_pruned_cost2_contains_every_valid_full_delta`, cross-checked against the unpruned space. The... |
+| **3. What Holds (`30–45s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U30)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U30)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - Every plugging mentions its datum (Genesis, derived). - R3: appending unmentioning instances preserves the collapse of the named pair, both ways (Genesis, derived). - R1 and R2: a fresh unreferenced datum...
-2. **What it does not support:** - In Lean, the enclosing claim "the pruned enumeration contains every minimum". That quantifies over the declared cost-2 grammar slice and is the bounded computation `test_pruned_cost2_contains_every_valid_full_delta`, cross-checked against the unpruned space. The...
-3. **Narrowest defensible claim:** Adding instances that mention neither `d` nor `d'` leaves the collapse of the pair `(d, d')` exactly as it was: `collapsed { r with insts := r.insts ++ new } d d' ↔ collapsed r d d'` whenever no instance in `new` mentions `d` or `d'` (R3, the mention lemma). Two corollaries follow by the same argument: admitting a fresh datum (R1, Unit 12) or a fresh form that no instance uses and no rule names (R2) changes no existing pair's collapse. **Status:** derived. **Lean:** `Derivation.mem_plug_of_hole` (`lean4/Derivation/Mention.lean` line 40), `not_mem_of_arg_out_of_range` (47), `exists_out_of_range_slot` (56), `collapsed_append_unmentioning` (88-110), `collapsed_fresh_datum` (124), `getD_append_left` (157), `collapsed_fresh_form` (168-187). **Axioms:** `propext, Quot.sound` for R3 and R1; `propext` for R2. **Depends on:** contexts, plugging, derivability, collapse (Unit 08); `collapsed_of_no_insts` (Unit 10); the fresh-datum corollary already taught (Unit 12); the cost-2 enumeration (Unit 18). (Status: `derived`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 31 ▶](textbook_u31_transition_transport) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** Read the complete statement below for its definitions, hypotheses, and scope.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 31 ▶](textbook_u31_transition_transport) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`I03`) — Read This First
-> **Core Claim:** The information of a family is the number of signature classes on the carrier. It never exceeds the carrier, never falls when the family grows, and stays the same when a claim is added exactly when the family knows that claim: `Knows D Q q ↔ information D (Q ++ [q]) = information D Q`.
+> **Core idea:** The information of a family is the number of signature classes on the carrier.
 >
-> - **Evidence Status:** `derived`
-> - **Formal Anchor:** `Institution.knows_iff_information_eq`
-> - **15-Second Takeaway:** It shows that the number is well behaved: bounded by the carrier, monotone in the family, unchanged by a known claim, strictly raised by an unknown one. And it shows the last...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** The information of a family is the number of signature classes on the carrier.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Part 2 · Act XI · Actors, Institutions, Synergy & Policy (Institutions 00–11) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act10_institutions_synergy_policy.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act10_institutions_synergy_policy.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 00 (`sigList`, `SigEq`, `sigEq_iff_sigList`) and Unit 02 (`Knows`, `knows_iff_determined`, `knows_iff_sigList`). ### 1. Counting distinct signatures ```lean -- Lean (Genesis), lean4/Derivation/Compression.lean lines 519–521 def memB (s : List Nat) : List (List... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** **Step 1. `constructor`.** Two implications. **Step 2. Left to right: `exact information_append_of_knows`.** If the family knows `q`, appending `q` leaves the count unchanged. That is the theorem proved above, and it is... |
-| **3. Result** | `0:07–0:11` | **Established:** It shows that the number is well behaved: bounded by the carrier, monotone in the family, unchanged by a known claim, strictly raised by an unknown one. And it shows the last... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `List (List Nat)`, `D.map`, `dedupL`, `.length` | the list of signatures and its count | metatheory list... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 00 (sigList, SigEq, sigEq_iff_sigList) and Unit 02 (Knows, knows_iff_determined, knows_iff_sigList). ### 1. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** **Step 1. constructor.** Two implications. **Step 2. Left to right: exact information_append_of_knows.** If the family knows q, appending q leaves the count unchanged. |
+| **3. Result** | `0:07–0:11` | **Established:** The information of a family is the number of signature classes on the carrier. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -41,27 +43,27 @@
 **Challenge:** Before reading the proof of `I03`, ask: does `Unit 03. Information counts the classes a family cuts the carrier into` follow from the mark ⟨⟩ alone, or does it depend on the admitted representation and hypotheses listed below?
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived`):** The information of a family is the number of signature classes on the carrier. It never exceeds the carrier, never falls when the family grows, and stays the same when a claim is added exactly when the family knows that claim: `Knows D Q q ↔ information D (Q ++ [q]) = information D Q`. — Status: **derived**. In Genesis, every derived step holds relative to the explicitly admitted definitions and carries zero authority over the physical universe.
+> **Answer guide:** Check the complete claim and classification below. A definition is an admission; a theorem depends on its stated hypotheses.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 00 (`sigList`, `SigEq`, `sigEq_iff_sigList`) and Unit 02 (`Knows`, `knows_iff_determined`, `knows_iff_sigList`). ### 1. Counting distinct signatures ```lean -- Lean (Genesis), lean4/Derivation/Compression.lean lines 519–521 def memB (s : List Nat) : List (List... |
-| **2. The Move (`15–30s`)** | **Step 1. `constructor`.** Two implications. **Step 2. Left to right: `exact information_append_of_knows`.** If the family knows `q`, appending `q` leaves the count unchanged. That is the theorem proved above, and it is... |
-| **3. What Holds (`30–45s`)** | It shows that the number is well behaved: bounded by the carrier, monotone in the family, unchanged by a known claim, strictly raised by an unknown one. And it shows the last... |
-| **4. Where It Stops (`45–60s`)** | **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `List (List Nat)`, `D.map`, `dedupL`, `.length` | the list of signatures and its count | metatheory list... |
+| **1. The Question (`0–15s`)** | Unit 00 (sigList, SigEq, sigEq_iff_sigList) and Unit 02 (Knows, knows_iff_determined, knows_iff_sigList). ### 1. |
+| **2. The Move (`15–30s`)** | **Step 1. constructor.** Two implications. **Step 2. Left to right: exact information_append_of_knows.** If the family knows q, appending q leaves the count unchanged. |
+| **3. What Holds (`30–45s`)** | The information of a family is the number of signature classes on the carrier. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(I03)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(I03)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** It shows that the number is well behaved: bounded by the carrier, monotone in the family, unchanged by a known claim, strictly raised by an unknown one. And it shows the last...
-2. **What it does not support:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `List (List Nat)`, `D.map`, `dedupL`, `.length` | the list of signatures and its count | metatheory list...
-3. **Narrowest defensible claim:** The information of a family is the number of signature classes on the carrier. It never exceeds the carrier, never falls when the family grows, and stays the same when a claim is added exactly when the family knows that claim: `Knows D Q q ↔ information D (Q ++ [q]) = information D Q`. (Status: `derived`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Inst 04 ▶](textbook_i04_family_knows_more) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** The information of a family is the number of signature classes on the carrier.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Inst 04 ▶](textbook_i04_family_knows_more) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

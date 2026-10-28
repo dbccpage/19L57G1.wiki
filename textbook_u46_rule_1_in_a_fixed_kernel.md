@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U46`) — Read This First
-> **Core Claim:** `Completion` builds one common state whose fields keep apart what the programme refuses to merge: the admitted carrier, metatheoretic inequality facts, positive witnessed difference, view columns, retained pairs, protected pairs, budget, license, refusals. Observer separation reads only the columns (`sepC`); the active obstruction is retained ∧ protected ∧ observer-zero (`obstC`), and each condition is necessary (`obstC_conditions_independent`). The represented kernel transports exactly (`ofWorld_sep`, `ofWorld_obstruction`), feeding retention and protection from one store, a stated identification; the reflective chain transports (`chain_transport`); the oriented two-element object is not swap-invariant, the symmetric one is in its relation store only (`d2_transport_oriented`, `s2_transport_symmetric`, `s2_state_not_swap_invariant`). A witness is not a separation and a separation is not a witness (`witness_not_separation`, `separation_not_witness`); inequality bookkeeping moves nothing (`meta_distinctness_inert`). Rule 1 for the fixed kernel: under well-formedness and a recorded violation, the repair family is non-empty, or the exhaustion certificate holds and both orientation singletons are in the extension family (`augFamily_retains_ties`, `rule1_repair_or_extension`). Refusal is recordable exactly under the certificate, touches no object field and changes no verdict (`refusal_recordable`, `refusal_object_inert`,
+> **Core idea:** For a well-formed state with a recorded violation, the fixed kernel offers a repair or certified exhaustion with a tied extension family. This result depends on that declared response menu.
 >
-> - **Evidence Status:** `derived`
-> - **Formal Anchor:** see unit
-> - **15-Second Takeaway:** - The common state's obstruction equals the kernel's violation under the stated identification; each of the three conditions is necessary (Genesis). - The chain transports with its carrier and arrows (Genesis) and...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** For a well-formed state with a recorded violation, the fixed kernel offers a repair or certified exhaustion with a tied extension family. This result depends on that declared response menu.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act VI · Represented Kernel, Rule 1 & Every-Stage Horizon (Units 44–50) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act05_represented_kernel_horizon.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act05_represented_kernel_horizon.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 45 proved progress for the kernel with one requirement store. Unit 44 insisted that retention, protection and observer-zero are three conditions. Can one state hold the kernel, the chain and the... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** The common state is a form with nine boxes, and the discipline is to never write one box's content into another. "These two are different as far as the bookkeeper knows" (`metaDistinct`)... |
-| **3. Result** | `0:07–0:11` | **Established:** - The common state's obstruction equals the kernel's violation under the stated identification; each of the three conditions is necessary (Genesis). - The chain transports with its carrier and arrows (Genesis) and... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - That `CommonState` is the right or only common state, or that retention and protection should be one store: the identification is declared. - That `augFamily` lists every accepted augmentation: it is... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 45 proved progress for the kernel with one requirement store. Unit 44 insisted that retention, protection and observer-zero are three conditions. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** First check the current views against the retained, protected requirements. If they merge a required pair, there is an obstruction. Next inspect the allowed repairs. |
+| **3. Result** | `0:07–0:11` | **Established:** For a well-formed state with a recorded violation, the fixed kernel offers a repair or certified exhaustion with a tied extension family. This result depends on that declared response menu. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** Take `s2Common`. Compute `obstC s2Common 0 1`, `obstC s2Common 1 0`, and the same two on `swapC s2Common`. Then say which of the module's two symmetry statements each result bears on, and what a reader would get wrong by calling `s2Common` "swap-invariant"...
+**Challenge:** Take s2Common. Compute obstC s2Common 0 1, obstC s2Common 1 0, and the same two on swapC s2Common.
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived`):** `s2Common` has `retained = [(0, 1)]`, `protectedReqs = [(0, 1)]`, no views. So `obstC s2Common 0 1 = true` (retained, protected, no column) and `obstC s2Common 1 0 = false` (`(1, 0)` is in neither store). `swapC s2Common` maps both stores to `[(1, 0)]` and the relation store...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 45 proved progress for the kernel with one requirement store. Unit 44 insisted that retention, protection and observer-zero are three conditions. Can one state hold the kernel, the chain and the... |
-| **2. The Move (`15–30s`)** | The common state is a form with nine boxes, and the discipline is to never write one box's content into another. "These two are different as far as the bookkeeper knows" (`metaDistinct`)... |
-| **3. What Holds (`30–45s`)** | - The common state's obstruction equals the kernel's violation under the stated identification; each of the three conditions is necessary (Genesis). - The chain transports with its carrier and arrows (Genesis) and... |
-| **4. Where It Stops (`45–60s`)** | - That `CommonState` is the right or only common state, or that retention and protection should be one store: the identification is declared. - That `augFamily` lists every accepted augmentation: it is... |
+| **1. The Question (`0–15s`)** | Unit 45 proved progress for the kernel with one requirement store. Unit 44 insisted that retention, protection and observer-zero are three conditions. |
+| **2. The Move (`15–30s`)** | First check the current views against the retained, protected requirements. If they merge a required pair, there is an obstruction. Next inspect the allowed repairs. |
+| **3. What Holds (`30–45s`)** | For a well-formed state with a recorded violation, the fixed kernel offers a repair or certified exhaustion with a tied extension family. This result depends on that declared response menu. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U46)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U46)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - The common state's obstruction equals the kernel's violation under the stated identification; each of the three conditions is necessary (Genesis). - The chain transports with its carrier and arrows (Genesis) and...
-2. **What it does not support:** - That `CommonState` is the right or only common state, or that retention and protection should be one store: the identification is declared. - That `augFamily` lists every accepted augmentation: it is...
-3. **Narrowest defensible claim:** `Completion` builds one common state whose fields keep apart what the programme refuses to merge: the admitted carrier, metatheoretic inequality facts, positive witnessed difference, view columns, retained pairs, protected pairs, budget, license, refusals. Observer separation reads only the columns (`sepC`); the active obstruction is retained ∧ protected ∧ observer-zero (`obstC`), and each condition is necessary (`obstC_conditions_independent`). The represented kernel transports exactly (`ofWorld_sep`, `ofWorld_obstruction`), feeding retention and protection from one store, a stated identification; the reflective chain transports (`chain_transport`); the oriented two-element object is not swap-invariant, the symmetric one is in its relation store only (`d2_transport_oriented`, `s2_transport_symmetric`, `s2_state_not_swap_invariant`). A witness is not a separation and a separation is not a witness (`witness_not_separation`, `separation_not_witness`); inequality bookkeeping moves nothing (`meta_distinctness_inert`). Rule 1 for the fixed kernel: under well-formedness and a recorded violation, the repair family is non-empty, or the exhaustion certificate holds and both orientation singletons are in the extension family (`augFamily_retains_ties`, `rule1_repair_or_extension`). Refusal is recordable exactly under the certificate, touches no object field and changes no verdict (`refusal_recordable`, `refusal_object_inert`, (Status: `derived`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 47 ▶](textbook_u47_putting_the_viewer_on_the_books) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** For a well-formed state with a recorded violation, the fixed kernel offers a repair or certified exhaustion with a tied extension family. This result depends on that declared response menu.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 47 ▶](textbook_u47_putting_the_viewer_on_the_books) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 
@@ -97,33 +99,8 @@ flowchart LR
 
 # Unit 46. Rule 1 in a fixed kernel: repair, or certified exhaustion plus a tied extension family
 
-**Claim.** `Completion` builds one common state whose fields keep apart
-what the programme refuses to merge: the admitted carrier,
-metatheoretic inequality facts, positive witnessed difference, view
-columns, retained pairs, protected pairs, budget, license, refusals.
-Observer separation reads only the columns (`sepC`); the active
-obstruction is retained ∧ protected ∧ observer-zero (`obstC`), and each
-condition is necessary (`obstC_conditions_independent`). The
-represented kernel transports exactly (`ofWorld_sep`,
-`ofWorld_obstruction`), feeding retention and protection from one
-store, a stated identification; the reflective chain transports
-(`chain_transport`); the oriented two-element object is not
-swap-invariant, the symmetric one is in its relation store only
-(`d2_transport_oriented`, `s2_transport_symmetric`,
-`s2_state_not_swap_invariant`). A witness is not a separation and a
-separation is not a witness (`witness_not_separation`,
-`separation_not_witness`); inequality bookkeeping moves nothing
-(`meta_distinctness_inert`). Rule 1 for the fixed kernel: under
-well-formedness and a recorded violation, the repair family is
-non-empty, or the exhaustion certificate holds and both orientation
-singletons are in the extension family (`augFamily_retains_ties`,
-`rule1_repair_or_extension`). Refusal is recordable exactly under the
-certificate, touches no object field and changes no verdict
-(`refusal_recordable`, `refusal_object_inert`,
-`refusal_non_absorbing`); every event keeps the presentation signature
-or strictly grows it (`action_dichotomy`); with no requirement there is
-no obstruction (`rule1_needs_fidelity`); a retraction keeps the
-signature and breaks preservation (`retraction_breaks_preservation`).
+**Claim.** For a well-formed state with a recorded violation, the fixed kernel offers a repair or certified exhaustion with a tied extension family. This result depends on that declared response menu.
+
 **Status:** derived for the fixed kernel; Rule 1 conditional on `WF`,
 a replay invariant; the common state is a declared interface; the
 transport facts about two-element objects are decided instances.
@@ -133,6 +110,51 @@ and `s2_state_not_swap_invariant` none; `chain_transport` `propext`;
 the other 19 `{propext, Quot.sound}`. **Depends on:** Unit 45 (the
 kernel), Unit 39 (the reflective chain), Unit 44 (three separate
 conditions), Units 09-10 (the two-element objects).
+
+## First pass
+
+First check the current views against the retained, protected requirements. If they merge a required pair, there is an obstruction.
+
+Next inspect the allowed repairs. Exhausting that menu supports the stated certificate and extension alternatives. It does not rule out repairs from an undeclared menu.
+
+## Detailed claim and formal anchors
+
+`Completion` builds one common state whose fields keep apart
+what the programme refuses to merge: the admitted carrier,
+metatheoretic inequality facts, positive witnessed difference, view
+columns, retained pairs, protected pairs, budget, license, refusals.
+
+Observer separation reads only the columns (`sepC`); the active
+obstruction is retained ∧ protected ∧ observer-zero (`obstC`), and each
+condition is necessary (`obstC_conditions_independent`).
+
+The
+represented kernel transports exactly (`ofWorld_sep`,
+`ofWorld_obstruction`), feeding retention and protection from one
+store, a stated identification; the reflective chain transports
+(`chain_transport`); the oriented two-element object is not
+swap-invariant, the symmetric one is in its relation store only
+(`d2_transport_oriented`, `s2_transport_symmetric`,
+`s2_state_not_swap_invariant`).
+
+A witness is not a separation and a
+separation is not a witness (`witness_not_separation`,
+`separation_not_witness`); inequality bookkeeping moves nothing
+(`meta_distinctness_inert`).
+
+Rule 1 for the fixed kernel: under
+well-formedness and a recorded violation, the repair family is
+non-empty, or the exhaustion certificate holds and both orientation
+singletons are in the extension family (`augFamily_retains_ties`,
+`rule1_repair_or_extension`).
+
+Refusal is recordable exactly under the
+certificate, touches no object field and changes no verdict
+(`refusal_recordable`, `refusal_object_inert`,
+`refusal_non_absorbing`); every event keeps the presentation signature
+or strictly grows it (`action_dichotomy`); with no requirement there is
+no obstruction (`rule1_needs_fidelity`); a retraction keeps the
+signature and breaks preservation (`retraction_breaks_preservation`).
 
 ## Question
 

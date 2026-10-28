@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U10`) — Read This First
-> **Core Claim:** In any regime with no admitted instances, every pair of data is collapsed, whatever forms and rules it has. In particular the two Challenge-2 regimes are totally collapsed: ⟨A⟩ and ⟨AB⟩, externally distinct, are internally the same. **Status:** derived. **Lean:** `Derivation.collapsed_of_no_insts`, instantiated as `R2L_collapsed` and `R2F_collapsed` (`lean4/Derivation/Inertia.lean` lines 37-55).
+> **Core idea:** In any regime with no admitted instances, every pair of data is collapsed, whatever forms and rules it has.
 >
-> - **Evidence Status:** `derived`
-> - **Formal Anchor:** `Derivation.collapsed_of_no_insts`, instantiated as `R2L_collapsed` and
-> - **15-Second Takeaway:** - Every regime with no instances has every pair of data collapsed, forms and rules notwithstanding (Genesis, derived). - Both Challenge-2 regimes are totally collapsed (Genesis, derived). - A uniform rule makes...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** In any regime with no admitted instances, every pair of data is collapsed, whatever forms and rules it has.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act II · Token Erasure & Observational Collapse (Units 05–16) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act01_tokens_erasure_collapse.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act01_tokens_erasure_collapse.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** After Challenge 2 the ledger holds two (or three) data that the metatheory can tell apart by their tokens. Can the system tell any of them apart? And would admitting forms, or... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Imagine stencils with holes but no sentences yet written in the notebook. Holding a stencil over any datum gives a sentence that is not in the book: same answer for all. Now... |
-| **3. Result** | `0:07–0:11` | **Established:** - Every regime with no instances has every pair of data collapsed, forms and rules notwithstanding (Genesis, derived). - Both Challenge-2 regimes are totally collapsed (Genesis, derived). - A uniform rule makes... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - That instances are the *only* thing that can ever separate. In this grammar, yes: derivability has two disjuncts and the rule disjunct is uniform. A grammar with other inference would need... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** After Challenge 2 the ledger holds two (or three) data that the metatheory can tell apart by their tokens. Can the system tell any of them apart? |
+| **2. Move** | `0:03–0:07` | **Mechanism:** Imagine stencils with holes but no sentences yet written in the notebook. Holding a stencil over any datum gives a sentence that is not in the book: same answer for all. |
+| **3. Result** | `0:07–0:11` | **Established:** In any regime with no admitted instances, every pair of data is collapsed, whatever forms and rules it has. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** Regime: three data, forms `[2]`, the rule on form 0, no instances. How many well-formed contexts are there, what is each datum's profile, and which pairs are collapsed?
+**Challenge:** Regime: three data, forms [2], the rule on form 0, no instances. How many well-formed contexts are there, what is each datum's profile, and which pairs are collapsed?
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived`):** Arity 2 over 3 data: `4² − 3² = 7` contexts. Under the rule every plugging of form 0 is derivable, so each datum's profile is the full set of 7 contexts, and all three profiles are equal. All three pairs, `(0, 1)`, `(0, 2)`, `(1, 2)`, are...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | After Challenge 2 the ledger holds two (or three) data that the metatheory can tell apart by their tokens. Can the system tell any of them apart? And would admitting forms, or... |
-| **2. The Move (`15–30s`)** | Imagine stencils with holes but no sentences yet written in the notebook. Holding a stencil over any datum gives a sentence that is not in the book: same answer for all. Now... |
-| **3. What Holds (`30–45s`)** | - Every regime with no instances has every pair of data collapsed, forms and rules notwithstanding (Genesis, derived). - Both Challenge-2 regimes are totally collapsed (Genesis, derived). - A uniform rule makes... |
-| **4. Where It Stops (`45–60s`)** | - That instances are the *only* thing that can ever separate. In this grammar, yes: derivability has two disjuncts and the rule disjunct is uniform. A grammar with other inference would need... |
+| **1. The Question (`0–15s`)** | After Challenge 2 the ledger holds two (or three) data that the metatheory can tell apart by their tokens. Can the system tell any of them apart? |
+| **2. The Move (`15–30s`)** | Imagine stencils with holes but no sentences yet written in the notebook. Holding a stencil over any datum gives a sentence that is not in the book: same answer for all. |
+| **3. What Holds (`30–45s`)** | In any regime with no admitted instances, every pair of data is collapsed, whatever forms and rules it has. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U10)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U10)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - Every regime with no instances has every pair of data collapsed, forms and rules notwithstanding (Genesis, derived). - Both Challenge-2 regimes are totally collapsed (Genesis, derived). - A uniform rule makes...
-2. **What it does not support:** - That instances are the *only* thing that can ever separate. In this grammar, yes: derivability has two disjuncts and the rule disjunct is uniform. A grammar with other inference would need...
-3. **Narrowest defensible claim:** In any regime with no admitted instances, every pair of data is collapsed, whatever forms and rules it has. In particular the two Challenge-2 regimes are totally collapsed: ⟨A⟩ and ⟨AB⟩, externally distinct, are internally the same. **Status:** derived. **Lean:** `Derivation.collapsed_of_no_insts`, instantiated as `R2L_collapsed` and `R2F_collapsed` (`lean4/Derivation/Inertia.lean` lines 37-55). (Status: `derived`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 11 ▶](textbook_u11_single_token_bound) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** In any regime with no admitted instances, every pair of data is collapsed, whatever forms and rules it has.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 11 ▶](textbook_u11_single_token_bound) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

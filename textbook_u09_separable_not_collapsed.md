@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U09`) — Read This First
-> **Core Claim:** If two data are separable, they are not collapsed. The proof is constructive: the witness context that separates them is the very context on which collapse would have to hold. **Status:** derived. **Lean:** `Derivation.separable_not_collapsed` (`lean4/Derivation/Basic.lean` lines 128-130). **Axioms:** `propext` (from the definitions). **Depends on:** `collapsed`, `separable` (Unit 08).
+> **Core idea:** If two data are separable, they are not collapsed.
 >
-> - **Evidence Status:** `derived`
-> - **Formal Anchor:** `Derivation.separable_not_collapsed` (`lean4/Derivation/Basic.lean` lines
-> - **15-Second Takeaway:** - Separable implies not collapsed, for every regime and every pair (Genesis, derived). - Not separable implies collapsed, constructively (book Lean, derived). - So, for every regime and pair, collapsed and separable...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** If two data are separable, they are not collapsed.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act II · Token Erasure & Observational Collapse (Units 05–16) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act01_tokens_erasure_collapse.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act01_tokens_erasure_collapse.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 08 defined collapse as "every context agrees" and separability as "some context disagrees". Are these two definitions really opposites, or could a pair of data be both? And is the connection... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Collapse says: "every stencil treats the two alike." Separability says: "here is a stencil that does not." Hold the two claims next to each other and point at the stencil: collapse promised... |
-| **3. Result** | `0:07–0:11` | **Established:** - Separable implies not collapsed, for every regime and every pair (Genesis, derived). - Not separable implies collapsed, constructively (book Lean, derived). - So, for every regime and pair, collapsed and separable... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - Which pairs are separable in any given regime. That is decided case by case (Unit 10 for regimes with no instances; Units 18-22 for the first regimes that separate anything). -... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 08 defined collapse as "every context agrees" and separability as "some context disagrees". Are these two definitions really opposites, or could a pair of data be both? |
+| **2. Move** | `0:03–0:07` | **Mechanism:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **3. Result** | `0:07–0:11` | **Established:** If two data are separable, they are not collapsed. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** Why does Genesis state `separable` with `∃` rather than defining it as `¬ collapsed`? Give one consequence for proofs.
+**Challenge:** Why does Genesis state separable with ∃ rather than defining it as ¬ collapsed? Give one consequence for proofs.
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived`):** With `∃`, every proof of separability must present a context, and that context can be opened and used, as this theorem does. Defined as `¬ collapsed`, a proof could in principle establish separability without naming a witness, by refuting collapse indirectly, and a later proof could not extract...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 08 defined collapse as "every context agrees" and separability as "some context disagrees". Are these two definitions really opposites, or could a pair of data be both? And is the connection... |
-| **2. The Move (`15–30s`)** | Collapse says: "every stencil treats the two alike." Separability says: "here is a stencil that does not." Hold the two claims next to each other and point at the stencil: collapse promised... |
-| **3. What Holds (`30–45s`)** | - Separable implies not collapsed, for every regime and every pair (Genesis, derived). - Not separable implies collapsed, constructively (book Lean, derived). - So, for every regime and pair, collapsed and separable... |
-| **4. Where It Stops (`45–60s`)** | - Which pairs are separable in any given regime. That is decided case by case (Unit 10 for regimes with no instances; Units 18-22 for the first regimes that separate anything). -... |
+| **1. The Question (`0–15s`)** | Unit 08 defined collapse as "every context agrees" and separability as "some context disagrees". Are these two definitions really opposites, or could a pair of data be both? |
+| **2. The Move (`15–30s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **3. What Holds (`30–45s`)** | If two data are separable, they are not collapsed. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U09)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U09)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - Separable implies not collapsed, for every regime and every pair (Genesis, derived). - Not separable implies collapsed, constructively (book Lean, derived). - So, for every regime and pair, collapsed and separable...
-2. **What it does not support:** - Which pairs are separable in any given regime. That is decided case by case (Unit 10 for regimes with no instances; Units 18-22 for the first regimes that separate anything). -...
-3. **Narrowest defensible claim:** If two data are separable, they are not collapsed. The proof is constructive: the witness context that separates them is the very context on which collapse would have to hold. **Status:** derived. **Lean:** `Derivation.separable_not_collapsed` (`lean4/Derivation/Basic.lean` lines 128-130). **Axioms:** `propext` (from the definitions). **Depends on:** `collapsed`, `separable` (Unit 08). (Status: `derived`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 10 ▶](textbook_u10_collapsed_of_no_insts) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** If two data are separable, they are not collapsed.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 10 ▶](textbook_u10_collapsed_of_no_insts) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

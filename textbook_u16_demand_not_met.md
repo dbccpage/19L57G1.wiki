@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U16`) — Read This First
-> **Core Claim:** When the caller requires ⟨A⟩ and ⟨AB⟩ to be internally separable, the regime as it stands after Challenge 2 cannot comply: the pair is collapsed, so no witness context exists. In reading L this is `collapsed R2L 0 1`; in reading F, `collapsed R2F 1 2`, and the other two pairs with it. **Status:** derived. **Lean:** `Derivation.R2L_collapsed`, `Derivation.R2F_collapsed` (`lean4/Derivation/Inertia.lean` lines 48-55), read through `Derivation.separable_not_collapsed` (`Basic.lean` lines 127-130). **Axioms:** `propext`. **Depends on:** `collapsed_of_no_insts` (Unit 10), `separable_not_collapsed` (Unit 09), `R2L`, `R2F` (Unit 05), the demand event `impose` (Unit 17).
+> **Core idea:** When the caller requires ⟨A⟩ and ⟨AB⟩ to be internally separable, the regime as it stands after Challenge 2 cannot comply: the pair is collapsed, so no witness context exists.
 >
-> - **Evidence Status:** `derived`
-> - **Formal Anchor:** `Derivation.R2L_collapsed`,
-> - **15-Second Takeaway:** - `collapsed R2L 0 1` and `collapsed R2F d d'` for all `d, d'` (Genesis, derived). - Hence `¬ separable R2L 0 1` and `¬ separable R2F 1 2` (book, derived, one...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** When the caller requires ⟨A⟩ and ⟨AB⟩ to be internally separable, the regime as it stands after Challenge 2 cannot comply: the pair is collapsed, so no witness context exists.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act II · Token Erasure & Observational Collapse (Units 05–16) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act01_tokens_erasure_collapse.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act01_tokens_erasure_collapse.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Challenge 3 is the first time the outside asks the system for something rather than giving it something. The caller imposes a **separation requirement**: ⟨A⟩ and ⟨AB⟩ must be internally separable. Does... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** The outside says: "these two are different, show me." The system's whole vocabulary for differences is contexts over admitted forms. It has no forms, so it has no sentences, so it cannot... |
-| **3. Result** | `0:07–0:11` | **Established:** - `collapsed R2L 0 1` and `collapsed R2F d d'` for all `d, d'` (Genesis, derived). - Hence `¬ separable R2L 0 1` and `¬ separable R2F 1 2` (book, derived, one... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - That the demand *cannot* be met. The next units show it can, at a cost of two items. - That the two data are "really" different. The metatheory knows they are... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Challenge 3 is the first time the outside asks the system for something rather than giving it something. The caller imposes a **separation requirement**: ⟨A⟩ and ⟨AB⟩ must be internally separable. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** The outside says: "these two are different, show me." The system's whole vocabulary for differences is contexts over admitted forms. |
+| **3. Result** | `0:07–0:11` | **Established:** When the caller requires ⟨A⟩ and ⟨AB⟩ to be internally separable, the regime as it stands after Challenge 2 cannot comply: the pair is collapsed, so no witness context exists. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** Reading F has three data. The caller demands `(1, 2)`. Suppose instead the caller demanded `(0, 2)`: ⟨⟩ against ⟨AB⟩. Is that demand admissible by the guard of Unit 17? Is it met? Which theorem decides it, and with which arguments?
+**Challenge:** Reading F has three data. The caller demands (1, 2). Suppose instead the caller demanded (0, 2): ⟨⟩ against ⟨AB⟩. Is that demand admissible by the guard of Unit 17? Is it met? Which theorem decides it, and with which arguments?
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived`):** `impose 0 2` on `R2F` is admissible: `0 < 2` and `2 < 3`. It is not met: `R2F_collapsed 0 2 : collapsed R2F 0 2`, and `separable_not_collapsed` turns that into `¬ separable R2F 0 2`. The general theorem covers every pair because `R2F_collapsed` quantifies over `d` and...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Challenge 3 is the first time the outside asks the system for something rather than giving it something. The caller imposes a **separation requirement**: ⟨A⟩ and ⟨AB⟩ must be internally separable. Does... |
-| **2. The Move (`15–30s`)** | The outside says: "these two are different, show me." The system's whole vocabulary for differences is contexts over admitted forms. It has no forms, so it has no sentences, so it cannot... |
-| **3. What Holds (`30–45s`)** | - `collapsed R2L 0 1` and `collapsed R2F d d'` for all `d, d'` (Genesis, derived). - Hence `¬ separable R2L 0 1` and `¬ separable R2F 1 2` (book, derived, one... |
-| **4. Where It Stops (`45–60s`)** | - That the demand *cannot* be met. The next units show it can, at a cost of two items. - That the two data are "really" different. The metatheory knows they are... |
+| **1. The Question (`0–15s`)** | Challenge 3 is the first time the outside asks the system for something rather than giving it something. The caller imposes a **separation requirement**: ⟨A⟩ and ⟨AB⟩ must be internally separable. |
+| **2. The Move (`15–30s`)** | The outside says: "these two are different, show me." The system's whole vocabulary for differences is contexts over admitted forms. |
+| **3. What Holds (`30–45s`)** | When the caller requires ⟨A⟩ and ⟨AB⟩ to be internally separable, the regime as it stands after Challenge 2 cannot comply: the pair is collapsed, so no witness context exists. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U16)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U16)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - `collapsed R2L 0 1` and `collapsed R2F d d'` for all `d, d'` (Genesis, derived). - Hence `¬ separable R2L 0 1` and `¬ separable R2F 1 2` (book, derived, one...
-2. **What it does not support:** - That the demand *cannot* be met. The next units show it can, at a cost of two items. - That the two data are "really" different. The metatheory knows they are...
-3. **Narrowest defensible claim:** When the caller requires ⟨A⟩ and ⟨AB⟩ to be internally separable, the regime as it stands after Challenge 2 cannot comply: the pair is collapsed, so no witness context exists. In reading L this is `collapsed R2L 0 1`; in reading F, `collapsed R2F 1 2`, and the other two pairs with it. **Status:** derived. **Lean:** `Derivation.R2L_collapsed`, `Derivation.R2F_collapsed` (`lean4/Derivation/Inertia.lean` lines 48-55), read through `Derivation.separable_not_collapsed` (`Basic.lean` lines 127-130). **Axioms:** `propext`. **Depends on:** `collapsed_of_no_insts` (Unit 10), `separable_not_collapsed` (Unit 09), `R2L`, `R2F` (Unit 05), the demand event `impose` (Unit 17). (Status: `derived`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 17 ▶](textbook_u17_impose_guard) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** When the caller requires ⟨A⟩ and ⟨AB⟩ to be internally separable, the regime as it stands after Challenge 2 cannot comply: the pair is collapsed, so no witness context exists.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 17 ▶](textbook_u17_impose_guard) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U60`) — Read This First
-> **Core Claim:** `LadderGeneral` replaces the hard-coded dimension-0–3 cell calculus of `HigherStructure` (Unit 55) with a dimension-indexed complex `ComplexN` (`cells : Nat → List (List Nat)`) and a single shell guard `shellN C k σ` uniform in `k ≥ 1`: exact vertex count `σ.length = k + 1`, strict ascent `ascB σ = true`, every facet in `facets σ` present in `C.cells (k - 1)`, and `σ` absent from `C.cells k`. Whenever `shellN C k σ = true`, `stepN C k σ` admits `σ` into dimension `k` and strictly extends `C` (`uniform_guarded_filler`); whenever `shellN C k σ = false`, `stepN C k σ = C` (`shell_refuses_general`). Without `ascB`, the retired guard `shellNLegacy` admits the repeated-vertex pseudo-cell `[0, 0]` over a single vertex (`pseudo_cell_countermodel`), whereas `stepV` and `stepN` preserve well-formedness (`WFComplex`: every cell in dimension `k` has length `k + 1` and strict ascent) along every event trace from `emptyN` (`wf_nreplay`). A five-vertex replay (`d4_demo`) builds the 5/10/10/5 boundary of a 4-cell and fills `[0, 1, 2, 3, 4]`, while dropping one 3-cell leaves dimension 4 empty (`d4_guard_load_bearing`). In `LadderGeneral.d2_zero_dims_2_3_4`, conjunct 3 genuinely checks dimension 4, whereas conjuncts 1 and 2 contain a **proof defect (vacuous statement)**: they query `coeffN e (pushN (bdN t))` at codimension-1 facets `e ∈ facets t` rather than codimension-2 faces, one dimension away from the composite chain's support. `BoundaryCancellation` closes the general question by proving `coeffN τ (pushN (bdN σ)) = 0` for *every* list `σ` and *every* `τ` (`d2_zero_unrestricted`, with `d2_zero_general`, `d2_zero_facets`, `d2_zero_replayed`, `d2_zero_d4` as corollaries): deleting `b` then `a` for `a < b` gives the same face as deleting `a` then `b - 1` (`eraseIdx_swap`) with opposite signs (`sgn_cancel`), so paired terms cancel (`dterm_cancel`) and transposing the upper triangle of the double sum kills the rectangle (`tri_transpose`, `rect_zero`). Strict ascent is not needed for cancellation (`illformed_countermodel` on `[0, 0, 1]`), but is load-bearing for facet and codimension-2 face distinctness (`eraseIdx_inj_of_asc`, `codim2_distinct`) and transports along strictly monotone vertex renamings (`d2_zero_renamed`). The alternating sign convention `sgn` is load-bearing: with all signs `+1`, the composite on `[0, 1, 2]` has coefficient `2` at every vertex (`signless_countermodel`). **Status:** FROZEN (general filler, invariant, and unrestricted boundary cancellation); CONDITIONAL (`uniform_guarded_filler`, `shell_refuses_general`, `eraseIdx_inj_of_asc`, `codim2_distinct`, `d2_zero_renamed`); VERIFIED_FINITE / REFUTED (`pseudo_cell_countermodel`, `d4_demo`, `d4_guard_load_bearing`, `signless_countermodel`, `illformed_countermodel`); PROOF DEFECT (`d2_zero_dims_2_3_4` conjuncts 1–2 vacuous, superseded by `d2_zero_unrestricted`). **Lean:** `lean4/Derivation/LadderGeneral.lean` lines 51-329 and `lean4/Derivation/BoundaryCancellation.lean` lines 95-661. **Axioms:** 13 reports for `LadderGeneral` (`propext, Quot.sound` for 11, none for 2) and 37 reports for `BoundaryCancellation` (`propext, Quot.sound` for 30, `propext` for 4, none for 3). **Depends on:** Unit 55 (`HigherStructure`, for the dimension-0–3 motivation; neither module uses any declaration from `HigherStructure`).
+> **Core idea:** For the declared signed boundary construction, taking a boundary twice gives zero. The cancellation theorem depends on the construction; the unsigned version has counterexamples.
 >
-> - **Evidence Status:** `FROZEN (general filler, invariant, and unrestricted boundary cancellation); CONDITIONAL (`uniform_guarded_filler`, `shell_refuses_general`, `eraseIdx_inj_of_asc`, `codim2_distinct`, `d2_zero_renamed`); VERIFIED_FINITE / REFUTED (`pseudo_cell_countermodel`, `d4_demo`, `d4_guard_load_bearing`, `signless_countermodel`, `illformed_countermodel`); PROOF DEFECT (`d2_zero_dims_2_3_4` conjuncts 1–2 vacuous, superseded by `d2_zero_unrestricted`)`
-> - **Formal Anchor:** `lean4/Derivation/LadderGeneral.lean` lines 51-329 and `lean4/Derivation/BoundaryCancellation.lean` lines 95-661
-> - **15-Second Takeaway:** - In `LadderGeneral`: `uniform_guarded_filler` (100), `shell_refuses_general` (122), `shell_no_self_fill` (130), `pseudo_cell_countermodel` (146), `wf_empty` (158), `wf_stepV` (162), `wf_stepN` (182), `wf_nstep` (223), `wf_nreplay` (233), `d4_demo` (269), `d4_wf` (279), `d4_guard_load_bearing` (292), `d2_zero_dims_2_3_4` (318, conjunct 3 non-vacuous...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** For the declared signed boundary construction, taking a boundary twice gives zero. The cancellation theorem depends on the construction; the unsigned version has counterexamples.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act IX · Carrier Attachment, Boundary d² = 0, Compression & Profiles (Units 59–64) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act08_attachment_ladder_compression.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act08_attachment_ladder_compression.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** What single guard licenses adding a cell at any finite dimension `k ≥ 1` without admitting degenerate repeated-vertex lists? And when we define the alternating-sign boundary operator on vertex lists, why does... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** In Unit 55, adding an edge required 2 vertices, adding a triangle required 3 edges, and adding a tetrahedron required 4 triangles. `LadderGeneral` writes that rule once for all dimensions `k ≥... |
-| **3. Result** | `0:07–0:11` | **Established:** - In `LadderGeneral`: `uniform_guarded_filler` (100), `shell_refuses_general` (122), `shell_no_self_fill` (130), `pseudo_cell_countermodel` (146), `wf_empty` (158), `wf_stepV` (162), `wf_stepN` (182), `wf_nstep` (223), `wf_nreplay` (233), `d4_demo` (269), `d4_wf` (279), `d4_guard_load_bearing` (292), `d2_zero_dims_2_3_4` (318, conjunct 3 non-vacuous... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - **Proof defect in `LadderGeneral.d2_zero_dims_2_3_4` (audit finding 1 of `LadderGeneral.md`).** Conjuncts 1 and 2 of `d2_zero_dims_2_3_4` test `coeffN e (pushN (bdN t)) == 0` for `e ∈ facets t` (codimension 1) instead... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** What single guard licenses adding a cell at any finite dimension k ≥ 1 without admitting degenerate repeated-vertex lists? |
+| **2. Move** | `0:03–0:07` | **Mechanism:** First picture an oriented triangle. Its boundary is a signed list of edges. Taking each edge's boundary produces signed vertices. Each vertex appears twice with opposite signs, so the contributions cancel. |
+| **3. Result** | `0:07–0:11` | **Established:** For the declared signed boundary construction, taking a boundary twice gives zero. The cancellation theorem depends on the construction; the unsigned version has counterexamples. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** ComplexN.cells : Nat → List (List Nat) is a metatheoretic function over all Nat, and WFComplex quantifies over ∀ k. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** In `BoundaryCancellation.d2_zero_renamed`, the hypothesis `hr : ∀ x y, x < y → r x < r y` (strict monotonicity of `r : Nat → Nat`) is assumed, and four conjuncts are proved for `σ.map r`: 1. `ascB (σ.map r) = true`...
+**Challenge:** Read the complete statement below for its definitions, hypotheses, and scope.
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`FROZEN (general filler, invariant, and unrestricted boundary cancellation); CONDITIONAL (`uniform_guarded_filler`, `shell_refuses_general`, `eraseIdx_inj_of_asc`, `codim2_distinct`, `d2_zero_renamed`); VERIFIED_FINITE / REFUTED (`pseudo_cell_countermodel`, `d4_demo`, `d4_guard_load_bearing`, `signless_countermodel`, `illformed_countermodel`); PROOF DEFECT (`d2_zero_dims_2_3_4` conjuncts 1–2 vacuous, superseded by `d2_zero_unrestricted`)`):** Only conjunct 1 (`ascB (σ.map r) = true`, proved by `ascB_map r hr σ hasc`) uses `hr` or `hasc`. Conjunct 2 is `List.length_map`, which holds for any function `r` and any list `σ`. Conjunct 3 is `eraseIdx_map`, proved by structural induction on `σ` and `i` for any function...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | What single guard licenses adding a cell at any finite dimension `k ≥ 1` without admitting degenerate repeated-vertex lists? And when we define the alternating-sign boundary operator on vertex lists, why does... |
-| **2. The Move (`15–30s`)** | In Unit 55, adding an edge required 2 vertices, adding a triangle required 3 edges, and adding a tetrahedron required 4 triangles. `LadderGeneral` writes that rule once for all dimensions `k ≥... |
-| **3. What Holds (`30–45s`)** | - In `LadderGeneral`: `uniform_guarded_filler` (100), `shell_refuses_general` (122), `shell_no_self_fill` (130), `pseudo_cell_countermodel` (146), `wf_empty` (158), `wf_stepV` (162), `wf_stepN` (182), `wf_nstep` (223), `wf_nreplay` (233), `d4_demo` (269), `d4_wf` (279), `d4_guard_load_bearing` (292), `d2_zero_dims_2_3_4` (318, conjunct 3 non-vacuous... |
-| **4. Where It Stops (`45–60s`)** | - **Proof defect in `LadderGeneral.d2_zero_dims_2_3_4` (audit finding 1 of `LadderGeneral.md`).** Conjuncts 1 and 2 of `d2_zero_dims_2_3_4` test `coeffN e (pushN (bdN t)) == 0` for `e ∈ facets t` (codimension 1) instead... |
+| **1. The Question (`0–15s`)** | What single guard licenses adding a cell at any finite dimension k ≥ 1 without admitting degenerate repeated-vertex lists? |
+| **2. The Move (`15–30s`)** | First picture an oriented triangle. Its boundary is a signed list of edges. Taking each edge's boundary produces signed vertices. Each vertex appears twice with opposite signs, so the contributions cancel. |
+| **3. What Holds (`30–45s`)** | For the declared signed boundary construction, taking a boundary twice gives zero. The cancellation theorem depends on the construction; the unsigned version has counterexamples. |
+| **4. Where It Stops (`45–60s`)** | ComplexN.cells : Nat → List (List Nat) is a metatheoretic function over all Nat, and WFComplex quantifies over ∀ k. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U60)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: FROZEN (general filler, inva"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U60)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - In `LadderGeneral`: `uniform_guarded_filler` (100), `shell_refuses_general` (122), `shell_no_self_fill` (130), `pseudo_cell_countermodel` (146), `wf_empty` (158), `wf_stepV` (162), `wf_stepN` (182), `wf_nstep` (223), `wf_nreplay` (233), `d4_demo` (269), `d4_wf` (279), `d4_guard_load_bearing` (292), `d2_zero_dims_2_3_4` (318, conjunct 3 non-vacuous...
-2. **What it does not support:** - **Proof defect in `LadderGeneral.d2_zero_dims_2_3_4` (audit finding 1 of `LadderGeneral.md`).** Conjuncts 1 and 2 of `d2_zero_dims_2_3_4` test `coeffN e (pushN (bdN t)) == 0` for `e ∈ facets t` (codimension 1) instead...
-3. **Narrowest defensible claim:** `LadderGeneral` replaces the hard-coded dimension-0–3 cell calculus of `HigherStructure` (Unit 55) with a dimension-indexed complex `ComplexN` (`cells : Nat → List (List Nat)`) and a single shell guard `shellN C k σ` uniform in `k ≥ 1`: exact vertex count `σ.length = k + 1`, strict ascent `ascB σ = true`, every facet in `facets σ` present in `C.cells (k - 1)`, and `σ` absent from `C.cells k`. Whenever `shellN C k σ = true`, `stepN C k σ` admits `σ` into dimension `k` and strictly extends `C` (`uniform_guarded_filler`); whenever `shellN C k σ = false`, `stepN C k σ = C` (`shell_refuses_general`). Without `ascB`, the retired guard `shellNLegacy` admits the repeated-vertex pseudo-cell `[0, 0]` over a single vertex (`pseudo_cell_countermodel`), whereas `stepV` and `stepN` preserve well-formedness (`WFComplex`: every cell in dimension `k` has length `k + 1` and strict ascent) along every event trace from `emptyN` (`wf_nreplay`). A five-vertex replay (`d4_demo`) builds the 5/10/10/5 boundary of a 4-cell and fills `[0, 1, 2, 3, 4]`, while dropping one 3-cell leaves dimension 4 empty (`d4_guard_load_bearing`). In `LadderGeneral.d2_zero_dims_2_3_4`, conjunct 3 genuinely checks dimension 4, whereas conjuncts 1 and 2 contain a **proof defect (vacuous statement)**: they query `coeffN e (pushN (bdN t))` at codimension-1 facets `e ∈ facets t` rather than codimension-2 faces, one dimension away from the composite chain's support. `BoundaryCancellation` closes the general question by proving `coeffN τ (pushN (bdN σ)) = 0` for *every* list `σ` and *every* `τ` (`d2_zero_unrestricted`, with `d2_zero_general`, `d2_zero_facets`, `d2_zero_replayed`, `d2_zero_d4` as corollaries): deleting `b` then `a` for `a < b` gives the same face as deleting `a` then `b - 1` (`eraseIdx_swap`) with opposite signs (`sgn_cancel`), so paired terms cancel (`dterm_cancel`) and transposing the upper triangle of the double sum kills the rectangle (`tri_transpose`, `rect_zero`). Strict ascent is not needed for cancellation (`illformed_countermodel` on `[0, 0, 1]`), but is load-bearing for facet and codimension-2 face distinctness (`eraseIdx_inj_of_asc`, `codim2_distinct`) and transports along strictly monotone vertex renamings (`d2_zero_renamed`). The alternating sign convention `sgn` is load-bearing: with all signs `+1`, the composite on `[0, 1, 2]` has coefficient `2` at every vertex (`signless_countermodel`). **Status:** FROZEN (general filler, invariant, and unrestricted boundary cancellation); CONDITIONAL (`uniform_guarded_filler`, `shell_refuses_general`, `eraseIdx_inj_of_asc`, `codim2_distinct`, `d2_zero_renamed`); VERIFIED_FINITE / REFUTED (`pseudo_cell_countermodel`, `d4_demo`, `d4_guard_load_bearing`, `signless_countermodel`, `illformed_countermodel`); PROOF DEFECT (`d2_zero_dims_2_3_4` conjuncts 1–2 vacuous, superseded by `d2_zero_unrestricted`). **Lean:** `lean4/Derivation/LadderGeneral.lean` lines 51-329 and `lean4/Derivation/BoundaryCancellation.lean` lines 95-661. **Axioms:** 13 reports for `LadderGeneral` (`propext, Quot.sound` for 11, none for 2) and 37 reports for `BoundaryCancellation` (`propext, Quot.sound` for 30, `propext` for 4, none for 3). **Depends on:** Unit 55 (`HigherStructure`, for the dimension-0–3 motivation; neither module uses any declaration from `HigherStructure`). (Status: `FROZEN (general filler, invariant, and unrestricted boundary cancellation); CONDITIONAL (`uniform_guarded_filler`, `shell_refuses_general`, `eraseIdx_inj_of_asc`, `codim2_distinct`, `d2_zero_renamed`); VERIFIED_FINITE / REFUTED (`pseudo_cell_countermodel`, `d4_demo`, `d4_guard_load_bearing`, `signless_countermodel`, `illformed_countermodel`); PROOF DEFECT (`d2_zero_dims_2_3_4` conjuncts 1–2 vacuous, superseded by `d2_zero_unrestricted`)`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 61 ▶](textbook_u61_compressing_a_presentation_against_a_question_list) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** For the declared signed boundary construction, taking a boundary twice gives zero. The cancellation theorem depends on the construction; the unsigned version has counterexamples.
+2. **What it does not support:** ComplexN.cells : Nat → List (List Nat) is a metatheoretic function over all Nat, and WFComplex quantifies over ∀ k.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 61 ▶](textbook_u61_compressing_a_presentation_against_a_question_list) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 
@@ -97,7 +99,33 @@ flowchart LR
 
 # Unit 60. One guard for every dimension, and boundary cancellation
 
-**Claim.** `LadderGeneral` replaces the hard-coded dimension-0–3 cell calculus of `HigherStructure` (Unit 55) with a dimension-indexed complex `ComplexN` (`cells : Nat → List (List Nat)`) and a single shell guard `shellN C k σ` uniform in `k ≥ 1`: exact vertex count `σ.length = k + 1`, strict ascent `ascB σ = true`, every facet in `facets σ` present in `C.cells (k - 1)`, and `σ` absent from `C.cells k`. Whenever `shellN C k σ = true`, `stepN C k σ` admits `σ` into dimension `k` and strictly extends `C` (`uniform_guarded_filler`); whenever `shellN C k σ = false`, `stepN C k σ = C` (`shell_refuses_general`). Without `ascB`, the retired guard `shellNLegacy` admits the repeated-vertex pseudo-cell `[0, 0]` over a single vertex (`pseudo_cell_countermodel`), whereas `stepV` and `stepN` preserve well-formedness (`WFComplex`: every cell in dimension `k` has length `k + 1` and strict ascent) along every event trace from `emptyN` (`wf_nreplay`). A five-vertex replay (`d4_demo`) builds the 5/10/10/5 boundary of a 4-cell and fills `[0, 1, 2, 3, 4]`, while dropping one 3-cell leaves dimension 4 empty (`d4_guard_load_bearing`). In `LadderGeneral.d2_zero_dims_2_3_4`, conjunct 3 genuinely checks dimension 4, whereas conjuncts 1 and 2 contain a **proof defect (vacuous statement)**: they query `coeffN e (pushN (bdN t))` at codimension-1 facets `e ∈ facets t` rather than codimension-2 faces, one dimension away from the composite chain's support. `BoundaryCancellation` closes the general question by proving `coeffN τ (pushN (bdN σ)) = 0` for *every* list `σ` and *every* `τ` (`d2_zero_unrestricted`, with `d2_zero_general`, `d2_zero_facets`, `d2_zero_replayed`, `d2_zero_d4` as corollaries): deleting `b` then `a` for `a < b` gives the same face as deleting `a` then `b - 1` (`eraseIdx_swap`) with opposite signs (`sgn_cancel`), so paired terms cancel (`dterm_cancel`) and transposing the upper triangle of the double sum kills the rectangle (`tri_transpose`, `rect_zero`). Strict ascent is not needed for cancellation (`illformed_countermodel` on `[0, 0, 1]`), but is load-bearing for facet and codimension-2 face distinctness (`eraseIdx_inj_of_asc`, `codim2_distinct`) and transports along strictly monotone vertex renamings (`d2_zero_renamed`). The alternating sign convention `sgn` is load-bearing: with all signs `+1`, the composite on `[0, 1, 2]` has coefficient `2` at every vertex (`signless_countermodel`). **Status:** FROZEN (general filler, invariant, and unrestricted boundary cancellation); CONDITIONAL (`uniform_guarded_filler`, `shell_refuses_general`, `eraseIdx_inj_of_asc`, `codim2_distinct`, `d2_zero_renamed`); VERIFIED_FINITE / REFUTED (`pseudo_cell_countermodel`, `d4_demo`, `d4_guard_load_bearing`, `signless_countermodel`, `illformed_countermodel`); PROOF DEFECT (`d2_zero_dims_2_3_4` conjuncts 1–2 vacuous, superseded by `d2_zero_unrestricted`). **Lean:** `lean4/Derivation/LadderGeneral.lean` lines 51-329 and `lean4/Derivation/BoundaryCancellation.lean` lines 95-661. **Axioms:** 13 reports for `LadderGeneral` (`propext, Quot.sound` for 11, none for 2) and 37 reports for `BoundaryCancellation` (`propext, Quot.sound` for 30, `propext` for 4, none for 3). **Depends on:** Unit 55 (`HigherStructure`, for the dimension-0–3 motivation; neither module uses any declaration from `HigherStructure`).
+**Claim.** For the declared signed boundary construction, taking a boundary twice gives zero. The cancellation theorem depends on the construction; the unsigned version has counterexamples.
+
+**Status:** FROZEN (general filler, invariant, and unrestricted boundary cancellation); CONDITIONAL (`uniform_guarded_filler`, `shell_refuses_general`, `eraseIdx_inj_of_asc`, `codim2_distinct`, `d2_zero_renamed`); VERIFIED_FINITE / REFUTED (`pseudo_cell_countermodel`, `d4_demo`, `d4_guard_load_bearing`, `signless_countermodel`, `illformed_countermodel`); PROOF DEFECT (`d2_zero_dims_2_3_4` conjuncts 1–2 vacuous, superseded by `d2_zero_unrestricted`). **Lean:** `lean4/Derivation/LadderGeneral.lean` lines 51-329 and `lean4/Derivation/BoundaryCancellation.lean` lines 95-661. **Axioms:** 13 reports for `LadderGeneral` (`propext, Quot.sound` for 11, none for 2) and 37 reports for `BoundaryCancellation` (`propext, Quot.sound` for 30, `propext` for 4, none for 3). **Depends on:** Unit 55 (`HigherStructure`, for the dimension-0–3 motivation; neither module uses any declaration from `HigherStructure`).
+
+## First pass
+
+First picture an oriented triangle. Its boundary is a signed list of edges. Taking each edge's boundary produces signed vertices.
+
+Each vertex appears twice with opposite signs, so the contributions cancel. This is the meaning of d² = 0 in the example.
+
+The general theorem uses the declared higher-dimensional construction. Read its hypotheses before transferring this picture to another kind of cell.
+
+## Detailed claim and formal anchors
+
+`LadderGeneral` replaces the hard-coded dimension-0–3 cell calculus of `HigherStructure` (Unit 55) with a dimension-indexed complex `ComplexN` (`cells : Nat → List (List Nat)`) and a single shell guard `shellN C k σ` uniform in `k ≥ 1`: exact vertex count `σ.length = k + 1`, strict ascent `ascB σ = true`, every facet in `facets σ` present in `C.cells (k - 1)`, and `σ` absent from `C.cells k`.
+
+Whenever `shellN C k σ = true`, `stepN C k σ` admits `σ` into dimension `k` and strictly extends `C` (`uniform_guarded_filler`); whenever `shellN C k σ = false`, `stepN C k σ = C` (`shell_refuses_general`).
+
+Without `ascB`, the retired guard `shellNLegacy` admits the repeated-vertex pseudo-cell `[0, 0]` over a single vertex (`pseudo_cell_countermodel`), whereas `stepV` and `stepN` preserve well-formedness (`WFComplex`: every cell in dimension `k` has length `k + 1` and strict ascent) along every event trace from `emptyN` (`wf_nreplay`).
+
+A five-vertex replay (`d4_demo`) builds the 5/10/10/5 boundary of a 4-cell and fills `[0, 1, 2, 3, 4]`, while dropping one 3-cell leaves dimension 4 empty (`d4_guard_load_bearing`).
+
+In `LadderGeneral.d2_zero_dims_2_3_4`, conjunct 3 genuinely checks dimension 4, whereas conjuncts 1 and 2 contain a **proof defect (vacuous statement)**: they query `coeffN e (pushN (bdN t))` at codimension-1 facets `e ∈ facets t` rather than codimension-2 faces, one dimension away from the composite chain's support. `BoundaryCancellation` closes the general question by proving `coeffN τ (pushN (bdN σ)) = 0` for *every* list `σ` and *every* `τ` (`d2_zero_unrestricted`, with `d2_zero_general`, `d2_zero_facets`, `d2_zero_replayed`, `d2_zero_d4` as corollaries): deleting `b` then `a` for `a < b` gives the same face as deleting `a` then `b - 1` (`eraseIdx_swap`) with opposite signs (`sgn_cancel`), so paired terms cancel (`dterm_cancel`) and transposing the upper triangle of the double sum kills the rectangle (`tri_transpose`, `rect_zero`).
+
+Strict ascent is not needed for cancellation (`illformed_countermodel` on `[0, 0, 1]`), but is load-bearing for facet and codimension-2 face distinctness (`eraseIdx_inj_of_asc`, `codim2_distinct`) and transports along strictly monotone vertex renamings (`d2_zero_renamed`).
+
+The alternating sign convention `sgn` is load-bearing: with all signs `+1`, the composite on `[0, 1, 2]` has coefficient `2` at every vertex (`signless_countermodel`).
 
 ## Question
 

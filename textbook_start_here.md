@@ -6,10 +6,10 @@
 
 > [!IMPORTANT]
 > ### ⚡ The 15-Second Soundbite: Welcome to Genesis (`AuthorityEffect: None`)
-> **We erase every preconceived notion.** We start with one opaque mark `<>`—no numbers, no sets, no containers, no rules. Every step that follows is either **admitted** at a stated price or **derived** in Lean 4 and checked in Python.
+> **Begin with one opaque mark `<>`.** Its shape supplies no internal numbers, sets, containers, or rules. The lessons track which structures are admitted and which conclusions follow from them.
 >
 > - **Zero Prerequisites:** Written for a patient reader with no background in math, formal logic, Python, or Lean.
-> - **15-Second Bites:** Every lesson opens with a 15-second soundbite, a `<= 15s` Manim visual, and interactive click-to-reveal stepping stones.
+> - **Read at your own pace:** Short Act videos preview several lessons. Definitions, examples, formal statements, and scope limits follow below.
 
 ---
 
@@ -68,7 +68,7 @@
 
 <br>
 
-- **15s Soundbite:** Nine readings of difference separate via 51 countermodels (`PrimitiveCore`), signed boundary cancellation gives `d² = 0` (`BoundaryCancellation`), presentations compress via signature quotients (`Compression`), and the coded interpreter sits outside its 13-code family (`InterpreterBoundary`).
+- **15s Soundbite:** Nine readings of difference have scoped countermodels. Signed boundaries cancel twice. Signature quotients preserve declared answers. The notes-diagonal result concerns a separate 64-descriptor family and leaves its denotational bridge open.
 - **Jump In:** [Unit 51: Nine readings](textbook_u51_nine_readings_of_one_difference) → [Unit 60: Boundary cancellation](textbook_u60_one_guard_for_every_dimension_and_boundary_cancellation) → [Unit 74: Canonical keys](textbook_u74_renaming_forms_transporting_collapse_and_canonical_keys)
 
 </details>
@@ -202,10 +202,18 @@ its own terms.
 
 ## How to read this book
 
-You do not need any background in mathematics, logic, Python, or Lean. Every
-lesson introduces one small question, explains every symbol and every line of
-code in plain English, states both what has been proved and what has **not**
-been proved, and ends with a short exercise and its worked answer.
+No prior study of mathematics, logic, Python, or Lean is assumed. Later
+lessons contain longer formal statements, so work through their examples
+before trying to read every theorem name.
+
+Use three passes for a difficult lesson:
+
+1. Read the question and first-pass example. Say what changes in your own words.
+2. Read one definition at a time. Check its symbols against the example.
+3. Read the formal statement, its hypotheses, and the limits of the result.
+
+The short videos preview groups of lessons. Pause or replay them as needed;
+their fifteen-second duration is not a target for understanding a definition.
 
 1. **First lesson:** Start at [`Unit 00: The mark and the external constructor`](textbook_u00_mark_and_constructor),
    then proceed in order to [`Unit 01: Nothing is derivable at genesis`](textbook_u01_genesis_underivable),

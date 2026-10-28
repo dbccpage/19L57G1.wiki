@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`I02`) — Read This First
-> **Core Claim:** A family knows a claim exactly when data the family cannot tell apart always get the same value from the claim: `Knows D Q q ↔ ∀ x ∈ D, ∀ y ∈ D, SigEq Q x y → q x = q y`.
+> **Core idea:** Read the complete statement below for its definitions, hypotheses, and scope.
 >
-> - **Evidence Status:** `derived`
-> - **Formal Anchor:** `Institution.knows_iff_determined`
-> - **15-Second Takeaway:** It shows that knowing, as the trees define it, is a pairwise condition on the carrier: the claim never separates what the family merges. It shows that the definition is stable under...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** Read the complete statement below for its definitions, hypotheses, and scope.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Part 2 · Act XI · Actors, Institutions, Synergy & Policy (Institutions 00–11) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act10_institutions_synergy_policy.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act10_institutions_synergy_policy.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 00 (`SigEq`) and Unit 01 (`pQ`, `pQ_exact`, `pick`). ### 1. Factoring ```lean -- Lean (Genesis), lean4/Derivation/Compression.lean lines 99–105 /-- The fibers of `p` over `D` are `q`-constant. -/ def FiberConstant (D... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** **Step 1. `unfold Knows`.** Replace `Knows D Q q` by its definition, `FactorsOn D (pQ D Q) q`. **Step 2. `rw [factors_iff_fiberConstant]`.** Replace factoring by fiber-constancy, by the sealed theorem above. The... |
-| **3. Result** | `0:07–0:11` | **Established:** It shows that knowing, as the trees define it, is a pairwise condition on the carrier: the claim never separates what the family merges. It shows that the definition is stable under... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `∃ g : Nat → Nat, …` | "there is a way to read `q` off the... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 00 (SigEq) and Unit 01 (pQ, pQ_exact, pick). |
+| **2. Move** | `0:03–0:07` | **Mechanism:** **Step 1. unfold Knows.** Replace Knows D Q q by its definition, FactorsOn D (pQ D Q) q. **Step 2. rw [factors_iff_fiberConstant].** Replace factoring by fiber-constancy, by the sealed theorem above. |
+| **3. Result** | `0:07–0:11` | **Established:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -41,27 +43,27 @@
 **Challenge:** Before reading the proof of `I02`, ask: does `Unit 02. Knowing a claim is factoring through the representative` follow from the mark ⟨⟩ alone, or does it depend on the admitted representation and hypotheses listed below?
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived`):** A family knows a claim exactly when data the family cannot tell apart always get the same value from the claim: `Knows D Q q ↔ ∀ x ∈ D, ∀ y ∈ D, SigEq Q x y → q x = q y`. — Status: **derived**. In Genesis, every derived step holds relative to the explicitly admitted definitions and carries zero authority over the physical universe.
+> **Answer guide:** Check the complete claim and classification below. A definition is an admission; a theorem depends on its stated hypotheses.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 00 (`SigEq`) and Unit 01 (`pQ`, `pQ_exact`, `pick`). ### 1. Factoring ```lean -- Lean (Genesis), lean4/Derivation/Compression.lean lines 99–105 /-- The fibers of `p` over `D` are `q`-constant. -/ def FiberConstant (D... |
-| **2. The Move (`15–30s`)** | **Step 1. `unfold Knows`.** Replace `Knows D Q q` by its definition, `FactorsOn D (pQ D Q) q`. **Step 2. `rw [factors_iff_fiberConstant]`.** Replace factoring by fiber-constancy, by the sealed theorem above. The... |
-| **3. What Holds (`30–45s`)** | It shows that knowing, as the trees define it, is a pairwise condition on the carrier: the claim never separates what the family merges. It shows that the definition is stable under... |
-| **4. Where It Stops (`45–60s`)** | **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `∃ g : Nat → Nat, …` | "there is a way to read `q` off the... |
+| **1. The Question (`0–15s`)** | Unit 00 (SigEq) and Unit 01 (pQ, pQ_exact, pick). |
+| **2. The Move (`15–30s`)** | **Step 1. unfold Knows.** Replace Knows D Q q by its definition, FactorsOn D (pQ D Q) q. **Step 2. rw [factors_iff_fiberConstant].** Replace factoring by fiber-constancy, by the sealed theorem above. |
+| **3. What Holds (`30–45s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(I02)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(I02)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** It shows that knowing, as the trees define it, is a pairwise condition on the carrier: the claim never separates what the family merges. It shows that the definition is stable under...
-2. **What it does not support:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `∃ g : Nat → Nat, …` | "there is a way to read `q` off the...
-3. **Narrowest defensible claim:** A family knows a claim exactly when data the family cannot tell apart always get the same value from the claim: `Knows D Q q ↔ ∀ x ∈ D, ∀ y ∈ D, SigEq Q x y → q x = q y`. (Status: `derived`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Inst 03 ▶](textbook_i03_information_counts_classes) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** Read the complete statement below for its definitions, hypotheses, and scope.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Inst 03 ▶](textbook_i03_information_counts_classes) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 
@@ -114,6 +116,18 @@ Unit 08 is about truth and Unit 09 about asserting.
 ## What you need first
 
 Unit 00 (`SigEq`) and Unit 01 (`pQ`, `pQ_exact`, `pick`).
+
+## A three-item example before the formula
+
+Suppose a presentation p reports [0, 0, 1] on data [0, 1, 2]. It gives
+the same label to data 0 and 1, so a lookup using p cannot tell them apart.
+
+- A claim q = [7, 7, 9] is recoverable: label 0 means answer 7, and label 1 means answer 9.
+- A claim q = [7, 8, 9] is not recoverable: label 0 would have to mean both 7 and 8.
+
+“Factors through” names this recoverability condition. “Knows” applies
+the condition to the family's combined presentation. It does not assert
+that the claim is true.
 
 ### 1. Factoring
 

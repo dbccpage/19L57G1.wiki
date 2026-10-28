@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`I05`) — Read This First
-> **Core Claim:** Re-indexing one member's data by a permutation can destroy what a family knows, while applying one invertible renaming simultaneously to the carrier, every member, and the claim leaves knowledge unchanged. More generally, reading an observer or a family through a correspondence `f` transports sharpness along `f` without restriction, and forces `f` to be constant only on the fibers of the observed presentation—so injectivity (`Faithful`) is required exactly when the observed presentation is the identity.
+> **Core idea:** Re-indexing one member's data by a permutation can destroy what a family knows, while applying one invertible renaming simultaneously to the carrier, every member, and the claim leaves knowledge unchanged.
 >
-> - **Evidence Status:** `derived`
-> - **Formal Anchor:** `Inst.correspondence_matters`,
-> - **15-Second Takeaway:** It shows that the alignment of data across members of a family is an explicit admission: permuting a single member (`swap01`) destroys the exceeding witness of Unit 04, while permuting the carrier...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** Re-indexing one member's data by a permutation can destroy what a family knows, while applying one invertible renaming simultaneously to the carrier, every member, and the claim leaves knowledge unchanged.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Part 2 · Act XI · Actors, Institutions, Synergy & Policy (Institutions 00–11) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act10_institutions_synergy_policy.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act10_institutions_synergy_policy.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 00 (`SigEq`, `FiberConstant`, `FiberIdentityOn`), Unit 01 (`pQ`, `pQ_exact`), Unit 02 (`Knows`, `knows_iff_determined`), and Unit 04 (`p1`, `p2`, `q3`). From the sealed Genesis spine (`lean4/Derivation/Represented.lean`), an `Evaluator` is a list of views... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** **Step 1. `correspondence_matters` by `decide`.** On `[0, 1, 2]`, `p1` is `(0, 1, 0)` and `fun x => p2 (swap01 x)` is `(1, 0, 1)`. Both send `0` and `2` to the... |
-| **3. Result** | `0:07–0:11` | **Established:** It shows that the alignment of data across members of a family is an explicit admission: permuting a single member (`swap01`) destroys the exceeding witness of Unit 04, while permuting the carrier... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `decide` | `correspondence_matters`, `constant_not_faithful`, `empty_actor_not_faithful` | kernel evaluation of closed decidable statements on `[0, 1, 2]` and... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 00 (SigEq, FiberConstant, FiberIdentityOn), Unit 01 (pQ, pQ_exact), Unit 02 (Knows, knows_iff_determined), and Unit 04 (p1, p2, q3). |
+| **2. Move** | `0:03–0:07` | **Mechanism:** **Step 1. correspondence_matters by decide.** On [0, 1, 2], p1 is (0, 1, 0) and fun x => p2 (swap01 x) is (1, 0, 1). |
+| **3. Result** | `0:07–0:11` | **Established:** Re-indexing one member's data by a permutation can destroy what a family knows, while applying one invertible renaming simultaneously to the carrier, every member, and the claim leaves knowledge unchanged. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -41,27 +43,27 @@
 **Challenge:** Before reading the proof of `I05`, ask: does `Unit 05. The shared carrier is an admission` follow from the mark ⟨⟩ alone, or does it depend on the admitted representation and hypotheses listed below?
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived`):** Re-indexing one member's data by a permutation can destroy what a family knows, while applying one invertible renaming simultaneously to the carrier, every member, and the claim leaves knowledge unchanged. More generally, reading an observer or a family through a correspondence `f` transports sharpness along `f` without restriction, and forces `f` to be constant only on the fibers of the observed presentation—so injectivity (`Faithful`) is required exactly when the observed presentation is the identity. — Status: **derived**. In Genesis, every derived step holds relative to the explicitly admitted definitions and carries zero authority over the physical universe.
+> **Answer guide:** Check the complete claim and classification below. A definition is an admission; a theorem depends on its stated hypotheses.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 00 (`SigEq`, `FiberConstant`, `FiberIdentityOn`), Unit 01 (`pQ`, `pQ_exact`), Unit 02 (`Knows`, `knows_iff_determined`), and Unit 04 (`p1`, `p2`, `q3`). From the sealed Genesis spine (`lean4/Derivation/Represented.lean`), an `Evaluator` is a list of views... |
-| **2. The Move (`15–30s`)** | **Step 1. `correspondence_matters` by `decide`.** On `[0, 1, 2]`, `p1` is `(0, 1, 0)` and `fun x => p2 (swap01 x)` is `(1, 0, 1)`. Both send `0` and `2` to the... |
-| **3. What Holds (`30–45s`)** | It shows that the alignment of data across members of a family is an explicit admission: permuting a single member (`swap01`) destroys the exceeding witness of Unit 04, while permuting the carrier... |
-| **4. Where It Stops (`45–60s`)** | **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `decide` | `correspondence_matters`, `constant_not_faithful`, `empty_actor_not_faithful` | kernel evaluation of closed decidable statements on `[0, 1, 2]` and... |
+| **1. The Question (`0–15s`)** | Unit 00 (SigEq, FiberConstant, FiberIdentityOn), Unit 01 (pQ, pQ_exact), Unit 02 (Knows, knows_iff_determined), and Unit 04 (p1, p2, q3). |
+| **2. The Move (`15–30s`)** | **Step 1. correspondence_matters by decide.** On [0, 1, 2], p1 is (0, 1, 0) and fun x => p2 (swap01 x) is (1, 0, 1). |
+| **3. What Holds (`30–45s`)** | Re-indexing one member's data by a permutation can destroy what a family knows, while applying one invertible renaming simultaneously to the carrier, every member, and the claim leaves knowledge unchanged. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(I05)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(I05)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** It shows that the alignment of data across members of a family is an explicit admission: permuting a single member (`swap01`) destroys the exceeding witness of Unit 04, while permuting the carrier...
-2. **What it does not support:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `decide` | `correspondence_matters`, `constant_not_faithful`, `empty_actor_not_faithful` | kernel evaluation of closed decidable statements on `[0, 1, 2]` and...
-3. **Narrowest defensible claim:** Re-indexing one member's data by a permutation can destroy what a family knows, while applying one invertible renaming simultaneously to the carrier, every member, and the claim leaves knowledge unchanged. More generally, reading an observer or a family through a correspondence `f` transports sharpness along `f` without restriction, and forces `f` to be constant only on the fibers of the observed presentation—so injectivity (`Faithful`) is required exactly when the observed presentation is the identity. (Status: `derived`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Inst 06 ▶](textbook_i06_degradation_and_loss) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** Re-indexing one member's data by a permutation can destroy what a family knows, while applying one invertible renaming simultaneously to the carrier, every member, and the claim leaves knowledge unchanged.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Inst 06 ▶](textbook_i06_degradation_and_loss) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

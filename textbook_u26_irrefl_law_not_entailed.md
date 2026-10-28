@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U26`) — Read This First
-> **Core Claim:** Take any relation `r` on any carrier with a point `a`. There is a relation `r'` that asserts everything `r` asserts and also asserts `a` against itself. So `r'` extends the facts of `r` and is not irreflexive. Hence no set of asserted facts, however many and however irreflexive as facts, entails irreflexivity as a *law*: the law is a declaration, never a consequence. **Status:** derived. **Lean:** `Bridge.irrefl_law_not_entailed` (`lean4/Derivation/Bridge.lean` lines 227-236). **Axioms:** none. **Depends on:** `Irrefl` (Unit 24), the distinction between a law protected and a fact asserted (Unit 25).
+> **Core idea:** Take any relation r on any carrier with a point a. There is a relation r' that asserts everything r asserts and also asserts a against itself.
 >
-> - **Evidence Status:** `derived`
-> - **Formal Anchor:** `Bridge.irrefl_law_not_entailed` (`lean4/Derivation/Bridge.lean` lines
-> - **15-Second Takeaway:** - Every relation on a pointed carrier has a non-irreflexive extension (Genesis, derived). - Hence no fact set entails the law on its extensions (book, as a negated existence on `Bool`). -...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** Take any relation r on any carrier with a point a. There is a relation r' that asserts everything r asserts and also asserts a against itself.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act III · Witnessed Separation, Minimality & Irreflexivity (Units 17–26) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act02_separation_and_minimality.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act02_separation_and_minimality.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Units 24 and 25 did real work with irreflexivity: it turned a witness into a distinction and a merge into an obstruction. Could the law itself be *earned*? If a structure's asserted... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** A ledger has never recorded a thing as differing from itself. Does that make "nothing differs from itself" a rule of the ledger? No. The next entry can be a self-difference, and... |
-| **3. Result** | `0:07–0:11` | **Established:** - Every relation on a pointed carrier has a non-irreflexive extension (Genesis, derived). - Hence no fact set entails the law on its extensions (book, as a negated existence on `Bool`). -... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - That the law should not be adopted. The theorem says it cannot be derived from facts; Units 24 and 25 say what it buys once adopted. The decision is the metatheory's... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Units 24 and 25 did real work with irreflexivity: it turned a witness into a distinction and a merge into an obstruction. Could the law itself be *earned*? |
+| **2. Move** | `0:03–0:07` | **Mechanism:** A ledger has never recorded a thing as differing from itself. Does that make "nothing differs from itself" a rule of the ledger? No. |
+| **3. Result** | `0:07–0:11` | **Established:** Take any relation r on any carrier with a point a. There is a relation r' that asserts everything r asserts and also asserts a against itself. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** Why does the theorem need the point `a`? State what happens on the empty carrier, and whether the claim "the law is not entailed" survives there.
+**Challenge:** Why does the theorem need the point a? State what happens on the empty carrier, and whether the claim "the law is not entailed" survives there.
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived`):** On the empty carrier every relation is irreflexive, vacuously: `∀ x, ¬ r x x` has nothing to check. So every extension of any relation is irreflexive, and the law *is* entailed, trivially. The theorem's hypothesis `(a : α)` excludes exactly this case. The claim survives in the...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Units 24 and 25 did real work with irreflexivity: it turned a witness into a distinction and a merge into an obstruction. Could the law itself be *earned*? If a structure's asserted... |
-| **2. The Move (`15–30s`)** | A ledger has never recorded a thing as differing from itself. Does that make "nothing differs from itself" a rule of the ledger? No. The next entry can be a self-difference, and... |
-| **3. What Holds (`30–45s`)** | - Every relation on a pointed carrier has a non-irreflexive extension (Genesis, derived). - Hence no fact set entails the law on its extensions (book, as a negated existence on `Bool`). -... |
-| **4. Where It Stops (`45–60s`)** | - That the law should not be adopted. The theorem says it cannot be derived from facts; Units 24 and 25 say what it buys once adopted. The decision is the metatheory's... |
+| **1. The Question (`0–15s`)** | Units 24 and 25 did real work with irreflexivity: it turned a witness into a distinction and a merge into an obstruction. Could the law itself be *earned*? |
+| **2. The Move (`15–30s`)** | A ledger has never recorded a thing as differing from itself. Does that make "nothing differs from itself" a rule of the ledger? No. |
+| **3. What Holds (`30–45s`)** | Take any relation r on any carrier with a point a. There is a relation r' that asserts everything r asserts and also asserts a against itself. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U26)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U26)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - Every relation on a pointed carrier has a non-irreflexive extension (Genesis, derived). - Hence no fact set entails the law on its extensions (book, as a negated existence on `Bool`). -...
-2. **What it does not support:** - That the law should not be adopted. The theorem says it cannot be derived from facts; Units 24 and 25 say what it buys once adopted. The decision is the metatheory's...
-3. **Narrowest defensible claim:** Take any relation `r` on any carrier with a point `a`. There is a relation `r'` that asserts everything `r` asserts and also asserts `a` against itself. So `r'` extends the facts of `r` and is not irreflexive. Hence no set of asserted facts, however many and however irreflexive as facts, entails irreflexivity as a *law*: the law is a declaration, never a consequence. **Status:** derived. **Lean:** `Bridge.irrefl_law_not_entailed` (`lean4/Derivation/Bridge.lean` lines 227-236). **Axioms:** none. **Depends on:** `Irrefl` (Unit 24), the distinction between a law protected and a fact asserted (Unit 25). (Status: `derived`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 27 ▶](textbook_u27_abstraction_barrier) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** Take any relation r on any carrier with a point a. There is a relation r' that asserts everything r asserts and also asserts a against itself.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 27 ▶](textbook_u27_abstraction_barrier) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

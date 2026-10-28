@@ -2,6 +2,46 @@
 
 These are repository-local meanings, not automatic identifications with similarly named objects elsewhere. Read a term with its carrier and classification.
 
+## Start with four terms
+
+An **admission** adds something to the system's record under its declared
+rules. A **datum** is one admitted item. Its **index** is its position in
+that record. A **form** specifies a kind of statement and how many items
+it takes. That number is its **arity**: a unary form takes one item, and a
+binary form takes two.
+
+An **instance** fills the form's slots with admitted data. If the form is
+“marked,” then “datum 0 is marked” is an instance. Admitting a form does
+not automatically admit any instance of it.
+
+## Follow one observation
+
+1. Leave a slot empty: “___ is marked.” This is a **context**.
+2. Plug in datum 0 and check whether the resulting instance is derivable.
+3. Repeat with datum 1. If the answers differ, the context is a **separation witness**.
+
+A datum's **profile** collects all contexts that succeed for it. Equal
+profiles mean **observational collapse** at that stage. The two datum
+indices can still be distinct.
+
+## Terms used in later lessons
+
+A **carrier** is the declared collection of items under discussion. A
+**presentation** assigns a label to each item. A **fiber** groups items
+with the same label. A **quotient** treats the members of each declared
+equivalence class as one class; always check which equivalence relation
+the lesson uses.
+
+A claim **factors through** a presentation when its answer can be
+recovered from that presentation's label alone. For labels `[0, 0, 1]`,
+answers `[7, 7, 9]` are recoverable. Answers `[7, 8, 9]` are not: label 0
+would need two answers. See [the factoring lesson](textbook_i02_knowing_is_factoring).
+
+## Compact reference
+
+Use this table after the examples above. The quotient row concerns search
+branches; other lessons use observation or signature equivalences.
+
 | Term | Working meaning | Important boundary |
 | --- | --- | --- |
 | Opaque seed | Supplied presentation used as a read-only derivational input | Its glyphs do not themselves specify a preferred internal interpretation |

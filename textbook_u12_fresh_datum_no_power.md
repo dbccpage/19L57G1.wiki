@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U12`) — Read This First
-> **Core Claim:** Admitting a fresh datum is a real change of state, and yet the pair that was collapsed before is collapsed after. More generally, in any regime whose instances stay inside its data, admitting a fresh datum leaves the collapse status of every existing pair exactly as it was, in both directions. **Status:** derived (the first claim is the paper's
+> **Core idea:** Admitting a fresh datum is a real change of state, and yet the pair that was collapsed before is collapsed after.
 >
-> - **Evidence Status:** `derived (the first claim is the paper's`
-> - **Formal Anchor:** `Derivation.admission_without_expressive_increase`
-> - **15-Second Takeaway:** - Admitting a datum to `R2L` changes the state and leaves `(0, 1)` collapsed (Genesis, derived; the paper's **[counterexample]**). - In any regime whose instance arguments lie below its data count, a...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** Admitting a fresh datum is a real change of state, and yet the pair that was collapsed before is collapsed after.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act II · Token Erasure & Observational Collapse (Units 05–16) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act01_tokens_erasure_collapse.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act01_tokens_erasure_collapse.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** After Challenge 2 the system holds two data it cannot tell apart (Unit 10). Would one more datum help? A newcomer might think that each new inscription enlarges what the system can... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Two words in the notebook, no sentences about either. Add a third word. Nothing has been said about it, and nothing said about the first two has changed, so they remain as... |
-| **3. Result** | `0:07–0:11` | **Established:** - Admitting a datum to `R2L` changes the state and leaves `(0, 1)` collapsed (Genesis, derived; the paper's **[counterexample]**). - In any regime whose instance arguments lie below its data count, a... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - That the number of observational classes stays 1. The paper's sentence says so, and it is true (the book's `new_pairs_collapsed` with Unit 10), but the Lean theorem states `collapsed s 0... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** After Challenge 2 the system holds two data it cannot tell apart (Unit 10). Would one more datum help? |
+| **2. Move** | `0:03–0:07` | **Mechanism:** Two words in the notebook, no sentences about either. Add a third word. |
+| **3. Result** | `0:07–0:11` | **Established:** Admitting a fresh datum is a real change of state, and yet the pair that was collapsed before is collapsed after. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** Take the regime `⟨2, [1], [(0, [1])], [], []⟩` (two data, one unary form, the instance "datum 1 is marked"; this is `U1` without its demand). Datum 0 and datum 1 are separable (Unit 09). Admit a fresh datum. Is `(0, 1)`...
+**Challenge:** Take the regime ⟨2, [1], [(0, [1])], [], []⟩ (two data, one unary form, the instance "datum 1 is marked"; this is U1 without its demand). Datum 0 and datum 1 are separable (Unit 09). Admit a fresh datum.
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived (the first claim is the paper's`):** `(0, 1)` stays separable: R1 gives `collapsed r' 0 1 ↔ collapsed r 0 1`, so `¬ collapsed r' 0 1` follows from `¬ collapsed r 0 1` (`separable_not_collapsed` with Unit 09's witness `⟨0, [none]⟩`). The hypothesis `hwf` holds because the only instance's argument `1 < 2`. Datum...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | After Challenge 2 the system holds two data it cannot tell apart (Unit 10). Would one more datum help? A newcomer might think that each new inscription enlarges what the system can... |
-| **2. The Move (`15–30s`)** | Two words in the notebook, no sentences about either. Add a third word. Nothing has been said about it, and nothing said about the first two has changed, so they remain as... |
-| **3. What Holds (`30–45s`)** | - Admitting a datum to `R2L` changes the state and leaves `(0, 1)` collapsed (Genesis, derived; the paper's **[counterexample]**). - In any regime whose instance arguments lie below its data count, a... |
-| **4. Where It Stops (`45–60s`)** | - That the number of observational classes stays 1. The paper's sentence says so, and it is true (the book's `new_pairs_collapsed` with Unit 10), but the Lean theorem states `collapsed s 0... |
+| **1. The Question (`0–15s`)** | After Challenge 2 the system holds two data it cannot tell apart (Unit 10). Would one more datum help? |
+| **2. The Move (`15–30s`)** | Two words in the notebook, no sentences about either. Add a third word. |
+| **3. What Holds (`30–45s`)** | Admitting a fresh datum is a real change of state, and yet the pair that was collapsed before is collapsed after. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U12)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived (the first claim is "]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U12)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - Admitting a datum to `R2L` changes the state and leaves `(0, 1)` collapsed (Genesis, derived; the paper's **[counterexample]**). - In any regime whose instance arguments lie below its data count, a...
-2. **What it does not support:** - That the number of observational classes stays 1. The paper's sentence says so, and it is true (the book's `new_pairs_collapsed` with Unit 10), but the Lean theorem states `collapsed s 0...
-3. **Narrowest defensible claim:** Admitting a fresh datum is a real change of state, and yet the pair that was collapsed before is collapsed after. More generally, in any regime whose instances stay inside its data, admitting a fresh datum leaves the collapse status of every existing pair exactly as it was, in both directions. **Status:** derived (the first claim is the paper's (Status: `derived (the first claim is the paper's`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 13 ▶](textbook_u13_second_token_required) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** Admitting a fresh datum is a real change of state, and yet the pair that was collapsed before is collapsed after.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 13 ▶](textbook_u13_second_token_required) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

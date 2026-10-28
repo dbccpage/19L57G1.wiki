@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`I15`) — Read This First
-> **Core Claim:** A transcript `T` fixes the partition on `D` (`Fixes D T`) when every two actors consistent with `T` have the same partition on `D`. Any evaluator `E` that is sharp for all actors consistent with `T` forces `Fixes D T` (`acquires_implies_fixes`), while the empty transcript on `[0, 1]` does not fix the partition (`empty_transcript_fixes_nothing`). For a fixed two-actor family `{fun z => z, merge 0 1}` on `List.range 2`, one probe on `(0, 1)` and the two-case rule `admit01` acquire both actors (`complete_evaluator_for_two`). When an actor is promised to have *exactly* `N` classes (`classCount D [p] = N`), the proposed formula `N(N - 1)/2 + (n - N)(N - 1)` (`TT-43o (ii)`) gives `1` at `n = N = 2` (`proposal_count_two`), whereas `0` probes suffice because the one-view evaluator `[[0]]` is already sharp for every two-class actor on `[0, 1]` (`exact_promise_zero_probes_two`).
+> **Core idea:** A transcript T fixes the partition on D (Fixes D T) when every two actors consistent with T have the same partition on D.
 >
-> - **Evidence Status:** `derived (`acquires_implies_fixes`, `complete_evaluator_for_two`),`
-> - **Formal Anchor:** `Acquisition.probe01`, `Acquisition.admit01`,
-> - **15-Second Takeaway:** It shows that `acquires_implies_fixes` holds on every carrier `D`, that the empty transcript fails `Fixes [0, 1] []`, and that `1` probe acquires the two-actor family `{id, merge 0 1}` on `List.range...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** A transcript T fixes the partition on D (Fixes D T) when every two actors consistent with T have the same partition on D.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Part 2 · Act XII · Discovery Tax n(n-1)/2, Uncollapse & Verdict Boundary (Institutions 12+) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act11_probing_uncollapse_verdict.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act11_probing_uncollapse_verdict.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 03 (`classCount`, `dedupL`, `memB`), Unit 12 (`Transcript`, `Protocol`, `run`, `Consistent`), Unit 13 (`merge`), and Unit 14 (`Sharp`, `sharp_fixes_partition`). ### 1. The two-actor family on `List.range 2` ```lean -- Lean (research), research/actor_institution/lean/ResearchActorInstitution/Acquisition.lean... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** **Step 1. `acquires_implies_fixes` and `empty_transcript_fixes_nothing`.** Suppose `E` is sharp for every `p` consistent with `T`. For any two consistent actors `p, p'` and any `x, y ∈ D`, both `p x =... |
-| **3. Result** | `0:07–0:11` | **Established:** It shows that `acquires_implies_fixes` holds on every carrier `D`, that the empty transcript fails `Fixes [0, 1] []`, and that `1` probe acquires the two-actor family `{id, merge 0 1}` on `List.range... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `decide` | `complete_evaluator_for_two`, `probe01_transcripts`, `empty_transcript_fixes_nothing`, `exact_promise_zero_probes_two`, `proposal_count_two` | kernel evaluation on `[0, 1]` | | `Nat.decEq` |... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 03 (classCount, dedupL, memB), Unit 12 (Transcript, Protocol, run, Consistent), Unit 13 (merge), and Unit 14 (Sharp, sharp_fixes_partition). ### 1. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** **Step 1. acquires_implies_fixes and empty_transcript_fixes_nothing.** Suppose E is sharp for every p consistent with T. |
+| **3. Result** | `0:07–0:11` | **Established:** A transcript T fixes the partition on D (Fixes D T) when every two actors consistent with T have the same partition on D. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -41,27 +43,27 @@
 **Challenge:** Before reading the proof of `I15`, ask: does `Unit 15. Fixing a partition, and the promised-count refutation` follow from the mark ⟨⟩ alone, or does it depend on the admitted representation and hypotheses listed below?
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived (`acquires_implies_fixes`, `complete_evaluator_for_two`),`):** A transcript `T` fixes the partition on `D` (`Fixes D T`) when every two actors consistent with `T` have the same partition on `D`. Any evaluator `E` that is sharp for all actors consistent with `T` forces `Fixes D T` (`acquires_implies_fixes`), while the empty transcript on `[0, 1]` does not fix the partition (`empty_transcript_fixes_nothing`). For a fixed two-actor family `{fun z => z, merge 0 1}` on `List.range 2`, one probe on `(0, 1)` and the two-case rule `admit01` acquire both actors (`complete_evaluator_for_two`). When an actor is promised to have *exactly* `N` classes (`classCount D [p] = N`), the proposed formula `N(N - 1)/2 + (n - N)(N - 1)` (`TT-43o (ii)`) gives `1` at `n = N = 2` (`proposal_count_two`), whereas `0` probes suffice because the one-view evaluator `[[0]]` is already sharp for every two-class actor on `[0, 1]` (`exact_promise_zero_probes_two`). — Status: **derived (`acquires_implies_fixes`, `complete_evaluator_for_two`),**. In Genesis, every derived step holds relative to the explicitly admitted definitions and carries zero authority over the physical universe.
+> **Answer guide:** Check the complete claim and classification below. A definition is an admission; a theorem depends on its stated hypotheses.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 03 (`classCount`, `dedupL`, `memB`), Unit 12 (`Transcript`, `Protocol`, `run`, `Consistent`), Unit 13 (`merge`), and Unit 14 (`Sharp`, `sharp_fixes_partition`). ### 1. The two-actor family on `List.range 2` ```lean -- Lean (research), research/actor_institution/lean/ResearchActorInstitution/Acquisition.lean... |
-| **2. The Move (`15–30s`)** | **Step 1. `acquires_implies_fixes` and `empty_transcript_fixes_nothing`.** Suppose `E` is sharp for every `p` consistent with `T`. For any two consistent actors `p, p'` and any `x, y ∈ D`, both `p x =... |
-| **3. What Holds (`30–45s`)** | It shows that `acquires_implies_fixes` holds on every carrier `D`, that the empty transcript fails `Fixes [0, 1] []`, and that `1` probe acquires the two-actor family `{id, merge 0 1}` on `List.range... |
-| **4. Where It Stops (`45–60s`)** | **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `decide` | `complete_evaluator_for_two`, `probe01_transcripts`, `empty_transcript_fixes_nothing`, `exact_promise_zero_probes_two`, `proposal_count_two` | kernel evaluation on `[0, 1]` | | `Nat.decEq` |... |
+| **1. The Question (`0–15s`)** | Unit 03 (classCount, dedupL, memB), Unit 12 (Transcript, Protocol, run, Consistent), Unit 13 (merge), and Unit 14 (Sharp, sharp_fixes_partition). ### 1. |
+| **2. The Move (`15–30s`)** | **Step 1. acquires_implies_fixes and empty_transcript_fixes_nothing.** Suppose E is sharp for every p consistent with T. |
+| **3. What Holds (`30–45s`)** | A transcript T fixes the partition on D (Fixes D T) when every two actors consistent with T have the same partition on D. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(I15)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived (`acquires_implies_f"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(I15)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** It shows that `acquires_implies_fixes` holds on every carrier `D`, that the empty transcript fails `Fixes [0, 1] []`, and that `1` probe acquires the two-actor family `{id, merge 0 1}` on `List.range...
-2. **What it does not support:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `decide` | `complete_evaluator_for_two`, `probe01_transcripts`, `empty_transcript_fixes_nothing`, `exact_promise_zero_probes_two`, `proposal_count_two` | kernel evaluation on `[0, 1]` | | `Nat.decEq` |...
-3. **Narrowest defensible claim:** A transcript `T` fixes the partition on `D` (`Fixes D T`) when every two actors consistent with `T` have the same partition on `D`. Any evaluator `E` that is sharp for all actors consistent with `T` forces `Fixes D T` (`acquires_implies_fixes`), while the empty transcript on `[0, 1]` does not fix the partition (`empty_transcript_fixes_nothing`). For a fixed two-actor family `{fun z => z, merge 0 1}` on `List.range 2`, one probe on `(0, 1)` and the two-case rule `admit01` acquire both actors (`complete_evaluator_for_two`). When an actor is promised to have *exactly* `N` classes (`classCount D [p] = N`), the proposed formula `N(N - 1)/2 + (n - N)(N - 1)` (`TT-43o (ii)`) gives `1` at `n = N = 2` (`proposal_count_two`), whereas `0` probes suffice because the one-view evaluator `[[0]]` is already sharp for every two-class actor on `[0, 1]` (`exact_promise_zero_probes_two`). (Status: `derived (`acquires_implies_fixes`, `complete_evaluator_for_two`),`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Inst 16 ▶](textbook_i16_uncollapse_and_recollapse) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** A transcript T fixes the partition on D (Fixes D T) when every two actors consistent with T have the same partition on D.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Inst 16 ▶](textbook_i16_uncollapse_and_recollapse) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

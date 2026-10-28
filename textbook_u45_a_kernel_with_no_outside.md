@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U45`) — Read This First
-> **Core Claim:** `Represented` answers an external challenge of 2026-08-12 with one small kernel. A `World` holds admitted tokens, view columns, recorded requirements, recorded refusals, a budget, an augmentation license and an inert `notes` field; eight kinds of `Event` carry their own content; a guarded `step` takes the world and the event and nothing else; `replay` folds a history. Relative to this fixed constitution (grammar, separation law, response menu, guards, history producer), the step factors through the represented support (`support_determines`), is invariant under replay-equivalence (`equiv_step`, `equiv_replay`, `equiv_repairFamily`), keeps all tied repairs (`repairFamily_retains_ties`), and an accepted repair or augmentation is sound (`step_mark_sound`, `satB_aug`, `aug_increases`). On a well-formed world every violation has a non-empty repair family or is a certified obstruction whose canonical one-column augmentation is accepted and discharges it (`represented_progress`); budget and license gate the application (`progress_needs_budget`, `progress_needs_license`); violations arise only from `require` (`violation_only_from_require`, `quiescent_stable`); a supplied stream gives a prefix-compatible unbounded run (`productive_run`); a refusal needs the certificate (`refusal_needs_certificate`). Certification by a panel of represented evaluators is exactly joint separation by the panel's own columns (`cert_scope`) and is not correspondence (`cert_not_correspondence`, `cert_panel_relative`). Eight countermodels fail exactly one theorem
+> **Core idea:** In the declared represented kernel, operational results depend on the stored support and supplied events. The notes field is inert; progress also depends on the stated guards and well-formedness conditions.
 >
-> - **Evidence Status:** `derived`
-> - **Formal Anchor:** see unit
-> - **15-Second Takeaway:** - Relative to the declared constitution: the step factors through the support; replay-equivalent worlds stay equivalent under every history and have membership-equal repair families; ties are kept (Genesis). - Accepted repairs discharge...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** In the declared represented kernel, operational results depend on the stored support and supplied events. The notes field is inert; progress also depends on the stated guards and well-formedness conditions.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act VI · Represented Kernel, Rule 1 & Every-Stage Horizon (Units 44–50) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act05_represented_kernel_horizon.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act05_represented_kernel_horizon.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Earlier units let an evaluator, a tie-break or a "next fresh name" sit in the metatheory. If every input that can change a transition must be written into the state or the... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Picture a ledger. Tokens are entered in order and never removed. Each column is a yes/no question about positions. A requirement says "these two positions must get different answers from some column". |
-| **3. Result** | `0:07–0:11` | **Established:** - Relative to the declared constitution: the step factors through the support; replay-equivalent worlds stay equivalent under every history and have membership-equal repair families; ties are kept (Genesis). - Accepted repairs discharge... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - That the constitution derives itself, or that the kernel is unique or canonical among kernels satisfying the eight targets. - Any bound on how often `setBudget` refills the budget: the gate... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Earlier units let an evaluator, a tie-break or a "next fresh name" sit in the metatheory. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** Separate the state from the event. The state records what is present; an event requests one specified operation. The step function checks the guards and returns the next state. |
+| **3. Result** | `0:07–0:11` | **Established:** In the declared represented kernel, operational results depend on the stored support and supplied events. The notes field is inert; progress also depends on the stated guards and well-formedness conditions. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** Take the story world after `addView [1]` (data `[10, 20, 30]`, views `[[0], [1]]`, three satisfied requirements, budget 7). Admit a fourth token and require `(2, 3)`. List the response menu, decide the repair family of `(2, 3)`, and say which branch...
+**Challenge:** Take the story world after addView [1] (data [10, 20, 30], views [[0], [1]], three satisfied requirements, budget 7). Admit a fourth token and require (2, 3).
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived`):** After `admitTok 40` the data is `[10, 20, 30, 40]`; `require 2 3` passes `reqOkB` (distinct, in bounds, new), so the world has four recorded pairs, three satisfied and `(2, 3)` violated. The menu is every (view, position) pair: `([0], p)` and `([1], p)` for `p = 0..3`...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Earlier units let an evaluator, a tie-break or a "next fresh name" sit in the metatheory. If every input that can change a transition must be written into the state or the... |
-| **2. The Move (`15–30s`)** | Picture a ledger. Tokens are entered in order and never removed. Each column is a yes/no question about positions. A requirement says "these two positions must get different answers from some column". |
-| **3. What Holds (`30–45s`)** | - Relative to the declared constitution: the step factors through the support; replay-equivalent worlds stay equivalent under every history and have membership-equal repair families; ties are kept (Genesis). - Accepted repairs discharge... |
-| **4. Where It Stops (`45–60s`)** | - That the constitution derives itself, or that the kernel is unique or canonical among kernels satisfying the eight targets. - Any bound on how often `setBudget` refills the budget: the gate... |
+| **1. The Question (`0–15s`)** | Earlier units let an evaluator, a tie-break or a "next fresh name" sit in the metatheory. |
+| **2. The Move (`15–30s`)** | Separate the state from the event. The state records what is present; an event requests one specified operation. The step function checks the guards and returns the next state. |
+| **3. What Holds (`30–45s`)** | In the declared represented kernel, operational results depend on the stored support and supplied events. The notes field is inert; progress also depends on the stated guards and well-formedness conditions. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U45)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U45)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - Relative to the declared constitution: the step factors through the support; replay-equivalent worlds stay equivalent under every history and have membership-equal repair families; ties are kept (Genesis). - Accepted repairs discharge...
-2. **What it does not support:** - That the constitution derives itself, or that the kernel is unique or canonical among kernels satisfying the eight targets. - Any bound on how often `setBudget` refills the budget: the gate...
-3. **Narrowest defensible claim:** `Represented` answers an external challenge of 2026-08-12 with one small kernel. A `World` holds admitted tokens, view columns, recorded requirements, recorded refusals, a budget, an augmentation license and an inert `notes` field; eight kinds of `Event` carry their own content; a guarded `step` takes the world and the event and nothing else; `replay` folds a history. Relative to this fixed constitution (grammar, separation law, response menu, guards, history producer), the step factors through the represented support (`support_determines`), is invariant under replay-equivalence (`equiv_step`, `equiv_replay`, `equiv_repairFamily`), keeps all tied repairs (`repairFamily_retains_ties`), and an accepted repair or augmentation is sound (`step_mark_sound`, `satB_aug`, `aug_increases`). On a well-formed world every violation has a non-empty repair family or is a certified obstruction whose canonical one-column augmentation is accepted and discharges it (`represented_progress`); budget and license gate the application (`progress_needs_budget`, `progress_needs_license`); violations arise only from `require` (`violation_only_from_require`, `quiescent_stable`); a supplied stream gives a prefix-compatible unbounded run (`productive_run`); a refusal needs the certificate (`refusal_needs_certificate`). Certification by a panel of represented evaluators is exactly joint separation by the panel's own columns (`cert_scope`) and is not correspondence (`cert_not_correspondence`, `cert_panel_relative`). Eight countermodels fail exactly one theorem (Status: `derived`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 46 ▶](textbook_u46_rule_1_in_a_fixed_kernel) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** In the declared represented kernel, operational results depend on the stored support and supplied events. The notes field is inert; progress also depends on the stated guards and well-formedness conditions.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 46 ▶](textbook_u46_rule_1_in_a_fixed_kernel) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 
@@ -97,30 +99,9 @@ flowchart LR
 
 # Unit 45. A kernel with no outside: what must be in the state for progress to be replayable?
 
-**Claim.** `Represented` answers an external challenge of 2026-08-12
-with one small kernel. A `World` holds admitted tokens, view columns,
-recorded requirements, recorded refusals, a budget, an augmentation
-license and an inert `notes` field; eight kinds of `Event` carry their
-own content; a guarded `step` takes the world and the event and nothing
-else; `replay` folds a history. Relative to this fixed constitution
-(grammar, separation law, response menu, guards, history producer),
-the step factors through the represented support
-(`support_determines`), is invariant under replay-equivalence
-(`equiv_step`, `equiv_replay`, `equiv_repairFamily`), keeps all tied
-repairs (`repairFamily_retains_ties`), and an accepted repair or
-augmentation is sound (`step_mark_sound`, `satB_aug`, `aug_increases`).
-On a well-formed world every violation has a non-empty repair family or
-is a certified obstruction whose canonical one-column augmentation is
-accepted and discharges it (`represented_progress`); budget and license
-gate the application (`progress_needs_budget`, `progress_needs_license`);
-violations arise only from `require` (`violation_only_from_require`,
-`quiescent_stable`); a supplied stream gives a prefix-compatible
-unbounded run (`productive_run`); a refusal needs the certificate
-(`refusal_needs_certificate`). Certification by a panel of represented
-evaluators is exactly joint separation by the panel's own columns
-(`cert_scope`) and is not correspondence (`cert_not_correspondence`,
-`cert_panel_relative`). Eight countermodels fail exactly one theorem
-each. **Status:** derived relative to the declared constitution;
+**Claim.** In the declared represented kernel, operational results depend on the stored support and supplied events. The notes field is inert; progress also depends on the stated guards and well-formedness conditions.
+
+**Status:** derived relative to the declared constitution;
 `represented_progress` conditional on `WF`, which is an invariant of
 replay; `step_mark_sound` and `aug_increases` conditional on their
 guards; the productive run is about a supplied stream; the countermodels
@@ -131,6 +112,48 @@ lines 58-1362, core Lean only. **Axioms:** `wf_genesis` and
 17 congruence helpers are not in the report. **Depends on:** nothing in
 Genesis; the discipline of Units 29 and 44 (recorded requirement,
 exhaustive menu, three separate conditions).
+
+## First pass
+
+Separate the state from the event. The state records what is present; an event requests one specified operation.
+
+The step function checks the guards and returns the next state. Replaying the same history reconstructs that sequence. Certification remains relative to the supplied evaluator panel.
+
+## Detailed claim and formal anchors
+
+`Represented` answers an external challenge of 2026-08-12
+with one small kernel.
+
+A `World` holds admitted tokens, view columns,
+recorded requirements, recorded refusals, a budget, an augmentation
+license and an inert `notes` field; eight kinds of `Event` carry their
+own content; a guarded `step` takes the world and the event and nothing
+else; `replay` folds a history.
+
+Relative to this fixed constitution
+(grammar, separation law, response menu, guards, history producer),
+the step factors through the represented support
+(`support_determines`), is invariant under replay-equivalence
+(`equiv_step`, `equiv_replay`, `equiv_repairFamily`), keeps all tied
+repairs (`repairFamily_retains_ties`), and an accepted repair or
+augmentation is sound (`step_mark_sound`, `satB_aug`, `aug_increases`).
+
+On a well-formed world every violation has a non-empty repair family or
+is a certified obstruction whose canonical one-column augmentation is
+accepted and discharges it (`represented_progress`); budget and license
+gate the application (`progress_needs_budget`, `progress_needs_license`);
+violations arise only from `require` (`violation_only_from_require`,
+`quiescent_stable`); a supplied stream gives a prefix-compatible
+unbounded run (`productive_run`); a refusal needs the certificate
+(`refusal_needs_certificate`).
+
+Certification by a panel of represented
+evaluators is exactly joint separation by the panel's own columns
+(`cert_scope`) and is not correspondence (`cert_not_correspondence`,
+`cert_panel_relative`).
+
+Eight countermodels fail exactly one theorem
+each.
 
 ## Question
 

@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U41`) — Read This First
-> **Core Claim:** Unit 40 showed depth-2 observation of the chain repaired one pair and was defeated two steps deeper, at two lengths. This module shows in this model the pattern for every radius. `profileD n i d` is the list of Unit 40's depth-1 profiles along the window `[i − d, …, i + d]`. Every point deep enough in the interior (`d < i` and `i + d < n`) has the constant list of interior profiles (`profileD_deep`), so any two deep points look alike at radius `d` (`depth_d_outrun`, with no bound on `n`), and from length `2d + 3` on there are two distinct deep points (`depth_d_obstruction`). A second group of theorems ties this profile to Unit 40's: on interior points Genesis's depth-2 record is exactly the three neighbouring depth-1 profiles (`profile2_interior`), so depth-2 equality and radius-one equality are the same relation on every interior pair of every chain (`radius_one_agrees_with_sealed_depth2`), and the two instances of Unit 40 are carried across it. **Status:** derived (horizon-free in `n` for the outrun; general `n` for the correspondence). Not in this module: coloured observation, the repair-strategy consequence, and any statement off the interior. **Lean:** `lean4/Derivation/SeparationCapacity.lean` lines 42-79 (list lemmas), 84-132 (ball, profile, outrun), 143-236 (correspondence). **Axioms:** `{propext, Quot.sound}`; `ball_length` `propext`. **Depends on:** `profile1`, `profile2`, `middle_profile`, `depth2_separates_near_ends_n4`, `depth2_obstruction_n5` (Unit 40); `reflective_chain_successor_relation` (Unit 39); `List.range`, `List.map`, `List.filter`.
+> **Core idea:** Unit 40 showed depth-2 observation of the chain repaired one pair and was defeated two steps deeper, at two lengths.
 >
-> - **Evidence Status:** `derived`
-> - **Formal Anchor:** `lean4/Derivation/SeparationCapacity.lean` lines 42-79 (list lemmas),
-> - **15-Second Takeaway:** - Every deep point's radius-`d` profile is the constant interior list; any two deep points share it; from length `2d + 3` two distinct deep points exist (Genesis, for every `n`, `d`).
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** Unit 40 showed depth-2 observation of the chain repaired one pair and was defeated two steps deeper, at two lengths.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act V · Refusal Rungs, Demand Generator & Capacity Bounds (Units 37–43) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act04_refusal_generator_capacity.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act04_refusal_generator_capacity.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 40 left two decided instances and an open conjecture, G2: for every fixed radius of structural observation, is the chain's deep interior eventually uniform? And a smaller question underneath it: Genesis's... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Let the observer with the three-word vocabulary also look `d` steps to the left and `d` steps to the right. Near the ends that helps: an element two from the left end... |
-| **3. Result** | `0:07–0:11` | **Established:** - Every deep point's radius-`d` profile is the constant interior list; any two deep points share it; from length `2d + 3` two distinct deep points exist (Genesis, for every `n`, `d`). |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - Anything about *coloured* observation: a regime that also reads marks on the carrier. The capacity bound for that is Unit 42 (`Pigeonhole`, `CapacityBound`), and the repair-strategy consequence Unit 43 (`LocalStrategy`, `G1Class`). |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 40 left two decided instances and an open conjecture, G2: for every fixed radius of structural observation, is the chain's deep interior eventually uniform? |
+| **2. Move** | `0:03–0:07` | **Mechanism:** Let the observer with the three-word vocabulary also look d steps to the left and d steps to the right. |
+| **3. Result** | `0:07–0:11` | **Established:** Unit 40 showed depth-2 observation of the chain repaired one pair and was defeated two steps deeper, at two lengths. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** At radius 2, write `ball 1 2` and `profileD 6 1 2`, and say why `depth_d_outrun` does not apply to the pair `(1, 4)` at length 6 even though both points are interior. Then give the least length at which radius 2...
+**Challenge:** At radius 2, write ball 1 2 and profileD 6 1 2, and say why depth_d_outrun does not apply to the pair (1, 4) at length 6 even though both points are interior.
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived`):** `ball 1 2` is `[1 − 2 + k]` for `k = 0, …, 4` with truncated subtraction, so `[0, 1, 2, 3, 4]`: the window is shifted to begin at the seed. Hence `profileD 6 1 2 = [(F, F, T), (T, T, T), (T, T, T)...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 40 left two decided instances and an open conjecture, G2: for every fixed radius of structural observation, is the chain's deep interior eventually uniform? And a smaller question underneath it: Genesis's... |
-| **2. The Move (`15–30s`)** | Let the observer with the three-word vocabulary also look `d` steps to the left and `d` steps to the right. Near the ends that helps: an element two from the left end... |
-| **3. What Holds (`30–45s`)** | - Every deep point's radius-`d` profile is the constant interior list; any two deep points share it; from length `2d + 3` two distinct deep points exist (Genesis, for every `n`, `d`). |
-| **4. Where It Stops (`45–60s`)** | - Anything about *coloured* observation: a regime that also reads marks on the carrier. The capacity bound for that is Unit 42 (`Pigeonhole`, `CapacityBound`), and the repair-strategy consequence Unit 43 (`LocalStrategy`, `G1Class`). |
+| **1. The Question (`0–15s`)** | Unit 40 left two decided instances and an open conjecture, G2: for every fixed radius of structural observation, is the chain's deep interior eventually uniform? |
+| **2. The Move (`15–30s`)** | Let the observer with the three-word vocabulary also look d steps to the left and d steps to the right. |
+| **3. What Holds (`30–45s`)** | Unit 40 showed depth-2 observation of the chain repaired one pair and was defeated two steps deeper, at two lengths. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U41)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U41)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - Every deep point's radius-`d` profile is the constant interior list; any two deep points share it; from length `2d + 3` two distinct deep points exist (Genesis, for every `n`, `d`).
-2. **What it does not support:** - Anything about *coloured* observation: a regime that also reads marks on the carrier. The capacity bound for that is Unit 42 (`Pigeonhole`, `CapacityBound`), and the repair-strategy consequence Unit 43 (`LocalStrategy`, `G1Class`).
-3. **Narrowest defensible claim:** Unit 40 showed depth-2 observation of the chain repaired one pair and was defeated two steps deeper, at two lengths. This module shows in this model the pattern for every radius. `profileD n i d` is the list of Unit 40's depth-1 profiles along the window `[i − d, …, i + d]`. Every point deep enough in the interior (`d < i` and `i + d < n`) has the constant list of interior profiles (`profileD_deep`), so any two deep points look alike at radius `d` (`depth_d_outrun`, with no bound on `n`), and from length `2d + 3` on there are two distinct deep points (`depth_d_obstruction`). A second group of theorems ties this profile to Unit 40's: on interior points Genesis's depth-2 record is exactly the three neighbouring depth-1 profiles (`profile2_interior`), so depth-2 equality and radius-one equality are the same relation on every interior pair of every chain (`radius_one_agrees_with_sealed_depth2`), and the two instances of Unit 40 are carried across it. **Status:** derived (horizon-free in `n` for the outrun; general `n` for the correspondence). Not in this module: coloured observation, the repair-strategy consequence, and any statement off the interior. **Lean:** `lean4/Derivation/SeparationCapacity.lean` lines 42-79 (list lemmas), 84-132 (ball, profile, outrun), 143-236 (correspondence). **Axioms:** `{propext, Quot.sound}`; `ball_length` `propext`. **Depends on:** `profile1`, `profile2`, `middle_profile`, `depth2_separates_near_ends_n4`, `depth2_obstruction_n5` (Unit 40); `reflective_chain_successor_relation` (Unit 39); `List.range`, `List.map`, `List.filter`. (Status: `derived`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 42 ▶](textbook_u42_how_many_things_can_a_window_tell_apart) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** Unit 40 showed depth-2 observation of the chain repaired one pair and was defeated two steps deeper, at two lengths.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 42 ▶](textbook_u42_how_many_things_can_a_window_tell_apart) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

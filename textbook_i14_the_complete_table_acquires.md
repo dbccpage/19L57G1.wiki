@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`I14`) — Read This First
-> **Core Claim:** Probing all `(allPairs n).length = n(n - 1)/2` unordered pairs on `List.range n` via `scripted (allPairs n)` produces the complete transcript `fullT n p`, from which `tableE n (fullT n p)` builds an `n`-view evaluator that is sharp for every actor `p` (`table_sharp`, `complete_table_acquires`). Combined with Unit 13's lower bound, the worst-case number of probes required to acquire an arbitrary actor on `List.range n` is `n(n - 1)/2` (`acquisition_cost_exact`). Moreover, an actor `p` is sharply observable by some `m`-view observer on `D` iff `classCount D [p] ≤ 2 ^ m` (`sharp_observable_iff`), sharpness factors into sufficiency and consistency (`sharp_iff_sufficient_and_consistent`), the binary-code observer `sharpObserver D p m` depends on `p` only through `p`'s partition (`sharpObserver_congr`), and once the complete probe table `fullT n p` has been acquired, an `m`-view sharp evaluator `logE n (fullT n p) m` can be computed from the transcript alone whenever `classCount (List.range n) [p] ≤ 2 ^ m` (`log_views`).
+> **Core idea:** Read the complete statement below for its definitions, hypotheses, and scope.
 >
-> - **Evidence Status:** `derived`
-> - **Formal Anchor:** `Acquisition.scripted`,
-> - **15-Second Takeaway:** It shows that `n(n - 1)/2` probes are both necessary and sufficient in the worst case to acquire an arbitrary actor on `List.range n` (`acquisition_cost_exact`), and that once the `n(n - 1)/2`-entry...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** Read the complete statement below for its definitions, hypotheses, and scope.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Part 2 · Act XII · Discovery Tax n(n-1)/2, Uncollapse & Verdict Boundary (Institutions 12+) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act11_probing_uncollapse_verdict.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act11_probing_uncollapse_verdict.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 01 (`pQ`, `pQ_exact`), Unit 02 (`Knows`, `knows_iff_determined`), Unit 03 (`classCount`, `count_le_of_determines`), Unit 12 (`Transcript`, `Protocol`, `entry`, `run`), and Unit 13 (`allPairs`, `mem_allPairs`, `no_acquisition_in_fewer_steps`, `Consistent`). ### 1. Sharpness, sufficiency, and the binary-code... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** **Step 1. `run_scripted` and `sameT_full`.** By induction on `j ≤ L.length`, `run (scripted L) p j = (L.take j).map (entry p)`. At `j = (allPairs n).length`, this equals `fullT n p` (`run_complete`). |
-| **3. Result** | `0:07–0:11` | **Established:** It shows that `n(n - 1)/2` probes are both necessary and sufficient in the worst case to acquire an arbitrary actor on `List.range n` (`acquisition_cost_exact`), and that once the `n(n - 1)/2`-entry... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `List.drop`, `List.take`, `Nat.decLt` | `scripted`, `run_scripted`, `sameT_full` | list slicing and linear order on `Nat` in the... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 01 (pQ, pQ_exact), Unit 02 (Knows, knows_iff_determined), Unit 03 (classCount, count_le_of_determines), Unit 12 (Transcript, Protocol, entry, run), and Unit 13 (allPairs, mem_allPairs, no_acquisition_in_fewer_steps, Consistent). ### 1. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** **Step 1. run_scripted and sameT_full.** By induction on j ≤ L.length, run (scripted L) p j = (L.take j).map (entry p). At j = (allPairs n).length, this equals fullT n p (run_complete). |
+| **3. Result** | `0:07–0:11` | **Established:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -41,27 +43,27 @@
 **Challenge:** Before reading the proof of `I14`, ask: does `Unit 14. The complete table acquires, and representation versus acquisition` follow from the mark ⟨⟩ alone, or does it depend on the admitted representation and hypotheses listed below?
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived`):** Probing all `(allPairs n).length = n(n - 1)/2` unordered pairs on `List.range n` via `scripted (allPairs n)` produces the complete transcript `fullT n p`, from which `tableE n (fullT n p)` builds an `n`-view evaluator that is sharp for every actor `p` (`table_sharp`, `complete_table_acquires`). Combined with Unit 13's lower bound, the worst-case number of probes required to acquire an arbitrary actor on `List.range n` is `n(n - 1)/2` (`acquisition_cost_exact`). Moreover, an actor `p` is sharply observable by some `m`-view observer on `D` iff `classCount D [p] ≤ 2 ^ m` (`sharp_observable_iff`), sharpness factors into sufficiency and consistency (`sharp_iff_sufficient_and_consistent`), the binary-code observer `sharpObserver D p m` depends on `p` only through `p`'s partition (`sharpObserver_congr`), and once the complete probe table `fullT n p` has been acquired, an `m`-view sharp evaluator `logE n (fullT n p) m` can be computed from the transcript alone whenever `classCount (List.range n) [p] ≤ 2 ^ m` (`log_views`). — Status: **derived**. In Genesis, every derived step holds relative to the explicitly admitted definitions and carries zero authority over the physical universe.
+> **Answer guide:** Check the complete claim and classification below. A definition is an admission; a theorem depends on its stated hypotheses.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 01 (`pQ`, `pQ_exact`), Unit 02 (`Knows`, `knows_iff_determined`), Unit 03 (`classCount`, `count_le_of_determines`), Unit 12 (`Transcript`, `Protocol`, `entry`, `run`), and Unit 13 (`allPairs`, `mem_allPairs`, `no_acquisition_in_fewer_steps`, `Consistent`). ### 1. Sharpness, sufficiency, and the binary-code... |
-| **2. The Move (`15–30s`)** | **Step 1. `run_scripted` and `sameT_full`.** By induction on `j ≤ L.length`, `run (scripted L) p j = (L.take j).map (entry p)`. At `j = (allPairs n).length`, this equals `fullT n p` (`run_complete`). |
-| **3. What Holds (`30–45s`)** | It shows that `n(n - 1)/2` probes are both necessary and sufficient in the worst case to acquire an arbitrary actor on `List.range n` (`acquisition_cost_exact`), and that once the `n(n - 1)/2`-entry... |
-| **4. Where It Stops (`45–60s`)** | **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `List.drop`, `List.take`, `Nat.decLt` | `scripted`, `run_scripted`, `sameT_full` | list slicing and linear order on `Nat` in the... |
+| **1. The Question (`0–15s`)** | Unit 01 (pQ, pQ_exact), Unit 02 (Knows, knows_iff_determined), Unit 03 (classCount, count_le_of_determines), Unit 12 (Transcript, Protocol, entry, run), and Unit 13 (allPairs, mem_allPairs, no_acquisition_in_fewer_steps, Consistent). ### 1. |
+| **2. The Move (`15–30s`)** | **Step 1. run_scripted and sameT_full.** By induction on j ≤ L.length, run (scripted L) p j = (L.take j).map (entry p). At j = (allPairs n).length, this equals fullT n p (run_complete). |
+| **3. What Holds (`30–45s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(I14)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(I14)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** It shows that `n(n - 1)/2` probes are both necessary and sufficient in the worst case to acquire an arbitrary actor on `List.range n` (`acquisition_cost_exact`), and that once the `n(n - 1)/2`-entry...
-2. **What it does not support:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `List.drop`, `List.take`, `Nat.decLt` | `scripted`, `run_scripted`, `sameT_full` | list slicing and linear order on `Nat` in the...
-3. **Narrowest defensible claim:** Probing all `(allPairs n).length = n(n - 1)/2` unordered pairs on `List.range n` via `scripted (allPairs n)` produces the complete transcript `fullT n p`, from which `tableE n (fullT n p)` builds an `n`-view evaluator that is sharp for every actor `p` (`table_sharp`, `complete_table_acquires`). Combined with Unit 13's lower bound, the worst-case number of probes required to acquire an arbitrary actor on `List.range n` is `n(n - 1)/2` (`acquisition_cost_exact`). Moreover, an actor `p` is sharply observable by some `m`-view observer on `D` iff `classCount D [p] ≤ 2 ^ m` (`sharp_observable_iff`), sharpness factors into sufficiency and consistency (`sharp_iff_sufficient_and_consistent`), the binary-code observer `sharpObserver D p m` depends on `p` only through `p`'s partition (`sharpObserver_congr`), and once the complete probe table `fullT n p` has been acquired, an `m`-view sharp evaluator `logE n (fullT n p) m` can be computed from the transcript alone whenever `classCount (List.range n) [p] ≤ 2 ^ m` (`log_views`). (Status: `derived`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Inst 15 ▶](textbook_i15_fixing_a_partition_and_the_promised_count_refutation) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** Read the complete statement below for its definitions, hypotheses, and scope.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Inst 15 ▶](textbook_i15_fixing_a_partition_and_the_promised_count_refutation) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

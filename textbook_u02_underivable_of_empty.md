@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U02`) — Read This First
-> **Core Claim:** In any regime with no admitted instances and no admitted rules, no judgment instance is derivable, however many data, forms and demands the regime holds. **Status:** derived. **Lean:** `Derivation.underivable_of_empty` (`lean4/Derivation/Inertia.lean`, line 30). **Axioms:** none.
+> **Core idea:** In any regime with no admitted instances and no admitted rules, no judgment instance is derivable, however many data, forms and demands the regime holds. **Status:** derived. **Lean:** Derivation.underivable_of_empty (lean4/Derivation/Inertia.lean, line 30). **Axioms:** none.
 >
-> - **Evidence Status:** `derived`
-> - **Formal Anchor:** `Derivation.underivable_of_empty` (`lean4/Derivation/Inertia.lean`, line
-> - **15-Second Takeaway:** It shows that data, forms and imposed demands, in any number, derive nothing on their own. Only the two source fields, `insts` and `rules`, can make anything derivable, and with both empty...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** In any regime with no admitted instances and no admitted rules, no judgment instance is derivable, however many data, forms and demands the regime holds. **Status:** derived. **Lean:** Derivation.underivable_of_empty (lean4/Derivation/Inertia.lean, line 30). **Axioms:** none.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act I · The Mark & Inertia (Units 00–04) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act00_pre_genesis_mark.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act00_pre_genesis_mark.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** ### 1. Instances, regimes, derivability The three definitions are Unit 01's, unchanged: ```lean -- Lean (Genesis), lean4/Derivation/Basic.lean lines 21, 53, 85 abbrev Inst := Nat × List Nat structure Regime where data... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** **Step 0. What `¬` means.** As in Unit 01: `¬ P` is `P → False`. **Step 1. `intro h`.** Assume `h : derivable r i`. We must produce `False`. At this point... |
-| **3. Result** | `0:07–0:11` | **Established:** It shows that data, forms and imposed demands, in any number, derive nothing on their own. Only the two source fields, `insts` and `rules`, can make anything derivable, and with both empty... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `(r : Regime)` | the all-instances quantifier over Lean's type `Regime`, discharged once for an arbitrary regime... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** ### 1. Instances, regimes, derivability The three definitions are Unit 01's, unchanged: Read derivable once more with this unit's question in mind. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** **Step 0. What ¬ means.** As in Unit 01: ¬ P is P → False. **Step 1. intro h.** Assume h : derivable r i. We must produce False. |
+| **3. Result** | `0:07–0:11` | **Established:** In any regime with no admitted instances and no admitted rules, no judgment instance is derivable, however many data, forms and demands the regime holds. **Status:** derived. **Lean:** Derivation.underivable_of_empty (lean4/Derivation/Inertia.lean, line 30). **Axioms:** none. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -41,27 +43,27 @@
 **Challenge:** Before reading the proof of `U02`, ask: does `Unit 02. Nothing is derivable without instances or rules` follow from the mark ⟨⟩ alone, or does it depend on the admitted representation and hypotheses listed below?
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived`):** In any regime with no admitted instances and no admitted rules, no judgment instance is derivable, however many data, forms and demands the regime holds. **Status:** derived. **Lean:** `Derivation.underivable_of_empty` (`lean4/Derivation/Inertia.lean`, line 30). **Axioms:** none. — Status: **derived**. In Genesis, every derived step holds relative to the explicitly admitted definitions and carries zero authority over the physical universe.
+> **Answer guide:** Check the complete claim and classification below. A definition is an admission; a theorem depends on its stated hypotheses.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | ### 1. Instances, regimes, derivability The three definitions are Unit 01's, unchanged: ```lean -- Lean (Genesis), lean4/Derivation/Basic.lean lines 21, 53, 85 abbrev Inst := Nat × List Nat structure Regime where data... |
-| **2. The Move (`15–30s`)** | **Step 0. What `¬` means.** As in Unit 01: `¬ P` is `P → False`. **Step 1. `intro h`.** Assume `h : derivable r i`. We must produce `False`. At this point... |
-| **3. What Holds (`30–45s`)** | It shows that data, forms and imposed demands, in any number, derive nothing on their own. Only the two source fields, `insts` and `rules`, can make anything derivable, and with both empty... |
-| **4. Where It Stops (`45–60s`)** | **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `(r : Regime)` | the all-instances quantifier over Lean's type `Regime`, discharged once for an arbitrary regime... |
+| **1. The Question (`0–15s`)** | ### 1. Instances, regimes, derivability The three definitions are Unit 01's, unchanged: Read derivable once more with this unit's question in mind. |
+| **2. The Move (`15–30s`)** | **Step 0. What ¬ means.** As in Unit 01: ¬ P is P → False. **Step 1. intro h.** Assume h : derivable r i. We must produce False. |
+| **3. What Holds (`30–45s`)** | In any regime with no admitted instances and no admitted rules, no judgment instance is derivable, however many data, forms and demands the regime holds. **Status:** derived. **Lean:** Derivation.underivable_of_empty (lean4/Derivation/Inertia.lean, line 30). **Axioms:** none. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U02)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U02)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** It shows that data, forms and imposed demands, in any number, derive nothing on their own. Only the two source fields, `insts` and `rules`, can make anything derivable, and with both empty...
-2. **What it does not support:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `(r : Regime)` | the all-instances quantifier over Lean's type `Regime`, discharged once for an arbitrary regime...
-3. **Narrowest defensible claim:** In any regime with no admitted instances and no admitted rules, no judgment instance is derivable, however many data, forms and demands the regime holds. **Status:** derived. **Lean:** `Derivation.underivable_of_empty` (`lean4/Derivation/Inertia.lean`, line 30). **Axioms:** none. (Status: `derived`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 03 ▶](textbook_u03_supply_no_op) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** In any regime with no admitted instances and no admitted rules, no judgment instance is derivable, however many data, forms and demands the regime holds. **Status:** derived. **Lean:** Derivation.underivable_of_empty (lean4/Derivation/Inertia.lean, line 30). **Axioms:** none.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 03 ▶](textbook_u03_supply_no_op) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

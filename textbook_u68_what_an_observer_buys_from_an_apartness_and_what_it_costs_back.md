@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U68`) — Read This First
-> **Core Claim:** `ContactBridge` compares the observer presentation of difference (`DiffInterface.DiffObs`, Unit 44) with the relational candidate readings (`PrimitiveCore`, Unit 51) and positive apartness (`Apartness.IsApart`, Unit 56), in both directions. From any observer `O : DiffObs X R`, the zero-complement `obsApart O x y := ¬ ZeroRel O x y` gets irreflexivity, symmetry, and double-negation stability for free by contraposing `O`'s law fields (`obsApart_irrefl`, `obsApart_symm`, `obsApart_stable`, `zeroRel_indist`). Given a complement-witnessed pair `hab : obsApart O a b`, the empty-store setting `obsSetting O a b` satisfies candidate readings W, A, Bs, D, and E-at-empty-stores outright (`obsSetting_w`, `obsSetting_a`, `obsSetting_bs`, `obsSetting_d`, `obsSetting_e`), while Bc, Bl, and positive apartness of `obsApart O` hold under an explicit pointwise decidability hypothesis `[∀ x y, Decidable (ZeroRel O x y)]` (`obsApart_cotrans`, `obsSetting_bc`, `obsSetting_bl`, `obsApart_isApart`, `indist_obsApart_iff`; under that hypothesis indistinguishability of `obsApart O` is transitive, `obsApart_indist_trans`). In the converse direction, an admitted apartness `h : IsApart r` builds a Prop-valued observer `apartObs r h` by spending its three admitted laws one for one (`apartObs_zeroRel`), and recovers `obsApart (apartObs r h) x y ↔ r x y` under a *different*, non-interchangeable decidability hypothesis `[∀ x y, Decidable (r x y)]` (`apartObs_roundtrip`, `isApart_repr`). A relation `r : X → X → Prop` is the zero-complement of some `DiffObs X Prop` if and only if `¬ r` is an equivalence and `r` is double-negation stable (`obsApart_repr_iff`); four finite countermodels
+> **Core idea:** Passing between an observer's zero relation and a positive apartness relation requires explicit laws. Some converse and round-trip results additionally require their own stated decidability hypotheses.
 >
-> - **Evidence Status:** `derived`
-> - **Formal Anchor:** see unit
-> - **15-Second Takeaway:** - Free complement laws: `obsApart_irrefl` (119), `obsApart_symm` (124), `obsApart_stable` (130), `zeroRel_indist` (135). - Observer-induced setting cells: `obsSetting_w` (156), `obsSetting_a` (161), `obsSetting_bs` (166), `obsApart_cotrans` (175), `obsSetting_bc` (184), `obsSetting_bl` (193), `obsSetting_d` (203), `obsSetting_e` (211)...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** Passing between an observer's zero relation and a positive apartness relation requires explicit laws. Some converse and round-trip results additionally require their own stated decidability hypotheses.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67+) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Which of the nine candidate readings of difference (Unit 51) and the three laws of positive apartness (Unit 56) does the complement of an observer's zero relation satisfy for free, which require... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Suppose an outside development arrives with an observer `O` (a difference map, a zero test, and the three equivalence laws for "zero difference"), while the native development works either with the nine... |
-| **3. Result** | `0:07–0:11` | **Established:** - Free complement laws: `obsApart_irrefl` (119), `obsApart_symm` (124), `obsApart_stable` (130), `zeroRel_indist` (135). - Observer-induced setting cells: `obsSetting_w` (156), `obsSetting_a` (161), `obsSetting_bs` (166), `obsApart_cotrans` (175), `obsSetting_bc` (184), `obsSetting_bl` (193), `obsSetting_d` (203), `obsSetting_e` (211)... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - `ContactBridge` audit finding 1 (header item 7 vs `declared_zero_as_view`): The module header says the declared observation stage derives — at the sealed `kernelObs`, equality-grade — the three laws an arriving observer... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** An observer says which differences count as zero. Its zero-complement says that a pair does not count as zero. A positive apartness relation has additional laws. |
+| **3. Result** | `0:07–0:11` | **Established:** Passing between an observer's zero relation and a positive apartness relation requires explicit laws. Some converse and round-trip results additionally require their own stated decidability hypotheses. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** Explain why `[∀ x y, Decidable (ZeroRel (apartObs r h) x y)]` is weaker than `[∀ x y, Decidable (r x y)]`, and identify which theorem in `ContactBridge` prices the gap between `Indist r x y` (or `¬¬ r x y`) and...
+**Challenge:** Read the complete statement below for its definitions, hypotheses, and scope.
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived`):** By definition of `apartObs r h`, `ZeroRel (apartObs r h) x y` is `¬ r x y`. So `Decidable (ZeroRel (apartObs r h) x y)` is `Decidable (¬ r x y)`, which lets you decide between `¬ r x y` and `¬¬ r x y`. To conclude `r...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Which of the nine candidate readings of difference (Unit 51) and the three laws of positive apartness (Unit 56) does the complement of an observer's zero relation satisfy for free, which require... |
-| **2. The Move (`15–30s`)** | Suppose an outside development arrives with an observer `O` (a difference map, a zero test, and the three equivalence laws for "zero difference"), while the native development works either with the nine... |
-| **3. What Holds (`30–45s`)** | - Free complement laws: `obsApart_irrefl` (119), `obsApart_symm` (124), `obsApart_stable` (130), `zeroRel_indist` (135). - Observer-induced setting cells: `obsSetting_w` (156), `obsSetting_a` (161), `obsSetting_bs` (166), `obsApart_cotrans` (175), `obsSetting_bc` (184), `obsSetting_bl` (193), `obsSetting_d` (203), `obsSetting_e` (211)... |
-| **4. Where It Stops (`45–60s`)** | - `ContactBridge` audit finding 1 (header item 7 vs `declared_zero_as_view`): The module header says the declared observation stage derives — at the sealed `kernelObs`, equality-grade — the three laws an arriving observer... |
+| **1. The Question (`0–15s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. The Move (`15–30s`)** | An observer says which differences count as zero. Its zero-complement says that a pair does not count as zero. A positive apartness relation has additional laws. |
+| **3. What Holds (`30–45s`)** | Passing between an observer's zero relation and a positive apartness relation requires explicit laws. Some converse and round-trip results additionally require their own stated decidability hypotheses. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U68)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U68)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - Free complement laws: `obsApart_irrefl` (119), `obsApart_symm` (124), `obsApart_stable` (130), `zeroRel_indist` (135). - Observer-induced setting cells: `obsSetting_w` (156), `obsSetting_a` (161), `obsSetting_bs` (166), `obsApart_cotrans` (175), `obsSetting_bc` (184), `obsSetting_bl` (193), `obsSetting_d` (203), `obsSetting_e` (211)...
-2. **What it does not support:** - `ContactBridge` audit finding 1 (header item 7 vs `declared_zero_as_view`): The module header says the declared observation stage derives — at the sealed `kernelObs`, equality-grade — the three laws an arriving observer...
-3. **Narrowest defensible claim:** `ContactBridge` compares the observer presentation of difference (`DiffInterface.DiffObs`, Unit 44) with the relational candidate readings (`PrimitiveCore`, Unit 51) and positive apartness (`Apartness.IsApart`, Unit 56), in both directions. From any observer `O : DiffObs X R`, the zero-complement `obsApart O x y := ¬ ZeroRel O x y` gets irreflexivity, symmetry, and double-negation stability for free by contraposing `O`'s law fields (`obsApart_irrefl`, `obsApart_symm`, `obsApart_stable`, `zeroRel_indist`). Given a complement-witnessed pair `hab : obsApart O a b`, the empty-store setting `obsSetting O a b` satisfies candidate readings W, A, Bs, D, and E-at-empty-stores outright (`obsSetting_w`, `obsSetting_a`, `obsSetting_bs`, `obsSetting_d`, `obsSetting_e`), while Bc, Bl, and positive apartness of `obsApart O` hold under an explicit pointwise decidability hypothesis `[∀ x y, Decidable (ZeroRel O x y)]` (`obsApart_cotrans`, `obsSetting_bc`, `obsSetting_bl`, `obsApart_isApart`, `indist_obsApart_iff`; under that hypothesis indistinguishability of `obsApart O` is transitive, `obsApart_indist_trans`). In the converse direction, an admitted apartness `h : IsApart r` builds a Prop-valued observer `apartObs r h` by spending its three admitted laws one for one (`apartObs_zeroRel`), and recovers `obsApart (apartObs r h) x y ↔ r x y` under a *different*, non-interchangeable decidability hypothesis `[∀ x y, Decidable (r x y)]` (`apartObs_roundtrip`, `isApart_repr`). A relation `r : X → X → Prop` is the zero-complement of some `DiffObs X Prop` if and only if `¬ r` is an equivalence and `r` is double-negation stable (`obsApart_repr_iff`); four finite countermodels (Status: `derived`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 69 ▶](textbook_u69_the_common_kernel_of_a_witnessed_difference) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** Passing between an observer's zero relation and a positive apartness relation requires explicit laws. Some converse and round-trip results additionally require their own stated decidability hypotheses.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 69 ▶](textbook_u69_the_common_kernel_of_a_witnessed_difference) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 
@@ -97,46 +99,9 @@ flowchart LR
 
 # Unit 68. What an observer buys from an apartness, and what it costs back
 
-**Claim.** `ContactBridge` compares the observer presentation of difference
-(`DiffInterface.DiffObs`, Unit 44) with the relational candidate readings
-(`PrimitiveCore`, Unit 51) and positive apartness (`Apartness.IsApart`,
-Unit 56), in both directions. From any observer `O : DiffObs X R`, the
-zero-complement `obsApart O x y := ¬ ZeroRel O x y` gets irreflexivity,
-symmetry, and double-negation stability for free by contraposing `O`'s law
-fields (`obsApart_irrefl`, `obsApart_symm`, `obsApart_stable`,
-`zeroRel_indist`). Given a complement-witnessed pair `hab : obsApart O a b`,
-the empty-store setting `obsSetting O a b` satisfies candidate readings W, A,
-Bs, D, and E-at-empty-stores outright (`obsSetting_w`, `obsSetting_a`,
-`obsSetting_bs`, `obsSetting_d`, `obsSetting_e`), while Bc, Bl, and positive
-apartness of `obsApart O` hold under an explicit pointwise decidability
-hypothesis `[∀ x y, Decidable (ZeroRel O x y)]` (`obsApart_cotrans`,
-`obsSetting_bc`, `obsSetting_bl`, `obsApart_isApart`, `indist_obsApart_iff`;
-under that hypothesis indistinguishability of `obsApart O` is transitive,
-`obsApart_indist_trans`). In the converse direction, an admitted apartness
-`h : IsApart r` builds a Prop-valued observer `apartObs r h` by spending its
-three admitted laws one for one (`apartObs_zeroRel`), and recovers
-`obsApart (apartObs r h) x y ↔ r x y` under a *different*, non-interchangeable
-decidability hypothesis `[∀ x y, Decidable (r x y)]` (`apartObs_roundtrip`,
-`isApart_repr`). A relation `r : X → X → Prop` is the zero-complement of some
-`DiffObs X Prop` if and only if `¬ r` is an equivalence and `r` is
-double-negation stable (`obsApart_repr_iff`); four finite countermodels
-refute representability or witness transport at carriers 1, 2, 3, and 2
-(`unit_total_not_repr`, `d2_not_obs_complement`, `triSym_not_obs_complement`,
-`d_not_witnessed_repr`), with carrier 3 proved minimal for Bs by
-`bool_bs_repr`. Dropping decidability across all observers is priced against
-constructive logic: the unconditional cotransitivity schema is equivalent to
-the weak law of excluded middle (`cotrans_schema_iff_wlem`), the stability
-schema is equivalent to double-negation elimination (`stability_schema_iff_dne`),
-and the locatedness schema implies the weak law (`located_schema_implies_wlem`).
-At the passage's declared observation stage, the Boolean zero predicate
-`zeroP cols` equals the zero relation of `kernelObs (colView cols)`
-(`declared_zero_as_view`, `observation_stage_realizes_observer`), where the
-parked `DiffAnchor` module names `colObs cols := kernelObs (colView cols)`
-and establishes exact quotient identification (`colObs_quotient_eq_iff_zeroP`) and
-binary difference descent (`colObs_deltaConstant`), guarded against root
-name collisions by the parked probe `DiffAnchorCompat`. Finally, a zero-pair
-separated by a view is equivalent to a `CollapseCollision` at the quotient
-projection (`pair_blocked_iff_collapse_collision`). **Status:** FROZEN
+**Claim.** Passing between an observer's zero relation and a positive apartness relation requires explicit laws. Some converse and round-trip results additionally require their own stated decidability hypotheses.
+
+**Status:** FROZEN
 (free laws, representability crown, pricing schemas, passage placement,
 `DiffAnchor` corollaries); CONDITIONAL (candidate cells and round trips under
 `hab` and the two decidability admissions); REFUTED (the four countermodels;
@@ -153,6 +118,70 @@ lines 39-73 and `lean4/Derivation/DiffAnchorCompat.lean` lines 1-17.
 (`Setting`, W..F, `Cotrans`, `Located`), Unit 54 (`zeroP`), Unit 56
 (`IsApart`, `Indist`, `triSymRel`), Unit 67 (`ObsQuotient`,
 `obsQuotient_mk_eq_iff`, `DeltaConstant`).
+
+## First pass
+
+An observer says which differences count as zero. Its zero-complement says that a pair does not count as zero.
+
+A positive apartness relation has additional laws. Do not assume that taking a complement automatically supplies all of them.
+
+Follow the two directions separately: observer to relation, then relation to observer. Record the decidability assumption used in each direction; the assumptions are not interchangeable.
+
+## Detailed claim and formal anchors
+
+`ContactBridge` compares the observer presentation of difference
+(`DiffInterface.DiffObs`, Unit 44) with the relational candidate readings
+(`PrimitiveCore`, Unit 51) and positive apartness (`Apartness.IsApart`,
+Unit 56), in both directions.
+
+From any observer `O : DiffObs X R`, the
+zero-complement `obsApart O x y := ¬ ZeroRel O x y` gets irreflexivity,
+symmetry, and double-negation stability for free by contraposing `O`'s law
+fields (`obsApart_irrefl`, `obsApart_symm`, `obsApart_stable`,
+`zeroRel_indist`).
+
+Given a complement-witnessed pair `hab : obsApart O a b`,
+the empty-store setting `obsSetting O a b` satisfies candidate readings W, A,
+Bs, D, and E-at-empty-stores outright (`obsSetting_w`, `obsSetting_a`,
+`obsSetting_bs`, `obsSetting_d`, `obsSetting_e`), while Bc, Bl, and positive
+apartness of `obsApart O` hold under an explicit pointwise decidability
+hypothesis `[∀ x y, Decidable (ZeroRel O x y)]` (`obsApart_cotrans`,
+`obsSetting_bc`, `obsSetting_bl`, `obsApart_isApart`, `indist_obsApart_iff`;
+under that hypothesis indistinguishability of `obsApart O` is transitive,
+`obsApart_indist_trans`).
+
+In the converse direction, an admitted apartness
+`h : IsApart r` builds a Prop-valued observer `apartObs r h` by spending its
+three admitted laws one for one (`apartObs_zeroRel`), and recovers
+`obsApart (apartObs r h) x y ↔ r x y` under a *different*, non-interchangeable
+decidability hypothesis `[∀ x y, Decidable (r x y)]` (`apartObs_roundtrip`,
+`isApart_repr`).
+
+A relation `r : X → X → Prop` is the zero-complement of some
+`DiffObs X Prop` if and only if `¬ r` is an equivalence and `r` is
+double-negation stable (`obsApart_repr_iff`); four finite countermodels
+refute representability or witness transport at carriers 1, 2, 3, and 2
+(`unit_total_not_repr`, `d2_not_obs_complement`, `triSym_not_obs_complement`,
+`d_not_witnessed_repr`), with carrier 3 proved minimal for Bs by
+`bool_bs_repr`.
+
+Dropping decidability across all observers is priced against
+constructive logic: the unconditional cotransitivity schema is equivalent to
+the weak law of excluded middle (`cotrans_schema_iff_wlem`), the stability
+schema is equivalent to double-negation elimination (`stability_schema_iff_dne`),
+and the locatedness schema implies the weak law (`located_schema_implies_wlem`).
+
+At the passage's declared observation stage, the Boolean zero predicate
+`zeroP cols` equals the zero relation of `kernelObs (colView cols)`
+(`declared_zero_as_view`, `observation_stage_realizes_observer`), where the
+parked `DiffAnchor` module names `colObs cols := kernelObs (colView cols)`
+and establishes exact quotient identification (`colObs_quotient_eq_iff_zeroP`) and
+binary difference descent (`colObs_deltaConstant`), guarded against root
+name collisions by the parked probe `DiffAnchorCompat`.
+
+Finally, a zero-pair
+separated by a view is equivalent to a `CollapseCollision` at the quotient
+projection (`pair_blocked_iff_collapse_collision`).
 
 ## Question
 

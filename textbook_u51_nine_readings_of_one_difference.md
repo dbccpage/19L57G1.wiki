@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U51`) — Read This First
-> **Core Claim:** `PrimitiveCore` puts every datum the candidate readings of a primitive difference mention into one signature `Setting` (a carrier, an asserted relation, two endpoints, a retention store, a protected-demand store, an admitted operation family) and defines nine predicates on it: W (bare witnessed pair), A (witnessed irreflexive), Bs, Bc, Bl (A plus symmetry, cotransitivity, locatedness), C (witness plus demand), D (endpoints do not factor through a point), E (no admitted composite identifies the endpoints), F (A plus retention plus demand). Each of the 72 ordered cells (P, Q), P ≠ Q, is settled by a named theorem: 17 implications `imp_P_Q` for every Setting, 51 countermodels `nimp_P_Q` on carriers of one, two or three points, and 4 cells targeting Bl recorded OPEN. Beside the matrix: `D_iff_ne` (D is metatheoretic inequality), `cotrans_auto_on_two` (irreflexive on two points implies cotransitive), `located_of_decidable`, `e_empty_iff_d`, `prot_not_from_witness`, `ret_not_from_witness`, `bool_class`. **Status:** FROZEN (implications, countermodels), OPEN (four located cells, scoped), VERIFIED_FINITE (the Python scan of 56 088 settings agrees cell by cell). **Lean:** `lean4/Derivation/PrimitiveCore.lean` lines 36-916, imports `PrimDiff`.
+> **Core idea:** Nine declared readings place different requirements on a witnessed relation. The comparison records scoped implications, finite countermodels, and four open locatedness cells.
 >
-> - **Evidence Status:** `FROZEN (implications,`
-> - **Formal Anchor:** `lean4/Derivation/PrimitiveCore.lean` lines 36-916, imports `PrimDiff`
-> - **15-Second Takeaway:** - 17 implications for every Setting and 51 countermodels by named finite models (Genesis); the Python scan of 56 088 settings finds a countermodel in exactly the 51 cells and none in...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** Nine declared readings place different requirements on a witnessed relation. The comparison records scoped implications, finite countermodels, and four open locatedness cells.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act VII · Nine Readings of Difference, Initial D2 & Apartness (Units 51–56) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act06_primitive_difference_apartness.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act06_primitive_difference_apartness.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** "A primitive difference" has been read nine ways across the earlier units. Which readings force the two endpoints apart, which follow from which, and what does each extra law or store cost?... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Put the nine readings side by side and ask, for each pair, "if the first holds, must the second?". The answer is yes in 17 cases, no in 51 with a small... |
-| **3. Result** | `0:07–0:11` | **Established:** - 17 implications for every Setting and 51 countermodels by named finite models (Genesis); the Python scan of 56 088 settings finds a countermodel in exactly the 51 cells and none in... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - The four cells A, Bs, Bc, F → Bl: OPEN. Not refuted (no decidable countermodel can exist), not proved (no candidate law yields a Boolean function). - Minimum carrier in general... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** "A primitive difference" has been read nine ways across the earlier units. Which readings force the two endpoints apart, which follow from which, and what does each extra law or store cost? |
+| **2. Move** | `0:03–0:07` | **Mechanism:** Begin with two named endpoints and an asserted relation between them. Then ask which extra conditions are being added: irreflexivity, symmetry, retention, protection, or restrictions on admitted operations. |
+| **3. Result** | `0:07–0:11` | **Established:** Nine declared readings place different requirements on a witnessed relation. The comparison records scoped implications, finite countermodels, and four open locatedness cells. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** The row for D has eight countermodels and the row for E has seven and one implication. Using only `boolEmpty` and `boolEmptyMerged`, say which cells each one settles, and why neither row can contain an implication into W.
+**Challenge:** The row for D has eight countermodels and the row for E has seven and one implication. Using only boolEmpty and boolEmptyMerged, say which cells each one settles, and why neither row can contain an implication into W.
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`FROZEN (implications,`):** `boolEmpty` (two points, empty relation, no maps) satisfies D (the points differ) and E (the closure of the empty family is the identity alone, which keeps them apart) and nothing that mentions `r` or the stores, so it settles D → W, A, Bs, Bc, Bl, C, F...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | "A primitive difference" has been read nine ways across the earlier units. Which readings force the two endpoints apart, which follow from which, and what does each extra law or store cost?... |
-| **2. The Move (`15–30s`)** | Put the nine readings side by side and ask, for each pair, "if the first holds, must the second?". The answer is yes in 17 cases, no in 51 with a small... |
-| **3. What Holds (`30–45s`)** | - 17 implications for every Setting and 51 countermodels by named finite models (Genesis); the Python scan of 56 088 settings finds a countermodel in exactly the 51 cells and none in... |
-| **4. Where It Stops (`45–60s`)** | - The four cells A, Bs, Bc, F → Bl: OPEN. Not refuted (no decidable countermodel can exist), not proved (no candidate law yields a Boolean function). - Minimum carrier in general... |
+| **1. The Question (`0–15s`)** | "A primitive difference" has been read nine ways across the earlier units. Which readings force the two endpoints apart, which follow from which, and what does each extra law or store cost? |
+| **2. The Move (`15–30s`)** | Begin with two named endpoints and an asserted relation between them. Then ask which extra conditions are being added: irreflexivity, symmetry, retention, protection, or restrictions on admitted operations. |
+| **3. What Holds (`30–45s`)** | Nine declared readings place different requirements on a witnessed relation. The comparison records scoped implications, finite countermodels, and four open locatedness cells. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U51)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: FROZEN (implications,"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U51)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - 17 implications for every Setting and 51 countermodels by named finite models (Genesis); the Python scan of 56 088 settings finds a countermodel in exactly the 51 cells and none in...
-2. **What it does not support:** - The four cells A, Bs, Bc, F → Bl: OPEN. Not refuted (no decidable countermodel can exist), not proved (no candidate law yields a Boolean function). - Minimum carrier in general...
-3. **Narrowest defensible claim:** `PrimitiveCore` puts every datum the candidate readings of a primitive difference mention into one signature `Setting` (a carrier, an asserted relation, two endpoints, a retention store, a protected-demand store, an admitted operation family) and defines nine predicates on it: W (bare witnessed pair), A (witnessed irreflexive), Bs, Bc, Bl (A plus symmetry, cotransitivity, locatedness), C (witness plus demand), D (endpoints do not factor through a point), E (no admitted composite identifies the endpoints), F (A plus retention plus demand). Each of the 72 ordered cells (P, Q), P ≠ Q, is settled by a named theorem: 17 implications `imp_P_Q` for every Setting, 51 countermodels `nimp_P_Q` on carriers of one, two or three points, and 4 cells targeting Bl recorded OPEN. Beside the matrix: `D_iff_ne` (D is metatheoretic inequality), `cotrans_auto_on_two` (irreflexive on two points implies cotransitive), `located_of_decidable`, `e_empty_iff_d`, `prot_not_from_witness`, `ret_not_from_witness`, `bool_class`. **Status:** FROZEN (implications, countermodels), OPEN (four located cells, scoped), VERIFIED_FINITE (the Python scan of 56 088 settings agrees cell by cell). **Lean:** `lean4/Derivation/PrimitiveCore.lean` lines 36-916, imports `PrimDiff`. (Status: `FROZEN (implications,`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 52 ▶](textbook_u52_the_two_point_witness_is_initial) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** Nine declared readings place different requirements on a witnessed relation. The comparison records scoped implications, finite countermodels, and four open locatedness cells.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 52 ▶](textbook_u52_the_two_point_witness_is_initial) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 
@@ -97,21 +99,9 @@ flowchart LR
 
 # Unit 51. Nine readings of one difference
 
-**Claim.** `PrimitiveCore` puts every datum the candidate readings of a
-primitive difference mention into one signature `Setting` (a carrier, an
-asserted relation, two endpoints, a retention store, a protected-demand
-store, an admitted operation family) and defines nine predicates on it:
-W (bare witnessed pair), A (witnessed irreflexive), Bs, Bc, Bl (A plus
-symmetry, cotransitivity, locatedness), C (witness plus demand), D
-(endpoints do not factor through a point), E (no admitted composite
-identifies the endpoints), F (A plus retention plus demand). Each of the
-72 ordered cells (P, Q), P ≠ Q, is settled by a named theorem: 17
-implications `imp_P_Q` for every Setting, 51 countermodels `nimp_P_Q` on
-carriers of one, two or three points, and 4 cells targeting Bl recorded
-OPEN. Beside the matrix: `D_iff_ne` (D is metatheoretic inequality),
-`cotrans_auto_on_two` (irreflexive on two points implies cotransitive),
-`located_of_decidable`, `e_empty_iff_d`, `prot_not_from_witness`,
-`ret_not_from_witness`, `bool_class`. **Status:** FROZEN (implications,
+**Claim.** Nine declared readings place different requirements on a witnessed relation. The comparison records scoped implications, finite countermodels, and four open locatedness cells.
+
+**Status:** FROZEN (implications,
 countermodels), OPEN (four located cells, scoped), VERIFIED_FINITE (the
 Python scan of 56 088 settings agrees cell by cell). **Lean:**
 `lean4/Derivation/PrimitiveCore.lean` lines 36-916, imports `PrimDiff`.
@@ -120,6 +110,34 @@ none. **Depends on:** Unit 14 (`factors_through_point_iff`), Unit 23
 (`selfdiff_consistent`), Unit 24 (`irrefl_witness_ne`), Unit 25
 (`obstruction_under_irrefl`), the two-point carriers `D2`, `S2` and the
 closure `Clos` / `Irred` of `PrimDiff`.
+
+## First pass
+
+Begin with two named endpoints and an asserted relation between them. Then ask which extra conditions are being added: irreflexivity, symmetry, retention, protection, or restrictions on admitted operations.
+
+Read one comparison at a time. An implication says every setting satisfying one reading satisfies another. A countermodel supplies one setting where that implication fails. An open cell is neither of those results.
+
+## Detailed claim and formal anchors
+
+`PrimitiveCore` puts every datum the candidate readings of a
+primitive difference mention into one signature `Setting` (a carrier, an
+asserted relation, two endpoints, a retention store, a protected-demand
+store, an admitted operation family) and defines nine predicates on it:
+W (bare witnessed pair), A (witnessed irreflexive), Bs, Bc, Bl (A plus
+symmetry, cotransitivity, locatedness), C (witness plus demand), D
+(endpoints do not factor through a point), E (no admitted composite
+identifies the endpoints), F (A plus retention plus demand).
+
+Each of the
+72 ordered cells (P, Q), P ≠ Q, is settled by a named theorem: 17
+implications `imp_P_Q` for every Setting, 51 countermodels `nimp_P_Q` on
+carriers of one, two or three points, and 4 cells targeting Bl recorded
+OPEN.
+
+Beside the matrix: `D_iff_ne` (D is metatheoretic inequality),
+`cotrans_auto_on_two` (irreflexive on two points implies cotransitive),
+`located_of_decidable`, `e_empty_iff_d`, `prot_not_from_witness`,
+`ret_not_from_witness`, `bool_class`.
 
 ## Question
 

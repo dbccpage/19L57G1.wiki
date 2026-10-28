@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U72`) — Read This First
-> **Core Claim:** Across the five-module fidelity family (`PresentationDescent`, `QuotientRetention`, `FidelityClosure`, `NoOutsideFidelity`, and `EndogenousFidelityGenerator`), two presentation carriers `P` and `Q` connected by a totalized translation pair `u : Totalization t` admit a faithful common descent `FaithfulCommonDescent u` (injective embeddings `left : P → Carrier`, `right : Q → Carrier` satisfying the identification equations `left p = right (u.forward p)` and `right q = left (u.backward q)`) if and only if `u` is round-trip coherent (`faithful_descent_iff_round_trip_coherent`). When a relation refinement `RelationRefinement fine coarse` loses a coarse identification `coarse.r x y` (`¬ fine.r x y`), `failed_identification_retains_two_classes` retains two distinct `Quotient fine` classes over one `Quotient coarse` class and makes `collapseMap` non-injective (`collapseMap_injective_iff_reverse_refinement`). Over a `TranslationNetwork`, coherent steps generate the least equivalence relation `FidelityRel` (`fidelity_is_least_equivalence_containing_admitted_steps`) with quotient `FidelityQuotient` (`GeneratedMultiplicity`), labels descend to `FidelityQuotient` if and only if they are `FidelityRel`-invariant (`label_descends_iff_fidelity_invariant`), any nontrivial loop transport (`HolonomyResidual`) refutes global carrier descent (`holonomy_residual_refuses_faithful_network_descent`), and on `World` the operational projection `supportView` cannot be round-trip coherent with any candidate inverse because `noteVariantA` and `noteVariantB` share `support` while differing in `notes` (`no_support_inverse_faithfully_erases_index`).
+> **Core idea:** For a totalized translation pair, faithful common descent exists exactly when both round trips return each input unchanged. A nontrivial loop transport blocks faithful descent of the whole network.
 >
-> - **Evidence Status:** `derived`
-> - **Formal Anchor:** see unit
-> - **15-Second Takeaway:** Across the five modules, 39 theorems are exported and audited in `artifacts/lean_axioms.txt` (lines 1334–1372): | Module | Theorems | Axiom footprint in `artifacts/lean_axioms.txt` | Core established statements | | :--- | :---...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** For a totalized translation pair, faithful common descent exists exactly when both round trips return each input unchanged. A nontrivial loop transport blocks faithful descent of the whole network.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67+) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** In Unit 71, two presentations `p : X → P` and `q : X → Q` were compared by evaluating both on a shared finite list `D : List X`. What if... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** - **Pairwise translation (`PresentationDescent`):** Two descriptions `P` and `Q` can be merged into a single faithful table (`FaithfulCommonDescent`) without losing rows from either side if and only if translating `P → Q... |
-| **3. Result** | `0:07–0:11` | **Established:** Across the five modules, 39 theorems are exported and audited in `artifacts/lean_axioms.txt` (lines 1334–1372): | Module | Theorems | Axiom footprint in `artifacts/lean_axioms.txt` | Core established statements | | :--- | :---... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** 1. **`CoincidentImages` wording vs. identification equations (`PresentationDescent.md` §11.1).** As proved in `Textbook.U72.flip_coincident_but_incoherent`, injective embeddings with `CoincidentImages` do not imply `RoundTripCoherent` without `forward_identified` and `backward_identified` (`CL-FIDELITY-DESCENT`). 2. **Pair-dependence in `PresentationDescent` (`PresentationDescent.md` §4).** `incoherence_forces_index_retention`... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** In Unit 71, two presentations p : X → P and q : X → Q were compared by evaluating both on a shared finite list D : List X. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** Translate an item from P to Q, then translate it back. Does it return to the same item? Check the other direction too. |
+| **3. Result** | `0:07–0:11` | **Established:** For a totalized translation pair, faithful common descent exists exactly when both round trips return each input unchanged. A nontrivial loop transport blocks faithful descent of the whole network. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** Consider a 2-index translation network `N` with `N.Index = {0, 1}`, `N.Carrier 0 = {0, 1, 2}`, and `N.Carrier 1 = {0, 1, 2}`. Suppose there are two admitted coherent steps from `0` to `1`: - Step `a` has `forward(x) = x`...
+**Challenge:** Consider a 2-index translation network N with N.Index = {0, 1}, N.Carrier 0 = {0, 1, 2}, and N.Carrier 1 = {0, 1, 2}.
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived`):** 1. For step `a`, `backward(forward(x)) = x` and `forward(backward(y)) = y` hold for all `x, y ∈ {0, 1, 2}`. For step `b`, `((x + 1) - 1) % 3 = x` and `((y - 1) + 1) % 3 = y` hold for all `x, y ∈...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | In Unit 71, two presentations `p : X → P` and `q : X → Q` were compared by evaluating both on a shared finite list `D : List X`. What if... |
-| **2. The Move (`15–30s`)** | - **Pairwise translation (`PresentationDescent`):** Two descriptions `P` and `Q` can be merged into a single faithful table (`FaithfulCommonDescent`) without losing rows from either side if and only if translating `P → Q... |
-| **3. What Holds (`30–45s`)** | Across the five modules, 39 theorems are exported and audited in `artifacts/lean_axioms.txt` (lines 1334–1372): | Module | Theorems | Axiom footprint in `artifacts/lean_axioms.txt` | Core established statements | | :--- | :---... |
-| **4. Where It Stops (`45–60s`)** | 1. **`CoincidentImages` wording vs. identification equations (`PresentationDescent.md` §11.1).** As proved in `Textbook.U72.flip_coincident_but_incoherent`, injective embeddings with `CoincidentImages` do not imply `RoundTripCoherent` without `forward_identified` and `backward_identified` (`CL-FIDELITY-DESCENT`). 2. **Pair-dependence in `PresentationDescent` (`PresentationDescent.md` §4).** `incoherence_forces_index_retention`... |
+| **1. The Question (`0–15s`)** | In Unit 71, two presentations p : X → P and q : X → Q were compared by evaluating both on a shared finite list D : List X. |
+| **2. The Move (`15–30s`)** | Translate an item from P to Q, then translate it back. Does it return to the same item? Check the other direction too. |
+| **3. What Holds (`30–45s`)** | For a totalized translation pair, faithful common descent exists exactly when both round trips return each input unchanged. A nontrivial loop transport blocks faithful descent of the whole network. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U72)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U72)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** Across the five modules, 39 theorems are exported and audited in `artifacts/lean_axioms.txt` (lines 1334–1372): | Module | Theorems | Axiom footprint in `artifacts/lean_axioms.txt` | Core established statements | | :--- | :---...
-2. **What it does not support:** 1. **`CoincidentImages` wording vs. identification equations (`PresentationDescent.md` §11.1).** As proved in `Textbook.U72.flip_coincident_but_incoherent`, injective embeddings with `CoincidentImages` do not imply `RoundTripCoherent` without `forward_identified` and `backward_identified` (`CL-FIDELITY-DESCENT`). 2. **Pair-dependence in `PresentationDescent` (`PresentationDescent.md` §4).** `incoherence_forces_index_retention`...
-3. **Narrowest defensible claim:** Across the five-module fidelity family (`PresentationDescent`, `QuotientRetention`, `FidelityClosure`, `NoOutsideFidelity`, and `EndogenousFidelityGenerator`), two presentation carriers `P` and `Q` connected by a totalized translation pair `u : Totalization t` admit a faithful common descent `FaithfulCommonDescent u` (injective embeddings `left : P → Carrier`, `right : Q → Carrier` satisfying the identification equations `left p = right (u.forward p)` and `right q = left (u.backward q)`) if and only if `u` is round-trip coherent (`faithful_descent_iff_round_trip_coherent`). When a relation refinement `RelationRefinement fine coarse` loses a coarse identification `coarse.r x y` (`¬ fine.r x y`), `failed_identification_retains_two_classes` retains two distinct `Quotient fine` classes over one `Quotient coarse` class and makes `collapseMap` non-injective (`collapseMap_injective_iff_reverse_refinement`). Over a `TranslationNetwork`, coherent steps generate the least equivalence relation `FidelityRel` (`fidelity_is_least_equivalence_containing_admitted_steps`) with quotient `FidelityQuotient` (`GeneratedMultiplicity`), labels descend to `FidelityQuotient` if and only if they are `FidelityRel`-invariant (`label_descends_iff_fidelity_invariant`), any nontrivial loop transport (`HolonomyResidual`) refutes global carrier descent (`holonomy_residual_refuses_faithful_network_descent`), and on `World` the operational projection `supportView` cannot be round-trip coherent with any candidate inverse because `noteVariantA` and `noteVariantB` share `support` while differing in `notes` (`no_support_inverse_faithfully_erases_index`). (Status: `derived`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 73 ▶](textbook_u73_a_side_can_be_imposed_but_not_chosen_symmetrically_and_composition_without_an_operator) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** For a totalized translation pair, faithful common descent exists exactly when both round trips return each input unchanged. A nontrivial loop transport blocks faithful descent of the whole network.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 73 ▶](textbook_u73_a_side_can_be_imposed_but_not_chosen_symmetrically_and_composition_without_an_operator) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 
@@ -97,9 +99,27 @@ flowchart LR
 
 # Unit 72 — Round-Trip Coherence, Quotient Retention, and the Fidelity Closure
 
-**Claim.** Across the five-module fidelity family (`PresentationDescent`, `QuotientRetention`, `FidelityClosure`, `NoOutsideFidelity`, and `EndogenousFidelityGenerator`), two presentation carriers `P` and `Q` connected by a totalized translation pair `u : Totalization t` admit a faithful common descent `FaithfulCommonDescent u` (injective embeddings `left : P → Carrier`, `right : Q → Carrier` satisfying the identification equations `left p = right (u.forward p)` and `right q = left (u.backward q)`) if and only if `u` is round-trip coherent (`faithful_descent_iff_round_trip_coherent`). When a relation refinement `RelationRefinement fine coarse` loses a coarse identification `coarse.r x y` (`¬ fine.r x y`), `failed_identification_retains_two_classes` retains two distinct `Quotient fine` classes over one `Quotient coarse` class and makes `collapseMap` non-injective (`collapseMap_injective_iff_reverse_refinement`). Over a `TranslationNetwork`, coherent steps generate the least equivalence relation `FidelityRel` (`fidelity_is_least_equivalence_containing_admitted_steps`) with quotient `FidelityQuotient` (`GeneratedMultiplicity`), labels descend to `FidelityQuotient` if and only if they are `FidelityRel`-invariant (`label_descends_iff_fidelity_invariant`), any nontrivial loop transport (`HolonomyResidual`) refutes global carrier descent (`holonomy_residual_refuses_faithful_network_descent`), and on `World` the operational projection `supportView` cannot be round-trip coherent with any candidate inverse because `noteVariantA` and `noteVariantB` share `support` while differing in `notes` (`no_support_inverse_faithfully_erases_index`).
+**Claim.** For a totalized translation pair, faithful common descent exists exactly when both round trips return each input unchanged. A nontrivial loop transport blocks faithful descent of the whole network.
+
+
 
 ---
+
+## First pass
+
+Translate an item from P to Q, then translate it back. Does it return to the same item? Check the other direction too.
+
+If both round trips succeed, the two carriers can be represented together with the stated faithful identifications. If a round trip changes an item, that identification would lose a distinction.
+
+For a network, check paths as well as individual steps. A closed path that changes an item is the loop obstruction studied later in the lesson.
+
+## Detailed claim and formal anchors
+
+Across the five-module fidelity family (`PresentationDescent`, `QuotientRetention`, `FidelityClosure`, `NoOutsideFidelity`, and `EndogenousFidelityGenerator`), two presentation carriers `P` and `Q` connected by a totalized translation pair `u : Totalization t` admit a faithful common descent `FaithfulCommonDescent u` (injective embeddings `left : P → Carrier`, `right : Q → Carrier` satisfying the identification equations `left p = right (u.forward p)` and `right q = left (u.backward q)`) if and only if `u` is round-trip coherent (`faithful_descent_iff_round_trip_coherent`).
+
+When a relation refinement `RelationRefinement fine coarse` loses a coarse identification `coarse.r x y` (`¬ fine.r x y`), `failed_identification_retains_two_classes` retains two distinct `Quotient fine` classes over one `Quotient coarse` class and makes `collapseMap` non-injective (`collapseMap_injective_iff_reverse_refinement`).
+
+Over a `TranslationNetwork`, coherent steps generate the least equivalence relation `FidelityRel` (`fidelity_is_least_equivalence_containing_admitted_steps`) with quotient `FidelityQuotient` (`GeneratedMultiplicity`), labels descend to `FidelityQuotient` if and only if they are `FidelityRel`-invariant (`label_descends_iff_fidelity_invariant`), any nontrivial loop transport (`HolonomyResidual`) refutes global carrier descent (`holonomy_residual_refuses_faithful_network_descent`), and on `World` the operational projection `supportView` cannot be round-trip coherent with any candidate inverse because `noteVariantA` and `noteVariantB` share `support` while differing in `notes` (`no_support_inverse_faithfully_erases_index`).
 
 ## Question
 

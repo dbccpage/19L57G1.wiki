@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U32`) — Read This First
-> **Core Claim:** Reading F admits the opaque genesis datum `<>` before `<a>` and `<ab>`, so Challenge 3 is imposed on the pair `(1, 2)` of a three-datum regime `R2F`. Under `mu2`, every valid two-item response with new-form arity sum at most 1 still yields a regime isomorphic to the unary mark on a required datum, `U0F` (`mu2_unique_F`). The proof is Unit 22's case tree with one new terminal case, the mark on the genesis datum `0`, and that case is closed by the mention lemma: the mark mentions neither required datum, so `(1, 2)` stays collapsed and the response is not valid (`genesis_mark_not_separable`). **Status:** derived (R5, discharged 2026-08-18). **Lean:** `Derivation.U0F` (`lean4/Derivation/MinimalityF.lean` line 37), `U2F` (40), `swap12` (43), `isoU2F_U0F` (47-65), `genesis_mark_not_separable` (72-81), `mu2_unique_F` (86-195); from `Minimality.lean`: `cost1_insufficient_F` (149-151), `deltaU0F_valid` (155-166). **Axioms:** `propext, Quot.sound` (`cost1_insufficient_F`: `propext`). **Depends on:** the two readings of genesis (Unit 06); `mu2_unique` and its case tree (Unit 22); the mention lemma R3 (Unit 30); `Iso` (Unit 21).
+> **Core idea:** Reading F admits the opaque genesis datum <> before <a> and <ab>, so Challenge 3 is imposed on the pair (1, 2) of a three-datum regime R2F.
 >
-> - **Evidence Status:** `derived (R5, discharged`
-> - **Formal Anchor:** `Derivation.U0F`
-> - **15-Second Takeaway:** - Below two items nothing is valid on `R2F` (Genesis, derived). - The mark on datum 1 is valid, so the minimum cost is exactly two (Genesis, derived). - Every valid two-item...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** Reading F admits the opaque genesis datum <> before <a> and <ab>, so Challenge 3 is imposed on the pair (1, 2) of a three-datum regime R2F.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act IV · Quotients, Pair Counting & Transport (Units 27–36) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act03_quotients_counting_transport.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act03_quotients_counting_transport.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 22 proved, grammar-wide, that reading L has one `mu2` minimum up to isomorphism. Reading F differs by one admitted datum that nothing mentions. Does the extra datum open a new cheapest... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Give the room one more object that nobody has said anything about, and ask again what is the cheapest way to tell `<a>` from `<ab>`. One new candidate appears: say something about... |
-| **3. Result** | `0:07–0:11` | **Established:** - Below two items nothing is valid on `R2F` (Genesis, derived). - The mark on datum 1 is valid, so the minimum cost is exactly two (Genesis, derived). - Every valid two-item... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - That `mu2` is the right measure. Unit 22's caveat stands: uniqueness is measure-relative, and under `mu1` reading F has the same three-way tie as L (`CL-3-TIE-MU1`). - Anything about the genesis... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 22 proved, grammar-wide, that reading L has one mu2 minimum up to isomorphism. Reading F differs by one admitted datum that nothing mentions. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** Give the room one more object that nobody has said anything about, and ask again what is the cheapest way to tell <a> from <ab>. |
+| **3. Result** | `0:07–0:11` | **Established:** Reading F admits the opaque genesis datum <> before <a> and <ab>, so Challenge 3 is imposed on the pair (1, 2) of a three-datum regime R2F. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** The L proof's `match` on `x` has two cases and the F proof's has three. Suppose a fourth datum were admitted before `<a>` (a "reading G" with `R2G = ⟨4, [], [], [], [(2, 3)]⟩`). How many cases would the final `match`...
+**Challenge:** The L proof's match on x has two cases and the F proof's has three. Suppose a fourth datum were admitted before <a> (a "reading G" with R2G = ⟨4, [], [], [], [(2, 3)]⟩).
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived (R5, discharged`):** Four cases, `x = 0, 1, 2, 3`. The two marks on the required data `2` and `3` would be the live leaves, one isomorphic to the other by the transposition of 2 and 3. The marks on `0` and on `1` would each be closed by the...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 22 proved, grammar-wide, that reading L has one `mu2` minimum up to isomorphism. Reading F differs by one admitted datum that nothing mentions. Does the extra datum open a new cheapest... |
-| **2. The Move (`15–30s`)** | Give the room one more object that nobody has said anything about, and ask again what is the cheapest way to tell `<a>` from `<ab>`. One new candidate appears: say something about... |
-| **3. What Holds (`30–45s`)** | - Below two items nothing is valid on `R2F` (Genesis, derived). - The mark on datum 1 is valid, so the minimum cost is exactly two (Genesis, derived). - Every valid two-item... |
-| **4. Where It Stops (`45–60s`)** | - That `mu2` is the right measure. Unit 22's caveat stands: uniqueness is measure-relative, and under `mu1` reading F has the same three-way tie as L (`CL-3-TIE-MU1`). - Anything about the genesis... |
+| **1. The Question (`0–15s`)** | Unit 22 proved, grammar-wide, that reading L has one mu2 minimum up to isomorphism. Reading F differs by one admitted datum that nothing mentions. |
+| **2. The Move (`15–30s`)** | Give the room one more object that nobody has said anything about, and ask again what is the cheapest way to tell <a> from <ab>. |
+| **3. What Holds (`30–45s`)** | Reading F admits the opaque genesis datum <> before <a> and <ab>, so Challenge 3 is imposed on the pair (1, 2) of a three-datum regime R2F. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U32)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived (R5, discharged"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U32)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - Below two items nothing is valid on `R2F` (Genesis, derived). - The mark on datum 1 is valid, so the minimum cost is exactly two (Genesis, derived). - Every valid two-item...
-2. **What it does not support:** - That `mu2` is the right measure. Unit 22's caveat stands: uniqueness is measure-relative, and under `mu1` reading F has the same three-way tie as L (`CL-3-TIE-MU1`). - Anything about the genesis...
-3. **Narrowest defensible claim:** Reading F admits the opaque genesis datum `<>` before `<a>` and `<ab>`, so Challenge 3 is imposed on the pair `(1, 2)` of a three-datum regime `R2F`. Under `mu2`, every valid two-item response with new-form arity sum at most 1 still yields a regime isomorphic to the unary mark on a required datum, `U0F` (`mu2_unique_F`). The proof is Unit 22's case tree with one new terminal case, the mark on the genesis datum `0`, and that case is closed by the mention lemma: the mark mentions neither required datum, so `(1, 2)` stays collapsed and the response is not valid (`genesis_mark_not_separable`). **Status:** derived (R5, discharged 2026-08-18). **Lean:** `Derivation.U0F` (`lean4/Derivation/MinimalityF.lean` line 37), `U2F` (40), `swap12` (43), `isoU2F_U0F` (47-65), `genesis_mark_not_separable` (72-81), `mu2_unique_F` (86-195); from `Minimality.lean`: `cost1_insufficient_F` (149-151), `deltaU0F_valid` (155-166). **Axioms:** `propext, Quot.sound` (`cost1_insufficient_F`: `propext`). **Depends on:** the two readings of genesis (Unit 06); `mu2_unique` and its case tree (Unit 22); the mention lemma R3 (Unit 30); `Iso` (Unit 21). (Status: `derived (R5, discharged`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 33 ▶](textbook_u33_rule_never_pays) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** Reading F admits the opaque genesis datum <> before <a> and <ab>, so Challenge 3 is imposed on the pair (1, 2) of a three-datum regime R2F.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 33 ▶](textbook_u33_rule_never_pays) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

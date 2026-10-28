@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`I13`) — Read This First
-> **Core Claim:** Whenever the transcript of an adaptive protocol `π` against the identity actor `fun z => z` on `List.range n` has fewer than `(allPairs n).length = n(n - 1)/2` entries, some pair `x < y < n` was never probed (`uncovered_pair`), and the actor `merge x y` (which identifies `y` with `x` and leaves every other datum fixed) produces the exact same transcript as `fun z => z` (`lower_bound`). Consequently, for any admission rule `rule : Transcript → Evaluator` and any step budget `k < n(n - 1)/2`, at least one of the two actors `fun z => z` or `merge x y` fails to be sharply presented by `rule (run π p k)` (`no_acquisition_below_bound`, `no_acquisition_in_fewer_steps`, `no_acquisition_below_half_square`), and two actors of different capability have identical transcripts (`transcripts_identical_capabilities_differ`). Analogously, at the static observer level, wherever an observer `E` merges two distinct data `x ≠ y ∈ D`, two actors (`pQ D (questions E)` and `markOne (pQ D (questions E)) x`) are both consistent with `E` while one merges `(x, y)` and the other splits it (`observer_cannot_read_resolution`).
+> **Core idea:** Read the complete statement below for its definitions, hypotheses, and scope.
 >
-> - **Evidence Status:** `derived`
-> - **Formal Anchor:** `Acquisition.merge`, `Acquisition.merge_agrees`,
-> - **15-Second Takeaway:** It shows that any protocol taking fewer than `n(n - 1)/2` probes on `List.range n` leaves some pair `x < y < n` unprobed against `fun z => z`, so `merge x...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** Read the complete statement below for its definitions, hypotheses, and scope.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Part 2 · Act XII · Discovery Tax n(n-1)/2, Uncollapse & Verdict Boundary (Institutions 12+) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act11_probing_uncollapse_verdict.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act11_probing_uncollapse_verdict.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 01 (`pQ`, `pQ_exact`), Unit 05 (`Evaluator`, `verdictB`), and Unit 12 (`Transcript`, `Protocol`, `run`, `run_length_le`, `run_congr`). From the sealed Genesis spine (`lean4/Derivation/Counting.lean`), `allPairs n` is the list of all pairs `(i, j)`... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** **Step 1. `uncovered_pair` via `nodup_subset_length`.** Test `(allPairs n).all (fun pr => askedB T pr.1 pr.2)`. If it evaluates to `false`, `all_false_witness` returns a pair `(x, y) ∈ allPairs n` (so `x <... |
-| **3. Result** | `0:07–0:11` | **Established:** It shows that any protocol taking fewer than `n(n - 1)/2` probes on `List.range n` leaves some pair `x < y < n` unprobed against `fun z => z`, so `merge x... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `dropAll`, `nodup_subset_length` | `uncovered_pair` | constructive list-length induction on `[DecidableEq α]` | | `all_false_witness` | `uncovered_pair` |... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 01 (pQ, pQ_exact), Unit 05 (Evaluator, verdictB), and Unit 12 (Transcript, Protocol, run, run_length_le, run_congr). |
+| **2. Move** | `0:03–0:07` | **Mechanism:** **Step 1. uncovered_pair via nodup_subset_length.** Test (allPairs n).all (fun pr => askedB T pr.1 pr.2). |
+| **3. Result** | `0:07–0:11` | **Established:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -41,27 +43,27 @@
 **Challenge:** Before reading the proof of `I13`, ask: does `Unit 13. The probe lower bound and the merge adversary` follow from the mark ⟨⟩ alone, or does it depend on the admitted representation and hypotheses listed below?
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived`):** Whenever the transcript of an adaptive protocol `π` against the identity actor `fun z => z` on `List.range n` has fewer than `(allPairs n).length = n(n - 1)/2` entries, some pair `x < y < n` was never probed (`uncovered_pair`), and the actor `merge x y` (which identifies `y` with `x` and leaves every other datum fixed) produces the exact same transcript as `fun z => z` (`lower_bound`). Consequently, for any admission rule `rule : Transcript → Evaluator` and any step budget `k < n(n - 1)/2`, at least one of the two actors `fun z => z` or `merge x y` fails to be sharply presented by `rule (run π p k)` (`no_acquisition_below_bound`, `no_acquisition_in_fewer_steps`, `no_acquisition_below_half_square`), and two actors of different capability have identical transcripts (`transcripts_identical_capabilities_differ`). Analogously, at the static observer level, wherever an observer `E` merges two distinct data `x ≠ y ∈ D`, two actors (`pQ D (questions E)` and `markOne (pQ D (questions E)) x`) are both consistent with `E` while one merges `(x, y)` and the other splits it (`observer_cannot_read_resolution`). — Status: **derived**. In Genesis, every derived step holds relative to the explicitly admitted definitions and carries zero authority over the physical universe.
+> **Answer guide:** Check the complete claim and classification below. A definition is an admission; a theorem depends on its stated hypotheses.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 01 (`pQ`, `pQ_exact`), Unit 05 (`Evaluator`, `verdictB`), and Unit 12 (`Transcript`, `Protocol`, `run`, `run_length_le`, `run_congr`). From the sealed Genesis spine (`lean4/Derivation/Counting.lean`), `allPairs n` is the list of all pairs `(i, j)`... |
-| **2. The Move (`15–30s`)** | **Step 1. `uncovered_pair` via `nodup_subset_length`.** Test `(allPairs n).all (fun pr => askedB T pr.1 pr.2)`. If it evaluates to `false`, `all_false_witness` returns a pair `(x, y) ∈ allPairs n` (so `x <... |
-| **3. What Holds (`30–45s`)** | It shows that any protocol taking fewer than `n(n - 1)/2` probes on `List.range n` leaves some pair `x < y < n` unprobed against `fun z => z`, so `merge x... |
-| **4. Where It Stops (`45–60s`)** | **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `dropAll`, `nodup_subset_length` | `uncovered_pair` | constructive list-length induction on `[DecidableEq α]` | | `all_false_witness` | `uncovered_pair` |... |
+| **1. The Question (`0–15s`)** | Unit 01 (pQ, pQ_exact), Unit 05 (Evaluator, verdictB), and Unit 12 (Transcript, Protocol, run, run_length_le, run_congr). |
+| **2. The Move (`15–30s`)** | **Step 1. uncovered_pair via nodup_subset_length.** Test (allPairs n).all (fun pr => askedB T pr.1 pr.2). |
+| **3. What Holds (`30–45s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(I13)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(I13)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** It shows that any protocol taking fewer than `n(n - 1)/2` probes on `List.range n` leaves some pair `x < y < n` unprobed against `fun z => z`, so `merge x...
-2. **What it does not support:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `dropAll`, `nodup_subset_length` | `uncovered_pair` | constructive list-length induction on `[DecidableEq α]` | | `all_false_witness` | `uncovered_pair` |...
-3. **Narrowest defensible claim:** Whenever the transcript of an adaptive protocol `π` against the identity actor `fun z => z` on `List.range n` has fewer than `(allPairs n).length = n(n - 1)/2` entries, some pair `x < y < n` was never probed (`uncovered_pair`), and the actor `merge x y` (which identifies `y` with `x` and leaves every other datum fixed) produces the exact same transcript as `fun z => z` (`lower_bound`). Consequently, for any admission rule `rule : Transcript → Evaluator` and any step budget `k < n(n - 1)/2`, at least one of the two actors `fun z => z` or `merge x y` fails to be sharply presented by `rule (run π p k)` (`no_acquisition_below_bound`, `no_acquisition_in_fewer_steps`, `no_acquisition_below_half_square`), and two actors of different capability have identical transcripts (`transcripts_identical_capabilities_differ`). Analogously, at the static observer level, wherever an observer `E` merges two distinct data `x ≠ y ∈ D`, two actors (`pQ D (questions E)` and `markOne (pQ D (questions E)) x`) are both consistent with `E` while one merges `(x, y)` and the other splits it (`observer_cannot_read_resolution`). (Status: `derived`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Inst 14 ▶](textbook_i14_the_complete_table_acquires) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** Read the complete statement below for its definitions, hypotheses, and scope.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Inst 14 ▶](textbook_i14_the_complete_table_acquires) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

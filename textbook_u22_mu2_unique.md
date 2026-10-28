@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U22`) — Read This First
-> **Core Claim:** Measure a delta by `mu2 = (number of items, total arity of new forms)`, compared lexicographically. Then every valid two-item response to Challenge 3 whose new-form arity sum is at most 1 yields a regime isomorphic to the unary mark `U0`. With the cost floor of Unit 18 and the absence of valid two-item deltas of arity sum 0, the `mu2` minimum is `(2, 1)` and is unique up to isomorphism. **Status:** derived (reading L; reading F by `mu2_unique_F`). **Lean:** `Derivation.mu2_unique` (`lean4/Derivation/Minimality.lean` lines 371-485), `aritySum` (15-18).
+> **Core idea:** Measure a delta by mu2 = (number of items, total arity of new forms), compared lexicographically.
 >
-> - **Evidence Status:** `derived`
-> - **Formal Anchor:** `Derivation.mu2_unique`
-> - **15-Second Takeaway:** - Every valid two-item response of arity sum at most 1 is isomorphic to `U0` (Genesis, derived, grammar-wide, reading L). - Reading F: every such response is isomorphic to `U0F`, the one...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** Measure a delta by mu2 = (number of items, total arity of new forms), compared lexicographically.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act III · Witnessed Separation, Minimality & Irreflexivity (Units 17–26) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act02_separation_and_minimality.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act02_separation_and_minimality.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 21 left the minimum underdetermined. Is that a fact about the problem, or about the yardstick? If the metatheory declares a finer yardstick, does a unique answer appear, and what does... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** The yardstick changed, and with it the verdict: "yes, unique". The paper is careful to say which question that answers. Uniqueness is *measure-relative*. The declared metatheory chose `mu1` and `mu2`; neither was... |
-| **3. Result** | `0:07–0:11` | **Established:** - Every valid two-item response of arity sum at most 1 is isomorphic to `U0` (Genesis, derived, grammar-wide, reading L). - Reading F: every such response is isomorphic to `U0F`, the one... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - That `mu2` is "the" cost. It is declared. The paper's own framing: the answer to "is a minimum necessarily unique?" is *no under `mu1`, yes up to isomorphism under `mu2`*, and... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 21 left the minimum underdetermined. Is that a fact about the problem, or about the yardstick? |
+| **2. Move** | `0:03–0:07` | **Mechanism:** The yardstick changed, and with it the verdict: "yes, unique". The paper is careful to say which question that answers. Uniqueness is *measure-relative*. |
+| **3. Result** | `0:07–0:11` | **Established:** Measure a delta by mu2 = (number of items, total arity of new forms), compared lexicographically. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** Suppose a third measure `mu3 = (items, number of new instances)`. Is the `mu3` minimum unique up to isomorphism? Use Units 21 and 22 to answer without a new enumeration.
+**Challenge:** Suppose a third measure mu3 = (items, number of new instances). Is the mu3 minimum unique up to isomorphism? Use Units 21 and 22 to answer without a new enumeration.
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived`):** No. Every two-item valid response has exactly one new instance (the live shape is form then instance, and `no_arity_zero_response` plus Unit 18 rule out everything else), so `mu3` is `(2, 1)` on all of them and does not separate the mark from the link or the loop. The...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 21 left the minimum underdetermined. Is that a fact about the problem, or about the yardstick? If the metatheory declares a finer yardstick, does a unique answer appear, and what does... |
-| **2. The Move (`15–30s`)** | The yardstick changed, and with it the verdict: "yes, unique". The paper is careful to say which question that answers. Uniqueness is *measure-relative*. The declared metatheory chose `mu1` and `mu2`; neither was... |
-| **3. What Holds (`30–45s`)** | - Every valid two-item response of arity sum at most 1 is isomorphic to `U0` (Genesis, derived, grammar-wide, reading L). - Reading F: every such response is isomorphic to `U0F`, the one... |
-| **4. Where It Stops (`45–60s`)** | - That `mu2` is "the" cost. It is declared. The paper's own framing: the answer to "is a minimum necessarily unique?" is *no under `mu1`, yes up to isomorphism under `mu2`*, and... |
+| **1. The Question (`0–15s`)** | Unit 21 left the minimum underdetermined. Is that a fact about the problem, or about the yardstick? |
+| **2. The Move (`15–30s`)** | The yardstick changed, and with it the verdict: "yes, unique". The paper is careful to say which question that answers. Uniqueness is *measure-relative*. |
+| **3. What Holds (`30–45s`)** | Measure a delta by mu2 = (number of items, total arity of new forms), compared lexicographically. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U22)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U22)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - Every valid two-item response of arity sum at most 1 is isomorphic to `U0` (Genesis, derived, grammar-wide, reading L). - Reading F: every such response is isomorphic to `U0F`, the one...
-2. **What it does not support:** - That `mu2` is "the" cost. It is declared. The paper's own framing: the answer to "is a minimum necessarily unique?" is *no under `mu1`, yes up to isomorphism under `mu2`*, and...
-3. **Narrowest defensible claim:** Measure a delta by `mu2 = (number of items, total arity of new forms)`, compared lexicographically. Then every valid two-item response to Challenge 3 whose new-form arity sum is at most 1 yields a regime isomorphic to the unary mark `U0`. With the cost floor of Unit 18 and the absence of valid two-item deltas of arity sum 0, the `mu2` minimum is `(2, 1)` and is unique up to isomorphism. **Status:** derived (reading L; reading F by `mu2_unique_F`). **Lean:** `Derivation.mu2_unique` (`lean4/Derivation/Minimality.lean` lines 371-485), `aritySum` (15-18). (Status: `derived`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 23 ▶](textbook_u23_selfdiff_consistent) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** Measure a delta by mu2 = (number of items, total arity of new forms), compared lexicographically.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 23 ▶](textbook_u23_selfdiff_consistent) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

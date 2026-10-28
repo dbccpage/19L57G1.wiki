@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U20`) — Read This First
-> **Core Claim:** Admitting one binary form and one instance relating datum 0 to itself also separates the two data. The witness is "hole first, datum 0 second": plugged with 0 it is the admitted loop `(0, [0, 0])`, plugged with 1 it is `(0, [1, 0])`, not admitted. This regime, `BD`, is not isomorphic to the link `BL`: an isomorphism would have to send both ends of the link onto one datum. **Status:** derived. **Lean:** `Derivation.BD_separable` (`lean4/Derivation/Minimality.lean` lines 55-56), `BD` (line 44), `deltaBD_valid` (88-89), `BL_not_iso_BD` (270-280). **Axioms:** `propext, Quot.sound`. **Depends on:** Unit 19 (the same machinery, a different instance); `Iso` (Unit 21, introduced there in full).
+> **Core idea:** Admitting one binary form and one instance relating datum 0 to itself also separates the two data.
 >
-> - **Evidence Status:** `derived`
-> - **Formal Anchor:** `Derivation.BD_separable` (`lean4/Derivation/Minimality.lean` lines
-> - **15-Second Takeaway:** - `BD` separates 0 from 1 with the named witness (Genesis, derived). - `deltaBD` lands on `BD` and is a valid response (Genesis, derived). - There is no isomorphism from `BL` to...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** Admitting one binary form and one instance relating datum 0 to itself also separates the two data.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act III · Witnessed Separation, Minimality & Irreflexivity (Units 17–26) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act02_separation_and_minimality.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act02_separation_and_minimality.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** The link used both data. Can a sentence about *one* datum separate the two? And if a self-loop on 0 separates 0 from 1, is the resulting regime really different from the... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Two people, one of whom is on record as having shaken their own hand. That record distinguishes them. It is a slightly odd way to distinguish two people, and the oddness is... |
-| **3. Result** | `0:07–0:11` | **Established:** - `BD` separates 0 from 1 with the named witness (Genesis, derived). - `deltaBD` lands on `BD` and is a valid response (Genesis, derived). - There is no isomorphism from `BL` to... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - `Iso BD BL → False` in the frozen derivation. Genesis shows in this model the direction it needs; no Genesis theorem states the other. The book shows in this model it... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** The link used both data. Can a sentence about *one* datum separate the two? |
+| **2. Move** | `0:03–0:07` | **Mechanism:** Two people, one of whom is on record as having shaken their own hand. That record distinguishes them. |
+| **3. Result** | `0:07–0:11` | **Established:** Admitting one binary form and one instance relating datum 0 to itself also separates the two data. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** Prove in your own words that there is no isomorphism from `BD` to `BL` either (the direction Genesis does not state). Which field of `Iso` would you use, and what goes wrong?
+**Challenge:** Prove in your own words that there is no isomorphism from BD to BL either (the direction Genesis does not state). Which field of Iso would you use, and what goes wrong?
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived`):** Use `insts_fwd` on the loop's instance `(0, [0, 0])`: it must be carried to an instance of `BL`, that is to `(0, [0, 1])`, so `dmap 0 = 0` from the first argument and `dmap 0 = 1` from the second; `0 = 1`, contradiction. This time the...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | The link used both data. Can a sentence about *one* datum separate the two? And if a self-loop on 0 separates 0 from 1, is the resulting regime really different from the... |
-| **2. The Move (`15–30s`)** | Two people, one of whom is on record as having shaken their own hand. That record distinguishes them. It is a slightly odd way to distinguish two people, and the oddness is... |
-| **3. What Holds (`30–45s`)** | - `BD` separates 0 from 1 with the named witness (Genesis, derived). - `deltaBD` lands on `BD` and is a valid response (Genesis, derived). - There is no isomorphism from `BL` to... |
-| **4. Where It Stops (`45–60s`)** | - `Iso BD BL → False` in the frozen derivation. Genesis shows in this model the direction it needs; no Genesis theorem states the other. The book shows in this model it... |
+| **1. The Question (`0–15s`)** | The link used both data. Can a sentence about *one* datum separate the two? |
+| **2. The Move (`15–30s`)** | Two people, one of whom is on record as having shaken their own hand. That record distinguishes them. |
+| **3. What Holds (`30–45s`)** | Admitting one binary form and one instance relating datum 0 to itself also separates the two data. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U20)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U20)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - `BD` separates 0 from 1 with the named witness (Genesis, derived). - `deltaBD` lands on `BD` and is a valid response (Genesis, derived). - There is no isomorphism from `BL` to...
-2. **What it does not support:** - `Iso BD BL → False` in the frozen derivation. Genesis shows in this model the direction it needs; no Genesis theorem states the other. The book shows in this model it...
-3. **Narrowest defensible claim:** Admitting one binary form and one instance relating datum 0 to itself also separates the two data. The witness is "hole first, datum 0 second": plugged with 0 it is the admitted loop `(0, [0, 0])`, plugged with 1 it is `(0, [1, 0])`, not admitted. This regime, `BD`, is not isomorphic to the link `BL`: an isomorphism would have to send both ends of the link onto one datum. **Status:** derived. **Lean:** `Derivation.BD_separable` (`lean4/Derivation/Minimality.lean` lines 55-56), `BD` (line 44), `deltaBD_valid` (88-89), `BL_not_iso_BD` (270-280). **Axioms:** `propext, Quot.sound`. **Depends on:** Unit 19 (the same machinery, a different instance); `Iso` (Unit 21, introduced there in full). (Status: `derived`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 21 ▶](textbook_u21_mu1_not_unique) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** Admitting one binary form and one instance relating datum 0 to itself also separates the two data.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 21 ▶](textbook_u21_mu1_not_unique) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

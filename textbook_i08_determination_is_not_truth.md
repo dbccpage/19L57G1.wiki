@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`I08`) — Read This First
-> **Core Claim:** Having classes of information is not knowing a given claim; knowing a claim is functional determination, not agreement with a target; on any nonempty carrier every institution knows two claims that disagree everywhere; whether a known claim agrees with a target is itself a further question that the institution need not know; and admitting the target as a member suffices for both the claim and its agreement question to be known.
+> **Core idea:** Read the complete statement below for its definitions, hypotheses, and scope.
 >
-> - **Evidence Status:** `derived`
-> - **Formal Anchor:** `Chain.information_without_determination`,
-> - **15-Second Takeaway:** It shows that `information D Q ≥ 2` does not imply `Knows D Q q` for a given `q` (`information_without_determination`), and that `Knows D Q q` does not imply `Corr D q...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** Read the complete statement below for its definitions, hypotheses, and scope.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Part 2 · Act XI · Actors, Institutions, Synergy & Policy (Institutions 00–11) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act10_institutions_synergy_policy.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act10_institutions_synergy_policy.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 00 (`SigEq`), Unit 02 (`Knows`, `knows_iff_determined`, `knows_const`, `knows_member`), and Unit 03 (`information`). ### 1. Agreement on the carrier and its indicator question ```lean -- Lean (research), research/actor_institution/lean/ResearchActorInstitution/Chain.lean lines 127–136, 150–161 /--... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** **Step 1. `information_without_determination` by `decide`.** On `[0, 1, 2, 3]`, `parity = (0, 1, 0, 1)` has two distinct signatures (`0` and `1`), so `information [0, 1, 2, 3] [parity] = 2`. |
-| **3. Result** | `0:07–0:11` | **Established:** It shows that `information D Q ≥ 2` does not imply `Knows D Q q` for a given `q` (`information_without_determination`), and that `Knows D Q q` does not imply `Corr D q... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `decide` | `information_without_determination`, `corr_iff_agreeQ`, `truth_is_a_further_question` | kernel evaluation on `[0, 1, 2, 3]` and `[0, 1]` |... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 00 (SigEq), Unit 02 (Knows, knows_iff_determined, knows_const, knows_member), and Unit 03 (information). ### 1. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** **Step 1. information_without_determination by decide.** On [0, 1, 2, 3], parity = (0, 1, 0, 1) has two distinct signatures (0 and 1), so information [0, 1, 2, 3] [parity] = 2. |
+| **3. Result** | `0:07–0:11` | **Established:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -41,27 +43,27 @@
 **Challenge:** Before reading the proof of `I08`, ask: does `Unit 08. Determination is not truth` follow from the mark ⟨⟩ alone, or does it depend on the admitted representation and hypotheses listed below?
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived`):** Having classes of information is not knowing a given claim; knowing a claim is functional determination, not agreement with a target; on any nonempty carrier every institution knows two claims that disagree everywhere; whether a known claim agrees with a target is itself a further question that the institution need not know; and admitting the target as a member suffices for both the claim and its agreement question to be known. — Status: **derived**. In Genesis, every derived step holds relative to the explicitly admitted definitions and carries zero authority over the physical universe.
+> **Answer guide:** Check the complete claim and classification below. A definition is an admission; a theorem depends on its stated hypotheses.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 00 (`SigEq`), Unit 02 (`Knows`, `knows_iff_determined`, `knows_const`, `knows_member`), and Unit 03 (`information`). ### 1. Agreement on the carrier and its indicator question ```lean -- Lean (research), research/actor_institution/lean/ResearchActorInstitution/Chain.lean lines 127–136, 150–161 /--... |
-| **2. The Move (`15–30s`)** | **Step 1. `information_without_determination` by `decide`.** On `[0, 1, 2, 3]`, `parity = (0, 1, 0, 1)` has two distinct signatures (`0` and `1`), so `information [0, 1, 2, 3] [parity] = 2`. |
-| **3. What Holds (`30–45s`)** | It shows that `information D Q ≥ 2` does not imply `Knows D Q q` for a given `q` (`information_without_determination`), and that `Knows D Q q` does not imply `Corr D q... |
-| **4. Where It Stops (`45–60s`)** | **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `decide` | `information_without_determination`, `corr_iff_agreeQ`, `truth_is_a_further_question` | kernel evaluation on `[0, 1, 2, 3]` and `[0, 1]` |... |
+| **1. The Question (`0–15s`)** | Unit 00 (SigEq), Unit 02 (Knows, knows_iff_determined, knows_const, knows_member), and Unit 03 (information). ### 1. |
+| **2. The Move (`15–30s`)** | **Step 1. information_without_determination by decide.** On [0, 1, 2, 3], parity = (0, 1, 0, 1) has two distinct signatures (0 and 1), so information [0, 1, 2, 3] [parity] = 2. |
+| **3. What Holds (`30–45s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(I08)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(I08)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** It shows that `information D Q ≥ 2` does not imply `Knows D Q q` for a given `q` (`information_without_determination`), and that `Knows D Q q` does not imply `Corr D q...
-2. **What it does not support:** **Metatheory used by this unit.** | Lean | Used for | Status | |---|---|---| | `decide` | `information_without_determination`, `corr_iff_agreeQ`, `truth_is_a_further_question` | kernel evaluation on `[0, 1, 2, 3]` and `[0, 1]` |...
-3. **Narrowest defensible claim:** Having classes of information is not knowing a given claim; knowing a claim is functional determination, not agreement with a target; on any nonempty carrier every institution knows two claims that disagree everywhere; whether a known claim agrees with a target is itself a further question that the institution need not know; and admitting the target as a member suffices for both the claim and its agreement question to be known. (Status: `derived`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Inst 09 ▶](textbook_i09_assert_or_demur) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** Read the complete statement below for its definitions, hypotheses, and scope.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Inst 09 ▶](textbook_i09_assert_or_demur) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

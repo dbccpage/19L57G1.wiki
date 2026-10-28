@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U43`) — Read This First
-> **Core Claim:** `LocalStrategy` declares a class of repairs for Unit 40's standing demand: a strategy has a radius `d`, a colouring of the chain at each length, a view at each length, and a proof that the view reads only the radius-`d` colour window (Unit 42's `ViewLocal`). `FiniteDeclaration k S` adds one alphabet bound `k` for every length and index. Three predicates are kept apart: `Fires` (the chain carries a depth-1 obstruction from length 3 on; it does not mention the strategy), `Clears` (the view separates every obstructed pair at every length) and `IdentityGrade` (the view separates every distinct pair). The theorem: for a finite member, Unit 42's capacity bound gives two deep points with equal views, and deep points share the depth-1 profile, so no finite local member clears (`finite_local_not_clears`); hence `g1_local_finite_alphabet_class`, renamed `G1Class.g1_class_exclusion`: `Fires S ∧ ¬ Clears S ∧ ¬ (Fires S ∧ Clears S ∧ ¬ RecurringImport S)`. Five members are classified: bare, presence (which *is* bare), depth-two (finite; clears length 4, not all lengths), per-pair fresh marking and valued marking (both identity-grade and clearing, both outside `FiniteDeclaration`, differing only in a declared tag). `G1Class` also records that `Clears` does not imply `¬ Fires` (the valued member has both), so conjecture G3 needs a state-transition hypothesis the class lacks. **Status:** derived, conditional on `FiniteDeclaration k S`; class-relative only. The paper's words "the member fires" and "the fire/clear/no-import cycle is blocked under these rules" overread the Lean, whose
+> **Core idea:** Read the complete statement below for its definitions, hypotheses, and scope.
 >
-> - **Evidence Status:** `derived, conditional on `FiniteDeclaration k S`;`
-> - **Formal Anchor:** see unit
-> - **15-Second Takeaway:** - Inside the declared class, every member with a fixed alphabet bound fails to clear some chain length, the length being computable from `k` and `d` (Genesis, `finite_local_not_clears`). - Hence no such...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** Read the complete statement below for its definitions, hypotheses, and scope.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act V · Refusal Rungs, Demand Generator & Capacity Bounds (Units 37–43) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act04_refusal_generator_capacity.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act04_refusal_generator_capacity.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 40 left a demand that never stops and five repair strategies tried for 15 rounds. Unit 42 bounded what any local, finitely coloured view can distinguish. Put the two together: is... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Imagine every possible repair that works like this: colour the chain with at most `k` colours, look at a window of fixed width, and announce what you see. The class is everything... |
-| **3. Result** | `0:07–0:11` | **Established:** - Inside the declared class, every member with a fixed alphabet bound fails to clear some chain length, the length being computable from `k` and `d` (Genesis, `finite_local_not_clears`). - Hence no such... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - Unrestricted G1: anything about a repair that is not a fixed-radius, fixed-alphabet local view (an alphabet growing with `n`; a view reading the index). The ledger: outside the class, not disproved. |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 40 left a demand that never stops and five repair strategies tried for 15 rounds. Unit 42 bounded what any local, finitely coloured view can distinguish. |
+| **2. Move** | `0:03–0:07` | **Mechanism:** Imagine every possible repair that works like this: colour the chain with at most k colours, look at a window of fixed width, and announce what you see. |
+| **3. Result** | `0:07–0:11` | **Established:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** Build, in words, a member of the class with three colours and radius 1. Give the length at which the theorem ensures under the declared assumptions a failure, and explain why the length-4 success of depth-two does not contradict the theorem for...
+**Challenge:** Build, in words, a member of the class with three colours and radius 1. Give the length at which the theorem guarantees a failure, and explain why the length-4 success of depth-two does not contradict the theorem for your member either.
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived, conditional on `FiniteDeclaration k S`;`):** Any colouring `colour n x < 3` and any view reading the three-colour window, for instance `view n i = encode 3 (colourBall (colour n) i 1)`, with `locality` given by `encode 3`. `FiniteDeclaration 3` holds, so by `finite_local_not_clears` the member does not clear. The guaranteed length is...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 40 left a demand that never stops and five repair strategies tried for 15 rounds. Unit 42 bounded what any local, finitely coloured view can distinguish. Put the two together: is... |
-| **2. The Move (`15–30s`)** | Imagine every possible repair that works like this: colour the chain with at most `k` colours, look at a window of fixed width, and announce what you see. The class is everything... |
-| **3. What Holds (`30–45s`)** | - Inside the declared class, every member with a fixed alphabet bound fails to clear some chain length, the length being computable from `k` and `d` (Genesis, `finite_local_not_clears`). - Hence no such... |
-| **4. Where It Stops (`45–60s`)** | - Unrestricted G1: anything about a repair that is not a fixed-radius, fixed-alphabet local view (an alphabet growing with `n`; a view reading the index). The ledger: outside the class, not disproved. |
+| **1. The Question (`0–15s`)** | Unit 40 left a demand that never stops and five repair strategies tried for 15 rounds. Unit 42 bounded what any local, finitely coloured view can distinguish. |
+| **2. The Move (`15–30s`)** | Imagine every possible repair that works like this: colour the chain with at most k colours, look at a window of fixed width, and announce what you see. |
+| **3. What Holds (`30–45s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U43)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived, conditional on `Fin"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U43)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - Inside the declared class, every member with a fixed alphabet bound fails to clear some chain length, the length being computable from `k` and `d` (Genesis, `finite_local_not_clears`). - Hence no such...
-2. **What it does not support:** - Unrestricted G1: anything about a repair that is not a fixed-radius, fixed-alphabet local view (an alphabet growing with `n`; a view reading the index). The ledger: outside the class, not disproved.
-3. **Narrowest defensible claim:** `LocalStrategy` declares a class of repairs for Unit 40's standing demand: a strategy has a radius `d`, a colouring of the chain at each length, a view at each length, and a proof that the view reads only the radius-`d` colour window (Unit 42's `ViewLocal`). `FiniteDeclaration k S` adds one alphabet bound `k` for every length and index. Three predicates are kept apart: `Fires` (the chain carries a depth-1 obstruction from length 3 on; it does not mention the strategy), `Clears` (the view separates every obstructed pair at every length) and `IdentityGrade` (the view separates every distinct pair). The theorem: for a finite member, Unit 42's capacity bound gives two deep points with equal views, and deep points share the depth-1 profile, so no finite local member clears (`finite_local_not_clears`); hence `g1_local_finite_alphabet_class`, renamed `G1Class.g1_class_exclusion`: `Fires S ∧ ¬ Clears S ∧ ¬ (Fires S ∧ Clears S ∧ ¬ RecurringImport S)`. Five members are classified: bare, presence (which *is* bare), depth-two (finite; clears length 4, not all lengths), per-pair fresh marking and valued marking (both identity-grade and clearing, both outside `FiniteDeclaration`, differing only in a declared tag). `G1Class` also records that `Clears` does not imply `¬ Fires` (the valued member has both), so conjecture G3 needs a state-transition hypothesis the class lacks. **Status:** derived, conditional on `FiniteDeclaration k S`; class-relative only. The paper's words "the member fires" and "the fire/clear/no-import cycle is blocked under these rules" overread the Lean, whose (Status: `derived, conditional on `FiniteDeclaration k S`;`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 44 ▶](textbook_u44_reflect_obstruct_close_or_propose) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** Read the complete statement below for its definitions, hypotheses, and scope.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 44 ▶](textbook_u44_reflect_obstruct_close_or_propose) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

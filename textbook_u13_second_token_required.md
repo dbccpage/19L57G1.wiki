@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U13`) — Read This First
-> **Core Claim:** If a history run from the empty token-aware state ends with two or more admitted data, then some event of that history admits a token different from any given token `t0`. In particular two data never come from one inscription alone: two-ness is purchased from outside.
+> **Core idea:** If a history run from the empty token-aware state ends with two or more admitted data, then some event of that history admits a token different from any given token t0.
 >
-> - **Evidence Status:** `derived`
-> - **Formal Anchor:** `Bridge.second_token_required`, via
-> - **15-Second Takeaway:** - From the empty state, any history ending with two or more tokens contains an admission of a token other than `t0`, for every `t0` (Genesis, derived). - The witness is produced...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** If a history run from the empty token-aware state ends with two or more admitted data, then some event of that history admits a token different from any given token t0.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act II · Token Erasure & Observational Collapse (Units 05–16) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act01_tokens_erasure_collapse.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act01_tokens_erasure_collapse.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 11 bounded what one token can do: at most one datum. Challenge 3 is about two data. So where does the second one come from? The answer should not only say... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Suppose the notebook ends with two words in it. Look back through the history. If every admission wrote the same word, the notebook would hold one word (Unit 11). So some admission... |
-| **3. Result** | `0:07–0:11` | **Established:** - From the empty state, any history ending with two or more tokens contains an admission of a token other than `t0`, for every `t0` (Genesis, derived). - The witness is produced... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - That the *same* second token must be the one that counts. The theorem says "some token different from `t0`"; with three tokens in a history there are several witnesses, and the... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 11 bounded what one token can do: at most one datum. Challenge 3 is about two data. So where does the second one come from? |
+| **2. Move** | `0:03–0:07` | **Mechanism:** Suppose the notebook ends with two words in it. Look back through the history. If every admission wrote the same word, the notebook would hold one word (Unit 11). |
+| **3. Result** | `0:07–0:11` | **Established:** If a history run from the empty token-aware state ends with two or more admitted data, then some event of that history admits a token different from any given token t0. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** Apply the theorem to the history `[.admitDatum 3, .admitDatum 3, .admitDatum 5, .admitDatum 3, .admitDatum 7]` from the empty state, with `t0 = 3`. What is the final store, is the hypothesis `2 ≤ length` met, which event does the proof's walk...
+**Challenge:** Apply the theorem to the history [.admitDatum 3, .admitDatum 3, .admitDatum 5, .admitDatum 3, .admitDatum 7] from the empty state, with t0 = 3.
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived`):** The store is `[3, 5, 7]`: the first admission appends 3, the second designates, the third appends 5, the fourth designates, the fifth appends 7. Length 3, so `2 ≤ 3` holds. The walk decides `SingleTok 3` event by event; the first failure is the third event, `admitDatum...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 11 bounded what one token can do: at most one datum. Challenge 3 is about two data. So where does the second one come from? The answer should not only say... |
-| **2. The Move (`15–30s`)** | Suppose the notebook ends with two words in it. Look back through the history. If every admission wrote the same word, the notebook would hold one word (Unit 11). So some admission... |
-| **3. What Holds (`30–45s`)** | - From the empty state, any history ending with two or more tokens contains an admission of a token other than `t0`, for every `t0` (Genesis, derived). - The witness is produced... |
-| **4. Where It Stops (`45–60s`)** | - That the *same* second token must be the one that counts. The theorem says "some token different from `t0`"; with three tokens in a history there are several witnesses, and the... |
+| **1. The Question (`0–15s`)** | Unit 11 bounded what one token can do: at most one datum. Challenge 3 is about two data. So where does the second one come from? |
+| **2. The Move (`15–30s`)** | Suppose the notebook ends with two words in it. Look back through the history. If every admission wrote the same word, the notebook would hold one word (Unit 11). |
+| **3. What Holds (`30–45s`)** | If a history run from the empty token-aware state ends with two or more admitted data, then some event of that history admits a token different from any given token t0. |
+| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U13)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U13)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - From the empty state, any history ending with two or more tokens contains an admission of a token other than `t0`, for every `t0` (Genesis, derived). - The witness is produced...
-2. **What it does not support:** - That the *same* second token must be the one that counts. The theorem says "some token different from `t0`"; with three tokens in a history there are several witnesses, and the...
-3. **Narrowest defensible claim:** If a history run from the empty token-aware state ends with two or more admitted data, then some event of that history admits a token different from any given token `t0`. In particular two data never come from one inscription alone: two-ness is purchased from outside. (Status: `derived`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 14 ▶](textbook_u14_factors_through_point) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** If a history run from the empty token-aware state ends with two or more admitted data, then some event of that history admits a token different from any given token t0.
+2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 14 ▶](textbook_u14_factors_through_point) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 

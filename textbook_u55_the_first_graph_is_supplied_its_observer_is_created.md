@@ -8,26 +8,28 @@
 
 > [!IMPORTANT]
 > ### ⚡ 15-Second Soundbite (`U55`) — Read This First
-> **Core Claim:** `HigherStructure` runs Unit 54's round forever and says exactly what each round creates. A *growth driver* `growBlock k` feeds the passage one occurrence, one asserted and retained difference, one protection and one unit of budget per round; `graphAt_spec` shows in this model by induction that the state after round `k + 1` is exactly `pathState k`, the path graph on `k + 2` occurrences with every edge protected and one observation column per edge. Inside every round the new pair is obstructed (`round_obstruction`), the singleton column is proposed (`round_two_rule`) and executing it lands on the next characterised state (`round_resolution`); the last event of every round is that `addCol` (`round_creation_record`); quiescence is restored (`graphAt_quiescent`); the counts grow by one each (`graph_growth`). So the *driver* supplies the graph, occurrences and edges, and the *obstruction* creates the observation. Above dimension one nothing is forced: a declared cell calculus `cstep` admits a triangle only over three present edges and a solid cell only over four present triangles (`ladder_dim2`, `ladder_dim3`), refuses otherwise (`shell_guard_load_bearing`), and never fills a shell by itself (`filling_not_forced`); the four-occurrence demonstration `k4` is built in creation order with its edges equal to the passage's witness store (`k4_builds`, `k4_skeleton_agrees`); the declared integer boundary composes to zero on its cells (`d2_zero_triangles`, `d2_zero_tet`), and so does a second, different convention (`boundary_not_forced`).
+> **Core idea:** In the declared growth driver, supplied occurrences and edges create the graph, while each obstructed round creates an observation column. Higher-cell and boundary conventions are separate admissions.
 >
-> - **Evidence Status:** `derived`
-> - **Formal Anchor:** see unit
-> - **15-Second Takeaway:** - `graphAt_spec` (line 476): for every `k`, `graphAt (k + 1) = pathState k`. Horizon-free: the quantifier over `k` is the metatheory's, each stage a finite state. - `round_obstruction` (381), `round_two_rule` (395)...
+> - **Classification:** Read the complete unit's status and hypotheses below.
+> - **Formal sources:** Read the complete unit's Lean anchors below.
+> - **15-Second Takeaway:** In the declared growth driver, supplied occurrences and edges create the graph, while each obstructed round creates an observation column. Higher-cell and boundary conventions are separate admissions.
 
 ---
 
-## 🎬 15-Second Manim Visual (`<= 15.0s`)
+## 🎬 Act overview (`<= 15.0s`)
+
+This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
 
 ![Act VII · Nine Readings of Difference, Initial D2 & Apartness (Units 51–56) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act06_primitive_difference_apartness.gif)
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act06_primitive_difference_apartness.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Beat | Window | Visual & Pedagogical Beat (15s Total) |
+| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
 | :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 54 showed one obstruction forced to one response. What happens when the response is taken and the machine is fed again, and again? What is created each time, and by whom... |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Imagine a clerk who every morning brings one new item, declares it different from yesterday's, insists the difference be kept, and leaves one coin on the counter. The machine from Unit 54... |
-| **3. Result** | `0:07–0:11` | **Established:** - `graphAt_spec` (line 476): for every `k`, `graphAt (k + 1) = pathState k`. Horizon-free: the quantifier over `k` is the metatheory's, each stage a finite state. - `round_obstruction` (381), `round_two_rule` (395)... |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** - That the graph was forced. The driver supplies every occurrence, assertion, retention, protection and coin by declaration. What the obstruction forces is the column. The paper's line "the driver creates graph... |
+| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 54 showed one obstruction forced to one response. What happens when the response is taken and the machine is fed again, and again? |
+| **2. Move** | `0:03–0:07` | **Mechanism:** Follow one round before considering the whole run. The driver supplies an occurrence and an edge, retains and protects the pair, and supplies the required budget. |
+| **3. Result** | `0:07–0:11` | **Established:** In the declared growth driver, supplied occurrences and edges create the graph, while each obstructed round creates an observation column. Higher-cell and boundary conventions are separate admissions. |
+| **4. Boundary** | `0:11–0:15` | **Scope Limit:** The two machines, passage and cell calculus, share no state. |
 
 ---
 
@@ -38,30 +40,30 @@
 
 <br>
 
-**Challenge:** Write out `preCol 0` field by field from its definition (line 271 with `m = 0`), decide which pair is obstructed there and why, list the extension proposals for that pair, and state what `step (preCol 0) (.addCol [1])` is. Then say...
+**Challenge:** Write out preCol 0 field by field from its definition (line 271 with m = 0), decide which pair is obstructed there and why, list the extension proposals for that pair, and state what step (preCol 0) (.addCol [1]) is.
 
 <details>
-<summary><b>✨ Click to Reveal the Verdict (5-Second Dopamine Check)</b></summary>
+<summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Verdict (`derived`):** `preCol 0`: `occ = [0, 1] ++ [2] = [0, 1, 2]`; `asserted = wit = prot = [(0, 1)] ++ [(1, 2)] = [(0, 1), (1, 2)]`; `obs = some [[0]]`; `budget = 1`; licensed; no refusals; live. The pair `(1, 2)` is obstructed: it is retained...
+> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
 
 </details>
 
 </details>
 
 <details>
-<summary><b>⏱️ Step 2 · The Entire Lesson in Four 15-Second Soundbites (60-Second Skim)</b></summary>
+<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
 
 <br>
 
 | 15s Card | Soundbite (`<= 35 words each`) |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 54 showed one obstruction forced to one response. What happens when the response is taken and the machine is fed again, and again? What is created each time, and by whom... |
-| **2. The Move (`15–30s`)** | Imagine a clerk who every morning brings one new item, declares it different from yesterday's, insists the difference be kept, and leaves one coin on the counter. The machine from Unit 54... |
-| **3. What Holds (`30–45s`)** | - `graphAt_spec` (line 476): for every `k`, `graphAt (k + 1) = pathState k`. Horizon-free: the quantifier over `k` is the metatheory's, each stage a finite state. - `round_obstruction` (381), `round_two_rule` (395)... |
-| **4. Where It Stops (`45–60s`)** | - That the graph was forced. The driver supplies every occurrence, assertion, retention, protection and coin by declaration. What the obstruction forces is the column. The paper's line "the driver creates graph... |
+| **1. The Question (`0–15s`)** | Unit 54 showed one obstruction forced to one response. What happens when the response is taken and the machine is fed again, and again? |
+| **2. The Move (`15–30s`)** | Follow one round before considering the whole run. The driver supplies an occurrence and an edge, retains and protects the pair, and supplies the required budget. |
+| **3. What Holds (`30–45s`)** | In the declared growth driver, supplied occurrences and edges create the graph, while each obstructed round creates an observation column. Higher-cell and boundary conventions are separate admissions. |
+| **4. Where It Stops (`45–60s`)** | The two machines, passage and cell calculus, share no state. |
 
 </details>
 
@@ -72,9 +74,9 @@
 
 ```mermaid
 flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U55)"] --> B["Formal Check<br/>(Python + Lean 4.33.0)"]
-    B --> C["Verdict: derived"]
-    C --> D["Boundary: Finite Ledger Scope<br/>(AuthorityEffect: None)"]
+    A["Admitted Ledger & Prerequisites<br/>(U55)"] --> B["Study the Python and Lean sources"]
+    B --> C["Classification and hypotheses: see complete unit"]
+    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
 ```
 
 </details>
@@ -84,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** - `graphAt_spec` (line 476): for every `k`, `graphAt (k + 1) = pathState k`. Horizon-free: the quantifier over `k` is the metatheory's, each stage a finite state. - `round_obstruction` (381), `round_two_rule` (395)...
-2. **What it does not support:** - That the graph was forced. The driver supplies every occurrence, assertion, retention, protection and coin by declaration. What the obstruction forces is the column. The paper's line "the driver creates graph...
-3. **Narrowest defensible claim:** `HigherStructure` runs Unit 54's round forever and says exactly what each round creates. A *growth driver* `growBlock k` feeds the passage one occurrence, one asserted and retained difference, one protection and one unit of budget per round; `graphAt_spec` shows in this model by induction that the state after round `k + 1` is exactly `pathState k`, the path graph on `k + 2` occurrences with every edge protected and one observation column per edge. Inside every round the new pair is obstructed (`round_obstruction`), the singleton column is proposed (`round_two_rule`) and executing it lands on the next characterised state (`round_resolution`); the last event of every round is that `addCol` (`round_creation_record`); quiescence is restored (`graphAt_quiescent`); the counts grow by one each (`graph_growth`). So the *driver* supplies the graph, occurrences and edges, and the *obstruction* creates the observation. Above dimension one nothing is forced: a declared cell calculus `cstep` admits a triangle only over three present edges and a solid cell only over four present triangles (`ladder_dim2`, `ladder_dim3`), refuses otherwise (`shell_guard_load_bearing`), and never fills a shell by itself (`filling_not_forced`); the four-occurrence demonstration `k4` is built in creation order with its edges equal to the passage's witness store (`k4_builds`, `k4_skeleton_agrees`); the declared integer boundary composes to zero on its cells (`d2_zero_triangles`, `d2_zero_tet`), and so does a second, different convention (`boundary_not_forced`). (Status: `derived`, checked at revision `c9ef6d4842c1`).
-4. **Next test / unit needed:** Proceed to [Unit 56 ▶](textbook_u56_sameness_earned_from_difference) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c9ef6d4842c14d00fc4da88110db91b2ca98d1b6/textbook).
+1. **What it supports:** In the declared growth driver, supplied occurrences and edges create the graph, while each obstructed round creates an observation column. Higher-cell and boundary conventions are separate admissions.
+2. **What it does not support:** The two machines, passage and cell calculus, share no state.
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 56 ▶](textbook_u56_sameness_earned_from_difference) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
 
 </details>
 
@@ -97,29 +99,8 @@ flowchart LR
 
 # Unit 55. The first graph is supplied, its observer is created
 
-**Claim.** `HigherStructure` runs Unit 54's round forever and says
-exactly what each round creates. A *growth driver* `growBlock k` feeds
-the passage one occurrence, one asserted and retained difference, one
-protection and one unit of budget per round; `graphAt_spec` proves by
-induction that the state after round `k + 1` is exactly `pathState k`,
-the path graph on `k + 2` occurrences with every edge protected and one
-observation column per edge. Inside every round the new pair is
-obstructed (`round_obstruction`), the singleton column is proposed
-(`round_two_rule`) and executing it lands on the next characterised
-state (`round_resolution`); the last event of every round is that
-`addCol` (`round_creation_record`); quiescence is restored
-(`graphAt_quiescent`); the counts grow by one each
-(`graph_growth`). So the *driver* supplies the graph, occurrences and
-edges, and the *obstruction* creates the observation. Above dimension
-one nothing is forced: a declared cell calculus `cstep` admits a
-triangle only over three present edges and a solid cell only over four
-present triangles (`ladder_dim2`, `ladder_dim3`), refuses otherwise
-(`shell_guard_load_bearing`), and never fills a shell by itself
-(`filling_not_forced`); the four-occurrence demonstration `k4` is built
-in creation order with its edges equal to the passage's witness store
-(`k4_builds`, `k4_skeleton_agrees`); the declared integer boundary
-composes to zero on its cells (`d2_zero_triangles`, `d2_zero_tet`), and
-so does a second, different convention (`boundary_not_forced`).
+**Claim.** In the declared growth driver, supplied occurrences and edges create the graph, while each obstructed round creates an observation column. Higher-cell and boundary conventions are separate admissions.
+
 **Status:** FROZEN (the round schema and `graphAt_spec`, horizon-free);
 ADMITTED (the driver, the cell calculus, the boundary conventions:
 declared content); VERIFIED_FINITE (`k4`, the alternating statistic, the
@@ -130,6 +111,46 @@ ladder at every dimension as a two-rule statement; see Unit 60).
 `propext` only, `round_creation_record` none, the rest `propext,
 Quot.sound`. **Depends on:** Unit 54 (`PState`, `step`, `replayP`,
 `obstP`, `extension_always_available`, `two_rule`), Unit 03 (replay).
+
+## First pass
+
+Follow one round before considering the whole run. The driver supplies an occurrence and an edge, retains and protects the pair, and supplies the required budget.
+
+The obstruction is then resolved by adding an observation column. The induction describes repetitions of this supplied growth pattern; it does not derive the supply of graph edges from observation alone.
+
+## Detailed claim and formal anchors
+
+`HigherStructure` runs Unit 54's round forever and says
+exactly what each round creates.
+
+A *growth driver* `growBlock k` feeds
+the passage one occurrence, one asserted and retained difference, one
+protection and one unit of budget per round; `graphAt_spec` proves by
+induction that the state after round `k + 1` is exactly `pathState k`,
+the path graph on `k + 2` occurrences with every edge protected and one
+observation column per edge.
+
+Inside every round the new pair is
+obstructed (`round_obstruction`), the singleton column is proposed
+(`round_two_rule`) and executing it lands on the next characterised
+state (`round_resolution`); the last event of every round is that
+`addCol` (`round_creation_record`); quiescence is restored
+(`graphAt_quiescent`); the counts grow by one each
+(`graph_growth`).
+
+So the *driver* supplies the graph, occurrences and
+edges, and the *obstruction* creates the observation.
+
+Above dimension
+one nothing is forced: a declared cell calculus `cstep` admits a
+triangle only over three present edges and a solid cell only over four
+present triangles (`ladder_dim2`, `ladder_dim3`), refuses otherwise
+(`shell_guard_load_bearing`), and never fills a shell by itself
+(`filling_not_forced`); the four-occurrence demonstration `k4` is built
+in creation order with its edges equal to the passage's witness store
+(`k4_builds`, `k4_skeleton_agrees`); the declared integer boundary
+composes to zero on its cells (`d2_zero_triangles`, `d2_zero_tet`), and
+so does a second, different convention (`boundary_not_forced`).
 
 ## Question
 
