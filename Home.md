@@ -1,5 +1,7 @@
 # Genesis: A Reader's and Developer's Guide
 
+> **Begin with one small example:** [First steps: three cards, two questions](textbook_first_steps). Five short lessons, a prediction-first explorer, and separate practice answers.
+
 Genesis (`19L57G1`) studies what follows from an opaque seed `<>` under declared finite challenges, what has to be admitted separately, and where the evidence stops. It contains a replayable admission kernel, deterministic searches, Lean 4 proofs, claim ledgers, a complete **93-unit introductory Textbook**, and a post-seal research estate.
 
 This Wiki is an explanatory map and mirrored textbook of the published repository, not an amendment to its sealed experiment, a new derivation, or a certification of all its claims. `AuthorityEffect: None`.
@@ -10,7 +12,7 @@ This Wiki is an explanatory map and mirrored textbook of the published repositor
 > ### ⚡ New to Genesis? Start with the 15-Second Textbook Entrance
 > **No prior study is assumed.** Start with concrete examples, then read the definitions and formal statements in order. The short videos preview groups of lessons; pause them and take as much time as each explanation needs.
 >
-> 👉 **[🚀 Start Here (15-Second Entrance)](textbook_start_here)** · **[📚 Textbook Hub (Units 00–74)](textbook_overview)** · **[🏛️ Part 2: Actors & Institutions (00–17)](textbook_institutions)** · **[🎬 15s Manim Video Gallery](textbook_video_15s)** · **[🌲 Synced Research Trees (115)](textbook_research_trees)**
+> 👉 **[🚀 Start Here (15-Second Entrance)](textbook_start_here)** · **[📚 Textbook Hub (Units 00–74)](textbook_overview)** · **[🏛️ Part 2: Actors & Institutions (00–17)](textbook_institutions)** · **[🎬 15s Manim Video Gallery](textbook_video_15s)** · **[🌲 Synced Research Trees (123)](textbook_research_trees)**
 
 ![Pre-Genesis and the Opaque Mark <> (15s Manim Visual)](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act00_pre_genesis_mark.gif)
 
@@ -46,7 +48,7 @@ A proposal is not an admission. A computed minimum is not authorization. An obse
 ## Explore the repository
 
 - [Textbook Hub](textbook_overview) and [Derivation Coverage Matrix](textbook_coverage): all 75 frozen modules (`Units 00–74`) and post-freeze research trees (`Institutions 00–17`) with 15-second soundbites and `<= 15s` Manim animations.
-- [Synced Research Trees](textbook_research_trees): all 115 research directories at this source snapshot.
+- [Synced Research Trees](textbook_research_trees): all 123 research directories at this source snapshot.
 - [Repository map](repository_map): every top-level area and complete tracked-file indexes.
 - [Python module reference](python_module_reference): public top-level definitions across the computational modules.
 - [Research tree index](research_tree_index): every tree in the canonical generated research index, with per-tree source, test, Lean, report, and verifier maps.
@@ -58,3 +60,6 @@ A proposal is not an admission. A computed minimum is not authorization. An obse
 Textbook & Audit edition generated from source snapshot [`cd3d202c5742`](https://github.com/dbccpage/19L57G1/commit/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf) (2026-10-28); core repository reference pages reflect [`85a83ae7ce64`](https://github.com/dbccpage/19L57G1/commit/85a83ae7ce64dc2123ff218568a4ecd37e566d33) (2026-10-23). All tracked toolchain files pin Lean 4.33.0.
 
 The closeout records three independent axes: research program **CLOSED_WITH_OPEN_OBSTRUCTIONS**, Alpha reference **READY_WITHIN_DECLARED_SCOPE**, and original seed completion gate **UNSATISFIED**. These are attributed closeout dispositions, not a new whole-repository verification run. [Review scope and findings](review_scope_and_findings) explains the dated evidence, documentation discrepancies, and checks actually performed for this Wiki.
+
+
+First-steps edition: [c1b8947ab8fe](https://github.com/dbccpage/19L57G1/commit/c1b8947ab8febde2abeef935faa5c3cc576d0280); five beginner lessons and the card explorer. The earlier unit and video edition retains its own source snapshot.

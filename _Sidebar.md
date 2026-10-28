@@ -11,13 +11,15 @@
 
 ## Textbook
 
+- [First steps: three cards, two questions](textbook_first_steps)
+
 - [🚀 Start Here (15s Entrance)](textbook_start_here)
 - [📚 Textbook Hub (Units 00–74)](textbook_overview)
 - [🏛️ Part 2: Institutions (00–17)](textbook_institutions)
 - [🎬 15s Manim Video Gallery](textbook_video_15s)
 - [🗺️ Derivation Coverage Matrix](textbook_coverage)
 - [🔍 75-Module Source Audit](textbook_audit)
-- [🌲 Synced Research Trees (115)](textbook_research_trees)
+- [🌲 Synced Research Trees (123)](textbook_research_trees)
 
 <details>
 <summary><b>Act I · Mark & Inertia (U00–U04)</b></summary>
