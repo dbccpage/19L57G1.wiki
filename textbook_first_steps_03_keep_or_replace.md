@@ -25,9 +25,10 @@ With both questions, the patterns are:
 All three cards are separated. The old **blue?** answer is still present.
 Whenever that answer distinguished two cards, it still does.
 
-Splitting an old group while retaining its old distinctions is called a
-**refinement**. Here adding a question refines the grouping because every
-old question and every old answer is retained unchanged.
+A new grouping is a **refinement** when it keeps every old distinction.
+It may split an old group or leave that group as it was. Here adding a
+question refines the grouping because every old question and every old
+answer is retained unchanged.
 
 ## Replacing can lose an old distinction
 
@@ -64,4 +65,4 @@ question, not a claim about every event in every regime. [Exact sources](textboo
 
 ---
 
-Source snapshot: [`c1b8947ab8fe`](https://github.com/dbccpage/19L57G1/blob/c1b8947ab8febde2abeef935faa5c3cc576d0280/textbook/first_steps/03_keep_or_replace.md). Teaching examples and apparatus; `AuthorityEffect: None`.
+Source snapshot: [`b5bc0864bb87`](https://github.com/dbccpage/19L57G1/blob/b5bc0864bb879bbfe79d7234e818c13f1ecae1e0/textbook/first_steps/03_keep_or_replace.md). Teaching examples and apparatus; `AuthorityEffect: None`.

@@ -5,4 +5,4 @@
 Core textbook and video edition: [cd3d202c5742](https://github.com/dbccpage/19L57G1/commit/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf), updated 2026-10-28. Separate explanatory documentation and textbook mirror. `AuthorityEffect: None`. No new derivation, source amendment, or whole-repository certification is implied.
 
 
-First-steps edition: [c1b8947ab8fe](https://github.com/dbccpage/19L57G1/commit/c1b8947ab8febde2abeef935faa5c3cc576d0280). Each lesson names its source snapshot.
+First-steps edition: [b5bc0864bb87](https://github.com/dbccpage/19L57G1/commit/b5bc0864bb879bbfe79d7234e818c13f1ecae1e0). Each lesson names its source snapshot.

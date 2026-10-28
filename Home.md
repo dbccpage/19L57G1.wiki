@@ -62,4 +62,4 @@ Textbook & Audit edition generated from source snapshot [`cd3d202c5742`](https:/
 The closeout records three independent axes: research program **CLOSED_WITH_OPEN_OBSTRUCTIONS**, Alpha reference **READY_WITHIN_DECLARED_SCOPE**, and original seed completion gate **UNSATISFIED**. These are attributed closeout dispositions, not a new whole-repository verification run. [Review scope and findings](review_scope_and_findings) explains the dated evidence, documentation discrepancies, and checks actually performed for this Wiki.
 
 
-First-steps edition: [c1b8947ab8fe](https://github.com/dbccpage/19L57G1/commit/c1b8947ab8febde2abeef935faa5c3cc576d0280); five beginner lessons and the card explorer. The earlier unit and video edition retains its own source snapshot.
+First-steps edition: [b5bc0864bb87](https://github.com/dbccpage/19L57G1/commit/b5bc0864bb879bbfe79d7234e818c13f1ecae1e0); five beginner lessons and the card explorer. The earlier unit and video edition retains its own source snapshot.
