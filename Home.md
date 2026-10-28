@@ -1,17 +1,31 @@
-# Genesis: a reader's and developer's guide
+# Genesis: A Reader's and Developer's Guide
 
-Genesis (`19L57G1`) studies what follows from an opaque seed under declared finite challenges, what has to be admitted separately, and where the evidence stops. It contains a replayable admission kernel, deterministic searches, Lean proofs, claim ledgers, and a large post-seal research estate.
+Genesis (`19L57G1`) studies what follows from an opaque seed `<>` under declared finite challenges, what has to be admitted separately, and where the evidence stops. It contains a replayable admission kernel, deterministic searches, Lean 4 proofs, claim ledgers, a complete **93-unit introductory Textbook**, and a post-seal research estate.
 
-This Wiki is an explanatory map of the published repository, not an amendment to its sealed experiment, a new derivation, or a certification of all its claims. `AuthorityEffect: None`.
+This Wiki is an explanatory map and mirrored textbook of the published repository, not an amendment to its sealed experiment, a new derivation, or a certification of all its claims. `AuthorityEffect: None`.
+
+---
+
+> [!IMPORTANT]
+> ### ⚡ New to Genesis? Start with the 15-Second Textbook Entrance
+> **Zero prerequisites required.** Every preconceived notion (sets, numbers, containers, rules) is erased at the door so any patient reader can follow the ledger from the single mark `<>` through all 75 frozen Lean 4 modules and 4 research suites—one **15-second soundbite**, **Manim visual (`<= 15s`)**, and **interactive stepping stone** at a time.
+>
+> 👉 **[🚀 Start Here (15-Second Entrance)](textbook_start_here)** · **[📚 Textbook Hub (Units 00–74)](textbook_overview)** · **[🏛️ Part 2: Actors & Institutions (00–17)](textbook_institutions)** · **[🎬 15s Manim Video Gallery](textbook_video_15s)**
+
+![Pre-Genesis and the Opaque Mark <> (15s Manim Visual)](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act00_pre_genesis_mark.gif)
+
+---
 
 ## Start with your question
 
 | I want to... | Start here | Continue with |
 | --- | --- | --- |
+| **Learn from scratch in 15-second soundbites (no math/code background needed)** | **[🚀 Textbook: Start Here](textbook_start_here)** | **[Unit 00: The mark](textbook_u00_mark_and_constructor)**, **[Textbook Hub](textbook_overview)**, **[15s Video Gallery](textbook_video_15s)** |
+| **Study Actors, Institutions, Probing & Uncollapse** | **[🏛️ Part 2: Institutions](textbook_institutions)** | **[Inst 00: Signatures](textbook_i00_presentations_and_families)**, **[Coverage Matrix](textbook_coverage)** |
 | Understand the result without running anything | [Overview](genesis_overview) | [Concepts and glossary](concepts_and_glossary), [Reading the papers](papers_and_claim_ledgers) |
 | Run a small, concrete example | [Getting started](getting_started) | [Admission kernel](admission_kernel), [Worked examples](worked_examples) |
 | Understand finite search and tied answers | [Candidates and costs](candidates_costs_and_ties) | [Isomorphism](isomorphism_and_quotients), [Engine and frontiers](engine_and_frontiers) |
-| Review a mathematical claim | [Evidence and provenance](evidence_and_provenance) | [Lean verification](lean_verification), [Limitations](limitations_and_open_obligations) |
+| Review a mathematical claim | [Evidence and provenance](evidence_and_provenance) | [Lean verification](lean_verification), [75-Module Audit](textbook_audit), [Limitations](limitations_and_open_obligations) |
 | Use the Alpha reference slice | [Alpha harness](alpha_harness) | [Consumer integration](consumer_integration), [Alpha source reference](research_alpha_engine) |
 | Find a research package | [Research atlas](research_atlas) | [Every research tree](research_tree_index), [Dependency/build map](build_order_and_dependencies) |
 | Contribute without crossing the seal | [Contribution workflow](contribution_workflow) | [Source contract](source_contract), [Research custody](research_verification_and_custody) |
@@ -31,6 +45,7 @@ A proposal is not an admission. A computed minimum is not authorization. An obse
 
 ## Explore the repository
 
+- [Textbook Hub](textbook_overview) and [Derivation Coverage Matrix](textbook_coverage): all 75 frozen modules (`Units 00–74`) and 4 post-freeze research trees (`Institutions 00–17`) with 15-second soundbites and `<= 15s` Manim animations.
 - [Repository map](repository_map): every top-level area and complete tracked-file indexes.
 - [Python module reference](python_module_reference): public top-level definitions across the computational modules.
 - [Research tree index](research_tree_index): every tree in the canonical generated research index, with per-tree source, test, Lean, report, and verifier maps.
@@ -39,6 +54,6 @@ A proposal is not an admission. A computed minimum is not authorization. An obse
 
 ## Snapshot and current status
 
-Reviewed source: [`85a83ae7ce64dc2123ff218568a4ecd37e566d33`](https://github.com/dbccpage/19L57G1/commit/85a83ae7ce64dc2123ff218568a4ecd37e566d33), 2026-10-23. The complete inventory contains 3,147 tracked files, 1,240 Python files, and 526 Lean source files. Dedicated references cover all **118 indexed research trees**. All 97 tracked toolchain files pin Lean 4.33.0. These are file inventories, not test or theorem pass counts.
+Textbook & Audit edition synced to `main` at [`f07625c50303`](https://github.com/dbccpage/19L57G1/commit/f07625c503032b85768a9098e82ce881cc3e396c) (2026-10-28, following PRs #286 and #287); core repository reference pages reflect [`85a83ae7ce64`](https://github.com/dbccpage/19L57G1/commit/85a83ae7ce64dc2123ff218568a4ecd37e566d33) (2026-10-23). All tracked toolchain files pin Lean 4.33.0.
 
 The closeout records three independent axes: research phase **CLOSED_WITH_OPEN_OBSTRUCTIONS**, Alpha reference **READY_WITHIN_DECLARED_SCOPE**, and original seed completion gate **UNSATISFIED**. These are attributed closeout dispositions, not a new whole-repository verification run. [Review scope and findings](review_scope_and_findings) explains the dated evidence, documentation discrepancies, and checks actually performed for this Wiki.

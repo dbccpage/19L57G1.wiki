@@ -1,5 +1,5 @@
 <!-- markdownlint-disable MD041 -->
 
-[Genesis Home](Home) · [Research index](research_tree_index) · [Source contract](source_contract) · [Review scope](review_scope_and_findings)
+[Genesis Home](Home) · [Textbook Start Here](textbook_start_here) · [Textbook Hub](textbook_overview) · [15s Videos](textbook_video_15s) · [Research Index](research_tree_index) · [Source Contract](source_contract)
 
-Source edition: [85a83ae7ce64](https://github.com/dbccpage/19L57G1/commit/85a83ae7ce64dc2123ff218568a4ecd37e566d33), reviewed 2026-10-23. Separate explanatory documentation. `AuthorityEffect: None`. No new derivation, source amendment, or whole-repository certification is implied.
+Source edition: [f07625c50303](https://github.com/dbccpage/19L57G1/commit/f07625c503032b85768a9098e82ce881cc3e396c), updated 2026-10-28. Separate explanatory documentation and textbook mirror. `AuthorityEffect: None`. No new derivation, source amendment, or whole-repository certification is implied.

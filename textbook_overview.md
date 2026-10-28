@@ -1,0 +1,327 @@
+<!-- markdownlint-disable MD041 MD033 -->
+
+[🏠 Genesis Wiki Home](Home) · [🚀 Start Here](textbook_start_here) · **[📚 Textbook Hub](textbook_overview)** · [🏛️ Part 2: Institutions](textbook_institutions) · [🎬 15s Video Gallery](textbook_video_15s) · [🗺️ Coverage Matrix](textbook_coverage) · [🔍 75-Module Audit](textbook_audit)
+
+---
+
+> [!IMPORTANT]
+> ### ⚡ The Genesis Textbook in 15 Seconds (`AuthorityEffect: None`)
+> - **Part 1 ([Units 00–74](textbook_u00_mark_and_constructor)):** Every definition, theorem, countermodel, and open boundary across all **75 frozen Lean 4 modules** in `lean4/Derivation/`.
+> - **Part 2 ([Institutions 00–17](textbook_institutions)):** The four post-freeze research suites (`actor_institution`, `two_theorems`, `uncollapse`, `interpreter_verdict`).
+> - **How to study:** Start at **[Start Here](textbook_start_here)** or **[Unit 00](textbook_u00_mark_and_constructor)**. Every unit page has a 15-second soundbite, an embedded `<= 15s` Manim animation, interactive prediction widgets, and the full line-by-line Python + Lean 4 lesson.
+
+![Act I — The Mark and Inertia](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act00_pre_genesis_mark.gif)
+
+---
+
+# The Genesis Textbook
+
+AuthorityEffect: None. This folder teaches the sealed derivation; it is not
+part of it. Nothing here is an input to `prompt/`, `paper/`, `code/`,
+`lean4/Derivation/` or `artifacts/`, and nothing here changes them. Where a
+unit and the Lean disagree, the Lean wins.
+
+The book is built one small derivation at a time. Each unit takes one
+theorem (or one definition), states it, shows it in Lean, shows it in
+Python, explains it in plain words, walks the proof step by step, and says
+what it does and does not establish.
+
+## Source
+
+Units 00 to 03 were written against `main` at
+`23979a46308219b4cc9e7e172e4e32511f8efdb0` (2026-10-24); Units 04 onward
+against `main` at `33100245` (2026-10-28, after #283). The sealed files the
+units quote are the same at both commits. Lean is quoted from
+`lean4/Derivation/`. Axiom reports are read from the committed
+`artifacts/lean_axioms.txt` and, for the book's own Lean, from a local
+Lean 4.33.0 build of `lean4/`; a unit says so when it did not rebuild Lean.
+Part 2 of the book (`textbook/institutions/`, see **Parts**) covers the
+post-freeze research trees `actor_institution` (#284), `two_theorems` (#277),
+`uncollapse` (#275), and `interpreter_verdict` (#278), outside the seal.
+
+New readers should start at [`START_HERE.md`](textbook_start_here) (see also the
+short spoken introduction in [`video_script_15s.md`](textbook_video_15s)).
+For the complete theorem-to-lesson coverage matrix and lesson dependency DAG,
+see [`derivation_coverage.md`](textbook_coverage); for the 75-module
+audit records, see [`audit/README.md`](textbook_audit).
+
+## Status marks
+
+| Mark | Meaning |
+|---|---|
+| **admitted** | A definition, a declared rule, a convention, or a hypothesis. Chosen, not proved. |
+| **derived** | Proved in Lean from the admitted definitions, with no extra hypothesis. A countermodel proved in Lean is derived too, and is called one. |
+| **verified finite** | Computed exhaustively over a declared finite search space. The unit states the bounds; the result says nothing outside them. |
+| **conditional** | Proved in Lean only under an extra admitted hypothesis. The unit names the hypothesis. |
+| **open** | Neither proved nor refuted, or a choice with no internal answer. |
+
+The marks follow the paper's classification tags, which keep **[theorem]**
+apart from **[finite computation]** and **[bounded theorem]**
+(`paper/paper.md`, opening paragraph). A finite check is
+never promoted to **derived**, and a sample check (such as Unit 01's) is
+weaker still: it illustrates a theorem, it does not verify anything
+exhaustively.
+
+**derived** is always relative to the admitted definitions. No theorem in
+this book proves that its own definitions were the necessary ones. Each unit
+lists, under **What you need first**, the admitted definitions its claim
+depends on.
+
+## Kinds of code
+
+| Label | What it is | Trust |
+|---|---|---|
+| Lean (Genesis) | Copied from `lean4/Derivation/`. | Checked by Lean's kernel when Genesis builds. The authority. |
+| Python (Genesis) | Copied from `code/derivation/`. | Tested in Genesis. Tied to the Lean by executable checks, not by proof (ledger entry `CL-TOKEN-ERASURE`). |
+| Lean (book) | Written for this book, held in a check script, and kernel-checked against Genesis's compiled `Derivation` library when that script runs. | Checked by Lean's kernel when the script runs; not part of Genesis's build, gates or `artifacts/lean_axioms.txt`. The script prints its own axiom report. |
+| Gloss | Pseudocode written for this book. | Unchecked. Read it as a translation aid only. |
+
+A claim proved only in the book's Lean is marked **derived (book Lean)**:
+derived from the same admitted definitions, but checked by the book's
+script rather than by Genesis's build. The book's Lean lives inside Python
+scripts, not `.lean` files, so that it stays out of Genesis's Lean census
+and toolchain tests.
+
+Each unit that makes a computational point has a script in `checks/` that
+runs Genesis's own Python. Run it from the repository root:
+
+```
+python textbook/checks/u01_genesis_underivable.py
+```
+
+From Unit 04 on, each unit also has a `checks/uNN_lean.py` holding its
+Lean (book) source and the axiom report it expects. These scripts share
+the runner `checks/booklean.py`, which writes the source to a temporary
+file, runs `lake env lean` inside `lean4/` (or a given Lean binary with
+`--lean PATH --lean-path DIR`), prints the `#print axioms` lines, and exits
+0 only when every report matches. A unit's Verification table records
+what each script found when it was written.
+
+## Notation
+
+The book writes ⟨⟩, ⟨A⟩, ⟨AB⟩ for the seed's `<>`, `<a>`, `<ab>`. Inside
+Lean there are no letters, only numbered data (datum 0, datum 1, ...). ⟨AA⟩
+is not in Genesis; the book uses it only as an example of a fresh token.
+The letter A in ⟨A⟩ is unrelated to the candidate labels `A1`–`A5` in
+`PrimDiff.lean`.
+
+⟨ARA⟩ (A related to itself) and ⟨ARB⟩ (A related to B) are informal
+inscriptions, not Genesis objects. Written down alone, ⟨ARA⟩ is one more
+opaque whole and establishes no internal difference: nothing inside it is
+licensed to see two endpoints, an R, or a repeated A. Units 19 and 20 use
+two **later formal realizations** of them, each built from extra
+admissions. (Units 23 to 25 work with an abstract relation `r` in
+`PrimDiff.lean`, not with a regime, and carry their own hypotheses.)
+
+| Inscription | Realization | What the realization admits beyond the inscription |
+|---|---|---|
+| ⟨ARB⟩ | `Minimality.BL` (binary link) | two data, one binary form, the instance (form 0, [datum 0, datum 1]), and the externally imposed demand that datum 0 and datum 1 be separated |
+| ⟨ARA⟩ | `Minimality.BD` (binary self-loop) | two data, one binary form, the instance (form 0, [datum 0, datum 0]), and the same demand |
+
+```lean
+-- Lean (Genesis), lean4/Derivation/Minimality.lean lines 42-44
+def BL : Regime := ⟨2, [2], [(0, [0, 1])], [], [(0, 1)]⟩
+def BD : Regime := ⟨2, [2], [(0, [0, 0])], [], [(0, 1)]⟩
+```
+
+So `Minimality.BD_separable` (Unit 20) does not say that writing ⟨ARA⟩
+separates anything. It says that in the regime `BD`, the context "form 0
+with datum 0 in the second slot" holds when datum 0 fills the hole and fails
+when datum 1 does, so the regime distinguishes the two data. Every later
+mapping from informal notation to a Genesis structure lists the admissions
+it needs, as this table does.
+
+## No imports from nowhere
+
+This is a standing rule of the book (author, 2026-10-28). Nothing enters the
+system unless it is derived inside the system or admitted at a stated price.
+In particular, the book never brings in from nowhere:
+
+- an **observer**: a viewpoint, reader, measurer or classifier that the
+  system has not admitted;
+- a **container**: a background space, set, universe or totality in which
+  the system's things are supposed to sit;
+- a **continuum**, or any **infinity**: an infinite set of data, of
+  instances, of presentations, of presentation families, of observers, or an
+  unbounded supply of any of them;
+- an **empty thing** treated as present: "the empty set", "the space of all
+  possibilities", or a limit that has not been reached.
+
+The system is never allowed past where it is. At each step it has exactly
+what has been admitted so far: a finite ledger, built by a finite history of
+events. What has not been derived or admitted is not "there but unknown"; it
+is not there.
+
+**Lean is outside the system.** Lean's types (`Nat`, `List`, `Prop`,
+`Type`), its quantifiers (`∀`, `∃`), its equality and its proof checker
+belong to the declared metatheory (`paper/paper.md` §2; Unit 00). `Nat` has
+no largest element and `List Nat` has no longest list, but that is a fact
+about the metatheory's apparatus, not something the system possesses. When
+a theorem says "for every instance `i : Inst`", it is a genuine universal
+statement, proved once and uniformly for an arbitrary instance; it is not a
+collection of separate checks. What matters is where that quantifier lives:
+it ranges over a Lean type, so it is a statement the metatheory makes
+*about* the system. It puts no collection of instances, and no universal
+quantifier, into the system's ledger. Every unit that discusses a universal
+theorem keeps those two apart: the theorem's own quantifier, at full
+strength, and what the system has admitted.
+
+**A finite ledger does not bound what its definitions reach.** The ledger
+stores finitely many admitted items, but an admitted definition can have an
+unbounded extension when the metatheory reads it. The uniform rule is the
+first case. In the well-formed regime `⟨0, [1], [], [0], []⟩` (one unary
+form, the all-instances rule on it, no data, no instances),
+`derivable` holds of `(0, [99])`, though datum 99 was never admitted, and
+of `(0, [])` and `(0, [1, 2, 3])`, though form 0 has arity 1 (Unit 01;
+`checks/u01_rule_extension.py`). Nothing infinite is stored: the rule is one
+admitted item, a form number in a list. The unbounded part is the
+metatheory's reading of `derivable`, and a unit that uses it says so. If a
+later unit needs derivability restricted to admitted data, it introduces a
+separate, named predicate outside the seal rather than reading the
+restriction into the sealed one.
+
+So every unit has a section **Outside the system** that lists:
+
+1. each Lean type, quantifier or construction the unit uses that is
+   metatheory, and what it is used for;
+2. what the system itself holds at that point (always a finite ledger),
+   and, where a definition's extension read in Lean is unbounded, that it
+   is;
+3. any admission the unit relies on, with its price (the events or
+   hypotheses it needs);
+4. any phrase in the unit that would import an observer, container or
+   infinity if read as a claim about the system, and how to read it
+   instead.
+
+If a later unit needs something unbounded inside the system, it must either
+derive it or admit it as a named, priced admission, and the unit must say
+which.
+
+## Unit template
+
+1. **Claim**, with its status mark and its Lean name.
+2. **What you need first**: the admitted definitions the claim depends on,
+   each in Lean, then Python, then gloss. Every unit names them; no theorem
+   is stated without them.
+3. **The theorem** in Lean.
+4. **The proof, step by step**, with no step skipped.
+5. **The same fact in Python**, with the check script.
+6. **Outside the system**: the metatheory's types and quantifiers the unit
+   uses, what the system holds, and the price of every admission (see No
+   imports from nowhere).
+7. **What it shows and what it does not.**
+8. **Sources**: file, theorem, axiom report, ledger entry, test.
+
+Units 00 to 03 follow this eight-part template. From Unit 04 on, by the
+author's brief of 2026-10-28, each unit keeps the **Claim** header (status,
+Lean name, axioms, dependencies) and then runs through fifteen fixed
+sections in this order: Question; What we already possess; New concept;
+Plain-language interpretation; Pseudocode; Python; Line-by-line Python
+explanation; Lean 4; Line-by-line Lean explanation; What has been proved;
+What has not been proved; Outside the system; Student exercise; Answer;
+Verification. The two templates carry the same obligations: the admitted
+definitions are named before the theorem, no proof step is skipped, the
+metatheory is listed under Outside the system, and the Verification table
+plays the part of Sources. The sections were not mixed: a unit is written
+in one template or the other, and this table says which.
+
+| Units | Template |
+|---|---|
+| 00–03 | eight parts, above |
+| 04 onward | Claim header plus the fifteen sections |
+
+## Contents
+
+| Unit | Claim | Lean | Status | Written |
+|---|---|---|---|---|
+| [00](textbook_u00_mark_and_constructor) | The mark and the external constructor | (none; seed §1, paper §2) | admitted | yes |
+| [01](textbook_u01_genesis_underivable) | Nothing is derivable at genesis | `Inertia.genesis_underivable` | derived | yes |
+| [02](textbook_u02_underivable_of_empty) | Nothing is derivable without instances or rules (and one admitted rule makes unadmitted instances derivable) | `Inertia.underivable_of_empty` | derived | yes |
+| [03](textbook_u03_supply_no_op) | Supplying a token changes nothing | `Inertia.supply_no_op` | derived | yes |
+| [04](textbook_u04_no_forced_successor) | No successor is internally forced (by the declared grammar) | (none; paper §4) | admitted | yes |
+| [05](textbook_u05_two_readings) | Is ⟨⟩ admitted? Readings L and F | `Inertia.historyL_replays`, `historyF_replays` | open | yes |
+| [06](textbook_u06_readmission_designates) | Re-admitting a token designates, it does not add | `Erasure.stepT` | admitted | yes |
+| [07](textbook_u07_erasure) | Forgetting tokens loses nothing the room can use | `Erasure.erase_replay` | derived | yes |
+| [08](textbook_u08_contexts_and_collapse) | Contexts, plugging, collapsed, separable | `Basic.collapsed`, `Basic.separable` | admitted | yes |
+| [09](textbook_u09_separable_not_collapsed) | Separable and collapsed exclude each other | `Basic.separable_not_collapsed` | derived | yes |
+| [10](textbook_u10_collapsed_of_no_insts) | With no instances, every pair is collapsed | `Inertia.collapsed_of_no_insts` | derived | yes |
+| [11](textbook_u11_single_token_bound) | One token gives at most one datum | `Bridge.single_token_carrier_bound` | derived | yes |
+| [12](textbook_u12_fresh_datum_no_power) | A fresh datum adds no power | `Inertia.admission_without_expressive_increase`, `Mention.collapsed_fresh_datum` | derived | yes |
+| [13](textbook_u13_second_token_required) | Two data need a second, different token | `Bridge.second_token_required` | derived | yes |
+| [14](textbook_u14_factors_through_point) | Factoring through a point is equality | `PrimDiff.factors_through_point_iff` | derived | yes |
+| [15](textbook_u15_meta_diff_without_assertion) | An outside difference is not an asserted one | `PrimDiff.meta_diff_without_assertion` | derived | yes |
+| [16](textbook_u16_demand_not_met) | ⟨A⟩ and ⟨AB⟩ are collapsed | `Inertia.R2L_collapsed`, `R2F_collapsed` | derived | yes |
+| [17](textbook_u17_impose_guard) | Demands are irreflexive by guard | `Basic.stepE` (impose) | admitted | yes |
+| [18](textbook_u18_cost1_insufficient) | One item never answers the demand | `Minimality.cost1_insufficient_general` | derived | yes |
+| [19](textbook_u19_link_separates) | The link regime `BL` (realizing ⟨ARB⟩) separates | `Minimality.BL_separable` | derived | yes |
+| [20](textbook_u20_loop_separates) | The self-loop regime `BD` (realizing ⟨ARA⟩) separates | `Minimality.BD_separable` | derived | yes |
+| [21](textbook_u21_mu1_not_unique) | The cheapest answer is not unique under mu1 | `Minimality.mu1_minimum_not_unique` | derived | yes |
+| [22](textbook_u22_mu2_unique) | It is unique under mu2 | `Minimality.mu2_unique` | derived | yes |
+| [23](textbook_u23_selfdiff_consistent) | A related pair r a b alone does not give a ≠ b (countermodel) | `PrimDiff.selfdiff_consistent` | derived | yes |
+| [24](textbook_u24_irrefl_witness_ne) | Under irreflexivity, r a b gives a ≠ b | `PrimDiff.irrefl_witness_ne` | conditional | yes |
+| [25](textbook_u25_obstruction_under_irrefl) | Under irreflexivity, collapsing a related pair is obstructed | `PrimDiff.obstruction_under_irrefl` | conditional | yes |
+| [26](textbook_u26_irrefl_law_not_entailed) | Facts never entail the irreflexivity law | `Bridge.irrefl_law_not_entailed` | derived | yes |
+| [27](textbook_u27_abstraction_barrier) | An abstraction cannot see what it identifies | `Quot.quot_barrier`, `Quot.barrier_R2L` | derived | yes |
+| [28](textbook_u28_closure_must_stop) | Closure over fixed data must stop within n(n-1)/2 rounds | `Counting.strict_bounded_length`, `Counting.allPairs_length`, `Counting.no_supply_round_bound` | derived / conditional | yes |
+| [29](textbook_u29_renaming_changes_nothing_seen) | Renaming the data changes nothing a context can see | `CountTransport.collapsed_rename`, `CountTransport.non_injective_does_not_transport` | derived | yes |
+| [30](textbook_u30_mention_lemma) | A context that reaches outside the regime separates nothing | `Mention.collapsed_append_unmentioning`, `Mention.collapsed_fresh_form` | derived | yes |
+| [31](textbook_u31_transition_transport) | Renaming carries every transition; index-least selection is not congruent | `TransitionTransport.transStep_rename_fwd`, `TransitionTransport.least_pair_selection_not_congruent` | derived | yes |
+| [32](textbook_u32_same_proof_one_more_datum) | The same proof with one more datum | `MinimalityF.mu2_unique_F`, `MinimalityF.genesis_mark_not_separable` | derived | yes |
+| [33](textbook_u33_rule_never_pays) | A rule never pays for itself | `RuleBridge.applyDelta_dropRules`, `RuleBridge.rule_item_never_minimal` | derived | yes |
+| [34](textbook_u34_closed_run_bound) | How many demands can a closed system meet? | `Rounds.round_reqs_succ`, `Rounds.closedRun_round_bound_from_empty` | derived under the declared round shape | yes |
+| [35](textbook_u35_a_demand_can_always_be_met) | A demand can always be met | `Progress.mark_progress`, `Progress.derivable_extend` | derived (response existence only) | yes |
+| [36](textbook_u36_lists_that_mean_sets) | Lists that mean sets | `Ext.RegimeExt`, `Ext.validResponse_ext` | derived (per observable) | yes |
+| [37](textbook_u37_an_inventory_is_not_a_derivation) | An inventory is not a derivation | `ObserverInventory.bool_irrefl_full_classification`, `ObserverInventory.residuals_not_unique` | derived; slot names declared | yes |
+| [38](textbook_u38_refusal_as_a_source_of_difference) | Refusal as a source of difference: four rungs and one price | `Refusal.nonreify_carrier_bound`, `Refusal.reifyUntagged_eq_occurrence`, `Refusal.tagged_translation_separable` | derived per discipline; the hierarchy as one theorem OPEN | yes |
+| [39](textbook_u39_refusal_routes_and_their_prices) | Refusal routes and their prices | `RefusalFrontier.silent_repetition_inert`, `RefusalFrontier.min_witnessed_route_closes`, `RefusalFrontier.reflective_chain_is_initial_segment` | derived (cores); minimality and uniqueness computed in class | yes |
+| [40](textbook_u40_a_demand_that_never_stops) | A demand that never stops, and the three ways to pay | `Generator.depth1_obstructions_are_exactly_middle_pairs`, `Generator.generation_never_dries`, `Generator.finite_marks_outrun` | derived (depth 1); two instances (depth 2); exclusion computed in class | yes |
+| [41](textbook_u41_looking_farther_does_not_help) | Looking farther does not help: the radius-`d` outrun | `SeparationCapacity.depth_d_outrun`, `SeparationCapacity.depth_d_obstruction`, `SeparationCapacity.radius_one_agrees_with_sealed_depth2` | derived (structural profile; interior only) | yes |
+| [42](textbook_u42_how_many_things_can_a_window_tell_apart) | Counting without choosing, and how many things a bounded window can tell apart | `Pigeonhole.pigeonhole`, `CapacityBound.capacity_bound`, `CapacityBound.local_view_can_separate` | derived; Pigeonhole declared apparatus; tightness not claimed | yes |
+| [43](textbook_u43_no_bounded_local_repair_clears_a_growing_demand) | No bounded local repair clears a growing demand: G1 inside a declared class, and what G3 would need | `LocalFiniteAlphabet.finite_local_not_clears`, `G1Class.g1_class_exclusion`, `G1Class.clears_does_not_imply_not_fires` | derived, conditional on `FiniteDeclaration`; class-relative; G3, G4 conjectures | yes |
+| [44](textbook_u44_reflect_obstruct_close_or_propose) | Reflect, obstruct, close, or propose: a typed interface for primitive difference | `DiffInterface.zeroRel_equivalence`, `DiffInterface.bare_reflection_certifies_active_obstruction`, `DiffInterface.drive_terminates`, `DiffInterface.bool_grammar_obstruction` | derived; abstract parts conditional on declared bundles; tower driver one-step; countermodels unprotected by construction | yes |
+| [45](textbook_u45_a_kernel_with_no_outside) | A kernel with no outside: what must be in the state for progress to be replayable? | `Represented.support_determines`, `Represented.equiv_replay`, `Represented.represented_progress`, `Represented.cert_scope` | derived relative to the declared constitution; progress conditional on `WF` (a replay invariant); budget refill unguarded | yes |
+| [46](textbook_u46_rule_1_in_a_fixed_kernel) | Rule 1 in a fixed kernel: repair, or certified exhaustion plus a tied extension family | `Completion.ofWorld_obstruction`, `Completion.rule1_repair_or_extension`, `Completion.refusal_non_absorbing`, `Completion.action_dichotomy` | derived for the fixed kernel; conditional on `WF`; common state declared, retention/protection fed from one store by stated identification | yes |
+| [47](textbook_u47_putting_the_viewer_on_the_books) | Putting the viewer on the books: certification as a replayed, panel-relative quotient | `NoOutside.effectual_outside_dichotomy`, `NoOutside.panel_equiv`, `NoOutside.certNeg_iff_panelEquiv`, `NoOutside.certC_ceiling` | derived for the fixed kernel; the outside is the `notes` field; the absolute form recorded as unformulable | yes |
+| [48](textbook_u48_generating_the_stream_from_the_state) | Generating the stream from the state, and describing the kernel to itself | `Constitution.driver_reproduces_tower`, `Constitution.nextFamily_stop`, `Constitution.interp_describe`, `Constitution.allDescs_complete` | derived relative to the fixed interpreter under metatheoretic iteration; level 4 not attained; the interpreter is not a member of its family (OPEN) | yes |
+| [49](textbook_u49_minimal_among_what) | Minimal among what? A six-probe singleton in a 64-member class | `Initiality.unique_compliant`, `Initiality.accept_guard_load_bearing`, `Initiality.extension_retract_replay` | VERIFIED_FINITE, class- and battery-relative; categorical initiality not claimed | yes |
+| [50](textbook_u50_from_stage_3_to_every_stage) | From stage 3 to every stage: characterising the generated run | `Horizon.worldAt_spec`, `Horizon.worldAt_quiescent`, `Horizon.block_all_accepted`, `Horizon.interp_budget_bound` | FROZEN (every-stage theorems); VERIFIED_FINITE (saturation instances); correction module C6/C10 | yes |
+| [51](textbook_u51_nine_readings_of_one_difference) | Nine readings of one difference | `PrimitiveCore.imp_a_d`, `PrimitiveCore.nimp_w_d`, `PrimitiveCore.nimp_a_bc`, `PrimitiveCore.e_empty_iff_d`, `PrimitiveCore.located_of_decidable` | FROZEN (17 implications, 51 countermodels); OPEN (4 located cells, scoped); VERIFIED_FINITE (the scan) | yes |
+| [52](textbook_u52_the_two_point_witness_is_initial) | The two-point witness is initial, and that is all initiality says | `PrimitiveCats.d2_initial`, `PrimitiveCats.s2_no_hom_to_d2`, `PrimitiveCats.initials_iso`, `PrimitiveCats.two_initials_not_identical`, `PrimitiveCats.larger_not_initial`, `PrimitiveCats.no_terminal_pres`, `PrimitiveCats.no_terminal_pres2` | FROZEN; CONDITIONAL (`s2_initial_sym`, `phom2_unique_of_epi`); OPEN (terminality among surjective presentations) | yes |
+| [53](textbook_u53_the_fixed_interface_a_collision_meets) | The fixed interface a collision meets | `PrimitiveContact.NativeKernel`, `PrimitiveContact.native_kernel_initial`, `PrimitiveContact.native_interface_not_representable`, `PrimitiveContact.contact_status_count` | FROZEN (re-exports); ADMITTED (interface, status strings); VERIFIED_FINITE | yes |
+| [54](textbook_u54_from_an_asserted_difference_to_a_response) | From an asserted difference to a response | `PrimitivePassage.obstP_factors`, `PrimitivePassage.gate_zero_independent`, `PrimitivePassage.assertion_not_retained`, `PrimitivePassage.retention_requires_assertion`, `PrimitivePassage.two_rule`, `PrimitivePassage.extension_resolves`, `PrimitivePassage.terminal_absorbing`, `PrimitivePassage.nextFamilyP_stop` | FROZEN; ADMITTED (the pre-declaration convention and the observation policy, priced by `obst_policies_differ`); VERIFIED_FINITE (fourteen arrow witnesses) | yes |
+| [55](textbook_u55_the_first_graph_is_supplied_its_observer_is_created) | The first graph is supplied, its observer is created | `HigherStructure.graphAt_spec`, `HigherStructure.round_obstruction`, `HigherStructure.round_two_rule`, `HigherStructure.round_resolution`, `HigherStructure.graphAt_quiescent`, `HigherStructure.ladder_dim2`, `HigherStructure.filling_not_forced`, `HigherStructure.boundary_not_forced` | FROZEN (horizon-free round schema); ADMITTED (driver, cell calculus, sign conventions); VERIFIED_FINITE (`k4`, census, 15 mirrored rounds); OPEN (the ladder as a two-rule statement at every dimension) | yes |
+| [56](textbook_u56_sameness_earned_from_difference) | Sameness earned from difference, and what orientation adds | `Apartness.indist_equivalence`, `Apartness.irrefl_alone_breaks_symm`, `Apartness.symm_without_cotrans_breaks_trans`, `Apartness.two_point_indist_trans`, `Apartness.orientations_same_apartness`, `Apartness.orientations_differ`, `Apartness.oriented_preserver_unique`, `Apartness.apart_preserver_pair`, `Apartness.clos_oriented_iff` | FROZEN; ADMITTED (the three laws); VERIFIED_FINITE (carriers 1-3 exhaustive, censuses to 4) | yes |
+| [57](textbook_u57_the_interpreter_is_not_in_its_own_family) | The interpreter is not in its own family: what a notes-diagonal does and does not show | `InterpreterBoundary.tower_persists`, `InterpreterBoundary.family_missed`, `InterpreterBoundary.i5_boundary_is_A`, `InterpreterBoundary.i5_boundary_is_F`, `InterpreterBoundary.i5_collapse_obstructed`, `InterpreterBoundary.arbitrary_uncoded_assignment` | FROZEN; ADMITTED (the declared setting); OPEN (the denotational bridge, taught as OPEN) | yes |
+| [58](textbook_u58_is_the_controller_unique) | Is the controller unique? Simulations, the absorbing halt, and uniqueness only along replay | `ControllerCategory.live_census`, `ControllerCategory.tworule_executable_of_live`, `ControllerCategory.dead_without_addcol`, `ControllerCategory.refuse_distinguishes`, `ControllerCategory.erase_sim`, `ControllerCategory.no_initial_ctrl`, `ControllerCategory.strict_not_unique`, `ControllerCategory.strict_agree_on_reachable` | FROZEN; REFUTED (initiality, strict global uniqueness); CONDITIONAL (orbit agreement, one hom-set) | yes |
+| [59](textbook_u59_growing_the_carrier_by_one_and_renaming_the_supply) | Growing the carrier by one and renaming the supply | `Attachment.up_iff_legal`, `Attachment.up_executes`, `Attachment.treeAt_spec`, `Attachment.path4_star4_not_isomorphic`, `Attachment.act_up_comm`, `RenamingStructure.wf_act`, `RenamingStructure.upFamily_orbit_closed`, `RenamingStructure.collapse_not_a_renaming` | FROZEN; CONDITIONAL (`WF`, `p < s.occ.length`); REFUTED (`length` freshness, equal-cost isomorphism) | yes |
+| [60](textbook_u60_one_guard_for_every_dimension_and_boundary_cancellation) | One guard for every dimension and boundary cancellation | `LadderGeneral.uniform_guarded_filler`, `LadderGeneral.shell_refuses_general`, `LadderGeneral.pseudo_cell_countermodel`, `LadderGeneral.d2_zero_dims_2_3_4`, `BoundaryCancellation.d2_zero_unrestricted`, `BoundaryCancellation.codim2_distinct`, `BoundaryCancellation.signless_countermodel`, `BoundaryCancellation.illformed_countermodel` | FROZEN; PROOF DEFECT noted on first two conjuncts of `d2_zero_dims_2_3_4` (vacuous filter, superseded by `BoundaryCancellation.d2_zero_unrestricted`); REFUTED (signless vanishing, ill-formed facet distinctness) | yes |
+| [61](textbook_u61_compressing_a_presentation_against_a_question_list) | Compressing a presentation against a question list | `Compression.factorsThrough_iff_fiberConstant`, `Compression.sufficient_iff_refines_all`, `Compression.quotient_exact`, `Compression.quotient_adequate`, `Compression.quotient_coarsest`, `Compression.descend_unique_on_range`, `Compression.insufficient_witness_splits` | FROZEN; CONDITIONAL (range membership for `descend_unique_on_range`); VERIFIED_FINITE (`D4` exhibits) | yes |
+| [62](textbook_u62_what_protection_buys) | What protection buys | `StableContent.sufficiency_preserved_step`, `StableContent.quiescence_is_protected_separation`, `StableContent.unprotected_separation_can_collapse`, `StableContent.protected_pair_survives_step` | FROZEN; CONDITIONAL (live non-refusing step hypotheses); VERIFIED_FINITE | yes |
+| [63](textbook_u63_where_new_occurrences_come_from) | Where new occurrences come from | `GraphGenesis.response_step_fixes_graph`, `GraphGenesis.internal_family_cannot_grow_carrier`, `GraphGenesis.graph_growth_is_supplied`, `GraphGenesis.proposal_confers_no_execution`, `GraphGenesis.upProposal_executes`, `GraphGenesis.obstruction_resolved_in_carrier`, `GraphGenesis.growth_demand_not_obstruction_consequence` | FROZEN; CONDITIONAL (`p < s.occ.length` for `upProposal_executes`); ADMITTED (`ProposalRecord`) | yes |
+| [64](textbook_u64_a_profile_without_division) | A profile without division | `WeightProfile.profile_trans`, `WeightProfile.profile_iff_ray`, `WeightProfile.profile_scale_positive`, `WeightProfile.zero_scale_boundary`, `WeightProfile.profile_forgets_total`, `WeightProfile.unsigned_decoration_determined`, `WeightProfile.signed_square_presentations_split`, `WeightProfile.descent_iff_subsingleton_support`, `WeightProfile.claimedReadOutUniqueness_false` | FROZEN; CONDITIONAL (positive total weight for `profile_trans`); REFUTED (`claimedReadOutUniqueness_false`) | yes |
+| [65](textbook_u65_thirteen_codes_and_why_they_are_not_an_alphabet) | Thirteen codes and why they are not an alphabet | `TransitionAlphabet.accepted_eq_guardHolds`, `TransitionAlphabet.wf_of_replay`, `TransitionAlphabet.retention_creates_outside_class`, `TransitionAlphabet.sig_eq_classSig`, `TransitionAlphabet.classSig_inj`, `TransitionAlphabet.exists_unique_class`, `TransitionAlphabet.classSig_not_right_congruent_addCol`, `TransitionAlphabet.refine_addCol_effect_merge`, `TransitionAlphabet.internal_family_emits_budget_write` | FROZEN; CONDITIONAL (`WFClass` for `sig_eq_classSig`); REFUTED (right congruence of `classSig`) | yes |
+| [66](textbook_u66_every_step_is_idempotent_and_that_is_almost_all_the_algebra_there_is) | Every step is idempotent and that is almost all the algebra there is | `TraceAlgebra.step_idempotent`, `TraceAlgebra.trace_absorbs`, `TraceAlgebra.addCol_comm`, `TraceAlgebra.non_comm_pairs_132`, `TraceAlgebra.word_eq_trace_iff`, `TraceAlgebra.nf_sound`, `TraceAlgebra.nf_unique`, `TraceAlgebra.no_right_identity`, `TraceAlgebra.no_inverses` | FROZEN; VERIFIED_FINITE (`non_comm_pairs_132`); REFUTED (right identity, inverses, finite presentation) | yes |
+| [67](textbook_u67_descending_a_view_through_the_observer_quotient) | Descending a view through the observer quotient | `ObsDescent.obsQuotient_mk_eq_iff`, `ObsDescent.descend_exists_iff`, `ObsDescent.descend_unique`, `ObsDescent.descend_blocked_of_witness`, `ObsDescent.classConstant_comp_mk_iff`, `ObsDescent.collapseAllObs_not_deltaConstant`, `ObsDescent.descend_iff_factorsOn_all`, `ObsDescent.fiberConstant_fixed_D_not_classConstant` | FROZEN; CONDITIONAL (`ClassConstant` for `descend`); REFUTED (fixed-`D` fiber constancy implying global `ClassConstant`) | yes |
+| [68](textbook_u68_what_an_observer_buys_from_an_apartness_and_what_it_costs_back) | What an observer buys from an apartness and what it costs back | `ContactBridge.obsApart_irrefl`, `ContactBridge.obsApart_symm`, `ContactBridge.obsApart_indist_trans`, `ContactBridge.obsApart_cotrans`, `ContactBridge.obsApart_repr_iff`, `ContactBridge.declared_zero_as_view`, `DiffAnchor.colObs_quotient_eq_iff_zeroP`, `DiffAnchor.colObs_deltaConstant` | FROZEN; CONDITIONAL (decidable zero or decidable equality for `obsSetting_*` and `obsApart_cotrans`); VERIFIED_FINITE | yes |
+| [69](textbook_u69_the_common_kernel_of_a_witnessed_difference) | The common kernel of a witnessed difference | `ContactKernel.kernel_endpoints_ne`, `ContactKernel.no_kernel_on_subsingleton`, `ContactKernel.ofSetting_exact`, `ContactKernel.kernel_from_obs_iff_pair`, `ContactKernel.vhom_unique_of_onto`, `ContactKernel.kernel_gateway_unique`, `ContactKernel.kernel_no_terminal`, `ContactKernel.no_equivariant_pair_at_fixed_point`, `ContactKernel.no_equivariant_pair_valued_map` | FROZEN; CONDITIONAL (`VHomOnto` for `vhom_unique_of_onto`); REFUTED (off-image uniqueness, terminal kernel, equivariant pair choice at fixed point) | yes |
+| [70](textbook_u70_can_a_pair_be_chosen_in_a_way_every_relabelling_respects) | Can a pair be chosen in a way every relabelling respects? | `PresentationNaturality.no_natural_section_of_fixed_point_free`, `PresentationNaturality.fixed_pair_of_natural_section`, `PresentationNaturality.no_natural_section_boolEq`, `PresentationNaturality.selection_is_possible_naturality_is_not`, `PresentationNaturality.card4_has_natural_section`, `PresentationNaturality.naturality_separates_presentations`, `PresentationNaturality.heterogeneous_naturality_separates` | FROZEN; REFUTED (natural section under fixed-point-free involution) | yes |
+| [71](textbook_u71_when_are_two_presentations_the_same_and_what_a_failed_comparison_forces) | When are two presentations the same, and what a failed comparison forces | `PresentationRelativity.identityRelativeToQuestions_iff_fiberIdentity`, `PresentationRelativity.forced_split_of_factorization_failure`, `PresentationRelativity.jointPresentation_strict_of_factorization_failure`, `PresentationRelativity.panel_extension_changes_verdict_not_world`, `ClosureSymmetry.closure_failure_iff_internal_symmetry_break`, `ResidualClosure.common_refinement_closes_current_obstruction`, `ResidualClosure.carrying_right_face_loses_generating_invariance` | FROZEN; CONDITIONAL (carrier membership and fiber hypotheses); VERIFIED_FINITE | yes |
+| [72](textbook_u72_round_trip_coherence_quotient_retention_and_the_fidelity_closure) | Round-trip coherence, quotient retention, and the fidelity closure | `PresentationDescent.faithful_descent_iff_round_trip_coherent`, `PresentationDescent.translation_gap_refuses_totalization`, `QuotientRetention.collapseMap_injective_iff_reverse_refinement`, `FidelityClosure.class_eq_iff_coherent_path`, `FidelityClosure.no_coherent_path_retains_indices`, `FidelityClosure.faithful_network_descent_forces_trivial_loops`, `NoOutsideFidelity.support_translation_never_round_trip_coherent`, `EndogenousFidelityGenerator.fidelity_is_least_equivalence_containing_admitted_steps` | FROZEN; CONDITIONAL; REFUTED (support-only round-trip coherence on `notes` fiber) | yes |
+| [73](textbook_u73_a_side_can_be_imposed_but_not_chosen_symmetrically_and_composition_without_an_operator) | A side can be imposed, not chosen symmetrically, and composition without an operator | `Breaking.no_orbit_constant_equivariant_endomap`, `Breaking.no_selector_of_no_common_fixed_point`, `Breaking.selector_iff_common_fixed_point`, `Breaking.imposable_but_not_equivariant`, `Breaking.no_fixed_point_free_involution_on_Tri`, `Composing.composition_may_fail`, `Composing.noneCompose_no_identity`, `Composing.composite_may_be_nonunique`, `Composing.selection_is_possible`, `Composing.skew_not_relAssoc` | FROZEN; CONDITIONAL (inhabited carrier for selector obstruction); REFUTED (involution on `Tri`, relational composition laws) | yes |
+| [74](textbook_u74_renaming_forms_transporting_collapse_and_canonical_keys) | Renaming forms, transporting collapse, and canonical keys | `Derivation.renameForms_arity`, `Derivation.renameForms_gf`, `Derivation.collapsed_renameForms`, `Derivation.collapsed_renameDataForm`, `Derivation.Iso.symm`, `Derivation.Iso.collapsed_transport`, `Derivation.Iso.trans`, `Derivation.relabel_iso`, `Derivation.iso_of_relabel_eq`, `Derivation.Iso.of_components` | FROZEN; CONDITIONAL (ordered requirements for `relabel_iso`, `iso_of_relabel_eq`, `Iso.of_components`) | yes |
+
+The order follows the derivation. Units 27-73 follow the root import order
+of `lean4/Derivation.lean` (Quot, Counting, CountTransport, Mention,
+TransitionTransport, MinimalityF, RuleBridge, Rounds, Progress, Ext,
+ObserverInventory, Refusal, RefusalFrontier, Generator, SeparationCapacity,
+Pigeonhole, CapacityBound, LocalStrategy, G1Class, DiffInterface, Represented,
+Completion, NoOutside,
+Constitution, Initiality, Horizon, PrimitiveCore, PrimitiveCats, PrimitiveContact, PrimitivePassage, HigherStructure, Apartness, InterpreterBoundary, ControllerCategory, Attachment, RenamingStructure, LadderGeneral, BoundaryCancellation, Compression, StableContent, GraphGenesis, WeightProfile, TransitionAlphabet, TraceAlgebra, ObsDescent, ContactBridge, ContactKernel, PresentationNaturality, PresentationRelativity, ClosureSymmetry, ResidualClosure, PresentationDescent, QuotientRetention, FidelityClosure, NoOutsideFidelity, EndogenousFidelityGenerator, Breaking), paired with `DiffAnchor`/`DiffAnchorCompat` in Unit 68, `Composing` in Unit 73, and the parked form-renaming and isomorphism family (`FormRenaming`, `FormTransport`, `IsoCollapse`, `IsoCanon`, `IsoBridge`, and their `*Compat` shims) in Unit 74.
+
+## Parts
+
+| Part | Folder | Teaches |
+|---|---|---|
+| 1 | `textbook/units/` | the sealed derivation, from the mark forward (Units 00–74 in the contents table above) |
+| 2 | `textbook/institutions/` | actors, institutions, information, knowledge, authorization, acquisition, uncollapse/recollapse, and the verdict-level interpreter boundary: the research trees `actor_institution` (#284), `two_theorems` (#277), `uncollapse` (#275), and `interpreter_verdict` (#278), outside the seal, with their own README and contents table (`Units 00–17`) |
+
