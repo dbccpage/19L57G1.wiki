@@ -19,6 +19,7 @@
 - [Map lab: classes, representatives, and recovery](textbook_map_lab)
 - [Growth lab: commitments, demands, and service](textbook_growth_lab)
 - [Boundary lab: reports, swaps, and declared prices](textbook_boundary_lab)
+- [Same-record lab: equal profiles, distinct positions](textbook_identification_lab)
 - [Read a formal statement, one piece at a time](textbook_reading_formal)
 
 - [Start here](textbook_start_here)

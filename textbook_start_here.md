@@ -107,6 +107,7 @@ Each later theorem names the extra rule, if any, that its conclusion needs.
 | Which answers survive grouping items together? | [Map lab](textbook_map_lab) |
 | Why can new arrivals reopen a settled task? | [Growth lab](textbook_growth_lab) |
 | Was an exchange forbidden, or did it change the recorded information? | [Boundary lab](textbook_boundary_lab) |
+| Can two records give equal answers while their positions remain distinct? | [Same-record lab](textbook_identification_lab) |
 
 When ready, use [Reading a formal statement](textbook_reading_formal)
 to translate one actual definition into a table and a checkable question.
@@ -147,4 +148,4 @@ time each written definition needs; the video duration is not a reading target.
 [Watch or download the MP4](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act00_pre_genesis_mark.mp4) · [Read the spoken script](textbook_video_15s).
 The existing media verifier checks the video and GIF durations.
 
-Source edition: [addba0f2b449](https://github.com/dbccpage/19L57G1/commit/addba0f2b4498937838b085dd1ac4ef3a6c2bec5). Teaching apparatus; `AuthorityEffect: None`.
+Source edition: [0aa9ce34d4b8](https://github.com/dbccpage/19L57G1/commit/0aa9ce34d4b8d6f43e10c841e1a82c1e0ac05924). Teaching apparatus; `AuthorityEffect: None`.

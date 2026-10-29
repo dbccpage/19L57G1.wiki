@@ -29,3 +29,5 @@ Formal-reading and selected-chapter interpretation edition: [40042318c3de](https
 Classification lesson and source-count reconciliation edition: [d2a8ae95018a](https://github.com/dbccpage/19L57G1/commit/d2a8ae95018a9f402d783c3ce9aade4204a4cb47). Updates Unit 37, the coverage matrix, and the audit introduction. Other pages and corrected media retain their published editions.
 
 Boundary and swap teaching edition: [addba0f2b449](https://github.com/dbccpage/19L57G1/commit/addba0f2b4498937838b085dd1ac4ef3a6c2bec5). Adds twelve route pages, four figures, and a finite recorded desk; updates selected entrance and research links. Browser interaction review remains pending. Other editions and corrected videos are preserved.
+
+Same-record teaching edition: [0aa9ce34d4b8](https://github.com/dbccpage/19L57G1/commit/0aa9ce34d4b8d6f43e10c841e1a82c1e0ac05924). Adds twelve route pages, four static figures, a finite record, and selected entrance/research links. Static figure inspection passes; hosted rendering and measured reader transfer remain unverified. Earlier editions and corrected videos are preserved.

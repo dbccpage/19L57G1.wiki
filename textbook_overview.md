@@ -64,6 +64,10 @@ The [`Boundary lab`](textbook_boundary_lab) introduces selected results
 from three more research models: the declared two-sided division, repeated
 labels, swap witnesses, permission restrictions, and a scoped price menu.
 It keeps the models and their unresolved comparisons separate.
+The [`Same-record lab`](textbook_identification_lab) asks the opposite
+of separation: add judgments so two profiles match while their internal
+positions remain distinct. Seven worked lessons compare side effects,
+kept promises, bounded refusals, and the price of a later demand.
 
 New readers can then read [`START_HERE.md`](textbook_start_here) (see also the
 short spoken introduction in [`video_script_15s.md`](textbook_video_15s)).
@@ -73,7 +77,7 @@ For the source-placement index and recorded lesson dependency graph,
 see [`derivation_coverage.md`](textbook_coverage); for the 75-module
 audit records, see [`audit/README.md`](textbook_audit).
 For the remaining teaching work and the research-to-curriculum inventory,
-see [`audit/TEXTBOOK_GAP_PLAN.md`](https://github.com/dbccpage/19L57G1/blob/addba0f2b4498937838b085dd1ac4ef3a6c2bec5/textbook/audit/TEXTBOOK_GAP_PLAN.md).
+see [`audit/TEXTBOOK_GAP_PLAN.md`](https://github.com/dbccpage/19L57G1/blob/0aa9ce34d4b8d6f43e10c841e1a82c1e0ac05924/textbook/audit/TEXTBOOK_GAP_PLAN.md).
 
 ## Status marks
 
