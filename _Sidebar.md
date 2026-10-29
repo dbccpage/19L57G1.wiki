@@ -80,9 +80,9 @@
 <summary><b>Act IV · Quotients & Bounds (U27–U36)</b></summary>
 
 - [U27: The abstraction barrier](textbook_u27_abstraction_barrier)
-- [U28: Why closure without supply must stop](textbook_u28_closure_must_stop)
+- [U28: Fixed data bound rounds that add new demands](textbook_u28_closure_must_stop)
 - [U29: Renaming the data changes nothing a con...](textbook_u29_renaming_changes_nothing_seen)
-- [U30: A context that reaches outside the regi...](textbook_u30_mention_lemma)
+- [U30: Adding instances that avoid both targets preserves their comparison](textbook_u30_mention_lemma)
 - [U31: Renaming the data does not change what...](textbook_u31_transition_transport)
 - [U32: The same proof with one more datum](textbook_u32_same_proof_one_more_datum)
 - [U33: A rule never pays for itself](textbook_u33_rule_never_pays)

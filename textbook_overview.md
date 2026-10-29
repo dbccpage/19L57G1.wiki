@@ -81,7 +81,7 @@ For the source-placement index and recorded lesson dependency graph,
 see [`derivation_coverage.md`](textbook_coverage); for the 75-module
 audit records, see [`audit/README.md`](textbook_audit).
 For the remaining teaching work and the research-to-curriculum inventory,
-see [`audit/TEXTBOOK_GAP_PLAN.md`](https://github.com/dbccpage/19L57G1/blob/a290178df1d45b1e886a51bc43fee7c3667457d2/textbook/audit/TEXTBOOK_GAP_PLAN.md).
+see [`audit/TEXTBOOK_GAP_PLAN.md`](https://github.com/dbccpage/19L57G1/blob/87f4dba248ce699e2630c134d5b926157069b684/textbook/audit/TEXTBOOK_GAP_PLAN.md).
 
 ## Status marks
 
@@ -300,9 +300,9 @@ in one template or the other, and this table says which.
 | [25](textbook_u25_obstruction_under_irrefl) | Under irreflexivity, collapsing a related pair is obstructed | `PrimDiff.obstruction_under_irrefl` | conditional | yes |
 | [26](textbook_u26_irrefl_law_not_entailed) | Keeping positive entries does not exclude a self-pair | `Bridge.irrefl_law_not_entailed` | derived | yes |
 | [27](textbook_u27_abstraction_barrier) | An abstraction cannot see what it identifies | `Quot.quot_barrier`, `Quot.barrier_R2L` | derived | yes |
-| [28](textbook_u28_closure_must_stop) | Closure over fixed data must stop within n(n-1)/2 rounds | `Counting.strict_bounded_length`, `Counting.allPairs_length`, `Counting.no_supply_round_bound` | derived / conditional | yes |
+| [28](textbook_u28_closure_must_stop) | Fixed data bound rounds that add new demands | `Counting.strict_bounded_length`, `Counting.allPairs_length`, `Counting.no_supply_round_bound` | derived / conditional | yes |
 | [29](textbook_u29_renaming_changes_nothing_seen) | Renaming the data changes nothing a context can see | `CountTransport.collapsed_rename`, `CountTransport.non_injective_does_not_transport` | derived | yes |
-| [30](textbook_u30_mention_lemma) | A context that reaches outside the regime separates nothing | `Mention.collapsed_append_unmentioning`, `Mention.collapsed_fresh_form` | derived | yes |
+| [30](textbook_u30_mention_lemma) | Adding instances that avoid both targets preserves their comparison | `Mention.collapsed_append_unmentioning`, `Mention.collapsed_fresh_form` | derived | yes |
 | [31](textbook_u31_transition_transport) | Renaming carries every transition; index-least selection is not congruent | `TransitionTransport.transStep_rename_fwd`, `TransitionTransport.least_pair_selection_not_congruent` | derived | yes |
 | [32](textbook_u32_same_proof_one_more_datum) | The same proof with one more datum | `MinimalityF.mu2_unique_F`, `MinimalityF.genesis_mark_not_separable` | derived | yes |
 | [33](textbook_u33_rule_never_pays) | A rule never pays for itself | `RuleBridge.applyDelta_dropRules`, `RuleBridge.rule_item_never_minimal` | derived | yes |

@@ -39,3 +39,5 @@ Early-chapter reading edition: [64b70399ee54](https://github.com/dbccpage/19L57G
 Requests and cost reading edition: [3da8cf21aae7](https://github.com/dbccpage/19L57G1/commit/3da8cf21aae7b051139960142653e3ab073f4b0d). Updates Units 17–22 with six concrete first passes and selected semantic corrections, plus the audit introduction. Earlier chapter editions, author wording, and corrected videos are preserved.
 
 Relation and extension reading edition: [a290178df1d4](https://github.com/dbccpage/19L57G1/commit/a290178df1d45b1e886a51bc43fee7c3667457d2). Updates Units 23–26 with four concrete first passes and selected semantic corrections, plus the overview, coverage, audit introduction, and Unit 26 sidebar title. Earlier chapter editions, author wording, and corrected videos are preserved.
+
+Finite and transport reading edition: [87f4dba248ce](https://github.com/dbccpage/19L57G1/commit/87f4dba248ce699e2630c134d5b926157069b684). Updates Units 27–30 with four concrete first passes and selected scope corrections, plus the overview, coverage, audit introduction, and Units 28/30 sidebar titles. Earlier chapter editions, author wording, and corrected videos are preserved.
