@@ -21,6 +21,7 @@ The research also supplies an accounting experiment. Each round:
 The **backlog** is the number of entries still waiting. In the example,
 three plus two makes five; removing two leaves three. A budget is a
 per-round limit. Unused capacity is not saved for another round.
+The **horizon** is the number of rounds we choose to examine.
 
 The experiment has no observation views. It assumes entries can be
 discharged and that a discharged entry never returns. It does not
@@ -47,4 +48,4 @@ AuthorityEffect: None. Discharge is an admitted service convention here.
 
 ---
 
-Source snapshot: [`f7c860f4cd50`](https://github.com/dbccpage/19L57G1/blob/f7c860f4cd50e566bb9fe05732136ddef8ab727b/textbook/growth_lab/05_account_for_service.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`0b9f6226fcfa`](https://github.com/dbccpage/19L57G1/blob/0b9f6226fcfa1cc82032187cd3a85087c7ec62cb/textbook/growth_lab/05_account_for_service.md). Teaching apparatus; `AuthorityEffect: None`.

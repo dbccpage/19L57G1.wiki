@@ -21,3 +21,5 @@ Path-lab figure layout: [ce08b62311c3](https://github.com/dbccpage/19L57G1/commi
 Map-lab edition: [66eb5848e4d1](https://github.com/dbccpage/19L57G1/commit/66eb5848e4d1a703f27690548cf9acccf8c938a8). Earlier pages, author edits, and corrected videos retain their own editions.
 
 Growth-lab research edition: [f7c860f4cd50](https://github.com/dbccpage/19L57G1/commit/f7c860f4cd50e566bb9fe05732136ddef8ab727b). Earlier routes, author edits, and corrected videos retain their own editions.
+
+Growth-lab terminology clarification: [0b9f6226fcfa](https://github.com/dbccpage/19L57G1/commit/0b9f6226fcfa1cc82032187cd3a85087c7ec62cb); defines freshness and horizon before use and spells out the budget comparison. Mathematical records and figures are unchanged.

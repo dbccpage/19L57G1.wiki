@@ -24,8 +24,9 @@ for this eight-round run, although the peak arrival count is three.
 
 ## A useful pattern can have a limited domain
 
-The source's four original commitments showed peak-equals-threshold
-at its seven tested horizons. Its later `bounded` commitment was added
+The source's four original commitments showed equality between the peak
+arrival count and the least clearing budget at its seven tested horizons.
+Its later `bounded` commitment was added
 after the prediction freeze to refute the general rule. It was not an
 additional successful frozen prediction.
 
@@ -46,4 +47,4 @@ and service rule; no general queueing or physical law is inferred.
 
 ---
 
-Source snapshot: [`f7c860f4cd50`](https://github.com/dbccpage/19L57G1/blob/f7c860f4cd50e566bb9fe05732136ddef8ab727b/textbook/growth_lab/06_test_the_budget_rule.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`0b9f6226fcfa`](https://github.com/dbccpage/19L57G1/blob/0b9f6226fcfa1cc82032187cd3a85087c7ec62cb/textbook/growth_lab/06_test_the_budget_rule.md). Teaching apparatus; `AuthorityEffect: None`.

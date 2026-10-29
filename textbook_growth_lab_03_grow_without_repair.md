@@ -15,6 +15,8 @@ Item 4 arrives. How many old demands remain? How many new ones appear?
 commitment, budget, or other field. In this example all three old demands
 remain, and 4/0, 4/1, 4/2 are new demands. Three becomes six.
 
+Here **fresh** means the new item's label is not already in the held list.
+
 ![Three old demands remain and three new demands appear after admitting item 4 without views.](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/growth_lab/figures/01_viewless_growth.svg)
 
 The general source result has this exact shape: after growth, the demand
@@ -44,4 +46,4 @@ it does not prove every model of growth must generate n new demands.
 
 ---
 
-Source snapshot: [`f7c860f4cd50`](https://github.com/dbccpage/19L57G1/blob/f7c860f4cd50e566bb9fe05732136ddef8ab727b/textbook/growth_lab/03_grow_without_repair.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`0b9f6226fcfa`](https://github.com/dbccpage/19L57G1/blob/0b9f6226fcfa1cc82032187cd3a85087c7ec62cb/textbook/growth_lab/03_grow_without_repair.md). Teaching apparatus; `AuthorityEffect: None`.
