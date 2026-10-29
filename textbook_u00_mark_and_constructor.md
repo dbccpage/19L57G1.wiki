@@ -1,18 +1,18 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Start Here](textbook_start_here) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 01 ▶](textbook_u01_genesis_underivable)
+[◀ Start Here](textbook_start_here) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 01 ▶](textbook_u01_genesis_underivable)
 
 `Part 1 (Frozen Derivation)` · **Act I · The Mark & Inertia (Units 00–04)** · Progress: `[█░░░░░░░░░░░]` (`1 / 75`) · `AuthorityEffect: None`
 
 ---
 
 > [!IMPORTANT]
-> ### ⚡ 15-Second Soundbite (`U00`) — Read This First
+> ### Short preview (`U00`)
 > **Core idea:** Before any theorem can be proved about ⟨⟩, a formal language must be admitted from outside. The mark does not supply one.
 >
 > - **Classification:** Read the complete unit's status and hypotheses below.
 > - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **15-Second Takeaway:** Before any theorem can be proved about ⟨⟩, a formal language must be admitted from outside. The mark does not supply one.
+> - **Key point:** Before any theorem can be proved about ⟨⟩, a formal language must be admitted from outside. The mark does not supply one.
 
 ---
 
@@ -24,19 +24,19 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act00_pre_genesis_mark.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
-| :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** The seed gives exactly one object-language inscription: and instructs that it be treated "as one opaque atomic datum" (prompt/seed_prompt.md §1). The book writes it ⟨⟩. **Why this mark.** Any mark would do. |
-| **2. Move** | `0:03–0:07` | **Mechanism:** A mark alone proves nothing. To prove anything, we need a language in which statements are made, and a declared notion of when a statement follows. Neither can be read off ⟨⟩. |
-| **3. Result** | `0:07–0:11` | **Established:** Before any theorem can be proved about ⟨⟩, a formal language must be admitted from outside. The mark does not supply one. |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** This whole unit is about what sits outside. |
+| Reading step | Unit guide |
+| :--- | :--- |
+| **1. Setup** | **Starting question:** The seed gives exactly one object-language inscription: and instructs that it be treated "as one opaque atomic datum" (prompt/seed_prompt.md §1). The book writes it ⟨⟩. **Why this mark.** Any mark would do. |
+| **2. Move** | **Mechanism:** A mark alone proves nothing. To prove anything, we need a language in which statements are made, and a declared notion of when a statement follows. Neither can be read off ⟨⟩. |
+| **3. Result** | **Established:** Before any theorem can be proved about ⟨⟩, a formal language must be admitted from outside. The mark does not supply one. |
+| **4. Boundary** | **Scope limit:** This whole unit is about what sits outside. |
 
 ---
 
-## 🕹️ Interactive 15-Second Stepping Stones
+## Practice before the formal details
 
 <details>
-<summary><b>🧠 Step 1 · 15-Second Prediction Challenge (Click to test your intuition before reading)</b></summary>
+<summary><b>Step 1 · Make a prediction before reading</b></summary>
 
 <br>
 
@@ -58,12 +58,12 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 <br>
 
-| 15s Card | Soundbite (`<= 35 words each`) |
+| Reading prompt | Short reminder |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | The seed gives exactly one object-language inscription: and instructs that it be treated "as one opaque atomic datum" (prompt/seed_prompt.md §1). The book writes it ⟨⟩. **Why this mark.** Any mark would do. |
-| **2. The Move (`15–30s`)** | A mark alone proves nothing. To prove anything, we need a language in which statements are made, and a declared notion of when a statement follows. Neither can be read off ⟨⟩. |
-| **3. What Holds (`30–45s`)** | Before any theorem can be proved about ⟨⟩, a formal language must be admitted from outside. The mark does not supply one. |
-| **4. Where It Stops (`45–60s`)** | This whole unit is about what sits outside. |
+| **1. The question** | The seed gives exactly one object-language inscription: and instructs that it be treated "as one opaque atomic datum" (prompt/seed_prompt.md §1). The book writes it ⟨⟩. **Why this mark.** Any mark would do. |
+| **2. The move** | A mark alone proves nothing. To prove anything, we need a language in which statements are made, and a declared notion of when a statement follows. Neither can be read off ⟨⟩. |
+| **3. What holds** | Before any theorem can be proved about ⟨⟩, a formal language must be admitted from outside. The mark does not supply one. |
+| **4. Where it stops** | This whole unit is about what sits outside. |
 
 </details>
 
@@ -88,8 +88,8 @@ flowchart LR
 
 1. **What it supports:** Before any theorem can be proved about ⟨⟩, a formal language must be admitted from outside. The mark does not supply one.
 2. **What it does not support:** This whole unit is about what sits outside.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 01 ▶](textbook_u01_genesis_underivable) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 01 ▶](textbook_u01_genesis_underivable) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
 
 </details>
 
@@ -224,4 +224,4 @@ a derivation of the representation from the mark.
 
 ---
 
-[◀ Start Here](textbook_start_here) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 01 ▶](textbook_u01_genesis_underivable)
+[◀ Start Here](textbook_start_here) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 01 ▶](textbook_u01_genesis_underivable)

@@ -1,18 +1,18 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 58](textbook_u58_is_the_controller_unique) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 60 ▶](textbook_u60_one_guard_for_every_dimension_and_boundary_cancellation)
+[◀ Unit 58](textbook_u58_is_the_controller_unique) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 60 ▶](textbook_u60_one_guard_for_every_dimension_and_boundary_cancellation)
 
 `Part 1 (Frozen Derivation)` · **Act IX · Carrier Attachment, Boundary d² = 0, Compression & Profiles (Units 59–64)** · Progress: `[██████████░░]` (`60 / 75`) · `AuthorityEffect: None`
 
 ---
 
 > [!IMPORTANT]
-> ### ⚡ 15-Second Soundbite (`U59`) — Read This First
+> ### Short preview (`U59`)
 > **Core idea:** A declared attachment block adds one fresh occurrence and an edge from an existing position. Under its liveness and store-bound hypotheses, replay preserves the stated store conditions.
 >
 > - **Classification:** Read the complete unit's status and hypotheses below.
 > - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **15-Second Takeaway:** A declared attachment block adds one fresh occurrence and an edge from an existing position. Under its liveness and store-bound hypotheses, replay preserves the stated store conditions.
+> - **Key point:** A declared attachment block adds one fresh occurrence and an edge from an existing position. Under its liveness and store-bound hypotheses, replay preserves the stated store conditions.
 
 ---
 
@@ -24,19 +24,19 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act08_attachment_ladder_compression.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
-| :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Read the complete statement below for its definitions, hypotheses, and scope. |
-| **2. Move** | `0:03–0:07` | **Mechanism:** An occurrence has both a token and a position in a list. They serve different purposes. The fresh token is chosen above every token already present. |
-| **3. Result** | `0:07–0:11` | **Established:** A declared attachment block adds one fresh occurrence and an edge from an existing position. Under its liveness and store-bound hypotheses, replay preserves the stated store conditions. |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** LawfulPolicy.choose : Nat → Nat, treeAt : LawfulPolicy → Nat → PState, and Renaming.f, g : Nat → Nat are functions on all of Nat in the metatheory. |
+| Reading step | Unit guide |
+| :--- | :--- |
+| **1. Setup** | **Starting question:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. Move** | **Mechanism:** An occurrence has both a token and a position in a list. They serve different purposes. The fresh token is chosen above every token already present. |
+| **3. Result** | **Established:** A declared attachment block adds one fresh occurrence and an edge from an existing position. Under its liveness and store-bound hypotheses, replay preserves the stated store conditions. |
+| **4. Boundary** | **Scope limit:** LawfulPolicy.choose : Nat → Nat, treeAt : LawfulPolicy → Nat → PState, and Renaming.f, g : Nat → Nat are functions on all of Nat in the metatheory. |
 
 ---
 
-## 🕹️ Interactive 15-Second Stepping Stones
+## Practice before the formal details
 
 <details>
-<summary><b>🧠 Step 1 · 15-Second Prediction Challenge (Click to test your intuition before reading)</b></summary>
+<summary><b>Step 1 · Make a prediction before reading</b></summary>
 
 <br>
 
@@ -58,12 +58,12 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 <br>
 
-| 15s Card | Soundbite (`<= 35 words each`) |
+| Reading prompt | Short reminder |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
-| **2. The Move (`15–30s`)** | An occurrence has both a token and a position in a list. They serve different purposes. The fresh token is chosen above every token already present. |
-| **3. What Holds (`30–45s`)** | A declared attachment block adds one fresh occurrence and an edge from an existing position. Under its liveness and store-bound hypotheses, replay preserves the stated store conditions. |
-| **4. Where It Stops (`45–60s`)** | LawfulPolicy.choose : Nat → Nat, treeAt : LawfulPolicy → Nat → PState, and Renaming.f, g : Nat → Nat are functions on all of Nat in the metatheory. |
+| **1. The question** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. The move** | An occurrence has both a token and a position in a list. They serve different purposes. The fresh token is chosen above every token already present. |
+| **3. What holds** | A declared attachment block adds one fresh occurrence and an edge from an existing position. Under its liveness and store-bound hypotheses, replay preserves the stated store conditions. |
+| **4. Where it stops** | LawfulPolicy.choose : Nat → Nat, treeAt : LawfulPolicy → Nat → PState, and Renaming.f, g : Nat → Nat are functions on all of Nat in the metatheory. |
 
 </details>
 
@@ -88,8 +88,8 @@ flowchart LR
 
 1. **What it supports:** A declared attachment block adds one fresh occurrence and an edge from an existing position. Under its liveness and store-bound hypotheses, replay preserves the stated store conditions.
 2. **What it does not support:** LawfulPolicy.choose : Nat → Nat, treeAt : LawfulPolicy → Nat → PState, and Renaming.f, g : Nat → Nat are functions on all of Nat in the metatheory.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 60 ▶](textbook_u60_one_guard_for_every_dimension_and_boundary_cancellation) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 60 ▶](textbook_u60_one_guard_for_every_dimension_and_boundary_cancellation) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
 
 </details>
 
@@ -482,4 +482,4 @@ In `act_up_comm_twostep`, the starting state `s` has `s.occ.length = n`, so at t
 
 ---
 
-[◀ Unit 58](textbook_u58_is_the_controller_unique) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 60 ▶](textbook_u60_one_guard_for_every_dimension_and_boundary_cancellation)
+[◀ Unit 58](textbook_u58_is_the_controller_unique) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 60 ▶](textbook_u60_one_guard_for_every_dimension_and_boundary_cancellation)

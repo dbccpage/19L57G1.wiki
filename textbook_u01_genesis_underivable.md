@@ -1,18 +1,18 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 00](textbook_u00_mark_and_constructor) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 02 ▶](textbook_u02_underivable_of_empty)
+[◀ Unit 00](textbook_u00_mark_and_constructor) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 02 ▶](textbook_u02_underivable_of_empty)
 
 `Part 1 (Frozen Derivation)` · **Act I · The Mark & Inertia (Units 00–04)** · Progress: `[█░░░░░░░░░░░]` (`2 / 75`) · `AuthorityEffect: None`
 
 ---
 
 > [!IMPORTANT]
-> ### ⚡ 15-Second Soundbite (`U01`) — Read This First
+> ### Short preview (`U01`)
 > **Core idea:** In the starting ledger, no judgment instance is derivable.
 >
 > - **Classification:** Read the complete unit's status and hypotheses below.
 > - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **15-Second Takeaway:** In the starting ledger, no judgment instance is derivable.
+> - **Key point:** In the starting ledger, no judgment instance is derivable.
 
 ---
 
@@ -24,19 +24,19 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act00_pre_genesis_mark.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
-| :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** ### 1. An instance An instance is a candidate statement: a form number and a list of data. An instance is only a candidate. Writing one down does not assert it. |
-| **2. Move** | `0:03–0:07` | **Mechanism:** **Step 0. What ¬ means.** In Lean, ¬ P is defined as P → False. |
-| **3. Result** | `0:07–0:11` | **Established:** In the starting ledger, no judgment instance is derivable. |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| Reading step | Unit guide |
+| :--- | :--- |
+| **1. Setup** | **Starting question:** ### 1. An instance An instance is a candidate statement: a form number and a list of data. An instance is only a candidate. Writing one down does not assert it. |
+| **2. Move** | **Mechanism:** **Step 0. What ¬ means.** In Lean, ¬ P is defined as P → False. |
+| **3. Result** | **Established:** In the starting ledger, no judgment instance is derivable. |
+| **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
-## 🕹️ Interactive 15-Second Stepping Stones
+## Practice before the formal details
 
 <details>
-<summary><b>🧠 Step 1 · 15-Second Prediction Challenge (Click to test your intuition before reading)</b></summary>
+<summary><b>Step 1 · Make a prediction before reading</b></summary>
 
 <br>
 
@@ -58,12 +58,12 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 <br>
 
-| 15s Card | Soundbite (`<= 35 words each`) |
+| Reading prompt | Short reminder |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | ### 1. An instance An instance is a candidate statement: a form number and a list of data. An instance is only a candidate. Writing one down does not assert it. |
-| **2. The Move (`15–30s`)** | **Step 0. What ¬ means.** In Lean, ¬ P is defined as P → False. |
-| **3. What Holds (`30–45s`)** | In the starting ledger, no judgment instance is derivable. |
-| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **1. The question** | ### 1. An instance An instance is a candidate statement: a form number and a list of data. An instance is only a candidate. Writing one down does not assert it. |
+| **2. The move** | **Step 0. What ¬ means.** In Lean, ¬ P is defined as P → False. |
+| **3. What holds** | In the starting ledger, no judgment instance is derivable. |
+| **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -88,8 +88,8 @@ flowchart LR
 
 1. **What it supports:** In the starting ledger, no judgment instance is derivable.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 02 ▶](textbook_u02_underivable_of_empty) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 02 ▶](textbook_u02_underivable_of_empty) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
 
 </details>
 
@@ -465,4 +465,4 @@ forms it holds.
 
 ---
 
-[◀ Unit 00](textbook_u00_mark_and_constructor) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 02 ▶](textbook_u02_underivable_of_empty)
+[◀ Unit 00](textbook_u00_mark_and_constructor) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 02 ▶](textbook_u02_underivable_of_empty)

@@ -1,18 +1,18 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 32](textbook_u32_same_proof_one_more_datum) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 34 ▶](textbook_u34_closed_run_bound)
+[◀ Unit 32](textbook_u32_same_proof_one_more_datum) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 34 ▶](textbook_u34_closed_run_bound)
 
 `Part 1 (Frozen Derivation)` · **Act IV · Quotients, Pair Counting & Transport (Units 27–36)** · Progress: `[█████░░░░░░░]` (`34 / 75`) · `AuthorityEffect: None`
 
 ---
 
 > [!IMPORTANT]
-> ### ⚡ 15-Second Soundbite (`U33`) — Read This First
+> ### Short preview (`U33`)
 > **Core idea:** A response delta that contains a uniform-rule item is never a minimum valid response under either declared measure.
 >
 > - **Classification:** Read the complete unit's status and hypotheses below.
 > - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **15-Second Takeaway:** A response delta that contains a uniform-rule item is never a minimum valid response under either declared measure.
+> - **Key point:** A response delta that contains a uniform-rule item is never a minimum valid response under either declared measure.
 
 ---
 
@@ -24,19 +24,19 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act03_quotients_counting_transport.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
-| :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** The enumeration of two-item responses never tries a delta containing a uniform rule (Unit 18 listed the pruning shapes; none has a NewRuleAll). Why may it skip them? |
-| **2. Move** | `0:03–0:07` | **Mechanism:** A uniform rule says "every sentence of this shape counts as asserted". It fills in the whole column of the ledger at once. |
-| **3. Result** | `0:07–0:11` | **Established:** A response delta that contains a uniform-rule item is never a minimum valid response under either declared measure. |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| Reading step | Unit guide |
+| :--- | :--- |
+| **1. Setup** | **Starting question:** The enumeration of two-item responses never tries a delta containing a uniform rule (Unit 18 listed the pruning shapes; none has a NewRuleAll). Why may it skip them? |
+| **2. Move** | **Mechanism:** A uniform rule says "every sentence of this shape counts as asserted". It fills in the whole column of the ledger at once. |
+| **3. Result** | **Established:** A response delta that contains a uniform-rule item is never a minimum valid response under either declared measure. |
+| **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
-## 🕹️ Interactive 15-Second Stepping Stones
+## Practice before the formal details
 
 <details>
-<summary><b>🧠 Step 1 · 15-Second Prediction Challenge (Click to test your intuition before reading)</b></summary>
+<summary><b>Step 1 · Make a prediction before reading</b></summary>
 
 <br>
 
@@ -58,12 +58,12 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 <br>
 
-| 15s Card | Soundbite (`<= 35 words each`) |
+| Reading prompt | Short reminder |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | The enumeration of two-item responses never tries a delta containing a uniform rule (Unit 18 listed the pruning shapes; none has a NewRuleAll). Why may it skip them? |
-| **2. The Move (`15–30s`)** | A uniform rule says "every sentence of this shape counts as asserted". It fills in the whole column of the ledger at once. |
-| **3. What Holds (`30–45s`)** | A response delta that contains a uniform-rule item is never a minimum valid response under either declared measure. |
-| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **1. The question** | The enumeration of two-item responses never tries a delta containing a uniform rule (Unit 18 listed the pruning shapes; none has a NewRuleAll). Why may it skip them? |
+| **2. The move** | A uniform rule says "every sentence of this shape counts as asserted". It fills in the whole column of the ledger at once. |
+| **3. What holds** | A response delta that contains a uniform-rule item is never a minimum valid response under either declared measure. |
+| **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -88,8 +88,8 @@ flowchart LR
 
 1. **What it supports:** A response delta that contains a uniform-rule item is never a minimum valid response under either declared measure.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 34 ▶](textbook_u34_closed_run_bound) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 34 ▶](textbook_u34_closed_run_bound) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
 
 </details>
 
@@ -538,4 +538,4 @@ supplies exactly that.
 
 ---
 
-[◀ Unit 32](textbook_u32_same_proof_one_more_datum) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 34 ▶](textbook_u34_closed_run_bound)
+[◀ Unit 32](textbook_u32_same_proof_one_more_datum) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 34 ▶](textbook_u34_closed_run_bound)

@@ -21,10 +21,11 @@ part of it. Nothing here is an input to `prompt/`, `paper/`, `code/`,
 `lean4/Derivation/` or `artifacts/`, and nothing here changes them. Where a
 unit and the Lean disagree, the Lean wins.
 
-The book is built one small derivation at a time. Each unit takes one
-theorem (or one definition), states it, shows it in Lean, shows it in
-Python, explains it in plain words, walks the proof step by step, and says
-what it does and does not establish.
+The beginner routes develop one small idea at a time. The formal units
+group related definitions and theorems and can contain many results.
+Start with their concrete first pass, then read the definitions, hypotheses,
+proofs, and limits. The formal-reading guide below helps connect a familiar
+example to its actual source statement.
 
 ## Source
 
@@ -39,11 +40,36 @@ Part 2 of the book (`textbook/institutions/`, see **Parts**) covers the
 post-freeze research trees `actor_institution` (#284), `two_theorems` (#277),
 `uncollapse` (#275), and `interpreter_verdict` (#278), outside the seal.
 
-New readers should start at [`START_HERE.md`](textbook_start_here) (see also the
+For a concrete example before the formal development, begin with
+[`First steps: three cards, two questions`](textbook_first_steps): five
+short lessons, a prediction-first explorer, and separate practice answers.
+No previous mathematics or philosophy is assumed.
+The [`Reasoning lab`](textbook_reasoning_lab) supplies the next toolkit:
+rules, functions, if-then claims, witnesses, counterexamples, and hypotheses.
+Continue with the [`Search lab`](textbook_search_lab) for a complete
+worked demand, candidate search, price comparison, protection example,
+and portable event replay.
+The [`Change lab`](textbook_change_lab) then separates retained pair
+records, protected demands, observation, budget, permission, refusal,
+and halt, with a map of the different formal settings.
+The [`Path lab`](textbook_path_lab) supplies the next visual toolkit:
+points, connections, walks, signed counts, faces, and cancelling boundaries.
+The [`Map lab`](textbook_map_lab) then follows original cards through
+class labels to requested answers, including blocked recovery, paired
+questions, representative order, and uniqueness on the observed image.
+The [`Growth lab`](textbook_growth_lab) then enters the research
+`standing_commitment` tree: which pairs remain unresolved, when arrivals
+create demands, and why assumed service is different from a proved repair.
+
+New readers can then read [`START_HERE.md`](textbook_start_here) (see also the
 short spoken introduction in [`video_script_15s.md`](textbook_video_15s)).
-For the complete theorem-to-lesson coverage matrix and lesson dependency DAG,
+The [formal-reading guide](textbook_reading_formal) links these small
+examples to the formal chapters, with separate practice and answers.
+For the source-placement index and recorded lesson dependency graph,
 see [`derivation_coverage.md`](textbook_coverage); for the 75-module
 audit records, see [`audit/README.md`](textbook_audit).
+For the remaining teaching work and the research-to-curriculum inventory,
+see [`audit/TEXTBOOK_GAP_PLAN.md`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook/audit/TEXTBOOK_GAP_PLAN.md).
 
 ## Status marks
 

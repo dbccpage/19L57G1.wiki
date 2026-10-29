@@ -1,18 +1,18 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 36](textbook_u36_lists_that_mean_sets) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 38 ▶](textbook_u38_refusal_as_a_source_of_difference)
+[◀ Unit 36](textbook_u36_lists_that_mean_sets) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 38 ▶](textbook_u38_refusal_as_a_source_of_difference)
 
 `Part 1 (Frozen Derivation)` · **Act V · Refusal Rungs, Demand Generator & Capacity Bounds (Units 37–43)** · Progress: `[██████░░░░░░]` (`38 / 75`) · `AuthorityEffect: None`
 
 ---
 
 > [!IMPORTANT]
-> ### ⚡ 15-Second Soundbite (`U37`) — Read This First
+> ### Short preview (`U37`)
 > **Core idea:** On the two-point carrier Bool, every decidable irreflexive relation is one of exactly four: the empty relation, D2, D2rev or S2 (bool_irrefl_full_classification).
 >
 > - **Classification:** Read the complete unit's status and hypotheses below.
 > - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **15-Second Takeaway:** On the two-point carrier Bool, every decidable irreflexive relation is one of exactly four: the empty relation, D2, D2rev or S2 (bool_irrefl_full_classification).
+> - **Key point:** On the two-point carrier Bool, every decidable irreflexive relation is one of exactly four: the empty relation, D2, D2rev or S2 (bool_irrefl_full_classification).
 
 ---
 
@@ -24,19 +24,19 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act04_refusal_generator_capacity.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
-| :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Units 23 to 25 proved facts *about* D2 under irreflexivity. A reader may now want to know what else is on the table. |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Suppose you have two dots and may draw arrows between them, but never from a dot to itself. |
-| **3. Result** | `0:07–0:11` | **Established:** On the two-point carrier Bool, every decidable irreflexive relation is one of exactly four: the empty relation, D2, D2rev or S2 (bool_irrefl_full_classification). |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| Reading step | Unit guide |
+| :--- | :--- |
+| **1. Setup** | **Starting question:** Units 23 to 25 proved facts *about* D2 under irreflexivity. A reader may now want to know what else is on the table. |
+| **2. Move** | **Mechanism:** Suppose you have two dots and may draw arrows between them, but never from a dot to itself. |
+| **3. Result** | **Established:** On the two-point carrier Bool, every decidable irreflexive relation is one of exactly four: the empty relation, D2, D2rev or S2 (bool_irrefl_full_classification). |
+| **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
-## 🕹️ Interactive 15-Second Stepping Stones
+## Practice before the formal details
 
 <details>
-<summary><b>🧠 Step 1 · 15-Second Prediction Challenge (Click to test your intuition before reading)</b></summary>
+<summary><b>Step 1 · Make a prediction before reading</b></summary>
 
 <br>
 
@@ -58,12 +58,12 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 <br>
 
-| 15s Card | Soundbite (`<= 35 words each`) |
+| Reading prompt | Short reminder |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Units 23 to 25 proved facts *about* D2 under irreflexivity. A reader may now want to know what else is on the table. |
-| **2. The Move (`15–30s`)** | Suppose you have two dots and may draw arrows between them, but never from a dot to itself. |
-| **3. What Holds (`30–45s`)** | On the two-point carrier Bool, every decidable irreflexive relation is one of exactly four: the empty relation, D2, D2rev or S2 (bool_irrefl_full_classification). |
-| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **1. The question** | Units 23 to 25 proved facts *about* D2 under irreflexivity. A reader may now want to know what else is on the table. |
+| **2. The move** | Suppose you have two dots and may draw arrows between them, but never from a dot to itself. |
+| **3. What holds** | On the two-point carrier Bool, every decidable irreflexive relation is one of exactly four: the empty relation, D2, D2rev or S2 (bool_irrefl_full_classification). |
+| **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -88,8 +88,8 @@ flowchart LR
 
 1. **What it supports:** On the two-point carrier Bool, every decidable irreflexive relation is one of exactly four: the empty relation, D2, D2rev or S2 (bool_irrefl_full_classification).
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 38 ▶](textbook_u38_refusal_as_a_source_of_difference) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 38 ▶](textbook_u38_refusal_as_a_source_of_difference) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
 
 </details>
 
@@ -568,4 +568,4 @@ why the book adds them.
 
 ---
 
-[◀ Unit 36](textbook_u36_lists_that_mean_sets) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 38 ▶](textbook_u38_refusal_as_a_source_of_difference)
+[◀ Unit 36](textbook_u36_lists_that_mean_sets) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 38 ▶](textbook_u38_refusal_as_a_source_of_difference)

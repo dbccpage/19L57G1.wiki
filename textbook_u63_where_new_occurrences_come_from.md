@@ -1,18 +1,18 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 62](textbook_u62_what_protection_buys) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 64 ▶](textbook_u64_a_profile_without_division)
+[◀ Unit 62](textbook_u62_what_protection_buys) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 64 ▶](textbook_u64_a_profile_without_division)
 
 `Part 1 (Frozen Derivation)` · **Act IX · Carrier Attachment, Boundary d² = 0, Compression & Profiles (Units 59–64)** · Progress: `[██████████░░]` (`64 / 75`) · `AuthorityEffect: None`
 
 ---
 
 > [!IMPORTANT]
-> ### ⚡ 15-Second Soundbite (`U63`) — Read This First
+> ### Short preview (`U63`)
 > **Core idea:** The declared internal response fragment leaves the graph stores fixed. The separately supplied attachment block grows those stores under its execution hypotheses.
 >
 > - **Classification:** Read the complete unit's status and hypotheses below.
 > - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **15-Second Takeaway:** The declared internal response fragment leaves the graph stores fixed. The separately supplied attachment block grows those stores under its execution hypotheses.
+> - **Key point:** The declared internal response fragment leaves the graph stores fixed. The separately supplied attachment block grows those stores under its execution hypotheses.
 
 ---
 
@@ -24,19 +24,19 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act08_attachment_ladder_compression.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
-| :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Read the complete statement below for its definitions, hypotheses, and scope. |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Track the occurrence list and edge stores separately from the observation columns. An internal observation repair can change the columns while leaving the graph unchanged. |
-| **3. Result** | `0:07–0:11` | **Established:** The declared internal response fragment leaves the graph stores fixed. The separately supplied attachment block grows those stores under its execution hypotheses. |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| Reading step | Unit guide |
+| :--- | :--- |
+| **1. Setup** | **Starting question:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. Move** | **Mechanism:** Track the occurrence list and edge stores separately from the observation columns. An internal observation repair can change the columns while leaving the graph unchanged. |
+| **3. Result** | **Established:** The declared internal response fragment leaves the graph stores fixed. The separately supplied attachment block grows those stores under its execution hypotheses. |
+| **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
-## 🕹️ Interactive 15-Second Stepping Stones
+## Practice before the formal details
 
 <details>
-<summary><b>🧠 Step 1 · 15-Second Prediction Challenge (Click to test your intuition before reading)</b></summary>
+<summary><b>Step 1 · Make a prediction before reading</b></summary>
 
 <br>
 
@@ -58,12 +58,12 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 <br>
 
-| 15s Card | Soundbite (`<= 35 words each`) |
+| Reading prompt | Short reminder |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
-| **2. The Move (`15–30s`)** | Track the occurrence list and edge stores separately from the observation columns. An internal observation repair can change the columns while leaving the graph unchanged. |
-| **3. What Holds (`30–45s`)** | The declared internal response fragment leaves the graph stores fixed. The separately supplied attachment block grows those stores under its execution hypotheses. |
-| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **1. The question** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. The move** | Track the occurrence list and edge stores separately from the observation columns. An internal observation repair can change the columns while leaving the graph unchanged. |
+| **3. What holds** | The declared internal response fragment leaves the graph stores fixed. The separately supplied attachment block grows those stores under its execution hypotheses. |
+| **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -88,8 +88,8 @@ flowchart LR
 
 1. **What it supports:** The declared internal response fragment leaves the graph stores fixed. The separately supplied attachment block grows those stores under its execution hypotheses.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 64 ▶](textbook_u64_a_profile_without_division) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 64 ▶](textbook_u64_a_profile_without_division) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
 
 </details>
 
@@ -532,4 +532,4 @@ Consider the concrete witness state `blindPair` (`occ = [0, 1]`, `asserted = [(0
 
 ---
 
-[◀ Unit 62](textbook_u62_what_protection_buys) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 64 ▶](textbook_u64_a_profile_without_division)
+[◀ Unit 62](textbook_u62_what_protection_buys) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 64 ▶](textbook_u64_a_profile_without_division)

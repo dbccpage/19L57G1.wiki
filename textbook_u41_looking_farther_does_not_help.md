@@ -1,18 +1,18 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 40](textbook_u40_a_demand_that_never_stops) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 42 ▶](textbook_u42_how_many_things_can_a_window_tell_apart)
+[◀ Unit 40](textbook_u40_a_demand_that_never_stops) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 42 ▶](textbook_u42_how_many_things_can_a_window_tell_apart)
 
 `Part 1 (Frozen Derivation)` · **Act V · Refusal Rungs, Demand Generator & Capacity Bounds (Units 37–43)** · Progress: `[███████░░░░░]` (`42 / 75`) · `AuthorityEffect: None`
 
 ---
 
 > [!IMPORTANT]
-> ### ⚡ 15-Second Soundbite (`U41`) — Read This First
+> ### Short preview (`U41`)
 > **Core idea:** Unit 40 showed depth-2 observation of the chain repaired one pair and was defeated two steps deeper, at two lengths.
 >
 > - **Classification:** Read the complete unit's status and hypotheses below.
 > - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **15-Second Takeaway:** Unit 40 showed depth-2 observation of the chain repaired one pair and was defeated two steps deeper, at two lengths.
+> - **Key point:** Unit 40 showed depth-2 observation of the chain repaired one pair and was defeated two steps deeper, at two lengths.
 
 ---
 
@@ -24,19 +24,19 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act04_refusal_generator_capacity.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
-| :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 40 left two decided instances and an open conjecture, G2: for every fixed radius of structural observation, is the chain's deep interior eventually uniform? |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Let the observer with the three-word vocabulary also look d steps to the left and d steps to the right. |
-| **3. Result** | `0:07–0:11` | **Established:** Unit 40 showed depth-2 observation of the chain repaired one pair and was defeated two steps deeper, at two lengths. |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| Reading step | Unit guide |
+| :--- | :--- |
+| **1. Setup** | **Starting question:** Unit 40 left two decided instances and an open conjecture, G2: for every fixed radius of structural observation, is the chain's deep interior eventually uniform? |
+| **2. Move** | **Mechanism:** Let the observer with the three-word vocabulary also look d steps to the left and d steps to the right. |
+| **3. Result** | **Established:** Unit 40 showed depth-2 observation of the chain repaired one pair and was defeated two steps deeper, at two lengths. |
+| **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
-## 🕹️ Interactive 15-Second Stepping Stones
+## Practice before the formal details
 
 <details>
-<summary><b>🧠 Step 1 · 15-Second Prediction Challenge (Click to test your intuition before reading)</b></summary>
+<summary><b>Step 1 · Make a prediction before reading</b></summary>
 
 <br>
 
@@ -58,12 +58,12 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 <br>
 
-| 15s Card | Soundbite (`<= 35 words each`) |
+| Reading prompt | Short reminder |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 40 left two decided instances and an open conjecture, G2: for every fixed radius of structural observation, is the chain's deep interior eventually uniform? |
-| **2. The Move (`15–30s`)** | Let the observer with the three-word vocabulary also look d steps to the left and d steps to the right. |
-| **3. What Holds (`30–45s`)** | Unit 40 showed depth-2 observation of the chain repaired one pair and was defeated two steps deeper, at two lengths. |
-| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **1. The question** | Unit 40 left two decided instances and an open conjecture, G2: for every fixed radius of structural observation, is the chain's deep interior eventually uniform? |
+| **2. The move** | Let the observer with the three-word vocabulary also look d steps to the left and d steps to the right. |
+| **3. What holds** | Unit 40 showed depth-2 observation of the chain repaired one pair and was defeated two steps deeper, at two lengths. |
+| **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -88,8 +88,8 @@ flowchart LR
 
 1. **What it supports:** Unit 40 showed depth-2 observation of the chain repaired one pair and was defeated two steps deeper, at two lengths.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 42 ▶](textbook_u42_how_many_things_can_a_window_tell_apart) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 42 ▶](textbook_u42_how_many_things_can_a_window_tell_apart) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
 
 </details>
 
@@ -593,4 +593,4 @@ collision.
 
 ---
 
-[◀ Unit 40](textbook_u40_a_demand_that_never_stops) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 42 ▶](textbook_u42_how_many_things_can_a_window_tell_apart)
+[◀ Unit 40](textbook_u40_a_demand_that_never_stops) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 42 ▶](textbook_u42_how_many_things_can_a_window_tell_apart)

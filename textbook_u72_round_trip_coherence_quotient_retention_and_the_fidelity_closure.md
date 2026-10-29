@@ -1,18 +1,18 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 71](textbook_u71_when_are_two_presentations_the_same_and_what_a_failed_comparison_forces) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 73 ▶](textbook_u73_a_side_can_be_imposed_but_not_chosen_symmetrically_and_composition_without_an_operator)
+[◀ Unit 71](textbook_u71_when_are_two_presentations_the_same_and_what_a_failed_comparison_forces) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 73 ▶](textbook_u73_a_side_can_be_imposed_but_not_chosen_symmetrically_and_composition_without_an_operator)
 
 `Part 1 (Frozen Derivation)` · **Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67+)** · Progress: `[████████████]` (`73 / 75`) · `AuthorityEffect: None`
 
 ---
 
 > [!IMPORTANT]
-> ### ⚡ 15-Second Soundbite (`U72`) — Read This First
+> ### Short preview (`U72`)
 > **Core idea:** For a totalized translation pair, faithful common descent exists exactly when both round trips return each input unchanged. A nontrivial loop transport blocks faithful descent of the whole network.
 >
 > - **Classification:** Read the complete unit's status and hypotheses below.
 > - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **15-Second Takeaway:** For a totalized translation pair, faithful common descent exists exactly when both round trips return each input unchanged. A nontrivial loop transport blocks faithful descent of the whole network.
+> - **Key point:** For a totalized translation pair, faithful common descent exists exactly when both round trips return each input unchanged. A nontrivial loop transport blocks faithful descent of the whole network.
 
 ---
 
@@ -24,19 +24,19 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
-| :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** In Unit 71, two presentations p : X → P and q : X → Q were compared by evaluating both on a shared finite list D : List X. |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Translate an item from P to Q, then translate it back. Does it return to the same item? Check the other direction too. |
-| **3. Result** | `0:07–0:11` | **Established:** For a totalized translation pair, faithful common descent exists exactly when both round trips return each input unchanged. A nontrivial loop transport blocks faithful descent of the whole network. |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| Reading step | Unit guide |
+| :--- | :--- |
+| **1. Setup** | **Starting question:** In Unit 71, two presentations p : X → P and q : X → Q were compared by evaluating both on a shared finite list D : List X. |
+| **2. Move** | **Mechanism:** Translate an item from P to Q, then translate it back. Does it return to the same item? Check the other direction too. |
+| **3. Result** | **Established:** For a totalized translation pair, faithful common descent exists exactly when both round trips return each input unchanged. A nontrivial loop transport blocks faithful descent of the whole network. |
+| **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
-## 🕹️ Interactive 15-Second Stepping Stones
+## Practice before the formal details
 
 <details>
-<summary><b>🧠 Step 1 · 15-Second Prediction Challenge (Click to test your intuition before reading)</b></summary>
+<summary><b>Step 1 · Make a prediction before reading</b></summary>
 
 <br>
 
@@ -58,12 +58,12 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 <br>
 
-| 15s Card | Soundbite (`<= 35 words each`) |
+| Reading prompt | Short reminder |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | In Unit 71, two presentations p : X → P and q : X → Q were compared by evaluating both on a shared finite list D : List X. |
-| **2. The Move (`15–30s`)** | Translate an item from P to Q, then translate it back. Does it return to the same item? Check the other direction too. |
-| **3. What Holds (`30–45s`)** | For a totalized translation pair, faithful common descent exists exactly when both round trips return each input unchanged. A nontrivial loop transport blocks faithful descent of the whole network. |
-| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **1. The question** | In Unit 71, two presentations p : X → P and q : X → Q were compared by evaluating both on a shared finite list D : List X. |
+| **2. The move** | Translate an item from P to Q, then translate it back. Does it return to the same item? Check the other direction too. |
+| **3. What holds** | For a totalized translation pair, faithful common descent exists exactly when both round trips return each input unchanged. A nontrivial loop transport blocks faithful descent of the whole network. |
+| **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -88,8 +88,8 @@ flowchart LR
 
 1. **What it supports:** For a totalized translation pair, faithful common descent exists exactly when both round trips return each input unchanged. A nontrivial loop transport blocks faithful descent of the whole network.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 73 ▶](textbook_u73_a_side_can_be_imposed_but_not_chosen_symmetrically_and_composition_without_an_operator) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 73 ▶](textbook_u73_a_side_can_be_imposed_but_not_chosen_symmetrically_and_composition_without_an_operator) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
 
 </details>
 
@@ -556,4 +556,4 @@ Both commands exit with status `0` and `failures: []`.
 
 ---
 
-[◀ Unit 71](textbook_u71_when_are_two_presentations_the_same_and_what_a_failed_comparison_forces) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 73 ▶](textbook_u73_a_side_can_be_imposed_but_not_chosen_symmetrically_and_composition_without_an_operator)
+[◀ Unit 71](textbook_u71_when_are_two_presentations_the_same_and_what_a_failed_comparison_forces) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 73 ▶](textbook_u73_a_side_can_be_imposed_but_not_chosen_symmetrically_and_composition_without_an_operator)

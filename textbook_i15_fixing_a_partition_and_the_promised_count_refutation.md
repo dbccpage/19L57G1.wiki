@@ -1,18 +1,18 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Inst 14](textbook_i14_the_complete_table_acquires) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 16 ▶](textbook_i16_uncollapse_and_recollapse)
+[◀ Inst 14](textbook_i14_the_complete_table_acquires) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 16 ▶](textbook_i16_uncollapse_and_recollapse)
 
 `Part 2 (Institutions)` · **Part 2 · Act XII · Discovery Tax n(n-1)/2, Uncollapse & Verdict Boundary (Institutions 12+)** · Progress: `[███████████░]` (`16 / 18`) · `AuthorityEffect: None`
 
 ---
 
 > [!IMPORTANT]
-> ### ⚡ 15-Second Soundbite (`I15`) — Read This First
+> ### Short preview (`I15`)
 > **Core idea:** A transcript T fixes the partition on D (Fixes D T) when every two actors consistent with T have the same partition on D.
 >
 > - **Classification:** Read the complete unit's status and hypotheses below.
 > - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **15-Second Takeaway:** A transcript T fixes the partition on D (Fixes D T) when every two actors consistent with T have the same partition on D.
+> - **Key point:** A transcript T fixes the partition on D (Fixes D T) when every two actors consistent with T have the same partition on D.
 
 ---
 
@@ -24,19 +24,19 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act11_probing_uncollapse_verdict.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
-| :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 03 (classCount, dedupL, memB), Unit 12 (Transcript, Protocol, run, Consistent), Unit 13 (merge), and Unit 14 (Sharp, sharp_fixes_partition). ### 1. |
-| **2. Move** | `0:03–0:07` | **Mechanism:** **Step 1. acquires_implies_fixes and empty_transcript_fixes_nothing.** Suppose E is sharp for every p consistent with T. |
-| **3. Result** | `0:07–0:11` | **Established:** A transcript T fixes the partition on D (Fixes D T) when every two actors consistent with T have the same partition on D. |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| Reading step | Unit guide |
+| :--- | :--- |
+| **1. Setup** | **Starting question:** Unit 03 (classCount, dedupL, memB), Unit 12 (Transcript, Protocol, run, Consistent), Unit 13 (merge), and Unit 14 (Sharp, sharp_fixes_partition). ### 1. |
+| **2. Move** | **Mechanism:** **Step 1. acquires_implies_fixes and empty_transcript_fixes_nothing.** Suppose E is sharp for every p consistent with T. |
+| **3. Result** | **Established:** A transcript T fixes the partition on D (Fixes D T) when every two actors consistent with T have the same partition on D. |
+| **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
-## 🕹️ Interactive 15-Second Stepping Stones
+## Practice before the formal details
 
 <details>
-<summary><b>🧠 Step 1 · 15-Second Prediction Challenge (Click to test your intuition before reading)</b></summary>
+<summary><b>Step 1 · Make a prediction before reading</b></summary>
 
 <br>
 
@@ -58,12 +58,12 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 <br>
 
-| 15s Card | Soundbite (`<= 35 words each`) |
+| Reading prompt | Short reminder |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 03 (classCount, dedupL, memB), Unit 12 (Transcript, Protocol, run, Consistent), Unit 13 (merge), and Unit 14 (Sharp, sharp_fixes_partition). ### 1. |
-| **2. The Move (`15–30s`)** | **Step 1. acquires_implies_fixes and empty_transcript_fixes_nothing.** Suppose E is sharp for every p consistent with T. |
-| **3. What Holds (`30–45s`)** | A transcript T fixes the partition on D (Fixes D T) when every two actors consistent with T have the same partition on D. |
-| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **1. The question** | Unit 03 (classCount, dedupL, memB), Unit 12 (Transcript, Protocol, run, Consistent), Unit 13 (merge), and Unit 14 (Sharp, sharp_fixes_partition). ### 1. |
+| **2. The move** | **Step 1. acquires_implies_fixes and empty_transcript_fixes_nothing.** Suppose E is sharp for every p consistent with T. |
+| **3. What holds** | A transcript T fixes the partition on D (Fixes D T) when every two actors consistent with T have the same partition on D. |
+| **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -88,8 +88,8 @@ flowchart LR
 
 1. **What it supports:** A transcript T fixes the partition on D (Fixes D T) when every two actors consistent with T have the same partition on D.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Inst 16 ▶](textbook_i16_uncollapse_and_recollapse) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Inst 16 ▶](textbook_i16_uncollapse_and_recollapse) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
 
 </details>
 
@@ -336,4 +336,4 @@ open) or the general Lean theorem for the "at most `N`" reading of `TT-43o (ii)`
 
 ---
 
-[◀ Inst 14](textbook_i14_the_complete_table_acquires) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 16 ▶](textbook_i16_uncollapse_and_recollapse)
+[◀ Inst 14](textbook_i14_the_complete_table_acquires) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 16 ▶](textbook_i16_uncollapse_and_recollapse)

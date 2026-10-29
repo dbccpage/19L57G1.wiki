@@ -1,18 +1,18 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 03](textbook_u03_supply_no_op) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 05 ▶](textbook_u05_two_readings)
+[◀ Unit 03](textbook_u03_supply_no_op) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 05 ▶](textbook_u05_two_readings)
 
 `Part 1 (Frozen Derivation)` · **Act I · The Mark & Inertia (Units 00–04)** · Progress: `[█░░░░░░░░░░░]` (`5 / 75`) · `AuthorityEffect: None`
 
 ---
 
 > [!IMPORTANT]
-> ### ⚡ 15-Second Soundbite (`U04`) — Read This First
+> ### Short preview (`U04`)
 > **Core idea:** In the admitted grammar, a ledger changes only when an event is applied to it.
 >
 > - **Classification:** Read the complete unit's status and hypotheses below.
 > - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **15-Second Takeaway:** In the admitted grammar, a ledger changes only when an event is applied to it.
+> - **Key point:** In the admitted grammar, a ledger changes only when an event is applied to it.
 
 ---
 
@@ -24,19 +24,19 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act00_pre_genesis_mark.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
-| :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Starting from any ledger, is there anything in the model that forces the next ledger? Or does every change need someone outside to supply an event? |
-| **2. Move** | `0:03–0:07` | **Mechanism:** The ledger is a notebook. Six kinds of entry can be written in it, and each entry is written by a hand outside the notebook. The notebook never writes in itself. |
-| **3. Result** | `0:07–0:11` | **Established:** In the admitted grammar, a ledger changes only when an event is applied to it. |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| Reading step | Unit guide |
+| :--- | :--- |
+| **1. Setup** | **Starting question:** Starting from any ledger, is there anything in the model that forces the next ledger? Or does every change need someone outside to supply an event? |
+| **2. Move** | **Mechanism:** The ledger is a notebook. Six kinds of entry can be written in it, and each entry is written by a hand outside the notebook. The notebook never writes in itself. |
+| **3. Result** | **Established:** In the admitted grammar, a ledger changes only when an event is applied to it. |
+| **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
-## 🕹️ Interactive 15-Second Stepping Stones
+## Practice before the formal details
 
 <details>
-<summary><b>🧠 Step 1 · 15-Second Prediction Challenge (Click to test your intuition before reading)</b></summary>
+<summary><b>Step 1 · Make a prediction before reading</b></summary>
 
 <br>
 
@@ -58,12 +58,12 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 <br>
 
-| 15s Card | Soundbite (`<= 35 words each`) |
+| Reading prompt | Short reminder |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Starting from any ledger, is there anything in the model that forces the next ledger? Or does every change need someone outside to supply an event? |
-| **2. The Move (`15–30s`)** | The ledger is a notebook. Six kinds of entry can be written in it, and each entry is written by a hand outside the notebook. The notebook never writes in itself. |
-| **3. What Holds (`30–45s`)** | In the admitted grammar, a ledger changes only when an event is applied to it. |
-| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **1. The question** | Starting from any ledger, is there anything in the model that forces the next ledger? Or does every change need someone outside to supply an event? |
+| **2. The move** | The ledger is a notebook. Six kinds of entry can be written in it, and each entry is written by a hand outside the notebook. The notebook never writes in itself. |
+| **3. What holds** | In the admitted grammar, a ledger changes only when an event is applied to it. |
+| **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -88,8 +88,8 @@ flowchart LR
 
 1. **What it supports:** In the admitted grammar, a ledger changes only when an event is applied to it.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 05 ▶](textbook_u05_two_readings) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 05 ▶](textbook_u05_two_readings) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
 
 </details>
 
@@ -436,4 +436,4 @@ even the policy does not always change the ledger.
 
 ---
 
-[◀ Unit 03](textbook_u03_supply_no_op) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 05 ▶](textbook_u05_two_readings)
+[◀ Unit 03](textbook_u03_supply_no_op) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 05 ▶](textbook_u05_two_readings)

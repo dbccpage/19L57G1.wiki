@@ -1,18 +1,18 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 67](textbook_u67_descending_a_view_through_the_observer_quotient) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 69 ▶](textbook_u69_the_common_kernel_of_a_witnessed_difference)
+[◀ Unit 67](textbook_u67_descending_a_view_through_the_observer_quotient) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 69 ▶](textbook_u69_the_common_kernel_of_a_witnessed_difference)
 
 `Part 1 (Frozen Derivation)` · **Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67+)** · Progress: `[███████████░]` (`69 / 75`) · `AuthorityEffect: None`
 
 ---
 
 > [!IMPORTANT]
-> ### ⚡ 15-Second Soundbite (`U68`) — Read This First
+> ### Short preview (`U68`)
 > **Core idea:** Passing between an observer's zero relation and a positive apartness relation requires explicit laws. Some converse and round-trip results additionally require their own stated decidability hypotheses.
 >
 > - **Classification:** Read the complete unit's status and hypotheses below.
 > - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **15-Second Takeaway:** Passing between an observer's zero relation and a positive apartness relation requires explicit laws. Some converse and round-trip results additionally require their own stated decidability hypotheses.
+> - **Key point:** Passing between an observer's zero relation and a positive apartness relation requires explicit laws. Some converse and round-trip results additionally require their own stated decidability hypotheses.
 
 ---
 
@@ -24,19 +24,19 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
-| :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Read the complete statement below for its definitions, hypotheses, and scope. |
-| **2. Move** | `0:03–0:07` | **Mechanism:** An observer says which differences count as zero. Its zero-complement says that a pair does not count as zero. A positive apartness relation has additional laws. |
-| **3. Result** | `0:07–0:11` | **Established:** Passing between an observer's zero relation and a positive apartness relation requires explicit laws. Some converse and round-trip results additionally require their own stated decidability hypotheses. |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| Reading step | Unit guide |
+| :--- | :--- |
+| **1. Setup** | **Starting question:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. Move** | **Mechanism:** An observer says which differences count as zero. Its zero-complement says that a pair does not count as zero. A positive apartness relation has additional laws. |
+| **3. Result** | **Established:** Passing between an observer's zero relation and a positive apartness relation requires explicit laws. Some converse and round-trip results additionally require their own stated decidability hypotheses. |
+| **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
-## 🕹️ Interactive 15-Second Stepping Stones
+## Practice before the formal details
 
 <details>
-<summary><b>🧠 Step 1 · 15-Second Prediction Challenge (Click to test your intuition before reading)</b></summary>
+<summary><b>Step 1 · Make a prediction before reading</b></summary>
 
 <br>
 
@@ -58,12 +58,12 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 <br>
 
-| 15s Card | Soundbite (`<= 35 words each`) |
+| Reading prompt | Short reminder |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
-| **2. The Move (`15–30s`)** | An observer says which differences count as zero. Its zero-complement says that a pair does not count as zero. A positive apartness relation has additional laws. |
-| **3. What Holds (`30–45s`)** | Passing between an observer's zero relation and a positive apartness relation requires explicit laws. Some converse and round-trip results additionally require their own stated decidability hypotheses. |
-| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **1. The question** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. The move** | An observer says which differences count as zero. Its zero-complement says that a pair does not count as zero. A positive apartness relation has additional laws. |
+| **3. What holds** | Passing between an observer's zero relation and a positive apartness relation requires explicit laws. Some converse and round-trip results additionally require their own stated decidability hypotheses. |
+| **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -88,8 +88,8 @@ flowchart LR
 
 1. **What it supports:** Passing between an observer's zero relation and a positive apartness relation requires explicit laws. Some converse and round-trip results additionally require their own stated decidability hypotheses.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 69 ▶](textbook_u69_the_common_kernel_of_a_witnessed_difference) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 69 ▶](textbook_u69_the_common_kernel_of_a_witnessed_difference) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
 
 </details>
 
@@ -705,4 +705,4 @@ priced by `stability_schema_iff_dne` at full double-negation elimination
 
 ---
 
-[◀ Unit 67](textbook_u67_descending_a_view_through_the_observer_quotient) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 69 ▶](textbook_u69_the_common_kernel_of_a_witnessed_difference)
+[◀ Unit 67](textbook_u67_descending_a_view_through_the_observer_quotient) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 69 ▶](textbook_u69_the_common_kernel_of_a_witnessed_difference)

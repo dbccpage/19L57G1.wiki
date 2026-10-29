@@ -1,18 +1,18 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 54](textbook_u54_from_an_asserted_difference_to_a_response) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 56 ▶](textbook_u56_sameness_earned_from_difference)
+[◀ Unit 54](textbook_u54_from_an_asserted_difference_to_a_response) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 56 ▶](textbook_u56_sameness_earned_from_difference)
 
 `Part 1 (Frozen Derivation)` · **Act VII · Nine Readings of Difference, Initial D2 & Apartness (Units 51–56)** · Progress: `[█████████░░░]` (`56 / 75`) · `AuthorityEffect: None`
 
 ---
 
 > [!IMPORTANT]
-> ### ⚡ 15-Second Soundbite (`U55`) — Read This First
+> ### Short preview (`U55`)
 > **Core idea:** In the declared growth driver, supplied events admit occurrences and edges and explicitly attempt a chosen observation column. The guards and round theorems verify the column's execution and resolution.
 >
 > - **Classification:** Read the complete unit's status and hypotheses below.
 > - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **15-Second Takeaway:** In the declared growth driver, supplied events admit occurrences and edges and explicitly attempt a chosen observation column. The guards and round theorems verify the column's execution and resolution.
+> - **Key point:** In the declared growth driver, supplied events admit occurrences and edges and explicitly attempt a chosen observation column. The guards and round theorems verify the column's execution and resolution.
 
 ---
 
@@ -24,19 +24,19 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act06_primitive_difference_apartness.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
-| :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 54 gives a repair-or-extension family under its stated hypotheses, without selecting a unique response. What happens when the response is taken and the machine is fed again, and again? |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Follow one round before considering the whole run. The driver supplies an occurrence and an edge, retains and protects the pair, and supplies the required budget. |
-| **3. Result** | `0:07–0:11` | **Established:** In the declared growth driver, supplied events admit occurrences and edges and explicitly attempt a chosen observation column. The guards and round theorems verify the column's execution and resolution. |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** The two machines, passage and cell calculus, share no state. |
+| Reading step | Unit guide |
+| :--- | :--- |
+| **1. Setup** | **Starting question:** Unit 54 gives a repair-or-extension family under its stated hypotheses, without selecting a unique response. What happens when the response is taken and the machine is fed again, and again? |
+| **2. Move** | **Mechanism:** Follow one round before considering the whole run. The driver supplies an occurrence and an edge, retains and protects the pair, and supplies the required budget. |
+| **3. Result** | **Established:** In the declared growth driver, supplied events admit occurrences and edges and explicitly attempt a chosen observation column. The guards and round theorems verify the column's execution and resolution. |
+| **4. Boundary** | **Scope limit:** The two machines, passage and cell calculus, share no state. |
 
 ---
 
-## 🕹️ Interactive 15-Second Stepping Stones
+## Practice before the formal details
 
 <details>
-<summary><b>🧠 Step 1 · 15-Second Prediction Challenge (Click to test your intuition before reading)</b></summary>
+<summary><b>Step 1 · Make a prediction before reading</b></summary>
 
 <br>
 
@@ -58,12 +58,12 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 <br>
 
-| 15s Card | Soundbite (`<= 35 words each`) |
+| Reading prompt | Short reminder |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 54 gives a repair-or-extension family under its stated hypotheses, without selecting a unique response. What happens when the response is taken and the machine is fed again, and again? |
-| **2. The Move (`15–30s`)** | Follow one round before considering the whole run. The driver supplies an occurrence and an edge, retains and protects the pair, and supplies the required budget. |
-| **3. What Holds (`30–45s`)** | In the declared growth driver, supplied events admit occurrences and edges and explicitly attempt a chosen observation column. The guards and round theorems verify the column's execution and resolution. |
-| **4. Where It Stops (`45–60s`)** | The two machines, passage and cell calculus, share no state. |
+| **1. The question** | Unit 54 gives a repair-or-extension family under its stated hypotheses, without selecting a unique response. What happens when the response is taken and the machine is fed again, and again? |
+| **2. The move** | Follow one round before considering the whole run. The driver supplies an occurrence and an edge, retains and protects the pair, and supplies the required budget. |
+| **3. What holds** | In the declared growth driver, supplied events admit occurrences and edges and explicitly attempt a chosen observation column. The guards and round theorems verify the column's execution and resolution. |
+| **4. Where it stops** | The two machines, passage and cell calculus, share no state. |
 
 </details>
 
@@ -88,8 +88,8 @@ flowchart LR
 
 1. **What it supports:** In the declared growth driver, supplied events admit occurrences and edges and explicitly attempt a chosen observation column. The guards and round theorems verify the column's execution and resolution.
 2. **What it does not support:** The two machines, passage and cell calculus, share no state.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `5da344ccaac6`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 56 ▶](textbook_u56_sameness_earned_from_difference) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/5da344ccaac64049acc355f79634270d6c712043/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 56 ▶](textbook_u56_sameness_earned_from_difference) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
 
 </details>
 
@@ -697,4 +697,4 @@ is `graphAt 2`.
 
 ---
 
-[◀ Unit 54](textbook_u54_from_an_asserted_difference_to_a_response) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 56 ▶](textbook_u56_sameness_earned_from_difference)
+[◀ Unit 54](textbook_u54_from_an_asserted_difference_to_a_response) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 56 ▶](textbook_u56_sameness_earned_from_difference)

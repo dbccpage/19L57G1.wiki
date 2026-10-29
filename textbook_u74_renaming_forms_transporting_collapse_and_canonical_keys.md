@@ -1,18 +1,18 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 73](textbook_u73_a_side_can_be_imposed_but_not_chosen_symmetrically_and_composition_without_an_operator) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 00 (Part 2) ▶](textbook_i00_presentations_and_families)
+[◀ Unit 73](textbook_u73_a_side_can_be_imposed_but_not_chosen_symmetrically_and_composition_without_an_operator) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 00 (Part 2) ▶](textbook_i00_presentations_and_families)
 
 `Part 1 (Frozen Derivation)` · **Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67+)** · Progress: `[████████████]` (`75 / 75`) · `AuthorityEffect: None`
 
 ---
 
 > [!IMPORTANT]
-> ### ⚡ 15-Second Soundbite (`U74`) — Read This First
+> ### Short preview (`U74`)
 > **Core idea:** Form renaming transports the stated observations. The bridge from record relabeling to isomorphism requires ordered requirements; list equality, membership equality, and Python search results remain distinct.
 >
 > - **Classification:** Read the complete unit's status and hypotheses below.
 > - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **15-Second Takeaway:** Form renaming transports the stated observations. The bridge from record relabeling to isomorphism requires ordered requirements; list equality, membership equality, and Python search results remain distinct.
+> - **Key point:** Form renaming transports the stated observations. The bridge from record relabeling to isomorphism requires ordered requirements; list equality, membership equality, and Python search results remain distinct.
 
 ---
 
@@ -24,19 +24,19 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
-| :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Units 29 and 31 showed how to relabel **datum** indices while leaving form indices fixed. What happens when we also permute **form** indices? |
-| **2. Move** | `0:03–0:07` | **Mechanism:** A form index names a relation shape; a datum index names an item. Renaming either index must also update every place that refers to it. |
-| **3. Result** | `0:07–0:11` | **Established:** Form renaming transports the stated observations. The bridge from record relabeling to isomorphism requires ordered requirements; list equality, membership equality, and Python search results remain distinct. |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| Reading step | Unit guide |
+| :--- | :--- |
+| **1. Setup** | **Starting question:** Units 29 and 31 showed how to relabel **datum** indices while leaving form indices fixed. What happens when we also permute **form** indices? |
+| **2. Move** | **Mechanism:** A form index names a relation shape; a datum index names an item. Renaming either index must also update every place that refers to it. |
+| **3. Result** | **Established:** Form renaming transports the stated observations. The bridge from record relabeling to isomorphism requires ordered requirements; list equality, membership equality, and Python search results remain distinct. |
+| **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
-## 🕹️ Interactive 15-Second Stepping Stones
+## Practice before the formal details
 
 <details>
-<summary><b>🧠 Step 1 · 15-Second Prediction Challenge (Click to test your intuition before reading)</b></summary>
+<summary><b>Step 1 · Make a prediction before reading</b></summary>
 
 <br>
 
@@ -58,12 +58,12 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 <br>
 
-| 15s Card | Soundbite (`<= 35 words each`) |
+| Reading prompt | Short reminder |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Units 29 and 31 showed how to relabel **datum** indices while leaving form indices fixed. What happens when we also permute **form** indices? |
-| **2. The Move (`15–30s`)** | A form index names a relation shape; a datum index names an item. Renaming either index must also update every place that refers to it. |
-| **3. What Holds (`30–45s`)** | Form renaming transports the stated observations. The bridge from record relabeling to isomorphism requires ordered requirements; list equality, membership equality, and Python search results remain distinct. |
-| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **1. The question** | Units 29 and 31 showed how to relabel **datum** indices while leaving form indices fixed. What happens when we also permute **form** indices? |
+| **2. The move** | A form index names a relation shape; a datum index names an item. Renaming either index must also update every place that refers to it. |
+| **3. What holds** | Form renaming transports the stated observations. The bridge from record relabeling to isomorphism requires ordered requirements; list equality, membership equality, and Python search results remain distinct. |
+| **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -88,8 +88,8 @@ flowchart LR
 
 1. **What it supports:** Form renaming transports the stated observations. The bridge from record relabeling to isomorphism requires ordered requirements; list equality, membership equality, and Python search results remain distinct.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Inst 00 (Part 2) ▶](textbook_i00_presentations_and_families) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Inst 00 (Part 2) ▶](textbook_i00_presentations_and_families) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
 
 </details>
 
@@ -410,4 +410,4 @@ Consider the regime `r_unord` with `data = 3`, `forms = [1]`, `insts = [(0, [0])
 
 ---
 
-[◀ Unit 73](textbook_u73_a_side_can_be_imposed_but_not_chosen_symmetrically_and_composition_without_an_operator) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 00 (Part 2) ▶](textbook_i00_presentations_and_families)
+[◀ Unit 73](textbook_u73_a_side_can_be_imposed_but_not_chosen_symmetrically_and_composition_without_an_operator) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 00 (Part 2) ▶](textbook_i00_presentations_and_families)

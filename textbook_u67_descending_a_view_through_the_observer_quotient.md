@@ -1,18 +1,18 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 66](textbook_u66_every_step_is_idempotent_and_that_is_almost_all_the_algebra_there_is) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 68 ▶](textbook_u68_what_an_observer_buys_from_an_apartness_and_what_it_costs_back)
+[◀ Unit 66](textbook_u66_every_step_is_idempotent_and_that_is_almost_all_the_algebra_there_is) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 68 ▶](textbook_u68_what_an_observer_buys_from_an_apartness_and_what_it_costs_back)
 
 `Part 1 (Frozen Derivation)` · **Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67+)** · Progress: `[███████████░]` (`68 / 75`) · `AuthorityEffect: None`
 
 ---
 
 > [!IMPORTANT]
-> ### ⚡ 15-Second Soundbite (`U67`) — Read This First
+> ### Short preview (`U67`)
 > **Core idea:** A view descends to an observer quotient exactly when it agrees on every pair the observer identifies. One identified pair with different view values blocks descent.
 >
 > - **Classification:** Read the complete unit's status and hypotheses below.
 > - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **15-Second Takeaway:** A view descends to an observer quotient exactly when it agrees on every pair the observer identifies. One identified pair with different view values blocks descent.
+> - **Key point:** A view descends to an observer quotient exactly when it agrees on every pair the observer identifies. One identified pair with different view values blocks descent.
 
 ---
 
@@ -24,19 +24,19 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
-| :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Read the complete statement below for its definitions, hypotheses, and scope. |
-| **2. Move** | `0:03–0:07` | **Mechanism:** A quotient replaces each group of identified items with one class. Descending a view means computing its answer from that class alone. Suppose the observer groups a and b together. |
-| **3. Result** | `0:07–0:11` | **Established:** A view descends to an observer quotient exactly when it agrees on every pair the observer identifies. One identified pair with different view values blocks descent. |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| Reading step | Unit guide |
+| :--- | :--- |
+| **1. Setup** | **Starting question:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. Move** | **Mechanism:** A quotient represents each group of identified items by one class. Descending a view means assigning an answer to the class that agrees with the original view on every member. |
+| **3. Result** | **Established:** A view descends to an observer quotient exactly when it agrees on every pair the observer identifies. One identified pair with different view values blocks descent. |
+| **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
-## 🕹️ Interactive 15-Second Stepping Stones
+## Practice before the formal details
 
 <details>
-<summary><b>🧠 Step 1 · 15-Second Prediction Challenge (Click to test your intuition before reading)</b></summary>
+<summary><b>Step 1 · Make a prediction before reading</b></summary>
 
 <br>
 
@@ -58,12 +58,12 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 <br>
 
-| 15s Card | Soundbite (`<= 35 words each`) |
+| Reading prompt | Short reminder |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
-| **2. The Move (`15–30s`)** | A quotient replaces each group of identified items with one class. Descending a view means computing its answer from that class alone. Suppose the observer groups a and b together. |
-| **3. What Holds (`30–45s`)** | A view descends to an observer quotient exactly when it agrees on every pair the observer identifies. One identified pair with different view values blocks descent. |
-| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **1. The question** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. The move** | A quotient represents each group of identified items by one class. Descending a view means assigning an answer to the class that agrees with the original view on every member. |
+| **3. What holds** | A view descends to an observer quotient exactly when it agrees on every pair the observer identifies. One identified pair with different view values blocks descent. |
+| **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -88,8 +88,8 @@ flowchart LR
 
 1. **What it supports:** A view descends to an observer quotient exactly when it agrees on every pair the observer identifies. One identified pair with different view values blocks descent.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 68 ▶](textbook_u68_what_an_observer_buys_from_an_apartness_and_what_it_costs_back) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 68 ▶](textbook_u68_what_an_observer_buys_from_an_apartness_and_what_it_costs_back) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
 
 </details>
 
@@ -115,11 +115,17 @@ Unit 61 (`FiberConstant`, `FactorsOn`, `factors_iff_fiberConstant`, `SigEq`).
 
 ## First pass
 
-A quotient replaces each group of identified items with one class. Descending a view means computing its answer from that class alone.
+A quotient represents each group of identified items by one class.
+Descending a view means assigning an answer to the class that agrees with
+the original view on every member.
 
 Suppose the observer groups a and b together. A view with f(a) = f(b) can assign that shared answer to the class. A view with f(a) ≠ f(b) cannot.
 
 For several classes, the view must agree within every class. For a pair of views, both components must pass this test. The formal sections extend this idea to difference maps and further quotients.
+
+The [Map lab](textbook_map_lab) works this out with cards and arrows.
+The [reading guide](textbook_reading_formal) translates the symbols
+and explains why an abstract condition need not supply a decision procedure.
 
 ## Detailed claim and formal anchors
 
@@ -233,12 +239,18 @@ list of items?
 
 ## Plain-language interpretation
 
-An observer `O` does two things: it computes a difference value `O.delta x y`
-for each pair of items, and it applies a test `O.Zero` to decide whether that
-difference counts as zero. Forming the quotient `ObsQuotient O` glues together
-every pair of items whose difference tests as zero.
+An observer `O` specifies a difference function `O.delta x y` and a condition
+`O.Zero` saying which reports count as zero. Its abstract type uses
+`Prop` for that condition and requires no decision algorithm. The finite
+Python instances provide concrete tests; that implementation is additional
+to the abstract signature. The [Unit 44 interface check](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook/checks/u44_observer_spec_lean.py)
+exhibits this distinction using an arbitrary proposition.
 
-When can a summary `f : X → Y` be computed from the glued classes alone?
+Forming `ObsQuotient O` groups exactly the zero-related items into
+equivalence classes. The grouping is mathematical; it does not merge
+physical items or erase their original identities.
+
+When does a summary `f : X → Y` define a function of the classes alone?
 Exactly when `f` never tells apart two items that `O` glues together. If `f`
 meets that condition (`ClassConstant O f`), there is one and only one function
 on the quotient that reproduces `f`. Why is it unique everywhere, when in
@@ -249,8 +261,8 @@ quotient projection `ObsQuotient.mk O`, by contrast, hits every class by
 definition.
 
 What if we pair two summaries into `x ↦ (f x, g x)`? Pairing keeps both pieces
-of information, so the pair can be computed from the quotient if and only if
-both `f` and `g` can. If `f` respects every zero-pair of `O` while `g` splits
+of information, so the pair defines a function on the quotient if and only if
+both components do. If `f` respects every zero-pair of `O` while `g` splits
 even one zero-pair `(x, y)`, then `f` passes through the quotient on its own
 and `(f, g)` is blocked at `(x, y)`.
 
@@ -683,4 +695,4 @@ with which to rewrite `collapseAllObs.delta true true = true` into
 
 ---
 
-[◀ Unit 66](textbook_u66_every_step_is_idempotent_and_that_is_almost_all_the_algebra_there_is) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 68 ▶](textbook_u68_what_an_observer_buys_from_an_apartness_and_what_it_costs_back)
+[◀ Unit 66](textbook_u66_every_step_is_idempotent_and_that_is_almost_all_the_algebra_there_is) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 68 ▶](textbook_u68_what_an_observer_buys_from_an_apartness_and_what_it_costs_back)

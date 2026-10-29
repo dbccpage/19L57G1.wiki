@@ -1,18 +1,18 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 70](textbook_u70_can_a_pair_be_chosen_in_a_way_every_relabelling_respects) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 72 ▶](textbook_u72_round_trip_coherence_quotient_retention_and_the_fidelity_closure)
+[◀ Unit 70](textbook_u70_can_a_pair_be_chosen_in_a_way_every_relabelling_respects) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 72 ▶](textbook_u72_round_trip_coherence_quotient_retention_and_the_fidelity_closure)
 
 `Part 1 (Frozen Derivation)` · **Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67+)** · Progress: `[████████████]` (`72 / 75`) · `AuthorityEffect: None`
 
 ---
 
 > [!IMPORTANT]
-> ### ⚡ 15-Second Soundbite (`U71`) — Read This First
+> ### Short preview (`U71`)
 > **Core idea:** On a supplied finite list of natural numbers, two numerical presentations preserve the same distinctions exactly when each can be recovered from the other. A failed recovery has a witnessing pair.
 >
 > - **Classification:** Read the complete unit's status and hypotheses below.
 > - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **15-Second Takeaway:** On a supplied finite list of natural numbers, two numerical presentations preserve the same distinctions exactly when each can be recovered from the other. A failed recovery has a witnessing pair.
+> - **Key point:** On a supplied finite list of natural numbers, two numerical presentations preserve the same distinctions exactly when each can be recovered from the other. A failed recovery has a witnessing pair.
 
 ---
 
@@ -24,19 +24,19 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
-| :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Which distinctions do two presentations share? If one presentation loses a distinction made by the other, what must any repair preserve? |
-| **2. Move** | `0:03–0:07` | **Mechanism:** A presentation assigns a numerical label to each datum. Two presentations can use different labels yet group the data in exactly the same way. |
-| **3. Result** | `0:07–0:11` | **Established:** On a supplied finite list of natural numbers, two numerical presentations preserve the same distinctions exactly when each can be recovered from the other. A failed recovery has a witnessing pair. |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Scoped to the declared definitions and finite ledger; does not establish claims outside the admitted representation. |
+| Reading step | Unit guide |
+| :--- | :--- |
+| **1. Setup** | **Starting question:** Which distinctions do two presentations share? If one presentation loses a distinction made by the other, what must any repair preserve? |
+| **2. Move** | **Mechanism:** A presentation assigns a numerical label to each datum. Two presentations can use different labels yet group the data in exactly the same way. |
+| **3. Result** | **Established:** On a supplied finite list of natural numbers, two numerical presentations preserve the same distinctions exactly when each can be recovered from the other. A failed recovery has a witnessing pair. |
+| **4. Boundary** | **Scope limit:** Scoped to the declared definitions and finite ledger; does not establish claims outside the admitted representation. |
 
 ---
 
-## 🕹️ Interactive 15-Second Stepping Stones
+## Practice before the formal details
 
 <details>
-<summary><b>🧠 Step 1 · 15-Second Prediction Challenge (Click to test your intuition before reading)</b></summary>
+<summary><b>Step 1 · Make a prediction before reading</b></summary>
 
 <br>
 
@@ -58,12 +58,12 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 <br>
 
-| 15s Card | Soundbite (`<= 35 words each`) |
+| Reading prompt | Short reminder |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Which distinctions do two presentations share? If one presentation loses a distinction made by the other, what must any repair preserve? |
-| **2. The Move (`15–30s`)** | A presentation assigns a numerical label to each datum. Two presentations can use different labels yet group the data in exactly the same way. |
-| **3. What Holds (`30–45s`)** | On a supplied finite list of natural numbers, two numerical presentations preserve the same distinctions exactly when each can be recovered from the other. A failed recovery has a witnessing pair. |
-| **4. Where It Stops (`45–60s`)** | Scoped to the declared definitions and finite ledger; does not establish claims outside the admitted representation. |
+| **1. The question** | Which distinctions do two presentations share? If one presentation loses a distinction made by the other, what must any repair preserve? |
+| **2. The move** | A presentation assigns a numerical label to each datum. Two presentations can use different labels yet group the data in exactly the same way. |
+| **3. What holds** | On a supplied finite list of natural numbers, two numerical presentations preserve the same distinctions exactly when each can be recovered from the other. A failed recovery has a witnessing pair. |
+| **4. Where it stops** | Scoped to the declared definitions and finite ledger; does not establish claims outside the admitted representation. |
 
 </details>
 
@@ -88,8 +88,8 @@ flowchart LR
 
 1. **What it supports:** On a supplied finite list of natural numbers, two numerical presentations preserve the same distinctions exactly when each can be recovered from the other. A failed recovery has a witnessing pair.
 2. **What it does not support:** Scoped to the declared definitions and finite ledger; does not establish claims outside the admitted representation.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 72 ▶](textbook_u72_round_trip_coherence_quotient_retention_and_the_fidelity_closure) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 72 ▶](textbook_u72_round_trip_coherence_quotient_retention_and_the_fidelity_closure) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
 
 </details>
 
@@ -252,4 +252,4 @@ The pair `0, 1` witnesses failure: both have `p`-value `0`, but their `q`-values
 
 ---
 
-[◀ Unit 70](textbook_u70_can_a_pair_be_chosen_in_a_way_every_relabelling_respects) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 72 ▶](textbook_u72_round_trip_coherence_quotient_retention_and_the_fidelity_closure)
+[◀ Unit 70](textbook_u70_can_a_pair_be_chosen_in_a_way_every_relabelling_respects) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 72 ▶](textbook_u72_round_trip_coherence_quotient_retention_and_the_fidelity_closure)

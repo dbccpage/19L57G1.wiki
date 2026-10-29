@@ -1,18 +1,18 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 64](textbook_u64_a_profile_without_division) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 66 ▶](textbook_u66_every_step_is_idempotent_and_that_is_almost_all_the_algebra_there_is)
+[◀ Unit 64](textbook_u64_a_profile_without_division) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 66 ▶](textbook_u66_every_step_is_idempotent_and_that_is_almost_all_the_algebra_there_is)
 
 `Part 1 (Frozen Derivation)` · **Act VIII · Effect Classes, Repeated Events & Interpreter Boundary (Units 57–58, 65–66)** · Progress: `[███████████░]` (`66 / 75`) · `AuthorityEffect: None`
 
 ---
 
 > [!IMPORTANT]
-> ### ⚡ 15-Second Soundbite (`U65`) — Read This First
+> ### Short preview (`U65`)
 > **Core idea:** On the declared live, well-formed class, thirteen effect classes summarize accepted single transitions. Equal class signatures can behave differently under a common suffix, so they do not form a composable event alphabet.
 >
 > - **Classification:** Read the complete unit's status and hypotheses below.
 > - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **15-Second Takeaway:** On the declared live, well-formed class, thirteen effect classes summarize accepted single transitions. Equal class signatures can behave differently under a common suffix, so they do not form a composable event alphabet.
+> - **Key point:** On the declared live, well-formed class, thirteen effect classes summarize accepted single transitions. Equal class signatures can behave differently under a common suffix, so they do not form a composable event alphabet.
 
 ---
 
@@ -24,19 +24,19 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act07_interpreter_controller_boundary.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
-| :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** The primitive-passage grammar PEvent has eleven constructors (admitOcc, assertWit, admitWit, protect, declareObs, refineCol, addCol, refuse, setBudget, setLicense, halt). |
-| **2. Move** | `0:03–0:07` | **Mechanism:** A concrete event has parameters and acts on a particular state. An effect class summarizes selected features of that one transition. |
-| **3. Result** | `0:07–0:11` | **Established:** On the declared live, well-formed class, thirteen effect classes summarize accepted single transitions. Equal class signatures can behave differently under a common suffix, so they do not form a composable event alphabet. |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| Reading step | Unit guide |
+| :--- | :--- |
+| **1. Setup** | **Starting question:** The primitive-passage grammar PEvent has eleven constructors (admitOcc, assertWit, admitWit, protect, declareObs, refineCol, addCol, refuse, setBudget, setLicense, halt). |
+| **2. Move** | **Mechanism:** A concrete event has parameters and acts on a particular state. An effect class summarizes selected features of that one transition. |
+| **3. Result** | **Established:** On the declared live, well-formed class, thirteen effect classes summarize accepted single transitions. Equal class signatures can behave differently under a common suffix, so they do not form a composable event alphabet. |
+| **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
-## 🕹️ Interactive 15-Second Stepping Stones
+## Practice before the formal details
 
 <details>
-<summary><b>🧠 Step 1 · 15-Second Prediction Challenge (Click to test your intuition before reading)</b></summary>
+<summary><b>Step 1 · Make a prediction before reading</b></summary>
 
 <br>
 
@@ -58,12 +58,12 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 <br>
 
-| 15s Card | Soundbite (`<= 35 words each`) |
+| Reading prompt | Short reminder |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | The primitive-passage grammar PEvent has eleven constructors (admitOcc, assertWit, admitWit, protect, declareObs, refineCol, addCol, refuse, setBudget, setLicense, halt). |
-| **2. The Move (`15–30s`)** | A concrete event has parameters and acts on a particular state. An effect class summarizes selected features of that one transition. |
-| **3. What Holds (`30–45s`)** | On the declared live, well-formed class, thirteen effect classes summarize accepted single transitions. Equal class signatures can behave differently under a common suffix, so they do not form a composable event alphabet. |
-| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **1. The question** | The primitive-passage grammar PEvent has eleven constructors (admitOcc, assertWit, admitWit, protect, declareObs, refineCol, addCol, refuse, setBudget, setLicense, halt). |
+| **2. The move** | A concrete event has parameters and acts on a particular state. An effect class summarizes selected features of that one transition. |
+| **3. What holds** | On the declared live, well-formed class, thirteen effect classes summarize accepted single transitions. Equal class signatures can behave differently under a common suffix, so they do not form a composable event alphabet. |
+| **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -88,8 +88,8 @@ flowchart LR
 
 1. **What it supports:** On the declared live, well-formed class, thirteen effect classes summarize accepted single transitions. Equal class signatures can behave differently under a common suffix, so they do not form a composable event alphabet.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 66 ▶](textbook_u66_every_step_is_idempotent_and_that_is_almost_all_the_algebra_there_is) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 66 ▶](textbook_u66_every_step_is_idempotent_and_that_is_almost_all_the_algebra_there_is) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
 
 </details>
 
@@ -516,4 +516,4 @@ Let `s = budS wObstructed 2` (so `s.occ = [0, 1]`, `s.asserted = s.wit = s.prot 
 
 ---
 
-[◀ Unit 64](textbook_u64_a_profile_without_division) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 66 ▶](textbook_u66_every_step_is_idempotent_and_that_is_almost_all_the_algebra_there_is)
+[◀ Unit 64](textbook_u64_a_profile_without_division) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 66 ▶](textbook_u66_every_step_is_idempotent_and_that_is_almost_all_the_algebra_there_is)

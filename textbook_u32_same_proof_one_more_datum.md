@@ -1,18 +1,18 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 31](textbook_u31_transition_transport) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 33 ▶](textbook_u33_rule_never_pays)
+[◀ Unit 31](textbook_u31_transition_transport) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 33 ▶](textbook_u33_rule_never_pays)
 
 `Part 1 (Frozen Derivation)` · **Act IV · Quotients, Pair Counting & Transport (Units 27–36)** · Progress: `[█████░░░░░░░]` (`33 / 75`) · `AuthorityEffect: None`
 
 ---
 
 > [!IMPORTANT]
-> ### ⚡ 15-Second Soundbite (`U32`) — Read This First
+> ### Short preview (`U32`)
 > **Core idea:** Reading F admits the opaque genesis datum <> before <a> and <ab>, so Challenge 3 is imposed on the pair (1, 2) of a three-datum regime R2F.
 >
 > - **Classification:** Read the complete unit's status and hypotheses below.
 > - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **15-Second Takeaway:** Reading F admits the opaque genesis datum <> before <a> and <ab>, so Challenge 3 is imposed on the pair (1, 2) of a three-datum regime R2F.
+> - **Key point:** Reading F admits the opaque genesis datum <> before <a> and <ab>, so Challenge 3 is imposed on the pair (1, 2) of a three-datum regime R2F.
 
 ---
 
@@ -24,19 +24,19 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act03_quotients_counting_transport.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
-| :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 22 proved, grammar-wide, that reading L has one mu2 minimum up to isomorphism. Reading F differs by one admitted datum that nothing mentions. |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Give the room one more object that nobody has said anything about, and ask again what is the cheapest way to tell <a> from <ab>. |
-| **3. Result** | `0:07–0:11` | **Established:** Reading F admits the opaque genesis datum <> before <a> and <ab>, so Challenge 3 is imposed on the pair (1, 2) of a three-datum regime R2F. |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| Reading step | Unit guide |
+| :--- | :--- |
+| **1. Setup** | **Starting question:** Unit 22 proved, grammar-wide, that reading L has one mu2 minimum up to isomorphism. Reading F differs by one admitted datum that nothing mentions. |
+| **2. Move** | **Mechanism:** Give the room one more object that nobody has said anything about, and ask again what is the cheapest way to tell <a> from <ab>. |
+| **3. Result** | **Established:** Reading F admits the opaque genesis datum <> before <a> and <ab>, so Challenge 3 is imposed on the pair (1, 2) of a three-datum regime R2F. |
+| **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
-## 🕹️ Interactive 15-Second Stepping Stones
+## Practice before the formal details
 
 <details>
-<summary><b>🧠 Step 1 · 15-Second Prediction Challenge (Click to test your intuition before reading)</b></summary>
+<summary><b>Step 1 · Make a prediction before reading</b></summary>
 
 <br>
 
@@ -58,12 +58,12 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 <br>
 
-| 15s Card | Soundbite (`<= 35 words each`) |
+| Reading prompt | Short reminder |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 22 proved, grammar-wide, that reading L has one mu2 minimum up to isomorphism. Reading F differs by one admitted datum that nothing mentions. |
-| **2. The Move (`15–30s`)** | Give the room one more object that nobody has said anything about, and ask again what is the cheapest way to tell <a> from <ab>. |
-| **3. What Holds (`30–45s`)** | Reading F admits the opaque genesis datum <> before <a> and <ab>, so Challenge 3 is imposed on the pair (1, 2) of a three-datum regime R2F. |
-| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **1. The question** | Unit 22 proved, grammar-wide, that reading L has one mu2 minimum up to isomorphism. Reading F differs by one admitted datum that nothing mentions. |
+| **2. The move** | Give the room one more object that nobody has said anything about, and ask again what is the cheapest way to tell <a> from <ab>. |
+| **3. What holds** | Reading F admits the opaque genesis datum <> before <a> and <ab>, so Challenge 3 is imposed on the pair (1, 2) of a three-datum regime R2F. |
+| **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -88,8 +88,8 @@ flowchart LR
 
 1. **What it supports:** Reading F admits the opaque genesis datum <> before <a> and <ab>, so Challenge 3 is imposed on the pair (1, 2) of a three-datum regime R2F.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 33 ▶](textbook_u33_rule_never_pays) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 33 ▶](textbook_u33_rule_never_pays) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
 
 </details>
 
@@ -472,4 +472,4 @@ datum bound raised, which is what the module header predicts.
 
 ---
 
-[◀ Unit 31](textbook_u31_transition_transport) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 33 ▶](textbook_u33_rule_never_pays)
+[◀ Unit 31](textbook_u31_transition_transport) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 33 ▶](textbook_u33_rule_never_pays)

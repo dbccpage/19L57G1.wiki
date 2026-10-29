@@ -1,18 +1,18 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 05](textbook_u05_two_readings) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 07 ▶](textbook_u07_erasure)
+[◀ Unit 05](textbook_u05_two_readings) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 07 ▶](textbook_u07_erasure)
 
 `Part 1 (Frozen Derivation)` · **Act II · Token Erasure & Observational Collapse (Units 05–16)** · Progress: `[█░░░░░░░░░░░]` (`7 / 75`) · `AuthorityEffect: None`
 
 ---
 
 > [!IMPORTANT]
-> ### ⚡ 15-Second Soundbite (`U06`) — Read This First
+> ### Short preview (`U06`)
 > **Core idea:** Admitting a token that is already admitted changes nothing: it points at the existing datum. This is a declared convention of the model, not a theorem. Its Lean form is the token-aware step stepT.
 >
 > - **Classification:** Read the complete unit's status and hypotheses below.
 > - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **15-Second Takeaway:** Admitting a token that is already admitted changes nothing: it points at the existing datum. This is a declared convention of the model, not a theorem. Its Lean form is the token-aware step stepT.
+> - **Key point:** Admitting a token that is already admitted changes nothing: it points at the existing datum. This is a declared convention of the model, not a theorem. Its Lean form is the token-aware step stepT.
 
 ---
 
@@ -24,19 +24,19 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act01_tokens_erasure_collapse.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
-| :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Challenge 2 "supplies and retains" ⟨A⟩, which Challenge 1 already supplied, and which one sub-reading already admitted. What happens when an admitted token is admitted again? |
-| **2. Move** | `0:03–0:07` | **Mechanism:** A guest list. When a name is called out that is already on the list, the host does not write it a second time; the call refers to the guest already listed. |
-| **3. Result** | `0:07–0:11` | **Established:** Admitting a token that is already admitted changes nothing: it points at the existing datum. This is a declared convention of the model, not a theorem. Its Lean form is the token-aware step stepT. |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| Reading step | Unit guide |
+| :--- | :--- |
+| **1. Setup** | **Starting question:** Challenge 2 "supplies and retains" ⟨A⟩, which Challenge 1 already supplied, and which one sub-reading already admitted. What happens when an admitted token is admitted again? |
+| **2. Move** | **Mechanism:** A guest list. When a name is called out that is already on the list, the host does not write it a second time; the call refers to the guest already listed. |
+| **3. Result** | **Established:** Admitting a token that is already admitted changes nothing: it points at the existing datum. This is a declared convention of the model, not a theorem. Its Lean form is the token-aware step stepT. |
+| **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
-## 🕹️ Interactive 15-Second Stepping Stones
+## Practice before the formal details
 
 <details>
-<summary><b>🧠 Step 1 · 15-Second Prediction Challenge (Click to test your intuition before reading)</b></summary>
+<summary><b>Step 1 · Make a prediction before reading</b></summary>
 
 <br>
 
@@ -58,12 +58,12 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 <br>
 
-| 15s Card | Soundbite (`<= 35 words each`) |
+| Reading prompt | Short reminder |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Challenge 2 "supplies and retains" ⟨A⟩, which Challenge 1 already supplied, and which one sub-reading already admitted. What happens when an admitted token is admitted again? |
-| **2. The Move (`15–30s`)** | A guest list. When a name is called out that is already on the list, the host does not write it a second time; the call refers to the guest already listed. |
-| **3. What Holds (`30–45s`)** | Admitting a token that is already admitted changes nothing: it points at the existing datum. This is a declared convention of the model, not a theorem. Its Lean form is the token-aware step stepT. |
-| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **1. The question** | Challenge 2 "supplies and retains" ⟨A⟩, which Challenge 1 already supplied, and which one sub-reading already admitted. What happens when an admitted token is admitted again? |
+| **2. The move** | A guest list. When a name is called out that is already on the list, the host does not write it a second time; the call refers to the guest already listed. |
+| **3. What holds** | Admitting a token that is already admitted changes nothing: it points at the existing datum. This is a declared convention of the model, not a theorem. Its Lean form is the token-aware step stepT. |
+| **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -88,8 +88,8 @@ flowchart LR
 
 1. **What it supports:** Admitting a token that is already admitted changes nothing: it points at the existing datum. This is a declared convention of the model, not a theorem. Its Lean form is the token-aware step stepT.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 07 ▶](textbook_u07_erasure) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 07 ▶](textbook_u07_erasure) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
 
 </details>
 
@@ -415,4 +415,4 @@ the whole effect of the convention on the derivation so far.
 
 ---
 
-[◀ Unit 05](textbook_u05_two_readings) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 07 ▶](textbook_u07_erasure)
+[◀ Unit 05](textbook_u05_two_readings) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 07 ▶](textbook_u07_erasure)

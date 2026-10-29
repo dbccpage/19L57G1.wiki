@@ -1,18 +1,18 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Inst 09](textbook_i09_assert_or_demur) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 11 ▶](textbook_i11_same_and_apart_outcomes)
+[◀ Inst 09](textbook_i09_assert_or_demur) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 11 ▶](textbook_i11_same_and_apart_outcomes)
 
 `Part 2 (Institutions)` · **Part 2 · Act XI · Actors, Institutions, Synergy & Policy (Institutions 00–11)** · Progress: `[███████░░░░░]` (`11 / 18`) · `AuthorityEffect: None`
 
 ---
 
 > [!IMPORTANT]
-> ### ⚡ 15-Second Soundbite (`I10`) — Read This First
+> ### Short preview (`I10`)
 > **Core idea:** An authorization rule A : List Nat → Institution → (Nat → Nat) → Bool is ScopedSound when it authorizes only claims known by the institution on the carrier.
 >
 > - **Classification:** Read the complete unit's status and hypotheses below.
 > - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **15-Second Takeaway:** An authorization rule A : List Nat → Institution → (Nat → Nat) → Bool is ScopedSound when it authorizes only claims known by the institution on the carrier.
+> - **Key point:** An authorization rule A : List Nat → Institution → (Nat → Nat) → Bool is ScopedSound when it authorizes only claims known by the institution on the carrier.
 
 ---
 
@@ -24,19 +24,19 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act10_institutions_synergy_policy.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
-| :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 02 (Knows, knows_const), Unit 03 (knowsB), Unit 08 (Corr, determination_not_truth, truth_from_admitted_target), and Unit 09 (residuals, residuals_nil_iff, Grounded, knows_iff_knowsB). ### 1. |
-| **2. Move** | `0:03–0:07` | **Mechanism:** **Step 1. knowsB_scoped_sound and scoped_sound_le_knowsB.** By Unit 09's knows_iff_knowsB, Knows D Q s ↔ knowsB D Q s = true. |
-| **3. Result** | `0:07–0:11` | **Established:** An authorization rule A : List Nat → Institution → (Nat → Nat) → Bool is ScopedSound when it authorizes only claims known by the institution on the carrier. |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| Reading step | Unit guide |
+| :--- | :--- |
+| **1. Setup** | **Starting question:** Unit 02 (Knows, knows_const), Unit 03 (knowsB), Unit 08 (Corr, determination_not_truth, truth_from_admitted_target), and Unit 09 (residuals, residuals_nil_iff, Grounded, knows_iff_knowsB). ### 1. |
+| **2. Move** | **Mechanism:** **Step 1. knowsB_scoped_sound and scoped_sound_le_knowsB.** By Unit 09's knows_iff_knowsB, Knows D Q s ↔ knowsB D Q s = true. |
+| **3. Result** | **Established:** An authorization rule A : List Nat → Institution → (Nat → Nat) → Bool is ScopedSound when it authorizes only claims known by the institution on the carrier. |
+| **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
-## 🕹️ Interactive 15-Second Stepping Stones
+## Practice before the formal details
 
 <details>
-<summary><b>🧠 Step 1 · 15-Second Prediction Challenge (Click to test your intuition before reading)</b></summary>
+<summary><b>Step 1 · Make a prediction before reading</b></summary>
 
 <br>
 
@@ -58,12 +58,12 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 <br>
 
-| 15s Card | Soundbite (`<= 35 words each`) |
+| Reading prompt | Short reminder |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 02 (Knows, knows_const), Unit 03 (knowsB), Unit 08 (Corr, determination_not_truth, truth_from_admitted_target), and Unit 09 (residuals, residuals_nil_iff, Grounded, knows_iff_knowsB). ### 1. |
-| **2. The Move (`15–30s`)** | **Step 1. knowsB_scoped_sound and scoped_sound_le_knowsB.** By Unit 09's knows_iff_knowsB, Knows D Q s ↔ knowsB D Q s = true. |
-| **3. What Holds (`30–45s`)** | An authorization rule A : List Nat → Institution → (Nat → Nat) → Bool is ScopedSound when it authorizes only claims known by the institution on the carrier. |
-| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **1. The question** | Unit 02 (Knows, knows_const), Unit 03 (knowsB), Unit 08 (Corr, determination_not_truth, truth_from_admitted_target), and Unit 09 (residuals, residuals_nil_iff, Grounded, knows_iff_knowsB). ### 1. |
+| **2. The move** | **Step 1. knowsB_scoped_sound and scoped_sound_le_knowsB.** By Unit 09's knows_iff_knowsB, Knows D Q s ↔ knowsB D Q s = true. |
+| **3. What holds** | An authorization rule A : List Nat → Institution → (Nat → Nat) → Bool is ScopedSound when it authorizes only claims known by the institution on the carrier. |
+| **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -88,8 +88,8 @@ flowchart LR
 
 1. **What it supports:** An authorization rule A : List Nat → Institution → (Nat → Nat) → Bool is ScopedSound when it authorizes only claims known by the institution on the carrier.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Inst 11 ▶](textbook_i11_same_and_apart_outcomes) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Inst 11 ▶](textbook_i11_same_and_apart_outcomes) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
 
 </details>
 
@@ -321,4 +321,4 @@ It does not derive which authorization rule an institution ought to adopt
 
 ---
 
-[◀ Inst 09](textbook_i09_assert_or_demur) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 11 ▶](textbook_i11_same_and_apart_outcomes)
+[◀ Inst 09](textbook_i09_assert_or_demur) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 11 ▶](textbook_i11_same_and_apart_outcomes)

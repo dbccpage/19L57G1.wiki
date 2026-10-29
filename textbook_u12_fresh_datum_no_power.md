@@ -1,18 +1,18 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 11](textbook_u11_single_token_bound) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 13 ▶](textbook_u13_second_token_required)
+[◀ Unit 11](textbook_u11_single_token_bound) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 13 ▶](textbook_u13_second_token_required)
 
 `Part 1 (Frozen Derivation)` · **Act II · Token Erasure & Observational Collapse (Units 05–16)** · Progress: `[██░░░░░░░░░░]` (`13 / 75`) · `AuthorityEffect: None`
 
 ---
 
 > [!IMPORTANT]
-> ### ⚡ 15-Second Soundbite (`U12`) — Read This First
+> ### Short preview (`U12`)
 > **Core idea:** Admitting a fresh datum is a real change of state, and yet the pair that was collapsed before is collapsed after.
 >
 > - **Classification:** Read the complete unit's status and hypotheses below.
 > - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **15-Second Takeaway:** Admitting a fresh datum is a real change of state, and yet the pair that was collapsed before is collapsed after.
+> - **Key point:** Admitting a fresh datum is a real change of state, and yet the pair that was collapsed before is collapsed after.
 
 ---
 
@@ -24,19 +24,19 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act01_tokens_erasure_collapse.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
-| :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** After Challenge 2 the system holds two data it cannot tell apart (Unit 10). Would one more datum help? |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Two words in the notebook, no sentences about either. Add a third word. |
-| **3. Result** | `0:07–0:11` | **Established:** Admitting a fresh datum is a real change of state, and yet the pair that was collapsed before is collapsed after. |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| Reading step | Unit guide |
+| :--- | :--- |
+| **1. Setup** | **Starting question:** After Challenge 2 the system holds two data it cannot tell apart (Unit 10). Would one more datum help? |
+| **2. Move** | **Mechanism:** Two words in the notebook, no sentences about either. Add a third word. |
+| **3. Result** | **Established:** Admitting a fresh datum is a real change of state, and yet the pair that was collapsed before is collapsed after. |
+| **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
-## 🕹️ Interactive 15-Second Stepping Stones
+## Practice before the formal details
 
 <details>
-<summary><b>🧠 Step 1 · 15-Second Prediction Challenge (Click to test your intuition before reading)</b></summary>
+<summary><b>Step 1 · Make a prediction before reading</b></summary>
 
 <br>
 
@@ -58,12 +58,12 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 <br>
 
-| 15s Card | Soundbite (`<= 35 words each`) |
+| Reading prompt | Short reminder |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | After Challenge 2 the system holds two data it cannot tell apart (Unit 10). Would one more datum help? |
-| **2. The Move (`15–30s`)** | Two words in the notebook, no sentences about either. Add a third word. |
-| **3. What Holds (`30–45s`)** | Admitting a fresh datum is a real change of state, and yet the pair that was collapsed before is collapsed after. |
-| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **1. The question** | After Challenge 2 the system holds two data it cannot tell apart (Unit 10). Would one more datum help? |
+| **2. The move** | Two words in the notebook, no sentences about either. Add a third word. |
+| **3. What holds** | Admitting a fresh datum is a real change of state, and yet the pair that was collapsed before is collapsed after. |
+| **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -88,8 +88,8 @@ flowchart LR
 
 1. **What it supports:** Admitting a fresh datum is a real change of state, and yet the pair that was collapsed before is collapsed after.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 13 ▶](textbook_u13_second_token_required) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 13 ▶](textbook_u13_second_token_required) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
 
 </details>
 
@@ -448,4 +448,4 @@ is collapsed. (The check script's family includes this regime.)
 
 ---
 
-[◀ Unit 11](textbook_u11_single_token_bound) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 13 ▶](textbook_u13_second_token_required)
+[◀ Unit 11](textbook_u11_single_token_bound) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 13 ▶](textbook_u13_second_token_required)

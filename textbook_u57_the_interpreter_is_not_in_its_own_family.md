@@ -1,18 +1,18 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 56](textbook_u56_sameness_earned_from_difference) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 58 ▶](textbook_u58_is_the_controller_unique)
+[◀ Unit 56](textbook_u56_sameness_earned_from_difference) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 58 ▶](textbook_u58_is_the_controller_unique)
 
 `Part 1 (Frozen Derivation)` · **Act VIII · Effect Classes, Repeated Events & Interpreter Boundary (Units 57–58, 65–66)** · Progress: `[█████████░░░]` (`58 / 75`) · `AuthorityEffect: None`
 
 ---
 
 > [!IMPORTANT]
-> ### ⚡ 15-Second Soundbite (`U57`) — Read This First
+> ### Short preview (`U57`)
 > **Core idea:** A notes-diagonal step differs from every member of the finite constitution-code family. Because notes are operationally inert, this does not establish the meaning of an uncoded interpreter role.
 >
 > - **Classification:** Read the complete unit's status and hypotheses below.
 > - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **15-Second Takeaway:** A notes-diagonal step differs from every member of the finite constitution-code family. Because notes are operationally inert, this does not establish the meaning of an uncoded interpreter role.
+> - **Key point:** A notes-diagonal step differs from every member of the finite constitution-code family. Because notes are operationally inert, this does not establish the meaning of an uncoded interpreter role.
 
 ---
 
@@ -24,19 +24,19 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act07_interpreter_controller_boundary.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
-| :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** A machine can carry a description of itself and we can prove the description runs as the machine does. Does that make the machine its own interpreter? |
-| **2. Move** | `0:03–0:07` | **Mechanism:** There are 64 constitution descriptors and one fixed interpreter that executes them. A descriptor and the function interpreting descriptors have different types and roles. |
-| **3. Result** | `0:07–0:11` | **Established:** A notes-diagonal step differs from every member of the finite constitution-code family. Because notes are operationally inert, this does not establish the meaning of an uncoded interpreter role. |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** The reading of none as "the interpreter's role" is a reading. |
+| Reading step | Unit guide |
+| :--- | :--- |
+| **1. Setup** | **Starting question:** A machine can carry a description of itself and we can prove the description runs as the machine does. Does that make the machine its own interpreter? |
+| **2. Move** | **Mechanism:** There are 64 constitution descriptors and one fixed interpreter that executes them. A descriptor and the function interpreting descriptors have different types and roles. |
+| **3. Result** | **Established:** A notes-diagonal step differs from every member of the finite constitution-code family. Because notes are operationally inert, this does not establish the meaning of an uncoded interpreter role. |
+| **4. Boundary** | **Scope limit:** The reading of none as "the interpreter's role" is a reading. |
 
 ---
 
-## 🕹️ Interactive 15-Second Stepping Stones
+## Practice before the formal details
 
 <details>
-<summary><b>🧠 Step 1 · 15-Second Prediction Challenge (Click to test your intuition before reading)</b></summary>
+<summary><b>Step 1 · Make a prediction before reading</b></summary>
 
 <br>
 
@@ -58,12 +58,12 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 <br>
 
-| 15s Card | Soundbite (`<= 35 words each`) |
+| Reading prompt | Short reminder |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | A machine can carry a description of itself and we can prove the description runs as the machine does. Does that make the machine its own interpreter? |
-| **2. The Move (`15–30s`)** | There are 64 constitution descriptors and one fixed interpreter that executes them. A descriptor and the function interpreting descriptors have different types and roles. |
-| **3. What Holds (`30–45s`)** | A notes-diagonal step differs from every member of the finite constitution-code family. Because notes are operationally inert, this does not establish the meaning of an uncoded interpreter role. |
-| **4. Where It Stops (`45–60s`)** | The reading of none as "the interpreter's role" is a reading. |
+| **1. The question** | A machine can carry a description of itself and we can prove the description runs as the machine does. Does that make the machine its own interpreter? |
+| **2. The move** | There are 64 constitution descriptors and one fixed interpreter that executes them. A descriptor and the function interpreting descriptors have different types and roles. |
+| **3. What holds** | A notes-diagonal step differs from every member of the finite constitution-code family. Because notes are operationally inert, this does not establish the meaning of an uncoded interpreter role. |
+| **4. Where it stops** | The reading of none as "the interpreter's role" is a reading. |
 
 </details>
 
@@ -88,8 +88,8 @@ flowchart LR
 
 1. **What it supports:** A notes-diagonal step differs from every member of the finite constitution-code family. Because notes are operationally inert, this does not establish the meaning of an uncoded interpreter role.
 2. **What it does not support:** The reading of none as "the interpreter's role" is a reading.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 58 ▶](textbook_u58_is_the_controller_unique) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 58 ▶](textbook_u58_is_the_controller_unique) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
 
 </details>
 
@@ -673,4 +673,4 @@ stated and proved separately, and the module does not do that.
 
 ---
 
-[◀ Unit 56](textbook_u56_sameness_earned_from_difference) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 58 ▶](textbook_u58_is_the_controller_unique)
+[◀ Unit 56](textbook_u56_sameness_earned_from_difference) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 58 ▶](textbook_u58_is_the_controller_unique)

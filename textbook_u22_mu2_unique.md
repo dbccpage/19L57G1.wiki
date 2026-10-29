@@ -1,18 +1,18 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 21](textbook_u21_mu1_not_unique) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 23 ▶](textbook_u23_selfdiff_consistent)
+[◀ Unit 21](textbook_u21_mu1_not_unique) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 23 ▶](textbook_u23_selfdiff_consistent)
 
 `Part 1 (Frozen Derivation)` · **Act III · Witnessed Separation, Minimality & Irreflexivity (Units 17–26)** · Progress: `[████░░░░░░░░]` (`23 / 75`) · `AuthorityEffect: None`
 
 ---
 
 > [!IMPORTANT]
-> ### ⚡ 15-Second Soundbite (`U22`) — Read This First
+> ### Short preview (`U22`)
 > **Core idea:** Measure a delta by mu2 = (number of items, total arity of new forms), compared lexicographically.
 >
 > - **Classification:** Read the complete unit's status and hypotheses below.
 > - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **15-Second Takeaway:** Measure a delta by mu2 = (number of items, total arity of new forms), compared lexicographically.
+> - **Key point:** Measure a delta by mu2 = (number of items, total arity of new forms), compared lexicographically.
 
 ---
 
@@ -24,19 +24,19 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act02_separation_and_minimality.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
-| :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 21 left the minimum underdetermined. Is that a fact about the problem, or about the yardstick? |
-| **2. Move** | `0:03–0:07` | **Mechanism:** The yardstick changed, and with it the verdict: "yes, unique". The paper is careful to say which question that answers. Uniqueness is *measure-relative*. |
-| **3. Result** | `0:07–0:11` | **Established:** Measure a delta by mu2 = (number of items, total arity of new forms), compared lexicographically. |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| Reading step | Unit guide |
+| :--- | :--- |
+| **1. Setup** | **Starting question:** Unit 21 left the minimum underdetermined. Is that a fact about the problem, or about the yardstick? |
+| **2. Move** | **Mechanism:** The yardstick changed, and with it the verdict: "yes, unique". The paper is careful to say which question that answers. Uniqueness is *measure-relative*. |
+| **3. Result** | **Established:** Measure a delta by mu2 = (number of items, total arity of new forms), compared lexicographically. |
+| **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
-## 🕹️ Interactive 15-Second Stepping Stones
+## Practice before the formal details
 
 <details>
-<summary><b>🧠 Step 1 · 15-Second Prediction Challenge (Click to test your intuition before reading)</b></summary>
+<summary><b>Step 1 · Make a prediction before reading</b></summary>
 
 <br>
 
@@ -58,12 +58,12 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 <br>
 
-| 15s Card | Soundbite (`<= 35 words each`) |
+| Reading prompt | Short reminder |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 21 left the minimum underdetermined. Is that a fact about the problem, or about the yardstick? |
-| **2. The Move (`15–30s`)** | The yardstick changed, and with it the verdict: "yes, unique". The paper is careful to say which question that answers. Uniqueness is *measure-relative*. |
-| **3. What Holds (`30–45s`)** | Measure a delta by mu2 = (number of items, total arity of new forms), compared lexicographically. |
-| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **1. The question** | Unit 21 left the minimum underdetermined. Is that a fact about the problem, or about the yardstick? |
+| **2. The move** | The yardstick changed, and with it the verdict: "yes, unique". The paper is careful to say which question that answers. Uniqueness is *measure-relative*. |
+| **3. What holds** | Measure a delta by mu2 = (number of items, total arity of new forms), compared lexicographically. |
+| **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -88,8 +88,8 @@ flowchart LR
 
 1. **What it supports:** Measure a delta by mu2 = (number of items, total arity of new forms), compared lexicographically.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 23 ▶](textbook_u23_selfdiff_consistent) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 23 ▶](textbook_u23_selfdiff_consistent) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
 
 </details>
 
@@ -421,4 +421,4 @@ does, breaks it.
 
 ---
 
-[◀ Unit 21](textbook_u21_mu1_not_unique) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 23 ▶](textbook_u23_selfdiff_consistent)
+[◀ Unit 21](textbook_u21_mu1_not_unique) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 23 ▶](textbook_u23_selfdiff_consistent)

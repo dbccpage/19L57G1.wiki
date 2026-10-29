@@ -1,18 +1,18 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 53](textbook_u53_the_fixed_interface_a_collision_meets) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 55 ▶](textbook_u55_the_first_graph_is_supplied_its_observer_is_created)
+[◀ Unit 53](textbook_u53_the_fixed_interface_a_collision_meets) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 55 ▶](textbook_u55_the_first_graph_is_supplied_its_observer_is_created)
 
 `Part 1 (Frozen Derivation)` · **Act VII · Nine Readings of Difference, Initial D2 & Apartness (Units 51–56)** · Progress: `[█████████░░░]` (`55 / 75`) · `AuthorityEffect: None`
 
 ---
 
 > [!IMPORTANT]
-> ### ⚡ 15-Second Soundbite (`U54`) — Read This First
+> ### Short preview (`U54`)
 > **Core idea:** The declared passage machine keeps assertion, retention, protection, observation, and execution distinct. Under the stated obstruction hypotheses it offers repair or extension proposals. Their execution still depends on the relevant guards.
 >
 > - **Classification:** Read the complete unit's status and hypotheses below.
 > - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **15-Second Takeaway:** The declared passage machine keeps assertion, retention, protection, observation, and execution distinct. Under the stated obstruction hypotheses it offers repair or extension proposals. Their execution still depends on the relevant guards.
+> - **Key point:** The declared passage machine keeps assertion, retention, protection, observation, and execution distinct. Under the stated obstruction hypotheses it offers repair or extension proposals. Their execution still depends on the relevant guards.
 
 ---
 
@@ -24,19 +24,19 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act06_primitive_difference_apartness.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
-| :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** A difference has been asserted between two occurrences. |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Assert a pair first; retain it separately; then record protection and declare the observer. These steps have different fields and effects. |
-| **3. Result** | `0:07–0:11` | **Established:** The declared passage machine keeps assertion, retention, protection, observation, and execution distinct. Under the stated obstruction hypotheses it offers repair or extension proposals. Their execution still depends on the relevant guards. |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** The positions Nat, the Option type, and the quantifier over every cols : List (List Nat) in the zero laws are metatheory. |
+| Reading step | Unit guide |
+| :--- | :--- |
+| **1. Setup** | **Starting question:** A difference has been asserted between two occurrences. |
+| **2. Move** | **Mechanism:** Assert a pair first; retain it separately; then record protection and declare the observer. These steps have different fields and effects. |
+| **3. Result** | **Established:** The declared passage machine keeps assertion, retention, protection, observation, and execution distinct. Under the stated obstruction hypotheses it offers repair or extension proposals. Their execution still depends on the relevant guards. |
+| **4. Boundary** | **Scope limit:** The positions Nat, the Option type, and the quantifier over every cols : List (List Nat) in the zero laws are metatheory. |
 
 ---
 
-## 🕹️ Interactive 15-Second Stepping Stones
+## Practice before the formal details
 
 <details>
-<summary><b>🧠 Step 1 · 15-Second Prediction Challenge (Click to test your intuition before reading)</b></summary>
+<summary><b>Step 1 · Make a prediction before reading</b></summary>
 
 <br>
 
@@ -58,12 +58,12 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 <br>
 
-| 15s Card | Soundbite (`<= 35 words each`) |
+| Reading prompt | Short reminder |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | A difference has been asserted between two occurrences. |
-| **2. The Move (`15–30s`)** | Assert a pair first; retain it separately; then record protection and declare the observer. These steps have different fields and effects. |
-| **3. What Holds (`30–45s`)** | The declared passage machine keeps assertion, retention, protection, observation, and execution distinct. Under the stated obstruction hypotheses it offers repair or extension proposals. Their execution still depends on the relevant guards. |
-| **4. Where It Stops (`45–60s`)** | The positions Nat, the Option type, and the quantifier over every cols : List (List Nat) in the zero laws are metatheory. |
+| **1. The question** | A difference has been asserted between two occurrences. |
+| **2. The move** | Assert a pair first; retain it separately; then record protection and declare the observer. These steps have different fields and effects. |
+| **3. What holds** | The declared passage machine keeps assertion, retention, protection, observation, and execution distinct. Under the stated obstruction hypotheses it offers repair or extension proposals. Their execution still depends on the relevant guards. |
+| **4. Where it stops** | The positions Nat, the Option type, and the quantifier over every cols : List (List Nat) in the zero laws are metatheory. |
 
 </details>
 
@@ -88,8 +88,8 @@ flowchart LR
 
 1. **What it supports:** The declared passage machine keeps assertion, retention, protection, observation, and execution distinct. Under the stated obstruction hypotheses it offers repair or extension proposals. Their execution still depends on the relevant guards.
 2. **What it does not support:** The positions Nat, the Option type, and the quantifier over every cols : List (List Nat) in the zero laws are metatheory.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `4b22e6ca5b6d`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 55 ▶](textbook_u55_the_first_graph_is_supplied_its_observer_is_created) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/4b22e6ca5b6d2c05639f9951ca088515e2386bfa/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 55 ▶](textbook_u55_the_first_graph_is_supplied_its_observer_is_created) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
 
 </details>
 
@@ -716,4 +716,4 @@ separates the pair, so `obstP` becomes `false`.
 
 ---
 
-[◀ Unit 53](textbook_u53_the_fixed_interface_a_collision_meets) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 55 ▶](textbook_u55_the_first_graph_is_supplied_its_observer_is_created)
+[◀ Unit 53](textbook_u53_the_fixed_interface_a_collision_meets) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 55 ▶](textbook_u55_the_first_graph_is_supplied_its_observer_is_created)

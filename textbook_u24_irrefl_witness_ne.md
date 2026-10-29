@@ -1,18 +1,18 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 23](textbook_u23_selfdiff_consistent) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 25 ▶](textbook_u25_obstruction_under_irrefl)
+[◀ Unit 23](textbook_u23_selfdiff_consistent) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 25 ▶](textbook_u25_obstruction_under_irrefl)
 
 `Part 1 (Frozen Derivation)` · **Act III · Witnessed Separation, Minimality & Irreflexivity (Units 17–26)** · Progress: `[████░░░░░░░░]` (`25 / 75`) · `AuthorityEffect: None`
 
 ---
 
 > [!IMPORTANT]
-> ### ⚡ 15-Second Soundbite (`U24`) — Read This First
+> ### Short preview (`U24`)
 > **Core idea:** If a relation is irreflexive, then any asserted pair r a b has a ≠ b.
 >
 > - **Classification:** Read the complete unit's status and hypotheses below.
 > - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **15-Second Takeaway:** If a relation is irreflexive, then any asserted pair r a b has a ≠ b.
+> - **Key point:** If a relation is irreflexive, then any asserted pair r a b has a ≠ b.
 
 ---
 
@@ -24,19 +24,19 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act02_separation_and_minimality.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
-| :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 23 showed that a bare assertion does not make two things. What is the least law under which it does? |
-| **2. Move** | `0:03–0:07` | **Mechanism:** A ledger with the rule "nothing is recorded as differing from itself" can be read safely: whenever it records "x differs from y", x and y are two. |
-| **3. Result** | `0:07–0:11` | **Established:** If a relation is irreflexive, then any asserted pair r a b has a ≠ b. |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| Reading step | Unit guide |
+| :--- | :--- |
+| **1. Setup** | **Starting question:** Unit 23 showed that a bare assertion does not make two things. What is the least law under which it does? |
+| **2. Move** | **Mechanism:** A ledger with the rule "nothing is recorded as differing from itself" can be read safely: whenever it records "x differs from y", x and y are two. |
+| **3. Result** | **Established:** If a relation is irreflexive, then any asserted pair r a b has a ≠ b. |
+| **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
-## 🕹️ Interactive 15-Second Stepping Stones
+## Practice before the formal details
 
 <details>
-<summary><b>🧠 Step 1 · 15-Second Prediction Challenge (Click to test your intuition before reading)</b></summary>
+<summary><b>Step 1 · Make a prediction before reading</b></summary>
 
 <br>
 
@@ -58,12 +58,12 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 <br>
 
-| 15s Card | Soundbite (`<= 35 words each`) |
+| Reading prompt | Short reminder |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 23 showed that a bare assertion does not make two things. What is the least law under which it does? |
-| **2. The Move (`15–30s`)** | A ledger with the rule "nothing is recorded as differing from itself" can be read safely: whenever it records "x differs from y", x and y are two. |
-| **3. What Holds (`30–45s`)** | If a relation is irreflexive, then any asserted pair r a b has a ≠ b. |
-| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **1. The question** | Unit 23 showed that a bare assertion does not make two things. What is the least law under which it does? |
+| **2. The move** | A ledger with the rule "nothing is recorded as differing from itself" can be read safely: whenever it records "x differs from y", x and y are two. |
+| **3. What holds** | If a relation is irreflexive, then any asserted pair r a b has a ≠ b. |
+| **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -88,8 +88,8 @@ flowchart LR
 
 1. **What it supports:** If a relation is irreflexive, then any asserted pair r a b has a ≠ b.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 25 ▶](textbook_u25_obstruction_under_irrefl) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 25 ▶](textbook_u25_obstruction_under_irrefl) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
 
 </details>
 
@@ -345,4 +345,4 @@ predicts.
 
 ---
 
-[◀ Unit 23](textbook_u23_selfdiff_consistent) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 25 ▶](textbook_u25_obstruction_under_irrefl)
+[◀ Unit 23](textbook_u23_selfdiff_consistent) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 25 ▶](textbook_u25_obstruction_under_irrefl)

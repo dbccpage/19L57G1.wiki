@@ -8,17 +8,17 @@
 > **Follow an answer through a merge:** [Map lab](textbook_map_lab) introduces functions, equivalence classes, representative labels, paired questions, and recovery on a declared domain.
 > **See why a settled task can reopen:** [Growth lab](textbook_growth_lab) introduces standing commitments, unresolved pairs, growth, and a separate service-budget experiment.
 
-Genesis (`19L57G1`) studies what follows from an opaque seed `<>` under declared finite challenges, what has to be admitted separately, and where the evidence stops. It contains a replayable admission kernel, deterministic searches, Lean 4 proofs, claim ledgers, a complete **93-unit introductory Textbook**, and a post-seal research estate.
+Genesis (`19L57G1`) studies what follows from an opaque seed `<>` under declared finite challenges, what has to be admitted separately, and where the evidence stops. It contains a replayable admission kernel, deterministic searches, Lean 4 proofs, claim ledgers, a **93-unit formal textbook** with separate beginner routes, and a post-seal research estate.
 
 This Wiki is an explanatory map and mirrored textbook of the published repository, not an amendment to its sealed experiment, a new derivation, or a certification of all its claims. `AuthorityEffect: None`.
 
 ---
 
 > [!IMPORTANT]
-> ### ⚡ New to Genesis? Start with the 15-Second Textbook Entrance
+> ### New to Genesis? Start with a concrete question
 > **No prior study is assumed.** Start with concrete examples, then read the definitions and formal statements in order. The short videos preview groups of lessons; pause them and take as much time as each explanation needs.
 >
-> 👉 **[🚀 Start Here (15-Second Entrance)](textbook_start_here)** · **[📚 Textbook Hub (Units 00–74)](textbook_overview)** · **[🏛️ Part 2: Actors & Institutions (00–17)](textbook_institutions)** · **[🎬 15s Manim Video Gallery](textbook_video_15s)** · **[🌲 Synced Research Trees (123)](textbook_research_trees)**
+> 👉 **[Start here](textbook_start_here)** · **[📚 Textbook Hub (Units 00–74)](textbook_overview)** · **[🏛️ Part 2: Actors & Institutions (00–17)](textbook_institutions)** · **[🎬 15s Manim Video Gallery](textbook_video_15s)** · **[🌲 Synced Research Trees (123)](textbook_research_trees)**
 
 ![Pre-Genesis and the Opaque Mark <> (15s Manim Visual)](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act00_pre_genesis_mark.gif)
 

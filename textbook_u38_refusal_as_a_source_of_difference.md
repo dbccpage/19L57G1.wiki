@@ -1,18 +1,18 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 37](textbook_u37_an_inventory_is_not_a_derivation) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 39 ▶](textbook_u39_refusal_routes_and_their_prices)
+[◀ Unit 37](textbook_u37_an_inventory_is_not_a_derivation) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 39 ▶](textbook_u39_refusal_routes_and_their_prices)
 
 `Part 1 (Frozen Derivation)` · **Act V · Refusal Rungs, Demand Generator & Capacity Bounds (Units 37–43)** · Progress: `[██████░░░░░░]` (`39 / 75`) · `AuthorityEffect: None`
 
 ---
 
 > [!IMPORTANT]
-> ### ⚡ 15-Second Soundbite (`U38`) — Read This First
+> ### Short preview (`U38`)
 > **Core idea:** When a token already admitted is offered again, a system may *refuse* it, and there are several ways to record the refusal.
 >
 > - **Classification:** Read the complete unit's status and hypotheses below.
 > - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **15-Second Takeaway:** When a token already admitted is offered again, a system may *refuse* it, and there are several ways to record the refusal.
+> - **Key point:** When a token already admitted is offered again, a system may *refuse* it, and there are several ways to record the refusal.
 
 ---
 
@@ -24,19 +24,19 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act04_refusal_generator_capacity.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
-| :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 11 proved that one token, admitted and re-admitted under the dedup discipline, never yields a second datum. Unit 13 proved that a second datum needs a second token. |
-| **2. Move** | `0:03–0:07` | **Mechanism:** Someone knocks a second time. |
-| **3. Result** | `0:07–0:11` | **Established:** When a token already admitted is offered again, a system may *refuse* it, and there are several ways to record the refusal. |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| Reading step | Unit guide |
+| :--- | :--- |
+| **1. Setup** | **Starting question:** Unit 11 proved that one token, admitted and re-admitted under the dedup discipline, never yields a second datum. Unit 13 proved that a second datum needs a second token. |
+| **2. Move** | **Mechanism:** Someone knocks a second time. |
+| **3. Result** | **Established:** When a token already admitted is offered again, a system may *refuse* it, and there are several ways to record the refusal. |
+| **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
-## 🕹️ Interactive 15-Second Stepping Stones
+## Practice before the formal details
 
 <details>
-<summary><b>🧠 Step 1 · 15-Second Prediction Challenge (Click to test your intuition before reading)</b></summary>
+<summary><b>Step 1 · Make a prediction before reading</b></summary>
 
 <br>
 
@@ -58,12 +58,12 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 <br>
 
-| 15s Card | Soundbite (`<= 35 words each`) |
+| Reading prompt | Short reminder |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 11 proved that one token, admitted and re-admitted under the dedup discipline, never yields a second datum. Unit 13 proved that a second datum needs a second token. |
-| **2. The Move (`15–30s`)** | Someone knocks a second time. |
-| **3. What Holds (`30–45s`)** | When a token already admitted is offered again, a system may *refuse* it, and there are several ways to record the refusal. |
-| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **1. The question** | Unit 11 proved that one token, admitted and re-admitted under the dedup discipline, never yields a second datum. Unit 13 proved that a second datum needs a second token. |
+| **2. The move** | Someone knocks a second time. |
+| **3. What holds** | When a token already admitted is offered again, a system may *refuse* it, and there are several ways to record the refusal. |
+| **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -88,8 +88,8 @@ flowchart LR
 
 1. **What it supports:** When a token already admitted is offered again, a system may *refuse* it, and there are several ways to record the refusal.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 39 ▶](textbook_u39_refusal_routes_and_their_prices) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 39 ▶](textbook_u39_refusal_routes_and_their_prices) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
 
 </details>
 
@@ -616,4 +616,4 @@ not define. This is the audit's note on `swapState` made concrete.
 
 ---
 
-[◀ Unit 37](textbook_u37_an_inventory_is_not_a_derivation) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 39 ▶](textbook_u39_refusal_routes_and_their_prices)
+[◀ Unit 37](textbook_u37_an_inventory_is_not_a_derivation) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 39 ▶](textbook_u39_refusal_routes_and_their_prices)

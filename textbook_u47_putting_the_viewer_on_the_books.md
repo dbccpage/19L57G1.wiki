@@ -1,18 +1,18 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 46](textbook_u46_rule_1_in_a_fixed_kernel) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 48 ▶](textbook_u48_generating_the_stream_from_the_state)
+[◀ Unit 46](textbook_u46_rule_1_in_a_fixed_kernel) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 48 ▶](textbook_u48_generating_the_stream_from_the_state)
 
 `Part 1 (Frozen Derivation)` · **Act VI · Represented Kernel, Rule 1 & Every-Stage Horizon (Units 44–50)** · Progress: `[████████░░░░]` (`48 / 75`) · `AuthorityEffect: None`
 
 ---
 
 > [!IMPORTANT]
-> ### ⚡ 15-Second Soundbite (`U47`) — Read This First
+> ### Short preview (`U47`)
 > **Core idea:** For the fixed kernel, matching operational support and the same history give matching operational results. A replayed evaluator panel certifies agreement only relative to that panel.
 >
 > - **Classification:** Read the complete unit's status and hypotheses below.
 > - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **15-Second Takeaway:** For the fixed kernel, matching operational support and the same history give matching operational results. A replayed evaluator panel certifies agreement only relative to that panel.
+> - **Key point:** For the fixed kernel, matching operational support and the same history give matching operational results. A replayed evaluator panel certifies agreement only relative to that panel.
 
 ---
 
@@ -24,19 +24,19 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 **[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act05_represented_kernel_horizon.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
 
-| Reading step | Suggested pause | Unit guide (independent of the Act video's timing) |
-| :--- | :--- | :--- |
-| **1. Setup** | `0:00–0:03` | **Starting Ledger:** Unit 45 proved that one step of the kernel reads only the represented support, and it certified pairs with a panel handed in from outside the state. Two things were left. |
-| **2. Move** | `0:03–0:07` | **Mechanism:** The support contains the fields that the transition reads. The notes field is omitted because it does not affect those transitions. |
-| **3. Result** | `0:07–0:11` | **Established:** For the fixed kernel, matching operational support and the same history give matching operational results. A replayed evaluator panel certifies agreement only relative to that panel. |
-| **4. Boundary** | `0:11–0:15` | **Scope Limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| Reading step | Unit guide |
+| :--- | :--- |
+| **1. Setup** | **Starting question:** Unit 45 proved that one step of the kernel reads only the represented support, and it certified pairs with a panel handed in from outside the state. Two things were left. |
+| **2. Move** | **Mechanism:** The support contains the fields that the transition reads. The notes field is omitted because it does not affect those transitions. |
+| **3. Result** | **Established:** For the fixed kernel, matching operational support and the same history give matching operational results. A replayed evaluator panel certifies agreement only relative to that panel. |
+| **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
 
-## 🕹️ Interactive 15-Second Stepping Stones
+## Practice before the formal details
 
 <details>
-<summary><b>🧠 Step 1 · 15-Second Prediction Challenge (Click to test your intuition before reading)</b></summary>
+<summary><b>Step 1 · Make a prediction before reading</b></summary>
 
 <br>
 
@@ -58,12 +58,12 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 <br>
 
-| 15s Card | Soundbite (`<= 35 words each`) |
+| Reading prompt | Short reminder |
 | :--- | :--- |
-| **1. The Question (`0–15s`)** | Unit 45 proved that one step of the kernel reads only the represented support, and it certified pairs with a panel handed in from outside the state. Two things were left. |
-| **2. The Move (`15–30s`)** | The support contains the fields that the transition reads. The notes field is omitted because it does not affect those transitions. |
-| **3. What Holds (`30–45s`)** | For the fixed kernel, matching operational support and the same history give matching operational results. A replayed evaluator panel certifies agreement only relative to that panel. |
-| **4. Where It Stops (`45–60s`)** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **1. The question** | Unit 45 proved that one step of the kernel reads only the represented support, and it certified pairs with a panel handed in from outside the state. Two things were left. |
+| **2. The move** | The support contains the fields that the transition reads. The notes field is omitted because it does not affect those transitions. |
+| **3. What holds** | For the fixed kernel, matching operational support and the same history give matching operational results. A replayed evaluator panel certifies agreement only relative to that panel. |
+| **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
 
@@ -88,8 +88,8 @@ flowchart LR
 
 1. **What it supports:** For the fixed kernel, matching operational support and the same history give matching operational results. A replayed evaluator panel certifies agreement only relative to that panel.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `cd3d202c5742`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 48 ▶](textbook_u48_generating_the_stream_from_the_state) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 48 ▶](textbook_u48_generating_the_stream_from_the_state) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
 
 </details>
 
@@ -672,4 +672,4 @@ base is not read: both verdicts are `rfl`-equal to `certNegB` and
 
 ---
 
-[◀ Unit 46](textbook_u46_rule_1_in_a_fixed_kernel) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 48 ▶](textbook_u48_generating_the_stream_from_the_state)
+[◀ Unit 46](textbook_u46_rule_1_in_a_fixed_kernel) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 48 ▶](textbook_u48_generating_the_stream_from_the_state)

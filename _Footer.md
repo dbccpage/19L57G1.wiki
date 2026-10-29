@@ -23,3 +23,5 @@ Map-lab edition: [66eb5848e4d1](https://github.com/dbccpage/19L57G1/commit/66eb5
 Growth-lab research edition: [f7c860f4cd50](https://github.com/dbccpage/19L57G1/commit/f7c860f4cd50e566bb9fe05732136ddef8ab727b). Earlier routes, author edits, and corrected videos retain their own editions.
 
 Growth-lab terminology clarification: [0b9f6226fcfa](https://github.com/dbccpage/19L57G1/commit/0b9f6226fcfa1cc82032187cd3a85087c7ec62cb); defines freshness and horizon before use and spells out the budget comparison. Mathematical records and figures are unchanged.
+
+Formal-reading and selected-chapter interpretation edition: [40042318c3de](https://github.com/dbccpage/19L57G1/commit/40042318c3de2cfa04974efa4793b2e1f7e6335b). Updates the 93 generated unit wrappers, entrance, source index, and three reading-guide pages. Beginner routes, author edits, and corrected videos retain their own editions.
