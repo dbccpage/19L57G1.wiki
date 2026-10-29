@@ -81,7 +81,7 @@ For the source-placement index and recorded lesson dependency graph,
 see [`derivation_coverage.md`](textbook_coverage); for the 75-module
 audit records, see [`audit/README.md`](textbook_audit).
 For the remaining teaching work and the research-to-curriculum inventory,
-see [`audit/TEXTBOOK_GAP_PLAN.md`](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/TEXTBOOK_GAP_PLAN.md).
+see [`audit/TEXTBOOK_GAP_PLAN.md`](https://github.com/dbccpage/19L57G1/blob/a290178df1d45b1e886a51bc43fee7c3667457d2/textbook/audit/TEXTBOOK_GAP_PLAN.md).
 
 ## Status marks
 
@@ -298,7 +298,7 @@ in one template or the other, and this table says which.
 | [23](textbook_u23_selfdiff_consistent) | A related pair r a b alone does not give a ≠ b (countermodel) | `PrimDiff.selfdiff_consistent` | derived | yes |
 | [24](textbook_u24_irrefl_witness_ne) | Under irreflexivity, r a b gives a ≠ b | `PrimDiff.irrefl_witness_ne` | conditional | yes |
 | [25](textbook_u25_obstruction_under_irrefl) | Under irreflexivity, collapsing a related pair is obstructed | `PrimDiff.obstruction_under_irrefl` | conditional | yes |
-| [26](textbook_u26_irrefl_law_not_entailed) | Facts never entail the irreflexivity law | `Bridge.irrefl_law_not_entailed` | derived | yes |
+| [26](textbook_u26_irrefl_law_not_entailed) | Keeping positive entries does not exclude a self-pair | `Bridge.irrefl_law_not_entailed` | derived | yes |
 | [27](textbook_u27_abstraction_barrier) | An abstraction cannot see what it identifies | `Quot.quot_barrier`, `Quot.barrier_R2L` | derived | yes |
 | [28](textbook_u28_closure_must_stop) | Closure over fixed data must stop within n(n-1)/2 rounds | `Counting.strict_bounded_length`, `Counting.allPairs_length`, `Counting.no_supply_round_bound` | derived / conditional | yes |
 | [29](textbook_u29_renaming_changes_nothing_seen) | Renaming the data changes nothing a context can see | `CountTransport.collapsed_rename`, `CountTransport.non_injective_does_not_transport` | derived | yes |

@@ -8,11 +8,11 @@
 
 > [!IMPORTANT]
 > ### Short preview (`U23`)
-> **Core idea:** There is a relation on a one-point carrier that holds of the point and itself.
+> **Core idea:** In the separate relation model, a recorded pair can use the same point twice. Calling it a difference does not by itself prove that its two ends are unequal.
 >
 > - **Classification:** Read the complete unit's status and hypotheses below.
 > - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **Key point:** There is a relation on a one-point carrier that holds of the point and itself.
+> - **Key point:** In the separate relation model, a recorded pair can use the same point twice. Calling it a difference does not by itself prove that its two ends are unequal.
 
 ---
 
@@ -26,9 +26,9 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 | Reading step | Unit guide |
 | :--- | :--- |
-| **1. Setup** | **Starting question:** The derivation reached a regime holding one asserted sentence about one datum (Unit 22). Suppose, more abstractly, that a structure asserts a difference between a and b: an edge r a b. |
-| **2. Move** | **Mechanism:** Writing "x differs from y" in a ledger does not create two things. |
-| **3. Result** | **Established:** There is a relation on a one-point carrier that holds of the point and itself. |
+| **1. Setup** | **Starting question:** Unit 22 reached a regime marking one of two admitted data. We now switch to a separate model consisting of a carrier and a relation. |
+| **2. Move** | **Mechanism:** Switch to a relation model. Its **carrier** is the supplied collection of points. A **relation** records which ordered pairs hold. This is a different model from the admission regimes of Units 17–22. |
+| **3. Result** | **Established:** In the separate relation model, a recorded pair can use the same point twice. Calling it a difference does not by itself prove that its two ends are unequal. |
 | **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
@@ -60,9 +60,9 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 | Reading prompt | Short reminder |
 | :--- | :--- |
-| **1. The question** | The derivation reached a regime holding one asserted sentence about one datum (Unit 22). Suppose, more abstractly, that a structure asserts a difference between a and b: an edge r a b. |
-| **2. The move** | Writing "x differs from y" in a ledger does not create two things. |
-| **3. What holds** | There is a relation on a one-point carrier that holds of the point and itself. |
+| **1. The question** | Unit 22 reached a regime marking one of two admitted data. We now switch to a separate model consisting of a carrier and a relation. |
+| **2. The move** | Switch to a relation model. Its **carrier** is the supplied collection of points. A **relation** records which ordered pairs hold. This is a different model from the admission regimes of Units 17–22. |
+| **3. What holds** | In the separate relation model, a recorded pair can use the same point twice. Calling it a difference does not by itself prove that its two ends are unequal. |
 | **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
@@ -86,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** There is a relation on a one-point carrier that holds of the point and itself.
+1. **What it supports:** In the separate relation model, a recorded pair can use the same point twice. Calling it a difference does not by itself prove that its two ends are unequal.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 24 ▶](textbook_u24_irrefl_witness_ne) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `a290178df1d4`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 24 ▶](textbook_u24_irrefl_witness_ne) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/a290178df1d45b1e886a51bc43fee7c3667457d2/textbook).
 
 </details>
 
@@ -99,40 +99,79 @@ flowchart LR
 
 # Unit 23. Asserting a difference does not make two things
 
-**Claim.** There is a relation on a one-point carrier that holds of the
+**Claim.** In the separate relation model, a recorded pair can use the same
+point twice. Calling it a difference does not by itself prove that its
+two ends are unequal.
+
+<details>
+<summary>Detailed statement, sources, and classification (optional)</summary>
+
+**Detailed statement.** There is a relation on a one-point carrier that holds of the
 point and itself. So a bare asserted pair `r a b` does not entail that
 `a` and `b` are metatheoretically distinct: A1 (assertion) does not imply
 A3 (inequality). Requiring the relation to be symmetric does not change
-this. **Status:** derived (a countermodel). **Lean:**
+this.
+
+**Status:** derived (a countermodel). **Lean:**
 `PrimDiff.selfdiff_consistent` (`lean4/Derivation/PrimDiff.lean` lines
 46-49), `PrimDiff.symm_selfdiff_consistent` (53-58). **Axioms:** none.
-**Depends on:** Unit 13 (the candidate commitments A1, A1i, A3), Unit 15
-(the other direction, A3 ⇏ A1).
+**Depends on:** Unit 15 (A1, assertion; A3, inequality; and the other
+direction, A3 ⇏ A1). A1i adds the no-self-pair condition explained below.
+
+</details>
+
+## First pass
+
+Switch to a relation model. Its **carrier** is the supplied collection
+of points. A **relation** records which ordered pairs hold. This is a
+different model from the admission regimes of Units 17–22.
+
+Give it just one point, P, and record `P → P`. Both ends name P.
+The record contains a pair, but it contains no pair of unequal points.
+Here the arrow is a relation entry, not motion or a physical connection.
+
+**Predict:** does requiring every arrow's reverse to be present rule
+out this example?
+
+<details>
+<summary>Check your prediction</summary>
+
+No. Reversing `P → P` gives the same arrow. The example is symmetric
+and still has equal ends.
+
+</details>
+
+This one example defeats the proposed rule “every asserted pair has
+unequal ends” across all structures. It does not say every structure
+has a self-pair. For example, a record containing only `P → Q` on
+two different points has none. The next chapter supplies a condition
+under which every recorded pair really does have unequal ends.
 
 ## Question
 
-The derivation reached a regime holding one asserted sentence about one
-datum (Unit 22). Suppose, more abstractly, that a structure asserts a
+Unit 22 reached a regime marking one of two admitted data. We now switch
+to a separate model consisting of a carrier and a relation. Suppose it asserts a
 difference between `a` and `b`: an edge `r a b`. Does the assertion by
 itself guarantee that `a` and `b` are two things and not one?
 
 ## What we already possess
 
-- The candidate commitments (Unit 13): A1, the designated pair is
-  asserted; A1i, asserted and the relation is irreflexive; A3, the two
-  points are metatheoretically unequal.
+- The candidate commitments: A1, the designated pair is asserted;
+  A3, its two ends are unequal (Unit 15). A1i means A1 together with
+  irreflexivity: no point is related to itself.
 - Unit 15: A3 does not imply A1 (an empty relation on two points).
 - The notion of a countermodel: one structure satisfying the premise and
-  failing the conclusion refutes the implication for all structures.
+  failing the conclusion refutes the claim that the implication holds
+  in all structures.
 
 ## New concept: the one-point self-difference
 
 Take the carrier `Unit`, which has exactly one element `()`. Take the
 relation that always holds. Then `r () ()` is asserted: a difference
 between `()` and itself. A1 holds with `a = b = ()`. A3 fails, since
-`() = ()`. One structure, and the implication A1 → A3 is refuted on
-every carrier at once, because an implication claimed for all structures
-fails as soon as one fails it.
+`() = ()`. This refutes the proposed implication quantified over all
+carriers and structures. It does not refute every instance of that
+implication on each particular carrier or relation.
 
 The structure is symmetric too, trivially: `r x y → r y x` because
 everything holds. So adding symmetry to A1 does not recover A3. Among
@@ -289,10 +328,13 @@ list computation.
   Units 19 to 22 are the metatheory's objects, and their indices are
   distinct by metatheory. The point is that this distinctness is not a
   consequence of the admitted instance.
-- That irreflexivity is available. It is the law that would close the
-  gap (Unit 24), and Unit 26 shows no finite set of facts entails it.
-- Anything about A4 (irreducibility) here; that family is Unit 14's
-  factorization and the later `irred_*` theorems.
+- That irreflexivity is available. It is a sufficient condition for every
+  witnessed pair to be unequal (Unit 24). Unit 26 distinguishes proving
+  it for a specified relation from requiring it of every unrestricted
+  positive extension.
+- A4, irreducibility under an admitted family of maps. Unit 14's
+  factorization-through-a-point criterion describes A3, not A4. The later
+  `irred_*` results require their specified operation family.
 
 ## Outside the system
 
@@ -323,12 +365,17 @@ did not.
 
 ## Answer
 
+<details>
+<summary>Worked answer</summary>
+
 Take the relation that holds exactly of `(true, true)`, with the
 designated pair `(true, true)`. A1 holds (the pair is asserted); A3
 fails (`true = true`). The only edge needed is the self-pair at the
 designated point; whether `(false, false)`, `(false, true)` or
 `(true, false)` are asserted is irrelevant to the refutation. The book's
 `selfdiff_on_Bool` is this structure.
+
+</details>
 
 ## Verification
 

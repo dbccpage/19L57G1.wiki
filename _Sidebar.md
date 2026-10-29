@@ -72,7 +72,7 @@
 - [U23: Asserting a difference does not make tw...](textbook_u23_selfdiff_consistent)
 - [U24: Under irreflexivity, a witnessed pair i...](textbook_u24_irrefl_witness_ne)
 - [U25: Under irreflexivity, collapsing a relat...](textbook_u25_obstruction_under_irrefl)
-- [U26: Facts never entail the irreflexivity law](textbook_u26_irrefl_law_not_entailed)
+- [U26: Keeping positive entries does not exclude a self-pair](textbook_u26_irrefl_law_not_entailed)
 
 </details>
 
