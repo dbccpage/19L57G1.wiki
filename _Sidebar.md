@@ -20,6 +20,7 @@
 - [Growth lab: commitments, demands, and service](textbook_growth_lab)
 - [Boundary lab: reports, swaps, and declared prices](textbook_boundary_lab)
 - [Same-record lab: equal profiles, distinct positions](textbook_identification_lab)
+- [Number lab: counts, shares, and combined readings](textbook_number_lab)
 - [Read a formal statement, one piece at a time](textbook_reading_formal)
 
 - [Start here](textbook_start_here)

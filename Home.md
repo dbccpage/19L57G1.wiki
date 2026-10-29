@@ -9,6 +9,7 @@
 > **See why a settled task can reopen:** [Growth lab](textbook_growth_lab) introduces standing commitments, unresolved pairs, growth, and a separate service-budget experiment.
 > **Ask why an exchange fails:** [Boundary lab](textbook_boundary_lab) separates repeated labels, report witnesses, permitted swaps, and prices in a fixed menu.
 > **Match answers without merging things:** [Same-record lab](textbook_identification_lab) compares equal profiles, third-party changes, kept promises, bounded refusals, and later prices.
+> **Build the arithmetic before the readout:** [Number lab](textbook_number_lab) teaches counts, shares, zero, signed steps, squares, and coordinate sums before the selected finite bridge examples.
 
 Genesis (`19L57G1`) studies what follows from an opaque seed `<>` under declared finite challenges, what has to be admitted separately, and where the evidence stops. It contains a replayable admission kernel, deterministic searches, Lean 4 proofs, claim ledgers, a **93-unit formal textbook** with separate beginner routes, and a post-seal research estate.
 

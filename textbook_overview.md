@@ -68,6 +68,10 @@ The [`Same-record lab`](textbook_identification_lab) asks the opposite
 of separation: add judgments so two profiles match while their internal
 positions remain distinct. Seven worked lessons compare side effects,
 kept promises, bounded refusals, and the price of a later demand.
+The [`Number lab`](textbook_number_lab) teaches totals, shares, zero,
+signed steps, squares, and coordinate addition before selected finite
+readout examples. It connects Unit 64's arithmetic to an introduction
+to `qm_bridge`, keeping its supplied formula and open rows explicit.
 
 New readers can then read [`START_HERE.md`](textbook_start_here) (see also the
 short spoken introduction in [`video_script_15s.md`](textbook_video_15s)).
@@ -77,7 +81,7 @@ For the source-placement index and recorded lesson dependency graph,
 see [`derivation_coverage.md`](textbook_coverage); for the 75-module
 audit records, see [`audit/README.md`](textbook_audit).
 For the remaining teaching work and the research-to-curriculum inventory,
-see [`audit/TEXTBOOK_GAP_PLAN.md`](https://github.com/dbccpage/19L57G1/blob/0aa9ce34d4b8d6f43e10c841e1a82c1e0ac05924/textbook/audit/TEXTBOOK_GAP_PLAN.md).
+see [`audit/TEXTBOOK_GAP_PLAN.md`](https://github.com/dbccpage/19L57G1/blob/38df8d720e868207e4be83a64957965435daac81/textbook/audit/TEXTBOOK_GAP_PLAN.md).
 
 ## Status marks
 
