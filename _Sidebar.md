@@ -88,7 +88,7 @@
 - [U33: Uniform-rule items cannot minimize the declared costs](textbook_u33_rule_never_pays)
 - [U34: Closed runs bound recorded new demands](textbook_u34_closed_run_bound)
 - [U35: A fresh mark answers a distinct pair under stated conditions](textbook_u35_a_demand_can_always_be_met)
-- [U36: Lists that mean sets](textbook_u36_lists_that_mean_sets)
+- [U36: Lists can agree on membership while differing as records](textbook_u36_lists_that_mean_sets)
 
 </details>
 
@@ -96,10 +96,10 @@
 <summary><b>Act V · Refusal & Capacity (U37–U43)</b></summary>
 
 - [U37: An inventory is not a derivation](textbook_u37_an_inventory_is_not_a_derivation)
-- [U38: Refusal as a source of difference: four...](textbook_u38_refusal_as_a_source_of_difference)
-- [U39: Refusal routes and their prices](textbook_u39_refusal_routes_and_their_prices)
-- [U40: A demand that never stops, and the thre...](textbook_u40_a_demand_that_never_stops)
-- [U41: Looking farther does not help: the radi...](textbook_u41_looking_farther_does_not_help)
+- [U38: Five declared ways to record a repeated token](textbook_u38_refusal_as_a_source_of_difference)
+- [U39: Comparing refusal protocols under declared prices](textbook_u39_refusal_routes_and_their_prices)
+- [U40: A growing chain keeps equal three-bit profiles](textbook_u40_a_demand_that_never_stops)
+- [U41: Every fixed radius misses some deep pairs in a long enough chain](textbook_u41_looking_farther_does_not_help)
 - [U42: Counting without choosing, and how many...](textbook_u42_how_many_things_can_a_window_tell_apart)
 - [U43: No bounded local repair clears a growin...](textbook_u43_no_bounded_local_repair_clears_a_growing_demand)
 
