@@ -111,17 +111,17 @@
 - [U44: Retained, protected, and unseen: when a pair is active](textbook_u44_reflect_obstruct_close_or_propose)
 - [U45: Replaying represented events under a fixed kernel](textbook_u45_a_kernel_with_no_outside)
 - [U46: Repair or menu exhaustion, with two column-extension candidates](textbook_u46_rule_1_in_a_fixed_kernel)
-- [U47: Putting the viewer on the books: certif...](textbook_u47_putting_the_viewer_on_the_books)
-- [U48: Generating the stream from the state, a...](textbook_u48_generating_the_stream_from_the_state)
-- [U49: Minimal among what? A six-probe singlet...](textbook_u49_minimal_among_what)
-- [U50: From stage 3 to every stage: characteri...](textbook_u50_from_stage_3_to_every_stage)
+- [U47: Recording the evaluator panel: agreement depends on the tests](textbook_u47_putting_the_viewer_on_the_books)
+- [U48: Generating candidates from a stored policy](textbook_u48_generating_the_stream_from_the_state)
+- [U49: One descriptor passes six probes in a class of 64](textbook_u49_minimal_among_what)
+- [U50: Proving the shape of every completed tower stage](textbook_u50_from_stage_3_to_every_stage)
 
 </details>
 
 <details>
 <summary><b>Act VII · Primitive Diff (U51–U56)</b></summary>
 
-- [U51: Nine readings of one difference](textbook_u51_nine_readings_of_one_difference)
+- [U51: Separate the witness, the laws, and the allowed operations](textbook_u51_nine_readings_of_one_difference)
 - [U52: The two-point witness is initial, and t...](textbook_u52_the_two_point_witness_is_initial)
 - [U53: The fixed interface a collision meets](textbook_u53_the_fixed_interface_a_collision_meets)
 - [U54: From an asserted difference to a response](textbook_u54_from_an_asserted_difference_to_a_response)
