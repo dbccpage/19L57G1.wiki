@@ -100,17 +100,17 @@
 - [U39: Comparing refusal protocols under declared prices](textbook_u39_refusal_routes_and_their_prices)
 - [U40: A growing chain keeps equal three-bit profiles](textbook_u40_a_demand_that_never_stops)
 - [U41: Every fixed radius misses some deep pairs in a long enough chain](textbook_u41_looking_farther_does_not_help)
-- [U42: Counting without choosing, and how many...](textbook_u42_how_many_things_can_a_window_tell_apart)
-- [U43: No bounded local repair clears a growin...](textbook_u43_no_bounded_local_repair_clears_a_growing_demand)
+- [U42: Bounded colour windows limit the number of distinct views](textbook_u42_how_many_things_can_a_window_tell_apart)
+- [U43: Fixed colour bounds and local windows cannot clear every chain stage](textbook_u43_no_bounded_local_repair_clears_a_growing_demand)
 
 </details>
 
 <details>
 <summary><b>Act VI · Kernel & Horizon (U44–U50)</b></summary>
 
-- [U44: Reflect, obstruct, close, or propose: a...](textbook_u44_reflect_obstruct_close_or_propose)
-- [U45: A kernel with no outside: what must be...](textbook_u45_a_kernel_with_no_outside)
-- [U46: Rule 1 in a fixed kernel: repair, or ce...](textbook_u46_rule_1_in_a_fixed_kernel)
+- [U44: Retained, protected, and unseen: when a pair is active](textbook_u44_reflect_obstruct_close_or_propose)
+- [U45: Replaying represented events under a fixed kernel](textbook_u45_a_kernel_with_no_outside)
+- [U46: Repair or menu exhaustion, with two column-extension candidates](textbook_u46_rule_1_in_a_fixed_kernel)
 - [U47: Putting the viewer on the books: certif...](textbook_u47_putting_the_viewer_on_the_books)
 - [U48: Generating the stream from the state, a...](textbook_u48_generating_the_stream_from_the_state)
 - [U49: Minimal among what? A six-probe singlet...](textbook_u49_minimal_among_what)
