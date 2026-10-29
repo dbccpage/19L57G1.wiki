@@ -5,7 +5,7 @@
 ---
 
 > [!IMPORTANT]
-> ### 🎬 Hard Rule: Every Animation and Soundbite Is Strictly `<= 15 Seconds`
+> ### 🎬 Video previews are `<= 15 Seconds`; written lessons are self-paced
 > All 12 Manim animations below are rendered with **Manim 0.19.2** and verified with `ffprobe` at **`10.93s–14.07s` (`<= 15.0s`)**. Each animation auto-plays inline in the Wiki and pairs with a downloadable `.mp4`. `AuthorityEffect: None`.
 
 ---

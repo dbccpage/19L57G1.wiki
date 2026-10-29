@@ -31,7 +31,7 @@ This Wiki is an explanatory map and mirrored textbook of the published repositor
 
 | I want to... | Start here | Continue with |
 | --- | --- | --- |
-| **Learn from scratch in 15-second soundbites (no math/code background needed)** | **[🚀 Textbook: Start Here](textbook_start_here)** | **[Unit 00: The mark](textbook_u00_mark_and_constructor)**, **[Textbook Hub](textbook_overview)**, **[15s Video Gallery](textbook_video_15s)** |
+| **Learn through small worked examples at your own pace** | **[First steps](textbook_first_steps)** | **[Textbook: Start Here](textbook_start_here)**, **[Textbook Hub](textbook_overview)**, **[Video previews](textbook_video_15s)** |
 | **Study Actors, Institutions, Probing & Uncollapse** | **[🏛️ Part 2: Institutions](textbook_institutions)** | **[Inst 00: Signatures](textbook_i00_presentations_and_families)**, **[Coverage Matrix](textbook_coverage)**, **[Synced Research Trees](textbook_research_trees)** |
 | Understand the result without running anything | [Overview](genesis_overview) | [Concepts and glossary](concepts_and_glossary), [Reading the papers](papers_and_claim_ledgers) |
 | Run a small, concrete example | [Getting started](getting_started) | [Admission kernel](admission_kernel), [Worked examples](worked_examples) |
@@ -56,7 +56,7 @@ A proposal is not an admission. A computed minimum is not authorization. An obse
 
 ## Explore the repository
 
-- [Textbook Hub](textbook_overview) and [Derivation Coverage Matrix](textbook_coverage): all 75 frozen modules (`Units 00–74`) and post-freeze research trees (`Institutions 00–17`) with 15-second soundbites and `<= 15s` Manim animations.
+- [Textbook Hub](textbook_overview) and [Derivation Coverage Matrix](textbook_coverage): formal chapters, a source-placement map for 75 frozen modules, selected research lessons, and `<= 15s` video previews. Written study has no time target; source placement is not complete teaching coverage.
 - [Synced Research Trees](textbook_research_trees): all 123 research directories at this source snapshot.
 - [Repository map](repository_map): every top-level area and complete tracked-file indexes.
 - [Python module reference](python_module_reference): public top-level definitions across the computational modules.
@@ -66,7 +66,7 @@ A proposal is not an admission. A computed minimum is not authorization. An obse
 
 ## Snapshot and current status
 
-Textbook & Audit edition generated from source snapshot [`cd3d202c5742`](https://github.com/dbccpage/19L57G1/commit/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf) (2026-10-28); core repository reference pages reflect [`85a83ae7ce64`](https://github.com/dbccpage/19L57G1/commit/85a83ae7ce64dc2123ff218568a4ecd37e566d33) (2026-10-23). All tracked toolchain files pin Lean 4.33.0.
+Initial Wiki reference edition generated from source snapshot [`cd3d202c5742`](https://github.com/dbccpage/19L57G1/commit/cd3d202c5742e7c0aa3083c92bad86ff03d1d3cf) (2026-10-28); core repository reference pages reflect [`85a83ae7ce64`](https://github.com/dbccpage/19L57G1/commit/85a83ae7ce64dc2123ff218568a4ecd37e566d33) (2026-10-23). All tracked toolchain files pin Lean 4.33.0.
 
 The closeout records three independent axes: research program **CLOSED_WITH_OPEN_OBSTRUCTIONS**, Alpha reference **READY_WITHIN_DECLARED_SCOPE**, and original seed completion gate **UNSATISFIED**. These are attributed closeout dispositions, not a new whole-repository verification run. [Review scope and findings](review_scope_and_findings) explains the dated evidence, documentation discrepancies, and checks actually performed for this Wiki.
 

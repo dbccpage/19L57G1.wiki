@@ -5,10 +5,10 @@
 ---
 
 > [!IMPORTANT]
-> ### ⚡ The Genesis Textbook in 15 Seconds (`AuthorityEffect: None`)
-> - **Part 1 ([Units 00–74](textbook_u00_mark_and_constructor)):** Every definition, theorem, countermodel, and open boundary across all **75 frozen Lean 4 modules** in `lean4/Derivation/`.
+> ### Begin with a concrete example (`AuthorityEffect: None`)
+> - **Part 1 ([Units 00–74](textbook_u00_mark_and_constructor)):** Formal chapters and a source-placement map for **75 frozen Lean 4 modules** in `lean4/Derivation/`. A source reference does not certify complete teaching coverage.
 > - **Part 2 ([Institutions 00–17](textbook_institutions)):** Post-freeze research suites (`actor_institution`, `two_theorems`, `uncollapse`, `interpreter_verdict`) plus the synced [Research Trees Index](textbook_research_trees).
-> - **How to study:** Start at **[Start Here](textbook_start_here)** or **[Unit 00](textbook_u00_mark_and_constructor)**. Every unit page has a 15-second soundbite, an embedded `<= 15s` Manim animation, interactive prediction widgets, and the full line-by-line Python + Lean 4 lesson.
+> - **How to study:** Start with **[First steps](textbook_first_steps)** and **[Start Here](textbook_start_here)**. Work through examples and predictions at your own pace, then inspect the definitions, hypotheses, Python, and Lean. Short Act videos are previews, not a study-time target.
 
 ![Act I — The Mark and Inertia](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act00_pre_genesis_mark.gif)
 
@@ -81,7 +81,7 @@ For the source-placement index and recorded lesson dependency graph,
 see [`derivation_coverage.md`](textbook_coverage); for the 75-module
 audit records, see [`audit/README.md`](textbook_audit).
 For the remaining teaching work and the research-to-curriculum inventory,
-see [`audit/TEXTBOOK_GAP_PLAN.md`](https://github.com/dbccpage/19L57G1/blob/38df8d720e868207e4be83a64957965435daac81/textbook/audit/TEXTBOOK_GAP_PLAN.md).
+see [`audit/TEXTBOOK_GAP_PLAN.md`](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/TEXTBOOK_GAP_PLAN.md).
 
 ## Status marks
 
@@ -284,7 +284,7 @@ in one template or the other, and this table says which.
 | [09](textbook_u09_separable_not_collapsed) | Separable and collapsed exclude each other | `Basic.separable_not_collapsed` | derived | yes |
 | [10](textbook_u10_collapsed_of_no_insts) | With no instances, every pair is collapsed | `Inertia.collapsed_of_no_insts` | derived | yes |
 | [11](textbook_u11_single_token_bound) | One token gives at most one datum | `Bridge.single_token_carrier_bound` | derived | yes |
-| [12](textbook_u12_fresh_datum_no_power) | A fresh datum adds no power | `Inertia.admission_without_expressive_increase`, `Mention.collapsed_fresh_datum` | derived | yes |
+| [12](textbook_u12_fresh_datum_no_power) | A fresh datum preserves old comparisons | `Inertia.admission_without_expressive_increase`, `Mention.collapsed_fresh_datum` | derived | yes |
 | [13](textbook_u13_second_token_required) | Two data need a second, different token | `Bridge.second_token_required` | derived | yes |
 | [14](textbook_u14_factors_through_point) | Factoring through a point is equality | `PrimDiff.factors_through_point_iff` | derived | yes |
 | [15](textbook_u15_meta_diff_without_assertion) | An outside difference is not an asserted one | `PrimDiff.meta_diff_without_assertion` | derived | yes |

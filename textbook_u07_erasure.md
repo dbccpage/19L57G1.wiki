@@ -27,7 +27,7 @@ This video previews several lessons. Pause it as needed; the complete definition
 | Reading step | Unit guide |
 | :--- | :--- |
 | **1. Setup** | **Starting question:** Unit 06 left a gap. Python and stepT keep tokens and dedup; the Lean Regime that every theorem from Unit 08 on is about keeps only a count and counts every admitDatum. |
-| **2. Move** | **Mechanism:** Two clerks keep the same guest list. One writes names; the other only keeps a tally. |
+| **2. Move** | **Mechanism:** A named store receives ⟨A⟩, ⟨A⟩ again, then ⟨AB⟩. Its counts after the three events are 1, 1, and 2. A tally clerk who blindly counts all three admissions would get 3. |
 | **3. Result** | **Established:** Read the complete statement below for its definitions, hypotheses, and scope. |
 | **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
@@ -61,7 +61,7 @@ This video previews several lessons. Pause it as needed; the complete definition
 | Reading prompt | Short reminder |
 | :--- | :--- |
 | **1. The question** | Unit 06 left a gap. Python and stepT keep tokens and dedup; the Lean Regime that every theorem from Unit 08 on is about keeps only a count and counts every admitDatum. |
-| **2. The move** | Two clerks keep the same guest list. One writes names; the other only keeps a tally. |
+| **2. The move** | A named store receives ⟨A⟩, ⟨A⟩ again, then ⟨AB⟩. Its counts after the three events are 1, 1, and 2. A tally clerk who blindly counts all three admissions would get 3. |
 | **3. What holds** | Read the complete statement below for its definitions, hypotheses, and scope. |
 | **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
@@ -88,8 +88,8 @@ flowchart LR
 
 1. **What it supports:** Read the complete statement below for its definitions, hypotheses, and scope.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 08 ▶](textbook_u08_contexts_and_collapse) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `64b70399ee54`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 08 ▶](textbook_u08_contexts_and_collapse) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook).
 
 </details>
 
@@ -102,21 +102,43 @@ flowchart LR
 **Claim.** Replaying a token-aware history (tokens kept, re-admissions
 designate) and then forgetting the tokens gives the same ledger as
 replaying the *erased* history in the counting model, where each
-re-admission has first been turned into a bare supply. So the counting
-model, which every later theorem is stated in, is a sound abstraction of
-the token-aware model, which is what the Python runs.
+re-admission has first been turned into a bare supply. This is a sound abstraction between two Lean models for state claims
+expressed through that erasure. Python implements the token-aware policy;
+its connection to Lean is tested separately, not proved by this theorem.
+
+<details>
+<summary>Source and classification record (optional on a first reading)</summary>
+
 **Status:** derived. **Lean:** `Derivation.erase_step`,
 `Derivation.erase_replay` (`lean4/Derivation/Erasure.lean` lines 79-104,
 138-158). **Axioms:** `propext`, `Quot.sound`. **Depends on:** `stepE`,
 `replayE` (Unit 03), `supply_no_op` (Unit 03), `TRegime`, `stepT`
 (Unit 06).
 
+</details>
+
+## First pass
+
+A named store receives ⟨A⟩, ⟨A⟩ again, then ⟨AB⟩. Its counts after
+the three events are 1, 1, and 2. A tally clerk who blindly counts
+all three admissions would get 3.
+
+Translate the duplicate admission into a supply event, which changes
+nothing. The tally clerk now follows `admit, supply, admit` and gets
+the same count 2. Whether an event is a duplicate depends on the
+store at that point, so the translation must follow the history in order.
+
+The Lean theorem compares two Lean models using this translation,
+including refusals. It transports properties expressed through the
+erased state. A token's spelling is deliberately absent from that state.
+Checks against Python are separate executable evidence.
+
 ## Question
 
 Unit 06 left a gap. Python and `stepT` keep tokens and dedup; the Lean
 `Regime` that every theorem from Unit 08 on is about keeps only a count and
-counts every `admitDatum`. Why may a theorem about the counting model be
-read as a theorem about what Python computes?
+counts every `admitDatum`. Which claims does the Lean erasure theorem transport, and what still
+needs checking before relating them to Python?
 
 ## What we already possess
 
@@ -172,9 +194,9 @@ translation rule, the tally always equals the number of names. The theorem
 is that promise, kept for every possible sequence of calls, including ones
 that are refused halfway.
 
-The promise is what licenses reading every later theorem, stated about
-tallies, as a statement about Python's named lists. It is a bridge between
-two *Lean* models. The step from the Lean token-aware model to the actual
+The promise transports a counting-state property through the stated
+erasure. It does not transport arbitrary token-sensitive properties.
+It is a bridge between two *Lean* models. The step from the Lean token-aware model to the actual
 Python program is not a theorem; it is tested (`CL-TOKEN-ERASURE`, and the
 check below).
 

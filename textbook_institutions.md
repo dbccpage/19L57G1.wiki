@@ -5,7 +5,7 @@
 ---
 
 > [!IMPORTANT]
-> ### ⚡ Part 2 in 15 Seconds: Actors & Institutions (`Units 00–17`)
+> ### Part 2: Actors & Institutions (`Units 00–17`)
 > When several presentations (**actors**) combine into a family (**an institution**), they can jointly determine claims no single member knows (`exceeds_three_two_resolution`). Correspondence across actors is a priced admission, unknown claims force a witnessed **Demur**, and probing an unknown partition over `n` data costs `n(n-1)/2` pair queries.
 
 ![Part 2 — Actors and Institutions](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act10_institutions_synergy_policy.gif)

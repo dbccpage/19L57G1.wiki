@@ -27,7 +27,7 @@ This video previews several lessons. Pause it as needed; the complete definition
 | Reading step | Unit guide |
 | :--- | :--- |
 | **1. Setup** | **Starting question:** After Challenge 2 the ledger holds two (or three) data that the metatheory can tell apart by their tokens. Can the system tell any of them apart? |
-| **2. Move** | **Mechanism:** Imagine stencils with holes but no sentences yet written in the notebook. Holding a stencil over any datum gives a sentence that is not in the book: same answer for all. |
+| **2. Move** | **Mechanism:** With no forms, there are no questions to distinguish two data. Add the one-place form marked, but no instance: both answers are not derivable. |
 | **3. Result** | **Established:** In any regime with no admitted instances, every pair of data is collapsed, whatever forms and rules it has. |
 | **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
@@ -61,7 +61,7 @@ This video previews several lessons. Pause it as needed; the complete definition
 | Reading prompt | Short reminder |
 | :--- | :--- |
 | **1. The question** | After Challenge 2 the ledger holds two (or three) data that the metatheory can tell apart by their tokens. Can the system tell any of them apart? |
-| **2. The move** | Imagine stencils with holes but no sentences yet written in the notebook. Holding a stencil over any datum gives a sentence that is not in the book: same answer for all. |
+| **2. The move** | With no forms, there are no questions to distinguish two data. Add the one-place form marked, but no instance: both answers are not derivable. |
 | **3. What holds** | In any regime with no admitted instances, every pair of data is collapsed, whatever forms and rules it has. |
 | **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
@@ -88,8 +88,8 @@ flowchart LR
 
 1. **What it supports:** In any regime with no admitted instances, every pair of data is collapsed, whatever forms and rules it has.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 11 ▶](textbook_u11_single_token_bound) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `64b70399ee54`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 11 ▶](textbook_u11_single_token_bound) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook).
 
 </details>
 
@@ -101,12 +101,35 @@ flowchart LR
 
 **Claim.** In any regime with no admitted instances, every pair of data is
 collapsed, whatever forms and rules it has. In particular the two
-Challenge-2 regimes are totally collapsed: ⟨A⟩ and ⟨AB⟩, externally
-distinct, are internally the same. **Status:** derived. **Lean:**
+Challenge-2 regimes are totally collapsed: ⟨A⟩ and ⟨AB⟩, externally distinct, give the same answers to all admitted context
+tests. Their internal datum indices remain distinct.
+
+<details>
+<summary>Source and classification record (optional on a first reading)</summary>
+
+**Status:** derived. **Lean:**
 `Derivation.collapsed_of_no_insts`, instantiated as `R2L_collapsed` and
 `R2F_collapsed` (`lean4/Derivation/Inertia.lean` lines 37-55).
 **Axioms:** `propext`. **Depends on:** `derivable` (Unit 01), `collapsed`,
 `plug` (Unit 08), `R2L`, `R2F` (Units 01, 05).
+
+</details>
+
+## First pass
+
+With no forms, there are no questions to distinguish two data.
+Add the one-place form marked, but no instance: both answers are
+not derivable. Now add a uniform rule saying marked holds for every
+datum. Predict whether 0 and 1 become distinguishable.
+
+They do not. Both answers change to derivable, so they still agree.
+A blanket rule changes what can be derived without favoring one datum.
+With no instances, the same reasoning works for every form and every pair.
+
+An admitted instance is therefore necessary for a separation in this
+grammar, but not sufficient by itself. Adding `marked(0)` under that
+already uniform rule leaves both answers derivable. Collapse concerns
+answers, not equality of internal indices.
 
 ## Question
 
@@ -132,8 +155,9 @@ arguments, and so never on which datum was plugged.
 
 The theorem is a little stronger than "no contexts, no separation". It
 says: even if forms and rules are admitted, as long as no *instance* is,
-every pair stays collapsed. Only an instance, an admitted sentence about
-particular data, can break a tie.
+every pair stays collapsed. A separation therefore requires some admitted instance in this
+grammar. Merely having an instance does not guarantee separation: a
+uniform rule on its form may already grant the same answer for everyone.
 
 ## Plain-language interpretation
 
@@ -329,8 +353,11 @@ corrected on 2026-08-18 against the artifact (`CL-2-COLLAPSED`).
 | `rw`, `cases` on `List.Mem` | the proof | metatheory proof steps about Lean's lists |
 | `propext` | inherited | inside the declared boundary |
 
-**What the system holds.** After Challenge 2: the data count and nothing
-else. No form, so no context; no instance, so no sentence. The system
+**What the system holds.** Immediately after Challenge 2, the
+admitted observation fields contain only the data count: no form, no
+instance, and no rule. The Lean states named `R2L` and `R2F` also record
+the later Challenge-3 demand in `reqs`; the Python base histories do not.
+Recording that demand creates no context or distinguishing instance. The system
 holds nothing that could tell two data apart, and the theorem says that
 adding forms and rules alone would not change that.
 
