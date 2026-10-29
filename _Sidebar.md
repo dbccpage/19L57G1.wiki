@@ -122,11 +122,11 @@
 <summary><b>Act VII · Primitive Diff (U51–U56)</b></summary>
 
 - [U51: Separate the witness, the laws, and the allowed operations](textbook_u51_nine_readings_of_one_difference)
-- [U52: The two-point witness is initial, and t...](textbook_u52_the_two_point_witness_is_initial)
-- [U53: The fixed interface a collision meets](textbook_u53_the_fixed_interface_a_collision_meets)
+- [U52: A unique map out of the two-point arrow](textbook_u52_the_two_point_witness_is_initial)
+- [U53: A fixed interface and the scope of its comparison](textbook_u53_the_fixed_interface_a_collision_meets)
 - [U54: From an asserted difference to a response](textbook_u54_from_an_asserted_difference_to_a_response)
-- [U55: The first graph is supplied, its observ...](textbook_u55_the_first_graph_is_supplied_its_observer_is_created)
-- [U56: Sameness earned from difference, and wh...](textbook_u56_sameness_earned_from_difference)
+- [U55: The first graph is supplied, its observer is created](textbook_u55_the_first_graph_is_supplied_its_observer_is_created)
+- [U56: When not-apart forms an equivalence](textbook_u56_sameness_earned_from_difference)
 
 </details>
 
