@@ -17,6 +17,7 @@
 - [Change lab: retention, protection, and execution](textbook_change_lab)
 - [Path lab: walks, faces, and signed boundaries](textbook_path_lab)
 - [Map lab: classes, representatives, and recovery](textbook_map_lab)
+- [Growth lab: commitments, demands, and service](textbook_growth_lab)
 
 - [🚀 Start Here (15s Entrance)](textbook_start_here)
 - [📚 Textbook Hub (Units 00–74)](textbook_overview)

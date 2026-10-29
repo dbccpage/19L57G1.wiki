@@ -19,3 +19,5 @@ Path-lab edition and Unit 54 opening correction: [4b22e6ca5b6d](https://github.c
 Path-lab figure layout: [ce08b62311c3](https://github.com/dbccpage/19L57G1/commit/ce08b62311c3550e4a05cb0d108d11c5fb5f9e2a); readable intrinsic dimensions. The recorded mathematics and lesson text are unchanged.
 
 Map-lab edition: [66eb5848e4d1](https://github.com/dbccpage/19L57G1/commit/66eb5848e4d1a703f27690548cf9acccf8c938a8). Earlier pages, author edits, and corrected videos retain their own editions.
+
+Growth-lab research edition: [f7c860f4cd50](https://github.com/dbccpage/19L57G1/commit/f7c860f4cd50e566bb9fe05732136ddef8ab727b). Earlier routes, author edits, and corrected videos retain their own editions.

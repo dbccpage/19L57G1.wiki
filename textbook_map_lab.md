@@ -44,7 +44,11 @@ AuthorityEffect: None. These are supplied finite records, functions,
 questions, and checking conventions. No new physical measurement or
 novice learning result is claimed.
 
+Continue with the [Growth lab](textbook_growth_lab) to ask which
+pairs a standing commitment requires apart, and how new arrivals can
+create demands under unchanged views.
+
 
 ---
 
-Source snapshot: [`66eb5848e4d1`](https://github.com/dbccpage/19L57G1/blob/66eb5848e4d1a703f27690548cf9acccf8c938a8/textbook/map_lab/README.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`f7c860f4cd50`](https://github.com/dbccpage/19L57G1/blob/f7c860f4cd50e566bb9fe05732136ddef8ab727b/textbook/map_lab/README.md). Teaching apparatus; `AuthorityEffect: None`.
