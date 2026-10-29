@@ -19,22 +19,29 @@ the paper and the ledger, and reproducible from the files named.
 
 **Later reading review (2026-10-28).** The historical inventory below is
 a line-regex report, not a comment-aware declaration census. A subsequent
-[source/compiled reconciliation](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/DECLARATION_REVIEW_2026-10-28.md) finds
+[source/compiled reconciliation](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/DECLARATION_REVIEW_2026-10-28.md) finds
 20 comment matches and ten missed unnamed instances. It matches 2,564
 source heads individually to compiled names and locations. The historical
 JSON and module records are preserved. Their counts and source references do not
 certify exhaustive declaration coverage or beginner comprehension. See
-[the selected-chapter reading review](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/READING_REVIEW_2026-10-28.md) for the
+[the selected-chapter reading review](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/READING_REVIEW_2026-10-28.md) for the
 current findings, eight book-Lean reports, and the distinction between a
 recorded prerequisite graph and complete conceptual preparation.
 
 **Early-chapter follow-up (2026-10-29).** The
-[Units 04–16 reading review](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/EARLY_READING_REVIEW_2026-10-29.md) adds
+[Units 04–16 reading review](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/EARLY_READING_REVIEW_2026-10-29.md) adds
 thirteen concrete first passes and corrects selected scope errors about
 indices, erasure, negation, starting states, mention, and fresh data.
 Nine additional book proofs support the changes within the existing
 axiom boundary. This is selected semantic review, not certification of
 every paragraph or declaration in those chapters.
+
+**Requests and cost follow-up (2026-10-29).** The
+[Units 17–22 reading review](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/COST_READING_REVIEW_2026-10-29.md) adds six
+small introductions and corrects selected claims about guards, lower
+bounds, uniform rules, argument order, and uniqueness under a cost.
+Eight additional book reports support the scope checks. The broader
+semantic teaching review remains open.
 
 ## Scope and method
 
@@ -42,7 +49,7 @@ every paragraph or declaration in those chapters.
   root `lean4/Derivation.lean`. The root directly imports 62 modules; its import closure contains 63. The remaining 12 are
   parked (imported by `lean4/ParkedAudit.lean`, the second default target,
   so they build and report axioms under plain `lake build`). All 75 have a
-  record in [`modules/`](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules); none is omitted.
+  record in [`modules/`](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules); none is omitted.
 - **Snapshot.** Records were written against commit
   `33100245bb687b8242262279758bcc101ff2b5af` and carry the file's line count
   and the first 16 hex digits of its SHA-256. At the branch head
@@ -50,8 +57,8 @@ every paragraph or declaration in those chapters.
   `7631e25`), `git diff --stat 33100245 HEAD -- lean4/Derivation
   lean4/Derivation.lean artifacts/lean_axioms.txt` is empty: the audited
   bytes are the current bytes.
-- **Inventory.** [`inventory.py`](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/inventory.py) (a read-only script) produced
-  [`inventory.json`](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/inventory.json): per module the imports, namespaces,
+- **Inventory.** [`inventory.py`](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/inventory.py) (a read-only script) produced
+  [`inventory.json`](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/inventory.json): per module the imports, namespaces,
   declaration counts and theorem names; 1 685 theorems over 30 978 lines.
 - **Record shape.** Each record has a header table (path, commit, hash,
   lines, root import, imports, declarations, axiom reports, forbidden-token
@@ -71,7 +78,7 @@ every paragraph or declaration in those chapters.
   "dependencies" split between the header and section 5.
 - **Probes.** Where a reading could not be settled from the text, a small
   Lean file was compiled against the built library. The eighteen probes are
-  in [`probes/`](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/probes), grouped by batch (A–F2). They are book Lean: not
+  in [`probes/`](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/probes), grouped by batch (A–F2). They are book Lean: not
   part of Genesis's build, inventory or gates, and they add no theorem to
   the frozen derivation.
 
@@ -105,81 +112,81 @@ PROOF DEFECT; how many INTERPRETATION DEFECT classifications it carries.
 
 | module | root | lines | thms | axioms (none / propext / Quot.sound / both) | proof defect | interp. defects |
 |---|---|---|---|---|---|---|
-| [Apartness](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/Apartness.md) | yes | 338 | 28 | 22 none / 3 propext / 3 Quot.sound / 0 both | - | - |
-| [Attachment](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/Attachment.md) | yes | 1173 | 54 | 4 none / 7 propext / 0 Quot.sound / 43 both | - | 1 |
-| [Basic](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/Basic.md) | yes | 218 | 7 | 0 none / 1 propext / 0 Quot.sound / 0 both / 6 not in artifact | - | 1 |
-| [BoundaryCancellation](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/BoundaryCancellation.md) | yes | 662 | 37 | 3 none / 4 propext / 0 Quot.sound / 30 both | - | - |
-| [Breaking](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/Breaking.md) | yes | 446 | 15 | 7 none / 0 propext / 0 Quot.sound / 0 both / 8 not in artifact | - | 1 |
-| [Bridge](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/Bridge.md) | yes | 317 | 12 | 4 none / 0 propext / 0 Quot.sound / 7 both / 1 not in artifact | - | 2 |
-| [CapacityBound](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/CapacityBound.md) | yes | 255 | 10 | 1 none / 1 propext / 0 Quot.sound / 6 both / 2 not in artifact | - | 2 |
-| [ClosureSymmetry](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/ClosureSymmetry.md) | yes | 167 | 7 | 0 none / 5 propext / 1 Quot.sound / 1 both | - | 1 |
-| [Completion](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/Completion.md) | yes | 530 | 22 | 2 none / 1 propext / 0 Quot.sound / 19 both | - | 1 |
-| [Composing](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/Composing.md) | no (parked) | 229 | 7 | 7 none / 0 propext / 0 Quot.sound / 0 both | - | 1 |
-| [Compression](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/Compression.md) | yes | 788 | 38 | 12 none / 2 propext / 4 Quot.sound / 4 both / 16 not in artifact | - | 2 |
-| [Constitution](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/Constitution.md) | yes | 394 | 16 | 2 none / 1 propext / 0 Quot.sound / 13 both | - | 2 |
-| [ContactBridge](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/ContactBridge.md) | yes | 711 | 35 | 29 none / 1 propext / 1 Quot.sound / 4 both | - | 3 |
-| [ContactKernel](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/ContactKernel.md) | yes | 1026 | 53 | 41 none / 4 propext / 5 Quot.sound / 3 both | - | 3 |
-| [ControllerCategory](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/ControllerCategory.md) | yes | 775 | 63 | 16 none / 1 propext / 0 Quot.sound / 46 both | - | 3 |
-| [CountTransport](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/CountTransport.md) | yes | 307 | 13 | 0 none / 0 propext / 0 Quot.sound / 8 both / 5 not in artifact | - | 1 |
-| [Counting](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/Counting.md) | yes | 87 | 4 | 0 none / 0 propext / 0 Quot.sound / 4 both | - | - |
-| [DiffAnchor](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/DiffAnchor.md) | no (parked) | 74 | 3 | 0 none / 0 propext / 0 Quot.sound / 3 both | - | 2 |
-| [DiffAnchorCompat](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/DiffAnchorCompat.md) | no (parked) | 18 | 0 | 0 none / 0 propext / 0 Quot.sound / 0 both | - | - |
-| [DiffInterface](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/DiffInterface.md) | yes | 762 | 35 | 17 none / 1 propext / 1 Quot.sound / 16 both | - | 3 |
-| [EndogenousFidelityGenerator](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/EndogenousFidelityGenerator.md) | yes | 110 | 6 | 3 none / 0 propext / 1 Quot.sound / 2 both | - | 1 |
-| [Erasure](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/Erasure.md) | yes | 162 | 4 | 0 none / 0 propext / 0 Quot.sound / 2 both / 2 not in artifact | - | - |
-| [Ext](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/Ext.md) | yes | 180 | 12 | 1 none / 6 propext / 0 Quot.sound / 0 both / 5 not in artifact | - | - |
-| [FidelityClosure](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/FidelityClosure.md) | yes | 235 | 11 | 6 none / 0 propext / 3 Quot.sound / 2 both | - | - |
-| [FormRenaming](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/FormRenaming.md) | no (parked) | 148 | 9 | 1 none / 4 propext / 0 Quot.sound / 3 both / 1 not in artifact | - | 1 |
-| [FormTransport](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/FormTransport.md) | no (parked) | 197 | 11 | 1 none / 6 propext / 0 Quot.sound / 4 both | - | 2 |
-| [FormTransportCompat](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/FormTransportCompat.md) | no (parked) | 24 | 0 | 0 none / 0 propext / 0 Quot.sound / 0 both | - | - |
-| [G1Class](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/G1Class.md) | yes | 46 | 3 | 0 none / 0 propext / 0 Quot.sound / 3 both | - | 1 |
-| [Generator](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/Generator.md) | yes | 297 | 16 | 0 none / 1 propext / 0 Quot.sound / 15 both | - | 1 |
-| [GraphGenesis](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/GraphGenesis.md) | yes | 721 | 28 | 2 none / 0 propext / 0 Quot.sound / 26 both | - | 1 |
-| [HigherStructure](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/HigherStructure.md) | yes | 817 | 40 | 1 none / 1 propext / 0 Quot.sound / 35 both / 3 not in artifact | - | 3 |
-| [Horizon](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/Horizon.md) | yes | 425 | 27 | 0 none / 0 propext / 0 Quot.sound / 10 both / 17 not in artifact | - | 1 |
-| [Inertia](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/Inertia.md) | yes | 95 | 10 | 2 none / 7 propext / 0 Quot.sound / 1 both | - | 2 |
-| [Initiality](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/Initiality.md) | yes | 172 | 11 | 1 none / 0 propext / 0 Quot.sound / 10 both | - | 2 |
-| [InterpreterBoundary](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/InterpreterBoundary.md) | yes | 395 | 15 | 4 none / 2 propext / 0 Quot.sound / 7 both / 2 not in artifact | - | 3 |
-| [IsoBridge](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/IsoBridge.md) | no (parked) | 76 | 0 | 0 none / 0 propext / 0 Quot.sound / 0 both | - | - |
-| [IsoBridgeCompat](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/IsoBridgeCompat.md) | no (parked) | 18 | 0 | 0 none / 0 propext / 0 Quot.sound / 0 both | - | - |
-| [IsoCanon](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/IsoCanon.md) | no (parked) | 233 | 10 | 0 none / 10 propext / 0 Quot.sound / 0 both | - | 1 |
-| [IsoCanonCompat](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/IsoCanonCompat.md) | no (parked) | 18 | 0 | 0 none / 0 propext / 0 Quot.sound / 0 both | - | - |
-| [IsoCollapse](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/IsoCollapse.md) | no (parked) | 178 | 8 | 0 none / 1 propext / 0 Quot.sound / 1 both / 6 not in artifact | - | 1 |
-| [IsoCollapseCompat](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/IsoCollapseCompat.md) | no (parked) | 18 | 0 | 0 none / 0 propext / 0 Quot.sound / 0 both | - | - |
-| [LadderGeneral](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/LadderGeneral.md) | yes | 330 | 13 | 2 none / 0 propext / 0 Quot.sound / 11 both | PROOF | - |
-| [LocalStrategy](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/LocalStrategy.md) | no (parked) | 263 | 23 | 1 none / 5 propext / 0 Quot.sound / 17 both | - | 3 |
-| [Mention](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/Mention.md) | yes | 200 | 7 | 1 none / 3 propext / 0 Quot.sound / 3 both | - | 2 |
-| [Minimality](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/Minimality.md) | yes | 488 | 26 | 1 none / 4 propext / 0 Quot.sound / 17 both / 4 not in artifact | - | 2 |
-| [MinimalityF](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/MinimalityF.md) | yes | 198 | 2 | 0 none / 0 propext / 0 Quot.sound / 2 both | - | - |
-| [NoOutside](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/NoOutside.md) | yes | 271 | 13 | 2 none / 0 propext / 0 Quot.sound / 10 both / 1 not in artifact | - | 2 |
-| [NoOutsideFidelity](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/NoOutsideFidelity.md) | yes | 106 | 6 | 0 none / 5 propext / 0 Quot.sound / 1 both | - | 1 |
-| [ObsDescent](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/ObsDescent.md) | yes | 540 | 37 | 10 none / 2 propext / 13 Quot.sound / 12 both | - | - |
-| [ObserverInventory](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/ObserverInventory.md) | yes | 232 | 17 | 11 none / 1 propext / 0 Quot.sound / 5 both | - | 1 |
-| [Pigeonhole](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/Pigeonhole.md) | yes | 233 | 11 | 1 none / 2 propext / 0 Quot.sound / 5 both / 4 not in artifact | - | - |
-| [PresentationDescent](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/PresentationDescent.md) | yes | 226 | 7 | 6 none / 1 propext / 0 Quot.sound / 0 both | - | 1 |
-| [PresentationNaturality](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/PresentationNaturality.md) | yes | 666 | 30 | 28 none / 0 propext / 1 Quot.sound / 0 both / 1 not in artifact | - | 2 |
-| [PresentationRelativity](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/PresentationRelativity.md) | yes | 638 | 34 | 2 none / 3 propext / 10 Quot.sound / 15 both / 4 not in artifact | - | - |
-| [PrimDiff](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/PrimDiff.md) | yes | 546 | 44 | 35 none / 4 propext / 0 Quot.sound / 5 both | - | 5 |
-| [PrimitiveCats](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/PrimitiveCats.md) | yes | 722 | 49 | 33 none / 3 propext / 7 Quot.sound / 6 both | - | 1 |
-| [PrimitiveContact](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/PrimitiveContact.md) | yes | 143 | 4 | 2 none / 0 propext / 1 Quot.sound / 0 both / 1 not in artifact | - | - |
-| [PrimitiveCore](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/PrimitiveCore.md) | yes | 919 | 129 | 76 none / 4 propext / 0 Quot.sound / 1 both / 48 not in artifact | - | 2 |
-| [PrimitivePassage](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/PrimitivePassage.md) | yes | 1299 | 58 | 2 none / 0 propext / 0 Quot.sound / 54 both / 3 not in artifact | - | 3 |
-| [Progress](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/Progress.md) | yes | 238 | 6 | 0 none / 1 propext / 0 Quot.sound / 1 both / 4 not in artifact | - | 1 |
-| [Quot](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/Quot.md) | yes | 38 | 3 | 0 none / 0 propext / 2 Quot.sound / 1 both | - | 1 |
-| [QuotientRetention](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/QuotientRetention.md) | yes | 144 | 9 | 2 none / 0 propext / 3 Quot.sound / 4 both | - | 1 |
-| [Refusal](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/Refusal.md) | yes | 290 | 18 | 0 none / 1 propext / 0 Quot.sound / 15 both / 2 not in artifact | - | 2 |
-| [RefusalFrontier](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/RefusalFrontier.md) | yes | 372 | 20 | 6 none / 5 propext / 0 Quot.sound / 9 both | - | 3 |
-| [RenamingStructure](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/RenamingStructure.md) | yes | 483 | 28 | 4 none / 1 propext / 0 Quot.sound / 23 both | - | - |
-| [Represented](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/Represented.md) | yes | 1364 | 65 | 2 none / 2 propext / 0 Quot.sound / 44 both / 17 not in artifact | - | 2 |
-| [ResidualClosure](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/ResidualClosure.md) | yes | 123 | 7 | 0 none / 0 propext / 4 Quot.sound / 3 both | - | - |
-| [Rounds](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/Rounds.md) | yes | 483 | 25 | 1 none / 11 propext / 0 Quot.sound / 9 both / 4 not in artifact | - | - |
-| [RuleBridge](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/RuleBridge.md) | yes | 269 | 8 | 0 none / 8 propext / 0 Quot.sound / 0 both | - | 1 |
-| [SeparationCapacity](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/SeparationCapacity.md) | yes | 239 | 14 | 0 none / 1 propext / 0 Quot.sound / 13 both | - | - |
-| [StableContent](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/StableContent.md) | yes | 583 | 18 | 0 none / 0 propext / 0 Quot.sound / 18 both | - | 1 |
-| [TraceAlgebra](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/TraceAlgebra.md) | yes | 1002 | 72 | 13 none / 10 propext / 0 Quot.sound / 48 both / 1 not in artifact | - | 3 |
-| [TransitionAlphabet](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/TransitionAlphabet.md) | yes | 1894 | 118 | 10 none / 9 propext / 0 Quot.sound / 97 both / 2 not in artifact | - | 3 |
-| [TransitionTransport](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/TransitionTransport.md) | yes | 1071 | 53 | 6 none / 26 propext / 0 Quot.sound / 21 both | - | 1 |
-| [WeightProfile](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/WeightProfile.md) | yes | 523 | 31 | 4 none / 2 propext / 0 Quot.sound / 25 both | - | 1 |
+| [Apartness](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/Apartness.md) | yes | 338 | 28 | 22 none / 3 propext / 3 Quot.sound / 0 both | - | - |
+| [Attachment](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/Attachment.md) | yes | 1173 | 54 | 4 none / 7 propext / 0 Quot.sound / 43 both | - | 1 |
+| [Basic](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/Basic.md) | yes | 218 | 7 | 0 none / 1 propext / 0 Quot.sound / 0 both / 6 not in artifact | - | 1 |
+| [BoundaryCancellation](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/BoundaryCancellation.md) | yes | 662 | 37 | 3 none / 4 propext / 0 Quot.sound / 30 both | - | - |
+| [Breaking](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/Breaking.md) | yes | 446 | 15 | 7 none / 0 propext / 0 Quot.sound / 0 both / 8 not in artifact | - | 1 |
+| [Bridge](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/Bridge.md) | yes | 317 | 12 | 4 none / 0 propext / 0 Quot.sound / 7 both / 1 not in artifact | - | 2 |
+| [CapacityBound](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/CapacityBound.md) | yes | 255 | 10 | 1 none / 1 propext / 0 Quot.sound / 6 both / 2 not in artifact | - | 2 |
+| [ClosureSymmetry](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/ClosureSymmetry.md) | yes | 167 | 7 | 0 none / 5 propext / 1 Quot.sound / 1 both | - | 1 |
+| [Completion](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/Completion.md) | yes | 530 | 22 | 2 none / 1 propext / 0 Quot.sound / 19 both | - | 1 |
+| [Composing](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/Composing.md) | no (parked) | 229 | 7 | 7 none / 0 propext / 0 Quot.sound / 0 both | - | 1 |
+| [Compression](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/Compression.md) | yes | 788 | 38 | 12 none / 2 propext / 4 Quot.sound / 4 both / 16 not in artifact | - | 2 |
+| [Constitution](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/Constitution.md) | yes | 394 | 16 | 2 none / 1 propext / 0 Quot.sound / 13 both | - | 2 |
+| [ContactBridge](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/ContactBridge.md) | yes | 711 | 35 | 29 none / 1 propext / 1 Quot.sound / 4 both | - | 3 |
+| [ContactKernel](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/ContactKernel.md) | yes | 1026 | 53 | 41 none / 4 propext / 5 Quot.sound / 3 both | - | 3 |
+| [ControllerCategory](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/ControllerCategory.md) | yes | 775 | 63 | 16 none / 1 propext / 0 Quot.sound / 46 both | - | 3 |
+| [CountTransport](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/CountTransport.md) | yes | 307 | 13 | 0 none / 0 propext / 0 Quot.sound / 8 both / 5 not in artifact | - | 1 |
+| [Counting](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/Counting.md) | yes | 87 | 4 | 0 none / 0 propext / 0 Quot.sound / 4 both | - | - |
+| [DiffAnchor](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/DiffAnchor.md) | no (parked) | 74 | 3 | 0 none / 0 propext / 0 Quot.sound / 3 both | - | 2 |
+| [DiffAnchorCompat](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/DiffAnchorCompat.md) | no (parked) | 18 | 0 | 0 none / 0 propext / 0 Quot.sound / 0 both | - | - |
+| [DiffInterface](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/DiffInterface.md) | yes | 762 | 35 | 17 none / 1 propext / 1 Quot.sound / 16 both | - | 3 |
+| [EndogenousFidelityGenerator](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/EndogenousFidelityGenerator.md) | yes | 110 | 6 | 3 none / 0 propext / 1 Quot.sound / 2 both | - | 1 |
+| [Erasure](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/Erasure.md) | yes | 162 | 4 | 0 none / 0 propext / 0 Quot.sound / 2 both / 2 not in artifact | - | - |
+| [Ext](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/Ext.md) | yes | 180 | 12 | 1 none / 6 propext / 0 Quot.sound / 0 both / 5 not in artifact | - | - |
+| [FidelityClosure](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/FidelityClosure.md) | yes | 235 | 11 | 6 none / 0 propext / 3 Quot.sound / 2 both | - | - |
+| [FormRenaming](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/FormRenaming.md) | no (parked) | 148 | 9 | 1 none / 4 propext / 0 Quot.sound / 3 both / 1 not in artifact | - | 1 |
+| [FormTransport](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/FormTransport.md) | no (parked) | 197 | 11 | 1 none / 6 propext / 0 Quot.sound / 4 both | - | 2 |
+| [FormTransportCompat](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/FormTransportCompat.md) | no (parked) | 24 | 0 | 0 none / 0 propext / 0 Quot.sound / 0 both | - | - |
+| [G1Class](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/G1Class.md) | yes | 46 | 3 | 0 none / 0 propext / 0 Quot.sound / 3 both | - | 1 |
+| [Generator](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/Generator.md) | yes | 297 | 16 | 0 none / 1 propext / 0 Quot.sound / 15 both | - | 1 |
+| [GraphGenesis](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/GraphGenesis.md) | yes | 721 | 28 | 2 none / 0 propext / 0 Quot.sound / 26 both | - | 1 |
+| [HigherStructure](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/HigherStructure.md) | yes | 817 | 40 | 1 none / 1 propext / 0 Quot.sound / 35 both / 3 not in artifact | - | 3 |
+| [Horizon](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/Horizon.md) | yes | 425 | 27 | 0 none / 0 propext / 0 Quot.sound / 10 both / 17 not in artifact | - | 1 |
+| [Inertia](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/Inertia.md) | yes | 95 | 10 | 2 none / 7 propext / 0 Quot.sound / 1 both | - | 2 |
+| [Initiality](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/Initiality.md) | yes | 172 | 11 | 1 none / 0 propext / 0 Quot.sound / 10 both | - | 2 |
+| [InterpreterBoundary](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/InterpreterBoundary.md) | yes | 395 | 15 | 4 none / 2 propext / 0 Quot.sound / 7 both / 2 not in artifact | - | 3 |
+| [IsoBridge](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/IsoBridge.md) | no (parked) | 76 | 0 | 0 none / 0 propext / 0 Quot.sound / 0 both | - | - |
+| [IsoBridgeCompat](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/IsoBridgeCompat.md) | no (parked) | 18 | 0 | 0 none / 0 propext / 0 Quot.sound / 0 both | - | - |
+| [IsoCanon](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/IsoCanon.md) | no (parked) | 233 | 10 | 0 none / 10 propext / 0 Quot.sound / 0 both | - | 1 |
+| [IsoCanonCompat](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/IsoCanonCompat.md) | no (parked) | 18 | 0 | 0 none / 0 propext / 0 Quot.sound / 0 both | - | - |
+| [IsoCollapse](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/IsoCollapse.md) | no (parked) | 178 | 8 | 0 none / 1 propext / 0 Quot.sound / 1 both / 6 not in artifact | - | 1 |
+| [IsoCollapseCompat](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/IsoCollapseCompat.md) | no (parked) | 18 | 0 | 0 none / 0 propext / 0 Quot.sound / 0 both | - | - |
+| [LadderGeneral](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/LadderGeneral.md) | yes | 330 | 13 | 2 none / 0 propext / 0 Quot.sound / 11 both | PROOF | - |
+| [LocalStrategy](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/LocalStrategy.md) | no (parked) | 263 | 23 | 1 none / 5 propext / 0 Quot.sound / 17 both | - | 3 |
+| [Mention](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/Mention.md) | yes | 200 | 7 | 1 none / 3 propext / 0 Quot.sound / 3 both | - | 2 |
+| [Minimality](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/Minimality.md) | yes | 488 | 26 | 1 none / 4 propext / 0 Quot.sound / 17 both / 4 not in artifact | - | 2 |
+| [MinimalityF](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/MinimalityF.md) | yes | 198 | 2 | 0 none / 0 propext / 0 Quot.sound / 2 both | - | - |
+| [NoOutside](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/NoOutside.md) | yes | 271 | 13 | 2 none / 0 propext / 0 Quot.sound / 10 both / 1 not in artifact | - | 2 |
+| [NoOutsideFidelity](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/NoOutsideFidelity.md) | yes | 106 | 6 | 0 none / 5 propext / 0 Quot.sound / 1 both | - | 1 |
+| [ObsDescent](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/ObsDescent.md) | yes | 540 | 37 | 10 none / 2 propext / 13 Quot.sound / 12 both | - | - |
+| [ObserverInventory](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/ObserverInventory.md) | yes | 232 | 17 | 11 none / 1 propext / 0 Quot.sound / 5 both | - | 1 |
+| [Pigeonhole](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/Pigeonhole.md) | yes | 233 | 11 | 1 none / 2 propext / 0 Quot.sound / 5 both / 4 not in artifact | - | - |
+| [PresentationDescent](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/PresentationDescent.md) | yes | 226 | 7 | 6 none / 1 propext / 0 Quot.sound / 0 both | - | 1 |
+| [PresentationNaturality](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/PresentationNaturality.md) | yes | 666 | 30 | 28 none / 0 propext / 1 Quot.sound / 0 both / 1 not in artifact | - | 2 |
+| [PresentationRelativity](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/PresentationRelativity.md) | yes | 638 | 34 | 2 none / 3 propext / 10 Quot.sound / 15 both / 4 not in artifact | - | - |
+| [PrimDiff](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/PrimDiff.md) | yes | 546 | 44 | 35 none / 4 propext / 0 Quot.sound / 5 both | - | 5 |
+| [PrimitiveCats](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/PrimitiveCats.md) | yes | 722 | 49 | 33 none / 3 propext / 7 Quot.sound / 6 both | - | 1 |
+| [PrimitiveContact](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/PrimitiveContact.md) | yes | 143 | 4 | 2 none / 0 propext / 1 Quot.sound / 0 both / 1 not in artifact | - | - |
+| [PrimitiveCore](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/PrimitiveCore.md) | yes | 919 | 129 | 76 none / 4 propext / 0 Quot.sound / 1 both / 48 not in artifact | - | 2 |
+| [PrimitivePassage](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/PrimitivePassage.md) | yes | 1299 | 58 | 2 none / 0 propext / 0 Quot.sound / 54 both / 3 not in artifact | - | 3 |
+| [Progress](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/Progress.md) | yes | 238 | 6 | 0 none / 1 propext / 0 Quot.sound / 1 both / 4 not in artifact | - | 1 |
+| [Quot](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/Quot.md) | yes | 38 | 3 | 0 none / 0 propext / 2 Quot.sound / 1 both | - | 1 |
+| [QuotientRetention](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/QuotientRetention.md) | yes | 144 | 9 | 2 none / 0 propext / 3 Quot.sound / 4 both | - | 1 |
+| [Refusal](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/Refusal.md) | yes | 290 | 18 | 0 none / 1 propext / 0 Quot.sound / 15 both / 2 not in artifact | - | 2 |
+| [RefusalFrontier](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/RefusalFrontier.md) | yes | 372 | 20 | 6 none / 5 propext / 0 Quot.sound / 9 both | - | 3 |
+| [RenamingStructure](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/RenamingStructure.md) | yes | 483 | 28 | 4 none / 1 propext / 0 Quot.sound / 23 both | - | - |
+| [Represented](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/Represented.md) | yes | 1364 | 65 | 2 none / 2 propext / 0 Quot.sound / 44 both / 17 not in artifact | - | 2 |
+| [ResidualClosure](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/ResidualClosure.md) | yes | 123 | 7 | 0 none / 0 propext / 4 Quot.sound / 3 both | - | - |
+| [Rounds](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/Rounds.md) | yes | 483 | 25 | 1 none / 11 propext / 0 Quot.sound / 9 both / 4 not in artifact | - | - |
+| [RuleBridge](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/RuleBridge.md) | yes | 269 | 8 | 0 none / 8 propext / 0 Quot.sound / 0 both | - | 1 |
+| [SeparationCapacity](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/SeparationCapacity.md) | yes | 239 | 14 | 0 none / 1 propext / 0 Quot.sound / 13 both | - | - |
+| [StableContent](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/StableContent.md) | yes | 583 | 18 | 0 none / 0 propext / 0 Quot.sound / 18 both | - | 1 |
+| [TraceAlgebra](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/TraceAlgebra.md) | yes | 1002 | 72 | 13 none / 10 propext / 0 Quot.sound / 48 both / 1 not in artifact | - | 3 |
+| [TransitionAlphabet](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/TransitionAlphabet.md) | yes | 1894 | 118 | 10 none / 9 propext / 0 Quot.sound / 97 both / 2 not in artifact | - | 3 |
+| [TransitionTransport](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/TransitionTransport.md) | yes | 1071 | 53 | 6 none / 26 propext / 0 Quot.sound / 21 both | - | 1 |
+| [WeightProfile](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/WeightProfile.md) | yes | 523 | 31 | 4 none / 2 propext / 0 Quot.sound / 25 both | - | 1 |
 
 Totals over the matched theorems: 450 with no axioms, 184 `propext`
 only, 60 `Quot.sound` only, 823 both. No theorem anywhere
@@ -205,7 +212,7 @@ by neither root nor `ParkedAudit` is incorrect at this commit: it is
 
 | module | theorem | finding | smallest counterexample | consequence |
 |---|---|---|---|---|
-| [LadderGeneral](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook/audit/modules/LadderGeneral.md) §11.1 | `d2_zero_dims_2_3_4` | Conjuncts 1 and 2 are vacuously true: `coeffN e (pushN (bdN t))` filters on `p.2 == e`, and `e` ranges over cells one dimension away from the chain's support, so the coefficient is `0` for every chain. Only conjunct 3 tests the right dimension. | Replace `bdN` by any map at all in conjunct 1; the conjunct still decides to `true` (probe `probes/E/lg_vacuity.lean`). | The theorem is a correct Lean statement whose first two conjuncts carry no information. The general theorem `BoundaryCancellation.d2_zero_unrestricted` covers what the docstring claims. No downstream theorem depends on the vacuous conjuncts. The ledger entry `CL-PD2-LADDER-GENERAL` should describe conjunct 3 only. Not altered in the frozen derivation; recorded here and in the record. |
+| [LadderGeneral](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook/audit/modules/LadderGeneral.md) §11.1 | `d2_zero_dims_2_3_4` | Conjuncts 1 and 2 are vacuously true: `coeffN e (pushN (bdN t))` filters on `p.2 == e`, and `e` ranges over cells one dimension away from the chain's support, so the coefficient is `0` for every chain. Only conjunct 3 tests the right dimension. | Replace `bdN` by any map at all in conjunct 1; the conjunct still decides to `true` (probe `probes/E/lg_vacuity.lean`). | The theorem is a correct Lean statement whose first two conjuncts carry no information. The general theorem `BoundaryCancellation.d2_zero_unrestricted` covers what the docstring claims. No downstream theorem depends on the vacuous conjuncts. The ledger entry `CL-PD2-LADDER-GENERAL` should describe conjunct 3 only. Not altered in the frozen derivation; recorded here and in the record. |
 
 Two further records write "PROOF DEFECT: none found" explicitly
 (`ContactBridge` §11.6, `ContactKernel` §11.11); every other record's §11
