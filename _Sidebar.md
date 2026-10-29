@@ -83,11 +83,11 @@
 - [U28: Fixed data bound rounds that add new demands](textbook_u28_closure_must_stop)
 - [U29: Renaming the data changes nothing a con...](textbook_u29_renaming_changes_nothing_seen)
 - [U30: Adding instances that avoid both targets preserves their comparison](textbook_u30_mention_lemma)
-- [U31: Renaming the data does not change what...](textbook_u31_transition_transport)
+- [U31: Renaming carries transitions; choosing by index can change the outcome](textbook_u31_transition_transport)
 - [U32: The same proof with one more datum](textbook_u32_same_proof_one_more_datum)
-- [U33: A rule never pays for itself](textbook_u33_rule_never_pays)
-- [U34: How many demands can a closed system meet?](textbook_u34_closed_run_bound)
-- [U35: A demand can always be met](textbook_u35_a_demand_can_always_be_met)
+- [U33: Uniform-rule items cannot minimize the declared costs](textbook_u33_rule_never_pays)
+- [U34: Closed runs bound recorded new demands](textbook_u34_closed_run_bound)
+- [U35: A fresh mark answers a distinct pair under stated conditions](textbook_u35_a_demand_can_always_be_met)
 - [U36: Lists that mean sets](textbook_u36_lists_that_mean_sets)
 
 </details>

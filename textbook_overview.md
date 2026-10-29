@@ -81,7 +81,7 @@ For the source-placement index and recorded lesson dependency graph,
 see [`derivation_coverage.md`](textbook_coverage); for the 75-module
 audit records, see [`audit/README.md`](textbook_audit).
 For the remaining teaching work and the research-to-curriculum inventory,
-see [`audit/TEXTBOOK_GAP_PLAN.md`](https://github.com/dbccpage/19L57G1/blob/87f4dba248ce699e2630c134d5b926157069b684/textbook/audit/TEXTBOOK_GAP_PLAN.md).
+see [`audit/TEXTBOOK_GAP_PLAN.md`](https://github.com/dbccpage/19L57G1/blob/7527829b32c9908d72bd3f46a39aa46c09c20c82/textbook/audit/TEXTBOOK_GAP_PLAN.md).
 
 ## Status marks
 
@@ -303,11 +303,11 @@ in one template or the other, and this table says which.
 | [28](textbook_u28_closure_must_stop) | Fixed data bound rounds that add new demands | `Counting.strict_bounded_length`, `Counting.allPairs_length`, `Counting.no_supply_round_bound` | derived / conditional | yes |
 | [29](textbook_u29_renaming_changes_nothing_seen) | Renaming the data changes nothing a context can see | `CountTransport.collapsed_rename`, `CountTransport.non_injective_does_not_transport` | derived | yes |
 | [30](textbook_u30_mention_lemma) | Adding instances that avoid both targets preserves their comparison | `Mention.collapsed_append_unmentioning`, `Mention.collapsed_fresh_form` | derived | yes |
-| [31](textbook_u31_transition_transport) | Renaming carries every transition; index-least selection is not congruent | `TransitionTransport.transStep_rename_fwd`, `TransitionTransport.least_pair_selection_not_congruent` | derived | yes |
+| [31](textbook_u31_transition_transport) | Renaming carries transitions; choosing by index can change the outcome | `TransitionTransport.transStep_rename_fwd`, `TransitionTransport.least_pair_selection_not_congruent` | derived under stated range conditions | yes |
 | [32](textbook_u32_same_proof_one_more_datum) | The same proof with one more datum | `MinimalityF.mu2_unique_F`, `MinimalityF.genesis_mark_not_separable` | derived | yes |
-| [33](textbook_u33_rule_never_pays) | A rule never pays for itself | `RuleBridge.applyDelta_dropRules`, `RuleBridge.rule_item_never_minimal` | derived | yes |
-| [34](textbook_u34_closed_run_bound) | How many demands can a closed system meet? | `Rounds.round_reqs_succ`, `Rounds.closedRun_round_bound_from_empty` | derived under the declared round shape | yes |
-| [35](textbook_u35_a_demand_can_always_be_met) | A demand can always be met | `Progress.mark_progress`, `Progress.derivable_extend` | derived (response existence only) | yes |
+| [33](textbook_u33_rule_never_pays) | Uniform-rule items cannot minimize the declared costs | `RuleBridge.applyDelta_dropRules`, `RuleBridge.rule_item_never_minimal` | derived shortening; cost interpretation over declared measures | yes |
+| [34](textbook_u34_closed_run_bound) | Closed runs bound recorded new demands | `Rounds.round_reqs_succ`, `Rounds.closedRun_round_bound_from_empty` | derived under the declared round shape; validity separate | yes |
+| [35](textbook_u35_a_demand_can_always_be_met) | A fresh mark answers a distinct pair under stated conditions | `Progress.mark_progress`, `Progress.derivable_extend` | derived (conditional response existence) | yes |
 | [36](textbook_u36_lists_that_mean_sets) | Lists that mean sets | `Ext.RegimeExt`, `Ext.validResponse_ext` | derived (per observable) | yes |
 | [37](textbook_u37_an_inventory_is_not_a_derivation) | An inventory is not a derivation | `ObserverInventory.bool_irrefl_full_classification`, `ObserverInventory.residuals_not_unique` | derived; slot names declared | yes |
 | [38](textbook_u38_refusal_as_a_source_of_difference) | Refusal as a source of difference: four rungs and one price | `Refusal.nonreify_carrier_bound`, `Refusal.reifyUntagged_eq_occurrence`, `Refusal.tagged_translation_separable` | derived per discipline; the hierarchy as one theorem OPEN | yes |
