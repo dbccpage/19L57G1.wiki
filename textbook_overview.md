@@ -60,6 +60,10 @@ questions, representative order, and uniqueness on the observed image.
 The [`Growth lab`](textbook_growth_lab) then enters the research
 `standing_commitment` tree: which pairs remain unresolved, when arrivals
 create demands, and why assumed service is different from a proved repair.
+The [`Boundary lab`](textbook_boundary_lab) introduces selected results
+from three more research models: the declared two-sided division, repeated
+labels, swap witnesses, permission restrictions, and a scoped price menu.
+It keeps the models and their unresolved comparisons separate.
 
 New readers can then read [`START_HERE.md`](textbook_start_here) (see also the
 short spoken introduction in [`video_script_15s.md`](textbook_video_15s)).
@@ -69,7 +73,7 @@ For the source-placement index and recorded lesson dependency graph,
 see [`derivation_coverage.md`](textbook_coverage); for the 75-module
 audit records, see [`audit/README.md`](textbook_audit).
 For the remaining teaching work and the research-to-curriculum inventory,
-see [`audit/TEXTBOOK_GAP_PLAN.md`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook/audit/TEXTBOOK_GAP_PLAN.md).
+see [`audit/TEXTBOOK_GAP_PLAN.md`](https://github.com/dbccpage/19L57G1/blob/addba0f2b4498937838b085dd1ac4ef3a6c2bec5/textbook/audit/TEXTBOOK_GAP_PLAN.md).
 
 ## Status marks
 

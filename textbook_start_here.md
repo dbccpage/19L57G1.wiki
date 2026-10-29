@@ -106,6 +106,7 @@ Each later theorem names the extra rule, if any, that its conclusion needs.
 | How do walks and signed boundaries differ from stored cells? | [Path lab](textbook_path_lab) |
 | Which answers survive grouping items together? | [Map lab](textbook_map_lab) |
 | Why can new arrivals reopen a settled task? | [Growth lab](textbook_growth_lab) |
+| Was an exchange forbidden, or did it change the recorded information? | [Boundary lab](textbook_boundary_lab) |
 
 When ready, use [Reading a formal statement](textbook_reading_formal)
 to translate one actual definition into a table and a checkable question.
@@ -146,4 +147,4 @@ time each written definition needs; the video duration is not a reading target.
 [Watch or download the MP4](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act00_pre_genesis_mark.mp4) · [Read the spoken script](textbook_video_15s).
 The existing media verifier checks the video and GIF durations.
 
-Source edition: [40042318c3de](https://github.com/dbccpage/19L57G1/commit/40042318c3de2cfa04974efa4793b2e1f7e6335b). Teaching apparatus; `AuthorityEffect: None`.
+Source edition: [addba0f2b449](https://github.com/dbccpage/19L57G1/commit/addba0f2b4498937838b085dd1ac4ef3a6c2bec5). Teaching apparatus; `AuthorityEffect: None`.

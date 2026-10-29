@@ -140,6 +140,7 @@ for witnesses, counterexamples, and quantifier order.
 | Path lab | Units 59–60, 63: the separately declared attachment, cell, and graph settings |
 | Map lab | Units 61 and 67: finite factorization and observer-quotient descent |
 | Growth lab | Its research source map: commitments and supplied growth |
+| [Boundary lab](textbook_boundary_lab) | Its research source map for the three distinct models; Unit 37 for the separate two-dot classification example |
 
 These are reading suggestions, not transport theorems between the models.
 For example, the Path lab's graph edge and a function arrow have different
@@ -161,4 +162,4 @@ learning outcome is claimed.
 
 ---
 
-Source snapshot: [`40042318c3de`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook/reading_formal_statements.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`addba0f2b449`](https://github.com/dbccpage/19L57G1/blob/addba0f2b4498937838b085dd1ac4ef3a6c2bec5/textbook/reading_formal_statements.md). Teaching apparatus; `AuthorityEffect: None`.

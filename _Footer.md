@@ -27,3 +27,5 @@ Growth-lab terminology clarification: [0b9f6226fcfa](https://github.com/dbccpage
 Formal-reading and selected-chapter interpretation edition: [40042318c3de](https://github.com/dbccpage/19L57G1/commit/40042318c3de2cfa04974efa4793b2e1f7e6335b). Updates the 93 generated unit wrappers, entrance, source index, and three reading-guide pages. Beginner routes, author edits, and corrected videos retain their own editions.
 
 Classification lesson and source-count reconciliation edition: [d2a8ae95018a](https://github.com/dbccpage/19L57G1/commit/d2a8ae95018a9f402d783c3ce9aade4204a4cb47). Updates Unit 37, the coverage matrix, and the audit introduction. Other pages and corrected media retain their published editions.
+
+Boundary and swap teaching edition: [addba0f2b449](https://github.com/dbccpage/19L57G1/commit/addba0f2b4498937838b085dd1ac4ef3a6c2bec5). Adds twelve route pages, four figures, and a finite recorded desk; updates selected entrance and research links. Browser interaction review remains pending. Other editions and corrected videos are preserved.

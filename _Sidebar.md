@@ -18,6 +18,7 @@
 - [Path lab: walks, faces, and signed boundaries](textbook_path_lab)
 - [Map lab: classes, representatives, and recovery](textbook_map_lab)
 - [Growth lab: commitments, demands, and service](textbook_growth_lab)
+- [Boundary lab: reports, swaps, and declared prices](textbook_boundary_lab)
 - [Read a formal statement, one piece at a time](textbook_reading_formal)
 
 - [Start here](textbook_start_here)
