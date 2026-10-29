@@ -17,3 +17,5 @@ Reasoning prerequisite and plain-language correction edition: [2eba73d1d3e4](htt
 Path-lab edition and Unit 54 opening correction: [4b22e6ca5b6d](https://github.com/dbccpage/19L57G1/commit/4b22e6ca5b6d2c05639f9951ca088515e2386bfa). The author’s intervening Wiki edits and earlier corrected videos are preserved.
 
 Path-lab figure layout: [ce08b62311c3](https://github.com/dbccpage/19L57G1/commit/ce08b62311c3550e4a05cb0d108d11c5fb5f9e2a); readable intrinsic dimensions. The recorded mathematics and lesson text are unchanged.
+
+Map-lab edition: [66eb5848e4d1](https://github.com/dbccpage/19L57G1/commit/66eb5848e4d1a703f27690548cf9acccf8c938a8). Earlier pages, author edits, and corrected videos retain their own editions.

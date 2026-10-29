@@ -5,6 +5,7 @@
 > **Then build a witnessed distinction:** [Search lab](textbook_search_lab) follows a demand through costs, tied repairs, protected distinctions, stopping bounds, and replay.
 > **Separate a proposal from its execution:** [Change lab](textbook_change_lab) follows retention, protection, observation, budget, permission, refusal, and halt on three entries.
 > **Trace connections and boundaries:** [Path lab](textbook_path_lab) introduces walks, signed endpoint counts, guarded faces, and shared-edge cancellation on four points.
+> **Follow an answer through a merge:** [Map lab](textbook_map_lab) introduces functions, equivalence classes, representative labels, paired questions, and recovery on a declared domain.
 
 Genesis (`19L57G1`) studies what follows from an opaque seed `<>` under declared finite challenges, what has to be admitted separately, and where the evidence stops. It contains a replayable admission kernel, deterministic searches, Lean 4 proofs, claim ledgers, a complete **93-unit introductory Textbook**, and a post-seal research estate.
 

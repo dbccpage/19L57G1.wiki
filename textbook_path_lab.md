@@ -35,7 +35,11 @@ AuthorityEffect: None. Point labels, drawing positions, connections,
 face requests, integer counts, and boundary conventions are supplied.
 The pictures are not measurements of space or a derivation of physical motion.
 
+Continue with the [Map lab](textbook_map_lab) to trace class labels
+and recoverable answers. A graph edge and a function arrow have different
+definitions; the next route keeps those meanings explicit.
+
 
 ---
 
-Source snapshot: [`4b22e6ca5b6d`](https://github.com/dbccpage/19L57G1/blob/4b22e6ca5b6d2c05639f9951ca088515e2386bfa/textbook/path_lab/README.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`66eb5848e4d1`](https://github.com/dbccpage/19L57G1/blob/66eb5848e4d1a703f27690548cf9acccf8c938a8/textbook/path_lab/README.md). Teaching apparatus; `AuthorityEffect: None`.
