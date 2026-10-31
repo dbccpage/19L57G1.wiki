@@ -86,4 +86,7 @@ Institution prerequisite reading follow-up: [5fc1c9553eb5](https://github.com/db
 
 Institution target and policy revision: [33f8ad52ed25](https://github.com/dbccpage/19L57G1/commit/33f8ad52ed2525022e4e33e64fcbfc9e6f3a4111). I08–I11 separate target agreement, decoded reports, fallback encodings, approval conditions and pair-policy labels; six changed-example tasks have separate answers. The Act XI MP4/GIF now scopes the report policy and separates recoverability from target agreement. The other eleven video/GIF pairs, author pages, Home and unrelated files are preserved. Source quotations remain intact; no novice outcomes or physical observations are claimed.
 
+
+Institution acquisition and interpreter revision: [c0474f369111](https://github.com/dbccpage/19L57G1/commit/c0474f369111a2ec1433d59d88a74fc5e348af5e). I12–I17 separate equality probes, finite table storage, consistency and promises, changing regimes, and carried guard codes. Eight changed tasks have separate answers; all source quotations are preserved. The Act XII MP4/GIF now states its query-model, well-formedness and alignment premises and retains open bridge targets. The other eleven video pairs, author pages, Home and unrelated files are preserved; beginner outcomes and physical observations remain unmeasured.
+
 </details>

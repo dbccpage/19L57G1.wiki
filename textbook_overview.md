@@ -98,43 +98,48 @@ For the source-placement index and recorded lesson dependency graph,
 see [`derivation_coverage.md`](textbook_coverage); for the 75-module
 audit records, see [`audit/README.md`](textbook_audit).
 For the remaining teaching work and the research-to-curriculum inventory,
-see [`audit/TEXTBOOK_GAP_PLAN.md`](https://github.com/dbccpage/19L57G1/blob/33f8ad52ed2525022e4e33e64fcbfc9e6f3a4111/textbook/audit/TEXTBOOK_GAP_PLAN.md).
-The [Units 47–51 follow-up](https://github.com/dbccpage/19L57G1/blob/33f8ad52ed2525022e4e33e64fcbfc9e6f3a4111/textbook/audit/PANEL_READING_REVIEW_2026-10-29.md)
+see [`audit/TEXTBOOK_GAP_PLAN.md`](https://github.com/dbccpage/19L57G1/blob/c0474f369111a2ec1433d59d88a74fc5e348af5e/textbook/audit/TEXTBOOK_GAP_PLAN.md).
+The [Units 47–51 follow-up](https://github.com/dbccpage/19L57G1/blob/c0474f369111a2ec1433d59d88a74fc5e348af5e/textbook/audit/PANEL_READING_REVIEW_2026-10-29.md)
 extends the concrete opening sequence through Unit 51 and records selected
 corrections about panels, policies, candidate menus, completed stages,
 and the limits of finite comparison.
-The [Units 52–56 follow-up](https://github.com/dbccpage/19L57G1/blob/33f8ad52ed2525022e4e33e64fcbfc9e6f3a4111/textbook/audit/MAPPING_READING_REVIEW_2026-10-29.md)
+The [Units 52–56 follow-up](https://github.com/dbccpage/19L57G1/blob/c0474f369111a2ec1433d59d88a74fc5e348af5e/textbook/audit/MAPPING_READING_REVIEW_2026-10-29.md)
 continues through maps, interfaces, supplied growth, and relation laws,
 with collapsing-map and colour-agreement examples before formal notation.
-The [Units 57–61 follow-up](https://github.com/dbccpage/19L57G1/blob/33f8ad52ed2525022e4e33e64fcbfc9e6f3a4111/textbook/audit/REPLAY_READING_REVIEW_2026-10-31.md)
+The [Units 57–61 follow-up](https://github.com/dbccpage/19L57G1/blob/c0474f369111a2ec1433d59d88a74fc5e348af5e/textbook/audit/REPLAY_READING_REVIEW_2026-10-31.md)
 continues through interpreter records, controller-specific replay,
 attachment, signed coefficients, and ordered compression representatives.
 The revised concrete opening route now extends through Unit 61.
 
-The [Units 62–66 follow-up](https://github.com/dbccpage/19L57G1/blob/33f8ad52ed2525022e4e33e64fcbfc9e6f3a4111/textbook/audit/PROTECTION_READING_REVIEW_2026-10-31.md)
+The [Units 62–66 follow-up](https://github.com/dbccpage/19L57G1/blob/c0474f369111a2ec1433d59d88a74fc5e348af5e/textbook/audit/PROTECTION_READING_REVIEW_2026-10-31.md)
 continues through protected updates, supplied growth, zero-total profiles,
 event summaries, and repeated versus reordered requests. The concrete
 opening sequence now extends through Unit 66.
 
-The [Units 67–74 follow-up](https://github.com/dbccpage/19L57G1/blob/33f8ad52ed2525022e4e33e64fcbfc9e6f3a4111/textbook/audit/DESCENT_READING_REVIEW_2026-10-31.md)
+The [Units 67–74 follow-up](https://github.com/dbccpage/19L57G1/blob/c0474f369111a2ec1433d59d88a74fc5e348af5e/textbook/audit/DESCENT_READING_REVIEW_2026-10-31.md)
 continues through class answers, zero relations, ordered-pair selection,
 round trips, symmetry, composition, and consistent form renaming. The
 revised concrete opening sequence reaches Unit 74; semantic coverage
 and reader mastery remain separate work.
 
-The [institution review](https://github.com/dbccpage/19L57G1/blob/33f8ad52ed2525022e4e33e64fcbfc9e6f3a4111/textbook/audit/INSTITUTIONS_READING_REVIEW_2026-10-31.md)
+The [institution review](https://github.com/dbccpage/19L57G1/blob/c0474f369111a2ec1433d59d88a74fc5e348af5e/textbook/audit/INSTITUTIONS_READING_REVIEW_2026-10-31.md)
 covers the material after Act X: eighteen worked openings for I00–I17,
 selected theorem-scope corrections, and a repaired Python transition check.
-The [I00–I03 definition follow-up](https://github.com/dbccpage/19L57G1/blob/33f8ad52ed2525022e4e33e64fcbfc9e6f3a4111/textbook/audit/INSTITUTION_FOUNDATIONS_READING_REVIEW_2026-10-31.md)
+The [I00–I03 definition follow-up](https://github.com/dbccpage/19L57G1/blob/c0474f369111a2ec1433d59d88a74fc5e348af5e/textbook/audit/INSTITUTION_FOUNDATIONS_READING_REVIEW_2026-10-31.md)
 follows one table through the definitions, separates reported answers from
 representative labels and lookup rules, and breaks class counting into
 three steps. Quoted sources remain in optional disclosures.
-The [I04–I07 follow-up](https://github.com/dbccpage/19L57G1/blob/33f8ad52ed2525022e4e33e64fcbfc9e6f3a4111/textbook/audit/INSTITUTION_ALIGNMENT_READING_REVIEW_2026-10-31.md)
+The [I04–I07 follow-up](https://github.com/dbccpage/19L57G1/blob/c0474f369111a2ec1433d59d88a74fc5e348af5e/textbook/audit/INSTITUTION_ALIGNMENT_READING_REVIEW_2026-10-31.md)
 continues through combined reports, input alignment, loss and stationary
 steps, with necessary-condition counterexamples and changed-table practice.
-The [I08–I11 follow-up](https://github.com/dbccpage/19L57G1/blob/33f8ad52ed2525022e4e33e64fcbfc9e6f3a4111/textbook/audit/INSTITUTION_POLICY_READING_REVIEW_2026-10-31.md)
+The [I08–I11 follow-up](https://github.com/dbccpage/19L57G1/blob/c0474f369111a2ec1433d59d88a74fc5e348af5e/textbook/audit/INSTITUTION_POLICY_READING_REVIEW_2026-10-31.md)
 then separates target comparisons, partial fallback encodings, approval
 rules and current test agreement from literal identity.
+The [I12–I17 continuation](https://github.com/dbccpage/19L57G1/blob/c0474f369111a2ec1433d59d88a74fc5e348af5e/textbook/audit/INSTITUTION_ACQUISITION_READING_REVIEW_2026-10-31.md)
+then separates equality probes from numeric table storage, complete
+tables from partial records, promises from unrestricted fixing, retained
+views from changed regimes, and carried guard codes from aligned steps.
+Eight changed-example tasks have separate answers.
 
 ## Status marks
 
