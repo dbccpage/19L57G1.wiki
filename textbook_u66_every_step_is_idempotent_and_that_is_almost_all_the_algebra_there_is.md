@@ -27,7 +27,7 @@ This video previews several lessons. Pause it as needed; the complete definition
 | Reading step | Unit guide |
 | :--- | :--- |
 | **1. Setup** | **Starting question:** Unit 65 showed that single-step transitions (s, e) cannot be quotiented into a state-independent event alphabet. What algebraic laws **do** hold on finite event traces l : List PEvent under replayP? |
-| **2. Move** | **Mechanism:** Idempotent means that applying the same event twice has the same result as applying it once. It does not say that different events may be swapped. Next compare short event lists. |
+| **2. Move** | **Mechanism:** The Change lab supplies the state machine used here. Start with budget 0. A request to set the budget to 1 produces budget 1. |
 | **3. Result** | **Established:** Repeating the same concrete passage event is idempotent. Different events may fail to commute, and the stated sound trace rewrites do not decide every replay equivalence. |
 | **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
@@ -40,14 +40,14 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 <br>
 
-**Challenge:** Consider the event list and the witness state wObstructed (occ = [0, 1], asserted = wit = prot = [(0, 1)], obs = some [], budget = 0, licensed = true, halted = false).
+**Challenge:** Before reading the proof of `U66`, ask: does `Unit 66. Every step is idempotent, and that is almost all the algebra there is` follow from the mark ⟨⟩ alone, or does it depend on the admitted representation and hypotheses listed below?
 
 <details>
 <summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
+> **Answer guide:** Check the complete claim and classification below. A definition is an admission; a theorem depends on its stated hypotheses.
 
 </details>
 
@@ -61,7 +61,7 @@ This video previews several lessons. Pause it as needed; the complete definition
 | Reading prompt | Short reminder |
 | :--- | :--- |
 | **1. The question** | Unit 65 showed that single-step transitions (s, e) cannot be quotiented into a state-independent event alphabet. What algebraic laws **do** hold on finite event traces l : List PEvent under replayP? |
-| **2. The move** | Idempotent means that applying the same event twice has the same result as applying it once. It does not say that different events may be swapped. Next compare short event lists. |
+| **2. The move** | The Change lab supplies the state machine used here. Start with budget 0. A request to set the budget to 1 produces budget 1. |
 | **3. What holds** | Repeating the same concrete passage event is idempotent. Different events may fail to commute, and the stated sound trace rewrites do not decide every replay equivalence. |
 | **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
@@ -88,8 +88,8 @@ flowchart LR
 
 1. **What it supports:** Repeating the same concrete passage event is idempotent. Different events may fail to commute, and the stated sound trace rewrites do not decide every replay equivalence.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 67 ▶](textbook_u67_descending_a_view_through_the_observer_quotient) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `90e9d31369ab`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 67 ▶](textbook_u67_descending_a_view_through_the_observer_quotient) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/90e9d31369abb75716e29990eb1a2d3b5f1671a1/textbook).
 
 </details>
 
@@ -101,6 +101,9 @@ flowchart LR
 
 **Claim.** Repeating the same concrete passage event is idempotent. Different events may fail to commute, and the stated sound trace rewrites do not decide every replay equivalence.
 
+<details>
+<summary>Sources and classification (optional)</summary>
+
 **Status:** FROZEN (the step normal form, all-state idempotence, post-terminal absorption, typed-trace erasure, three frame commutation families, five non-commutation countermodels, non-environment trace invariance, refusal persistence, scoped vs. unscoped replay equivalence witnesses, and the sound/terminating/confluent/incomplete rewrite system `Rw`); ADMITTED (`TRecord`, `WFRecord`, `Aligned`, `LegalTrace`, `licenseInsensitive`, `budgetInsensitive`, `occInsensitive`, `ReplayEqvOn`, `RepresentsZero`, `Rw`, `RwStar`, `consNF`, `nf`, and `noRedex`); VERIFIED_FINITE (`artifacts/trace_algebra.json`).
 **Lean:** `lean4/Derivation/TraceAlgebra.lean` lines 77–1001.
 **Axioms:** `propext`, `Quot.sound` on 46 of 71 public theorem reports; `propext` on 11; `none` on 14 (`artifacts/lean_axioms.txt` lines 1005–1075).
@@ -108,15 +111,44 @@ flowchart LR
 
 ---
 
+</details>
+
 ## First pass
 
-Idempotent means that applying the same event twice has the same result as applying it once. It does not say that different events may be swapped.
+The [Change lab](textbook_change_lab) supplies the state machine used here.
 
-Next compare short event lists. The declared duplicate-removal and post-halt rewrites preserve replay, but some equivalent histories still have different rewrite normal forms. Sound rewriting is weaker than a complete equivalence test.
+Start with budget 0. A request to set the budget to 1 produces budget 1.
+Repeating that exact request leaves it at 1. **Idempotent** means that
+applying the same event twice has the same result as applying it once.
+In this machine every concrete event has that property.
+
+**Predict.** Does this let us swap the different requests set-budget-1
+and set-budget-2?
+
+<details>
+<summary>Check your prediction</summary>
+
+No. Starting live, writing 1 then 2 ends at 2. Writing 2 then 1 ends at
+1. Repeating one event and exchanging two different events are different
+questions.
+
+</details>
+
+The lesson also studies two history-shortening rules: remove adjacent
+identical events, and remove events after halt. Neither rule changes
+the replay result. But `[setBudget 1, setBudget 2]` and `[setBudget 2]`
+still simplify to different lists, even though they replay identically
+from every starting state. A sound simplifier preserves results; this
+particular simplifier does not recognize every equivalent history.
+
+<details>
+<summary>Detailed statement and formal anchors (optional)</summary>
 
 ## Detailed claim and formal anchors
 
 Every single-step transition of `PrimitivePassage` decomposes into the guarded normal form `step s e = if guardHolds s e = true then postOf s e else s` (`step_eq_ite`); every event constructor is idempotent at every state (`step_idem : step (step s e) e = step s e`) and absorbed after `.halt` (`trace_absorbs`); erasing any `Aligned` chain of typed transition records `TRecord` to its event list reproduces its end state under `replayP` (`replay_erases`, `legal_trace_replays`); `.setLicense`, `.setBudget`, and `.admitOcc` commute with their respective insensitive event families (`comm_setLicense`, `comm_setBudget`, `comm_setBudget_setLicense`, `comm_admitOcc`) while failing to commute across five concrete countermodels (`noncomm_license_extension`, `noncomm_budget_extension`, `noncomm_terminal`, `noncomm_supply_retention`, `noncomm_same_store`); non-environment traces preserve `occ` and `licensed` (`internal_trace_preserves_occ`, `internal_trace_preserves_license`) and `.refuse` is append-only (`refusal_persists_replay`, `refusal_not_erasable`); and the two-rule event-list rewrite system `Rw` (`e :: e :: l → e :: l` and `.halt :: r :: l → [.halt]`) is sound at every start state, length-decreasing, and confluent with unique normal form `nf l`, yet incomplete for unscoped replay equivalence because `[.setBudget 1, .setBudget 2]` and `[.setBudget 2]` replay identically from every state while having distinct `nf` values (`TraceAlgebra.step_eq_ite`, `TraceAlgebra.inert_iff_guard_fails`, `TraceAlgebra.trace_absorbs`, `TraceAlgebra.step_idem`, `TraceAlgebra.replay_erases`, `TraceAlgebra.legal_trace_replays`, `TraceAlgebra.comm_setLicense`, `TraceAlgebra.comm_setBudget`, `TraceAlgebra.comm_setBudget_setLicense`, `TraceAlgebra.comm_admitOcc`, `TraceAlgebra.noncomm_license_extension`, `TraceAlgebra.noncomm_budget_extension`, `TraceAlgebra.noncomm_terminal`, `TraceAlgebra.noncomm_supply_retention`, `TraceAlgebra.noncomm_same_store`, `TraceAlgebra.same_store_observationally_equal`, `TraceAlgebra.internal_trace_preserves_occ`, `TraceAlgebra.internal_trace_preserves_license`, `TraceAlgebra.internal_blocks_cannot_supply_or_license`, `TraceAlgebra.refusal_persists_replay`, `TraceAlgebra.refusal_not_erasable`, `TraceAlgebra.replay_eqv_scoped`, `TraceAlgebra.replay_eqv_not_unscoped`, `TraceAlgebra.rw_sound`, `TraceAlgebra.rw_length`, `TraceAlgebra.rw_confluent`, `TraceAlgebra.nf_unique`, `TraceAlgebra.nf_sound`, `TraceAlgebra.rewrite_not_complete`).
+
+</details>
 
 ## Question
 
@@ -454,7 +486,8 @@ and the witness state `wObstructed` (`occ = [0, 1]`, `asserted = wit = prot = [(
 
 ---
 
-## Answer
+<details>
+<summary>Student exercise answer</summary>
 
 1. **Computing `nf l`:**
    - Starting from the suffix `[.halt, .admitOcc 9]`, `nf [.halt, .admitOcc 9] = [.halt]` by `nf_halt`.
@@ -472,6 +505,8 @@ and the witness state `wObstructed` (`occ = [0, 1]`, `asserted = wit = prot = [(
    - Yet `nf l' = [.setBudget 2, .setBudget 1, .addCol [0], .halt] ≠ [.setBudget 1, .addCol [0], .halt] = nf l`.
 
 ---
+
+</details>
 
 ## Verification
 

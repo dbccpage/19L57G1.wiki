@@ -40,14 +40,14 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 <br>
 
-**Challenge:** Read the complete statement below for its definitions, hypotheses, and scope.
+**Challenge:** Before reading the proof of `U64`, ask: does `Unit 64. A profile without division` follow from the mark ⟨⟩ alone, or does it depend on the admitted representation and hypotheses listed below?
 
 <details>
 <summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
+> **Answer guide:** Check the complete claim and classification below. A definition is an admission; a theorem depends on its stated hypotheses.
 
 </details>
 
@@ -88,8 +88,8 @@ flowchart LR
 
 1. **What it supports:** The declared weight profiles compare proportions by cross-multiplication. Their arithmetic results concern admitted decorations; no bridge to the regime's observations is established here.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `38df8d720e86`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 65 ▶](textbook_u65_thirteen_codes_and_why_they_are_not_an_alphabet) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/38df8d720e868207e4be83a64957965435daac81/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `90e9d31369ab`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 65 ▶](textbook_u65_thirteen_codes_and_why_they_are_not_an_alphabet) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/90e9d31369abb75716e29990eb1a2d3b5f1671a1/textbook).
 
 </details>
 
@@ -123,10 +123,19 @@ We can compare without division. At the first position, multiply each
 entry by the other table's total: 2 × 10 = 4 × 5. At the second position,
 3 × 10 = 6 × 5. Both checks pass. The total itself was not preserved.
 
-Predict what happens with the empty table `(0, 0)`. Every cross product
-against it is zero, so the raw test passes against every table. That does
-not define fractional shares at total zero. The positive-total hypothesis
-is what makes the intended proportion comparison behave as expected.
+**Predict.** What happens to the raw cross-product test with the empty
+table `(0, 0)`? Can passing it establish equal fractional shares?
+
+<details>
+<summary>Check your prediction</summary>
+
+Every cross product against the zero table is zero, so the raw test
+passes against every table. Fractional shares at total zero remain
+undefined. In particular, `(1, 2)` and `(2, 1)` each pass against the zero
+table but fail against each other. `zero_middle_breaks_trans` checks this
+example. The positive-total hypotheses matter.
+
+</details>
 
 A separate signed-number example shows another kind of information loss.
 The inputs `(1, 1)` and `(1, −1)` have equal separate squares, but adding
@@ -501,7 +510,8 @@ Let `l = [0, 1]`, and consider the three weight assignments on `l`:
 
 ---
 
-## Answer
+<details>
+<summary>Student exercise answer</summary>
 
 1. **Totals:**
    - `total [0, 1] u = 1 + 2 = 3`,
@@ -518,6 +528,8 @@ Let `l = [0, 1]`, and consider the three weight assignments on `l`:
    - Their difference is `25 - 1 = 24 = 4 * (2 * 3)`, matching `sq_add_sub 2 3`.
 
 ---
+
+</details>
 
 ## Verification
 

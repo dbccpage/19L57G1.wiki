@@ -55,3 +55,5 @@ Maps and relation laws reading edition: [2e00f570755c](https://github.com/dbccpa
 Institution reading edition: [a35c553cab20](https://github.com/dbccpage/19L57G1/commit/a35c553cab202ca2e5fabe9eac37d474eda98ecd). Updates I00–I17 with eighteen worked openings and selected scope corrections, the institution/overview/coverage/audit hubs, and the I07 sidebar label. Earlier routes, author wording, Home, and corrected media are preserved.
 
 Core reading continuation: [0eebc638a41e](https://github.com/dbccpage/19L57G1/commit/0eebc638a41e0eada965aba22faa05b9ae5c5394). Updates Units 57–61, the overview and audit hubs, and this footer. Earlier institution pages, Home, author wording, and corrected media are preserved.
+
+Protection and event-summary continuation: [90e9d31369ab](https://github.com/dbccpage/19L57G1/commit/90e9d31369abb75716e29990eb1a2d3b5f1671a1). Updates Units 62–66, the overview and audit hubs, and this footer. Earlier core and institution pages, Home, author wording, and corrected media are preserved.
