@@ -53,7 +53,29 @@ unchanged. Try the [new protocol practice](textbook_reasoning_lab_protocol_pract
 the [answers](textbook_reasoning_lab_protocol_answers). These are supplied model calculations;
 no physical observations or learner scores are generated.
 
-Then try the [practice](textbook_reasoning_lab_practice) before opening its [answers](textbook_reasoning_lab_answers).
+## Give the recorded number its unit
+
+After the [Number lab](textbook_number_lab), this optional continuation
+uses selected P201 definitions for nonnegative rational quantities. No
+prior physics is assumed. Standards and kinds are supplied model data;
+their physical correspondence still needs evidence.
+
+| Lesson | One question |
+|---|---|
+| [18. One length, two numbers](textbook_reasoning_lab_18_one_length_two_numbers) | Does a larger unit make the same length's written number larger? |
+| [19. Keep the kind of quantity](textbook_reasoning_lab_19_keep_the_kind_of_quantity) | Does matching a number erase its kind label? |
+| [20. Convert before dividing](textbook_reasoning_lab_20_convert_before_dividing) | Can raw numbers with different standards be divided directly? |
+| [21. A ratio is not a complete record](textbook_reasoning_lab_21_a_ratio_is_not_a_complete_record) | Can a ratio hide a shared change in both magnitudes? |
+| [22. Carry the calibration conditions](textbook_reasoning_lab_22_carry_calibration_conditions) | Must a supplied scale match the two standard sizes? |
+| [23. From conversion to a device claim](textbook_reasoning_lab_23_from_conversion_to_a_device_claim) | What evidence connects a correct conversion to a real instrument? |
+
+Use the separate [calibration desk](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/reasoning_lab/calibration.html), then the changed
+[practice](textbook_reasoning_lab_calibration_practice) and [answers](textbook_reasoning_lab_calibration_answers).
+The [source guide](textbook_reasoning_lab_calibration_sources) separates native operations,
+book-side premise checks and selected Lean claims. The clock model is
+outside this selected continuation.
+
+Then try the original [practice](textbook_reasoning_lab_practice) before opening its [answers](textbook_reasoning_lab_answers).
 For the evidence route, use the changed [envelope example](textbook_reasoning_lab_evidence_practice)
 before its separate [answer guide](textbook_reasoning_lab_evidence_answers).
 The [source map](textbook_reasoning_lab_source_map) separates the teaching logic from native
@@ -68,4 +90,4 @@ time, comprehension, and transfer still require novice testing.
 
 ---
 
-Source snapshot: [`98f6ba17f56d`](https://github.com/dbccpage/19L57G1/blob/98f6ba17f56d4fa29b2697aef6fd9c3f2a370bba/textbook/reasoning_lab/README.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`6eac8ca8bd2e`](https://github.com/dbccpage/19L57G1/blob/6eac8ca8bd2e7b7bcfed8436a5f052e00ea0954e/textbook/reasoning_lab/README.md). Teaching apparatus; `AuthorityEffect: None`.

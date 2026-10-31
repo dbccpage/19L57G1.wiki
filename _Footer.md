@@ -89,4 +89,7 @@ Institution target and policy revision: [33f8ad52ed25](https://github.com/dbccpa
 
 Institution acquisition and interpreter revision: [c0474f369111](https://github.com/dbccpage/19L57G1/commit/c0474f369111a2ec1433d59d88a74fc5e348af5e). I12–I17 separate equality probes, finite table storage, consistency and promises, changing regimes, and carried guard codes. Eight changed tasks have separate answers; all source quotations are preserved. The Act XII MP4/GIF now states its query-model, well-formedness and alignment premises and retains open bridge targets. The other eleven video pairs, author pages, Home and unrelated files are preserved; beginner outcomes and physical observations remain unmeasured.
 
+
+Calibration continuation: [6eac8ca8bd2e](https://github.com/dbccpage/19L57G1/commit/6eac8ca8bd2e7b7bcfed8436a5f052e00ea0954e). Reasoning Lessons 18–23 teach number/standard records, mixed-unit ratios, shared errors and caller premises, with a separate calibration desk and changed practice/answers. Selected P201 algebra remains distinct from physical calibration and P202 clocks. Earlier desks, author pages, Home, all twelve video pairs and unrelated files are preserved; no observations or learner scores are claimed.
+
 </details>
