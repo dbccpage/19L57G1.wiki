@@ -83,4 +83,7 @@ Institution alignment and loss follow-up: [1709f9b59a7a](https://github.com/dbcc
 
 Institution prerequisite reading follow-up: [5fc1c9553eb5](https://github.com/dbccpage/19L57G1/commit/5fc1c9553eb5695b7763b09064a88c386cd53bc0). I04â€“I07 separate combined reports, input alignment, observer requirements, append versus replacement, pair conflicts and stationary steps. Definitions have worked boundary cases, source proofs remain in optional disclosures, and six changed-example tasks have separate answers. Quoted sources, author wording, Home and corrected media are preserved; no novice outcomes or physical observations are claimed.
 
+
+Institution target and policy revision: [33f8ad52ed25](https://github.com/dbccpage/19L57G1/commit/33f8ad52ed2525022e4e33e64fcbfc9e6f3a4111). I08–I11 separate target agreement, decoded reports, fallback encodings, approval conditions and pair-policy labels; six changed-example tasks have separate answers. The Act XI MP4/GIF now scopes the report policy and separates recoverability from target agreement. The other eleven video/GIF pairs, author pages, Home and unrelated files are preserved. Source quotations remain intact; no novice outcomes or physical observations are claimed.
+
 </details>
