@@ -81,16 +81,20 @@ For the source-placement index and recorded lesson dependency graph,
 see [`derivation_coverage.md`](textbook_coverage); for the 75-module
 audit records, see [`audit/README.md`](textbook_audit).
 For the remaining teaching work and the research-to-curriculum inventory,
-see [`audit/TEXTBOOK_GAP_PLAN.md`](https://github.com/dbccpage/19L57G1/blob/a35c553cab202ca2e5fabe9eac37d474eda98ecd/textbook/audit/TEXTBOOK_GAP_PLAN.md).
-The [Units 47–51 follow-up](https://github.com/dbccpage/19L57G1/blob/a35c553cab202ca2e5fabe9eac37d474eda98ecd/textbook/audit/PANEL_READING_REVIEW_2026-10-29.md)
+see [`audit/TEXTBOOK_GAP_PLAN.md`](https://github.com/dbccpage/19L57G1/blob/0eebc638a41e0eada965aba22faa05b9ae5c5394/textbook/audit/TEXTBOOK_GAP_PLAN.md).
+The [Units 47–51 follow-up](https://github.com/dbccpage/19L57G1/blob/0eebc638a41e0eada965aba22faa05b9ae5c5394/textbook/audit/PANEL_READING_REVIEW_2026-10-29.md)
 extends the concrete opening sequence through Unit 51 and records selected
 corrections about panels, policies, candidate menus, completed stages,
 and the limits of finite comparison.
-The [Units 52–56 follow-up](https://github.com/dbccpage/19L57G1/blob/a35c553cab202ca2e5fabe9eac37d474eda98ecd/textbook/audit/MAPPING_READING_REVIEW_2026-10-29.md)
+The [Units 52–56 follow-up](https://github.com/dbccpage/19L57G1/blob/0eebc638a41e0eada965aba22faa05b9ae5c5394/textbook/audit/MAPPING_READING_REVIEW_2026-10-29.md)
 continues through maps, interfaces, supplied growth, and relation laws,
 with collapsing-map and colour-agreement examples before formal notation.
+The [Units 57–61 follow-up](https://github.com/dbccpage/19L57G1/blob/0eebc638a41e0eada965aba22faa05b9ae5c5394/textbook/audit/REPLAY_READING_REVIEW_2026-10-31.md)
+continues through interpreter records, controller-specific replay,
+attachment, signed coefficients, and ordered compression representatives.
+The revised concrete opening route now extends through Unit 61.
 
-The [institution review](https://github.com/dbccpage/19L57G1/blob/a35c553cab202ca2e5fabe9eac37d474eda98ecd/textbook/audit/INSTITUTIONS_READING_REVIEW_2026-10-31.md)
+The [institution review](https://github.com/dbccpage/19L57G1/blob/0eebc638a41e0eada965aba22faa05b9ae5c5394/textbook/audit/INSTITUTIONS_READING_REVIEW_2026-10-31.md)
 covers the material after Act X: eighteen worked openings for I00–I17,
 selected theorem-scope corrections, and a repaired Python transition check.
 
@@ -344,7 +348,7 @@ in one template or the other, and this table says which.
 | [58](textbook_u58_is_the_controller_unique) | Is the controller unique? Simulations, the absorbing halt, and uniqueness only along replay | `ControllerCategory.live_census`, `ControllerCategory.tworule_executable_of_live`, `ControllerCategory.dead_without_addcol`, `ControllerCategory.refuse_distinguishes`, `ControllerCategory.erase_sim`, `ControllerCategory.no_initial_ctrl`, `ControllerCategory.strict_not_unique`, `ControllerCategory.strict_agree_on_reachable` | FROZEN; REFUTED (initiality, strict global uniqueness); CONDITIONAL (orbit agreement, one hom-set) | yes |
 | [59](textbook_u59_growing_the_carrier_by_one_and_renaming_the_supply) | Growing the carrier by one and renaming the supply | `Attachment.up_iff_legal`, `Attachment.up_executes`, `Attachment.treeAt_spec`, `Attachment.path4_star4_not_isomorphic`, `Attachment.act_up_comm`, `RenamingStructure.wf_act`, `RenamingStructure.upFamily_orbit_closed`, `RenamingStructure.collapse_not_a_renaming` | FROZEN; CONDITIONAL (`WF`, `p < s.occ.length`); REFUTED (`length` freshness, equal-cost isomorphism) | yes |
 | [60](textbook_u60_one_guard_for_every_dimension_and_boundary_cancellation) | One guard for every dimension and boundary cancellation | `LadderGeneral.uniform_guarded_filler`, `LadderGeneral.shell_refuses_general`, `LadderGeneral.pseudo_cell_countermodel`, `LadderGeneral.d2_zero_dims_2_3_4`, `BoundaryCancellation.d2_zero_unrestricted`, `BoundaryCancellation.codim2_distinct`, `BoundaryCancellation.signless_countermodel`, `BoundaryCancellation.illformed_countermodel` | FROZEN; PROOF DEFECT noted on first two conjuncts of `d2_zero_dims_2_3_4` (vacuous filter, superseded by `BoundaryCancellation.d2_zero_unrestricted`); REFUTED (signless vanishing, ill-formed facet distinctness) | yes |
-| [61](textbook_u61_compressing_a_presentation_against_a_question_list) | Compressing a presentation against a question list | `Compression.factorsThrough_iff_fiberConstant`, `Compression.sufficient_iff_refines_all`, `Compression.quotient_exact`, `Compression.quotient_adequate`, `Compression.quotient_coarsest`, `Compression.descend_unique_on_range`, `Compression.insufficient_witness_splits` | FROZEN; CONDITIONAL (range membership for `descend_unique_on_range`); VERIFIED_FINITE (`D4` exhibits) | yes |
+| [61](textbook_u61_compressing_a_presentation_against_a_question_list) | Compressing a presentation against a question list | `Compression.factors_iff_fiberConstant`, `Compression.pQ_exact`, `Compression.pQ_adequate`, `Compression.pQ_coarsest`, `Compression.factor_unique_on_image`, `Compression.descent_witness` | FROZEN; CONDITIONAL (adequacy for `pQ_coarsest`, two factoring maps on the domain for `factor_unique_on_image`, merged inputs with unequal signatures for `descent_witness`); VERIFIED_FINITE (`D4` exhibits) | yes |
 | [62](textbook_u62_what_protection_buys) | What protection buys | `StableContent.sufficiency_preserved_step`, `StableContent.quiescence_is_protected_separation`, `StableContent.unprotected_separation_can_collapse`, `StableContent.protected_pair_survives_step` | FROZEN; CONDITIONAL (live non-refusing step hypotheses); VERIFIED_FINITE | yes |
 | [63](textbook_u63_where_new_occurrences_come_from) | Where new occurrences come from | `GraphGenesis.response_step_fixes_graph`, `GraphGenesis.internal_family_cannot_grow_carrier`, `GraphGenesis.graph_growth_is_supplied`, `GraphGenesis.proposal_confers_no_execution`, `GraphGenesis.upProposal_executes`, `GraphGenesis.obstruction_resolved_in_carrier`, `GraphGenesis.growth_demand_not_obstruction_consequence` | FROZEN; CONDITIONAL (`p < s.occ.length` for `upProposal_executes`); ADMITTED (`ProposalRecord`) | yes |
 | [64](textbook_u64_a_profile_without_division) | A profile without division | `WeightProfile.profile_trans`, `WeightProfile.profile_iff_ray`, `WeightProfile.profile_scale_positive`, `WeightProfile.zero_scale_boundary`, `WeightProfile.profile_forgets_total`, `WeightProfile.unsigned_decoration_determined`, `WeightProfile.signed_square_presentations_split`, `WeightProfile.descent_iff_subsingleton_support`, `WeightProfile.claimedReadOutUniqueness_false` | FROZEN; CONDITIONAL (positive total weight for `profile_trans`); REFUTED (`claimedReadOutUniqueness_false`) | yes |
