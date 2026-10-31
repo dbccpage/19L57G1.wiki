@@ -8,11 +8,11 @@
 
 > [!IMPORTANT]
 > ### Short preview (`I09`)
-> **Core idea:** Read the complete statement below for its definitions, hypotheses, and scope.
+> **Core idea:** A residual pair agrees under the family but disagrees under the requested report. The policy demurs with such witnesses. A separator can remove one residual pair while other residuals remain.
 >
 > - **Classification:** Read the complete unit's status and hypotheses below.
 > - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **Key point:** Read the complete statement below for its definitions, hypotheses, and scope.
+> - **Key point:** A residual pair agrees under the family but disagrees under the requested report. The policy demurs with such witnesses. A separator can remove one residual pair while other residuals remain.
 
 ---
 
@@ -27,8 +27,8 @@ This video previews several lessons. Pause it as needed; the complete definition
 | Reading step | Unit guide |
 | :--- | :--- |
 | **1. Setup** | **Starting question:** Unit 01 (pQ), Unit 02 (Knows, knows_iff_determined, knows_const, knows_member, knows_actor, knows_mono, knows_iff_sigList), and Unit 03 (sigList, sigEq_iff_sigList, knowsB, not_knows_iff_witness, know_or_witness). ### 1. |
-| **2. Move** | **Mechanism:** **Step 1. respond_assert_iff, respond_demur_iff, and demur_carries_witness.** By knows_iff_knowsB, knowsB D Q s = true iff Knows D Q s. |
-| **3. Result** | **Established:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. Move** | **Mechanism:** On inputs 0,1,2,3, the held table [0,1,0,1] groups {0,2} and {1,3}. Request the report [0,0,1,1]. It splits both of those groups. Pairs 0/2 and 1/3 witness why the report is not recoverable. |
+| **3. Result** | **Established:** A residual pair agrees under the family but disagrees under the requested report. The policy demurs with such witnesses. A separator can remove one residual pair while other residuals remain. |
 | **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
@@ -61,8 +61,8 @@ This video previews several lessons. Pause it as needed; the complete definition
 | Reading prompt | Short reminder |
 | :--- | :--- |
 | **1. The question** | Unit 01 (pQ), Unit 02 (Knows, knows_iff_determined, knows_const, knows_member, knows_actor, knows_mono, knows_iff_sigList), and Unit 03 (sigList, sigEq_iff_sigList, knowsB, not_knows_iff_witness, know_or_witness). ### 1. |
-| **2. The move** | **Step 1. respond_assert_iff, respond_demur_iff, and demur_carries_witness.** By knows_iff_knowsB, knowsB D Q s = true iff Knows D Q s. |
-| **3. What holds** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. The move** | On inputs 0,1,2,3, the held table [0,1,0,1] groups {0,2} and {1,3}. Request the report [0,0,1,1]. It splits both of those groups. Pairs 0/2 and 1/3 witness why the report is not recoverable. |
+| **3. What holds** | A residual pair agrees under the family but disagrees under the requested report. The policy demurs with such witnesses. A separator can remove one residual pair while other residuals remain. |
 | **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
@@ -86,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** Read the complete statement below for its definitions, hypotheses, and scope.
+1. **What it supports:** A residual pair agrees under the family but disagrees under the requested report. The policy demurs with such witnesses. A separator can remove one residual pair while other residuals remain.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Inst 10 ▶](textbook_i10_scoped_authorization) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `a35c553cab20`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Inst 10 ▶](textbook_i10_scoped_authorization) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/a35c553cab202ca2e5fabe9eac37d474eda98ecd/textbook).
 
 </details>
 
@@ -99,18 +99,27 @@ flowchart LR
 
 # Unit 09. Assert or demur, and the demurred claim
 
-**Claim.** While the decidable disjunction `Wise` ("knows the claim or has a
+**Claim.** A residual pair agrees under the family but disagrees under the
+requested report. The policy demurs with such witnesses. A separator
+can remove one residual pair while other residuals remain.
+
+<details>
+<summary>Detailed statement, sources, and classification (optional)</summary>
+
+**Detailed statement.** While the decidable disjunction `Wise` ("knows the claim or has a
 witness pair") holds of every institution on a represented carrier and so does
 not distinguish any institution from any other, a report `s` is `Grounded`
 (`Knows D Q s`) exactly when it makes no distinction `Q` cannot make, which is
 equivalent to its residual list `residuals D Q s` being empty. The response
 policy `respond D Q s` asserts when `s` is known and otherwise demurs with
-`residuals D Q s`, which is nonempty, shrinks monotonically as `Q` grows, can be
-removed by admitting a separating member (`residual_answerable`), and can never
-be removed by a function of `Q`'s present signatures (`evidence_is_not_a_digest`).
+`residuals D Q s`, which is nonempty, shrinks as `Q` grows. Any chosen residual pair can be removed by
+admitting a member that separates it (`residual_answerable`), while
+other residual pairs may remain. A function of the current signatures
+cannot separate that chosen pair (`evidence_is_not_a_digest`).
 Moreover, the modified claim `demurred D Q s`—which reports `s x + 1` where `x`
 is settled and `0` where `x` is unsettled—is always known (`demurred_known`)
 and is total on `D` iff `s` itself is known (`demurred_total_iff`).
+
 **Status:** derived (`Wise` refuted as a reading of wisdom; wisdom itself
 open). **Lean:** `Policy.Response`, `Policy.respond`,
 `Policy.respond_assert_iff`, `Policy.respond_demur_iff`,
@@ -142,6 +151,31 @@ is whether a proposed report `s` is determined by `Q` (`Grounded D Q s`), or has
 a nonempty list of unresolved pairs (`residuals D Q s`). This unit builds the
 explicit policy `respond D Q s` and the total grounded fallback `demurred D Q s`
 on top of that distinction.
+
+</details>
+
+## First pass
+
+On inputs 0,1,2,3, the held table [0,1,0,1] groups {0,2} and
+{1,3}. Request the report [0,0,1,1]. It splits both of those groups.
+Pairs 0/2 and 1/3 witness why the report is not recoverable. They are
+called residual pairs.
+
+The policy can return demur together with these witnesses. Add a new
+table saying 1 only on input 0. It separates 0 from 2, removing that
+residual. Inputs 1 and 3 still agree under the held tables and disagree
+under the report, so their residual remains.
+
+**Predict:** could a new calculation using only the old signatures
+separate 1 from 3?
+
+<details><summary>Check your prediction</summary>
+
+No. Those old signatures are equal. A function of them must return
+equal results. Removing this residual needs a genuinely separating
+input to the model, not a different name for the same old answers.
+
+</details>
 
 ## What you need first
 

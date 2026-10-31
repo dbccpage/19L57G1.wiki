@@ -8,11 +8,11 @@
 
 > [!IMPORTANT]
 > ### Short preview (`I13`)
-> **Core idea:** Read the complete statement below for its definitions, hypotheses, and scope.
+> **Core idea:** In the declared equality-probe model, finding an arbitrary unknown partition has worst-case cost n(n−1)/2 pair queries. The lower bound does not cover every possible observation method or extra promise.
 >
 > - **Classification:** Read the complete unit's status and hypotheses below.
 > - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **Key point:** Read the complete statement below for its definitions, hypotheses, and scope.
+> - **Key point:** In the declared equality-probe model, finding an arbitrary unknown partition has worst-case cost n(n−1)/2 pair queries. The lower bound does not cover every possible observation method or extra promise.
 
 ---
 
@@ -27,8 +27,8 @@ This video previews several lessons. Pause it as needed; the complete definition
 | Reading step | Unit guide |
 | :--- | :--- |
 | **1. Setup** | **Starting question:** Unit 01 (pQ, pQ_exact), Unit 05 (Evaluator, verdictB), and Unit 12 (Transcript, Protocol, run, run_length_le, run_congr). |
-| **2. Move** | **Mechanism:** **Step 1. uncovered_pair via nodup_subset_length.** Test (allPairs n).all (fun pr => askedB T pr.1 pr.2). |
-| **3. Result** | **Established:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. Move** | **Mechanism:** Use three inputs. Ask whether 0 equals 1: Different. Ask whether 0 equals 2: Different. |
+| **3. Result** | **Established:** In the declared equality-probe model, finding an arbitrary unknown partition has worst-case cost n(n−1)/2 pair queries. The lower bound does not cover every possible observation method or extra promise. |
 | **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
@@ -61,8 +61,8 @@ This video previews several lessons. Pause it as needed; the complete definition
 | Reading prompt | Short reminder |
 | :--- | :--- |
 | **1. The question** | Unit 01 (pQ, pQ_exact), Unit 05 (Evaluator, verdictB), and Unit 12 (Transcript, Protocol, run, run_length_le, run_congr). |
-| **2. The move** | **Step 1. uncovered_pair via nodup_subset_length.** Test (allPairs n).all (fun pr => askedB T pr.1 pr.2). |
-| **3. What holds** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. The move** | Use three inputs. Ask whether 0 equals 1: Different. Ask whether 0 equals 2: Different. |
+| **3. What holds** | In the declared equality-probe model, finding an arbitrary unknown partition has worst-case cost n(n−1)/2 pair queries. The lower bound does not cover every possible observation method or extra promise. |
 | **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
@@ -86,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** Read the complete statement below for its definitions, hypotheses, and scope.
+1. **What it supports:** In the declared equality-probe model, finding an arbitrary unknown partition has worst-case cost n(n−1)/2 pair queries. The lower bound does not cover every possible observation method or extra promise.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Inst 14 ▶](textbook_i14_the_complete_table_acquires) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `a35c553cab20`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Inst 14 ▶](textbook_i14_the_complete_table_acquires) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/a35c553cab202ca2e5fabe9eac37d474eda98ecd/textbook).
 
 </details>
 
@@ -99,7 +99,14 @@ flowchart LR
 
 # Unit 13. The probe lower bound and the merge adversary
 
-**Claim.** Whenever the transcript of an adaptive protocol `π` against the
+**Claim.** In the declared equality-probe model, finding an arbitrary unknown
+partition has worst-case cost n(n−1)/2 pair queries. The lower bound
+does not cover every possible observation method or extra promise.
+
+<details>
+<summary>Detailed statement, sources, and classification (optional)</summary>
+
+**Detailed statement.** Whenever the transcript of an adaptive protocol `π` against the
 identity actor `fun z => z` on `List.range n` has fewer than
 `(allPairs n).length = n(n - 1)/2` entries, some pair `x < y < n` was never
 probed (`uncovered_pair`), and the actor `merge x y` (which identifies `y` with
@@ -115,6 +122,7 @@ observer level, wherever an observer `E` merges two distinct data `x ≠ y ∈ D
 two actors (`pQ D (questions E)` and `markOne (pQ D (questions E)) x`) are both
 consistent with `E` while one merges `(x, y)` and the other splits it
 (`observer_cannot_read_resolution`).
+
 **Status:** derived. **Lean:** `Acquisition.merge`, `Acquisition.merge_agrees`,
 `Acquisition.askedB`, `Acquisition.askedB_iff`, `Acquisition.norm`,
 `Acquisition.mem_allPairs`, `Acquisition.nodup_subset_length`,
@@ -148,6 +156,34 @@ statement `TT-39o` (`AI-20`). It is paired with the static observer theorem
 `observer_cannot_read_resolution` (`TT-27`): an observer `E` that merges `x ≠ y`
 cannot tell from its own separations whether the observed actor merges or splits
 `x` and `y`.
+
+</details>
+
+## First pass
+
+Use three inputs. Ask whether 0 equals 1: Different. Ask whether 0
+equals 2: Different. There are still two possibilities:
+
+| Possible grouping | Answers to those two probes |
+|---|---|
+| {0}, {1}, {2} | Different, Different |
+| {0}, {1,2} | Different, Different |
+
+Only the unasked pair 1/2 distinguishes these possibilities in this
+probe grammar. The all-distinct actor supplies the lower-bound run:
+if a pair remains unasked, an actor merging that pair remains consistent
+with the same transcript.
+
+**Predict:** does the theorem demand three probes for every three-input
+actor and every prior promise?
+
+<details><summary>Check your prediction</summary>
+
+No. It is a worst-case result for arbitrary actors under the specified
+pair probes. Equality answers can make some cases easier. I15 shows how
+an additional exact-class-count promise can also change the cost.
+
+</details>
 
 ## What you need first
 

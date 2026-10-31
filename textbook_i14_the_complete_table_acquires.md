@@ -8,11 +8,11 @@
 
 > [!IMPORTANT]
 > ### Short preview (`I14`)
-> **Core idea:** Read the complete statement below for its definitions, hypotheses, and scope.
+> **Core idea:** The complete pair table determines the unknown partition and supports a sharp observer. Acquiring that table and representing the result with Boolean views are different costs.
 >
 > - **Classification:** Read the complete unit's status and hypotheses below.
 > - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **Key point:** Read the complete statement below for its definitions, hypotheses, and scope.
+> - **Key point:** The complete pair table determines the unknown partition and supports a sharp observer. Acquiring that table and representing the result with Boolean views are different costs.
 
 ---
 
@@ -27,8 +27,8 @@ This video previews several lessons. Pause it as needed; the complete definition
 | Reading step | Unit guide |
 | :--- | :--- |
 | **1. Setup** | **Starting question:** Unit 01 (pQ, pQ_exact), Unit 02 (Knows, knows_iff_determined), Unit 03 (classCount, count_le_of_determines), Unit 12 (Transcript, Protocol, entry, run), and Unit 13 (allPairs, mem_allPairs, no_acquisition_in_fewer_steps, Consistent). ### 1. |
-| **2. Move** | **Mechanism:** **Step 1. run_scripted and sameT_full.** By induction on j ≤ L.length, run (scripted L) p j = (L.take j).map (entry p). At j = (allPairs n).length, this equals fullT n p (run_complete). |
-| **3. Result** | **Established:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. Move** | **Mechanism:** For three inputs there are three unordered pairs: 0/1, 0/2, and 1/2. Record all three equality answers. |
+| **3. Result** | **Established:** The complete pair table determines the unknown partition and supports a sharp observer. Acquiring that table and representing the result with Boolean views are different costs. |
 | **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
@@ -61,8 +61,8 @@ This video previews several lessons. Pause it as needed; the complete definition
 | Reading prompt | Short reminder |
 | :--- | :--- |
 | **1. The question** | Unit 01 (pQ, pQ_exact), Unit 02 (Knows, knows_iff_determined), Unit 03 (classCount, count_le_of_determines), Unit 12 (Transcript, Protocol, entry, run), and Unit 13 (allPairs, mem_allPairs, no_acquisition_in_fewer_steps, Consistent). ### 1. |
-| **2. The move** | **Step 1. run_scripted and sameT_full.** By induction on j ≤ L.length, run (scripted L) p j = (L.take j).map (entry p). At j = (allPairs n).length, this equals fullT n p (run_complete). |
-| **3. What holds** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. The move** | For three inputs there are three unordered pairs: 0/1, 0/2, and 1/2. Record all three equality answers. |
+| **3. What holds** | The complete pair table determines the unknown partition and supports a sharp observer. Acquiring that table and representing the result with Boolean views are different costs. |
 | **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
@@ -86,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** Read the complete statement below for its definitions, hypotheses, and scope.
+1. **What it supports:** The complete pair table determines the unknown partition and supports a sharp observer. Acquiring that table and representing the result with Boolean views are different costs.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Inst 15 ▶](textbook_i15_fixing_a_partition_and_the_promised_count_refutation) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `a35c553cab20`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Inst 15 ▶](textbook_i15_fixing_a_partition_and_the_promised_count_refutation) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/a35c553cab202ca2e5fabe9eac37d474eda98ecd/textbook).
 
 </details>
 
@@ -99,7 +99,14 @@ flowchart LR
 
 # Unit 14. The complete table acquires, and representation versus acquisition
 
-**Claim.** Probing all `(allPairs n).length = n(n - 1)/2` unordered pairs on
+**Claim.** The complete pair table determines the unknown partition and
+supports a sharp observer. Acquiring that table and representing the
+result with Boolean views are different costs.
+
+<details>
+<summary>Detailed statement, sources, and classification (optional)</summary>
+
+**Detailed statement.** Probing all `(allPairs n).length = n(n - 1)/2` unordered pairs on
 `List.range n` via `scripted (allPairs n)` produces the complete transcript
 `fullT n p`, from which `tableE n (fullT n p)` builds an `n`-view evaluator that
 is sharp for every actor `p` (`table_sharp`, `complete_table_acquires`).
@@ -113,6 +120,7 @@ partition (`sharpObserver_congr`), and once the complete probe table `fullT n p`
 has been acquired, an `m`-view sharp evaluator `logE n (fullT n p) m` can be
 computed from the transcript alone whenever `classCount (List.range n) [p] ≤ 2 ^ m`
 (`log_views`).
+
 **Status:** derived. **Lean:** `Acquisition.scripted`,
 `Acquisition.run_scripted`, `Acquisition.fullT`, `Acquisition.run_complete`,
 `Acquisition.fullT_length`, `Acquisition.sameT`, `Acquisition.sameT_full`,
@@ -153,6 +161,32 @@ acquisition to the static representation theorems of `two_theorems`:
   (`acquired_kernel`), and then `logE n (fullT n p) m` compresses the acquired
   table into `m` views (`log_views`, closing the sufficiency direction of
   `TT-43o (iii)`).
+
+</details>
+
+## First pass
+
+For three inputs there are three unordered pairs: 0/1, 0/2, and
+1/2. Record all three equality answers. The complete table determines
+which inputs share the actor's value, even though the numeric labels
+remain unknown.
+
+Once three separate classes are known, two Boolean views can label
+them by patterns 00, 01, and 10. Two views offer four possible patterns,
+enough for three classes. This representational capacity does not
+explain how the unknown classes were discovered.
+
+**Predict:** does a two-view representation imply that two pair probes
+always suffice to acquire a three-input actor?
+
+<details><summary>Check your prediction</summary>
+
+No. I13's all-different run still requires the third pair probe in the
+worst case. The views encode a partition after acquisition. They are
+not an extra oracle for discovering it. Both results remain within the
+declared finite model.
+
+</details>
 
 ## What you need first
 

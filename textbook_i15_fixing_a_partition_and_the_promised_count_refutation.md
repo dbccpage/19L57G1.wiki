@@ -8,11 +8,11 @@
 
 > [!IMPORTANT]
 > ### Short preview (`I15`)
-> **Core idea:** A transcript T fixes the partition on D (Fixes D T) when every two actors consistent with T have the same partition on D.
+> **Core idea:** An exact-class-count promise can change acquisition cost. On two inputs, exactly two classes implies separation without a probe; at most two classes does not. The two promise readings stay distinct.
 >
 > - **Classification:** Read the complete unit's status and hypotheses below.
 > - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **Key point:** A transcript T fixes the partition on D (Fixes D T) when every two actors consistent with T have the same partition on D.
+> - **Key point:** An exact-class-count promise can change acquisition cost. On two inputs, exactly two classes implies separation without a probe; at most two classes does not. The two promise readings stay distinct.
 
 ---
 
@@ -27,8 +27,8 @@ This video previews several lessons. Pause it as needed; the complete definition
 | Reading step | Unit guide |
 | :--- | :--- |
 | **1. Setup** | **Starting question:** Unit 03 (classCount, dedupL, memB), Unit 12 (Transcript, Protocol, run, Consistent), Unit 13 (merge), and Unit 14 (Sharp, sharp_fixes_partition). ### 1. |
-| **2. Move** | **Mechanism:** **Step 1. acquires_implies_fixes and empty_transcript_fixes_nothing.** Suppose E is sharp for every p consistent with T. |
-| **3. Result** | **Established:** A transcript T fixes the partition on D (Fixes D T) when every two actors consistent with T have the same partition on D. |
+| **2. Move** | **Mechanism:** There are two inputs, 0 and 1. |
+| **3. Result** | **Established:** An exact-class-count promise can change acquisition cost. On two inputs, exactly two classes implies separation without a probe; at most two classes does not. The two promise readings stay distinct. |
 | **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
@@ -61,8 +61,8 @@ This video previews several lessons. Pause it as needed; the complete definition
 | Reading prompt | Short reminder |
 | :--- | :--- |
 | **1. The question** | Unit 03 (classCount, dedupL, memB), Unit 12 (Transcript, Protocol, run, Consistent), Unit 13 (merge), and Unit 14 (Sharp, sharp_fixes_partition). ### 1. |
-| **2. The move** | **Step 1. acquires_implies_fixes and empty_transcript_fixes_nothing.** Suppose E is sharp for every p consistent with T. |
-| **3. What holds** | A transcript T fixes the partition on D (Fixes D T) when every two actors consistent with T have the same partition on D. |
+| **2. The move** | There are two inputs, 0 and 1. |
+| **3. What holds** | An exact-class-count promise can change acquisition cost. On two inputs, exactly two classes implies separation without a probe; at most two classes does not. The two promise readings stay distinct. |
 | **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
@@ -86,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** A transcript T fixes the partition on D (Fixes D T) when every two actors consistent with T have the same partition on D.
+1. **What it supports:** An exact-class-count promise can change acquisition cost. On two inputs, exactly two classes implies separation without a probe; at most two classes does not. The two promise readings stay distinct.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Inst 16 ▶](textbook_i16_uncollapse_and_recollapse) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `a35c553cab20`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Inst 16 ▶](textbook_i16_uncollapse_and_recollapse) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/a35c553cab202ca2e5fabe9eac37d474eda98ecd/textbook).
 
 </details>
 
@@ -99,7 +99,14 @@ flowchart LR
 
 # Unit 15. Fixing a partition, and the promised-count refutation
 
-**Claim.** A transcript `T` fixes the partition on `D` (`Fixes D T`) when every
+**Claim.** An exact-class-count promise can change acquisition cost. On two
+inputs, exactly two classes implies separation without a probe; at
+most two classes does not. The two promise readings stay distinct.
+
+<details>
+<summary>Detailed statement, sources, and classification (optional)</summary>
+
+**Detailed statement.** A transcript `T` fixes the partition on `D` (`Fixes D T`) when every
 two actors consistent with `T` have the same partition on `D`. Any evaluator `E`
 that is sharp for all actors consistent with `T` forces `Fixes D T`
 (`acquires_implies_fixes`), while the empty transcript on `[0, 1]` does not fix
@@ -111,6 +118,7 @@ the proposed formula `N(N - 1)/2 + (n - N)(N - 1)` (`TT-43o (ii)`) gives `1` at
 `n = N = 2` (`proposal_count_two`), whereas `0` probes suffice because the one-view
 evaluator `[[0]]` is already sharp for every two-class actor on `[0, 1]`
 (`exact_promise_zero_probes_two`).
+
 **Status:** derived (`acquires_implies_fixes`, `complete_evaluator_for_two`),
 refuted (`TT-43o (ii)` under the "exactly `N` classes" reading at `n = N`), and
 open (`AI-18o`: constructive converse of `acquires_implies_fixes` in Lean;
@@ -149,6 +157,33 @@ counterexample (`AI-21`):
    minimax game check in Python matches `N(N - 1)/2 + (n - N)(N - 1)` for every
    `1 ≤ N ≤ n ≤ 5` (`AI-19c`), and its general Lean proof remains open
    (`AI-19o`).
+
+</details>
+
+## First pass
+
+There are two inputs, 0 and 1. Compare two promises:
+
+| Promise | Possibilities left | Is a pair probe needed? |
+|---|---|---|
+| Exactly two classes | {0}, {1} | No |
+| At most two classes | {0}, {1} or {0,1} | Yes, to distinguish these cases |
+
+With the exact promise, the observer [[0]] already distinguishes the
+only two classes. The proposed positive probe-count formula therefore
+fails on this boundary case. Its different at-most reading remains a
+separately stated open problem.
+
+**Predict:** has the exact-promise counterexample refuted every possible
+bounded-class acquisition formula?
+
+<details><summary>Check your prediction</summary>
+
+No. A counterexample refutes the specific statement whose assumptions
+it satisfies. Changing exactly to at most changes the permitted actor
+family; the same zero-probe argument no longer applies.
+
+</details>
 
 ## What you need first
 

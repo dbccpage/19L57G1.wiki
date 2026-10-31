@@ -8,11 +8,11 @@
 
 > [!IMPORTANT]
 > ### Short preview (`I11`)
-> **Core idea:** Read the complete statement below for its definitions, hypotheses, and scope.
+> **Core idea:** The declared pair policy supports apartness when a member separates the pair, and otherwise leaves it unresolved. Its treatment of same is a policy definition, not a theorem that literal identity cannot be proved.
 >
 > - **Classification:** Read the complete unit's status and hypotheses below.
 > - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **Key point:** Read the complete statement below for its definitions, hypotheses, and scope.
+> - **Key point:** The declared pair policy supports apartness when a member separates the pair, and otherwise leaves it unresolved. Its treatment of same is a policy definition, not a theorem that literal identity cannot be proved.
 
 ---
 
@@ -27,8 +27,8 @@ This video previews several lessons. Pause it as needed; the complete definition
 | Reading step | Unit guide |
 | :--- | :--- |
 | **1. Setup** | **Starting question:** Unit 00 (SigEq), Unit 03 (sigList, sigEq_iff_sigList), Unit 04 (exists_separator_of_not_sigEq), and Unit 07 (Extends). ### 1. |
-| **2. Move** | **Mechanism:** **Step 1. |
-| **3. Result** | **Established:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. Move** | **Mechanism:** Ask whether inputs A and B are apart. If a held table gives them different values, the policy returns supported. |
+| **3. Result** | **Established:** The declared pair policy supports apartness when a member separates the pair, and otherwise leaves it unresolved. Its treatment of same is a policy definition, not a theorem that literal identity cannot be proved. |
 | **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
@@ -61,8 +61,8 @@ This video previews several lessons. Pause it as needed; the complete definition
 | Reading prompt | Short reminder |
 | :--- | :--- |
 | **1. The question** | Unit 00 (SigEq), Unit 03 (sigList, sigEq_iff_sigList), Unit 04 (exists_separator_of_not_sigEq), and Unit 07 (Extends). ### 1. |
-| **2. The move** | **Step 1. |
-| **3. What holds** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. The move** | Ask whether inputs A and B are apart. If a held table gives them different values, the policy returns supported. |
+| **3. What holds** | The declared pair policy supports apartness when a member separates the pair, and otherwise leaves it unresolved. Its treatment of same is a policy definition, not a theorem that literal identity cannot be proved. |
 | **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
@@ -86,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** Read the complete statement below for its definitions, hypotheses, and scope.
+1. **What it supports:** The declared pair policy supports apartness when a member separates the pair, and otherwise leaves it unresolved. Its treatment of same is a policy definition, not a theorem that literal identity cannot be proved.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Inst 12 ▶](textbook_i12_probing_an_actor) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `a35c553cab20`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Inst 12 ▶](textbook_i12_probing_an_actor) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/a35c553cab202ca2e5fabe9eac37d474eda98ecd/textbook).
 
 </details>
 
@@ -99,7 +99,15 @@ flowchart LR
 
 # Unit 11. Same and apart outcomes
 
-**Claim.** Against an institution `Q`, a pair claim `.same x y` is either
+**Claim.** The declared pair policy supports apartness when a member
+separates the pair, and otherwise leaves it unresolved. Its treatment
+of same is a policy definition, not a theorem that literal identity
+cannot be proved.
+
+<details>
+<summary>Detailed statement, sources, and classification (optional)</summary>
+
+**Detailed statement.** Against an institution `Q`, a pair claim `.same x y` is either
 `.refuted` (when some member of `Q` separates `x` and `y`) or `.unresolved`
 (when `SigEq Q x y`), and is never `.supported`; a pair claim `.apart x y` is
 either `.supported` (when some member separates `x` and `y`) or `.unresolved`,
@@ -109,6 +117,7 @@ and is never `.refuted`. Both `.supported` for `.apart x y` and `.refuted` for
 (`same_never_established`), so `SigEq Q' x y` holds across all extensions `Q'`
 of `Q` iff `x = y` (`established_iff_eq`); and the institution-scoped identity
 test `sameRel Q x y` is relative to `Q` (`scoped_identity_not_absolute`).
+
 **Status:** derived. **Lean:** `Policy.PairClaim`, `Policy.Outcome`,
 `Policy.separatesB`, `Policy.separatesB_iff`, `Policy.outcome`,
 `Policy.same_refuted_iff`, `Policy.same_unresolved_iff`,
@@ -130,6 +139,34 @@ support `.apart x y` and refute `.same x y` across all extensions of `Q`,
 whereas every member of `Q` agreeing (`SigEq Q x y`) leaves `.same x y`
 `.unresolved`, because whenever `x ≠ y` an extension of `Q` can still split
 them.
+
+</details>
+
+## First pass
+
+Ask whether inputs A and B are apart. If a held table gives them
+different values, the policy returns supported. Ask whether they are
+the same, and that very separation makes the policy return refuted.
+
+If every held table agrees on A and B, the policy returns unresolved
+for either question. It does not promote agreement under current tests
+to absolute identity.
+
+Even the claim same A A is never given the label supported by this
+particular function. Literal equality A = A still has its ordinary
+mathematical proof. The label records this policy's branch, not a
+limitation of logic.
+
+**Predict:** can adding a new separating table turn an unresolved pair
+into supported apartness?
+
+<details><summary>Check your prediction</summary>
+
+Yes. Under extensions that retain old members, an existing separating
+member remains present, so the supported-apart outcome then persists.
+Replacing or deleting members is a different operation.
+
+</details>
 
 ## What you need first
 

@@ -8,11 +8,11 @@
 
 > [!IMPORTANT]
 > ### Short preview (`I06`)
-> **Core idea:** Read the complete statement below for its definitions, hypotheses, and scope.
+> **Core idea:** Known summaries add no new distinctions. Removing a member can lose distinctions, while a complete representative preserves combined answers without recording how the family was assembled.
 >
 > - **Classification:** Read the complete unit's status and hypotheses below.
 > - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **Key point:** Read the complete statement below for its definitions, hypotheses, and scope.
+> - **Key point:** Known summaries add no new distinctions. Removing a member can lose distinctions, while a complete representative preserves combined answers without recording how the family was assembled.
 
 ---
 
@@ -27,8 +27,8 @@ This video previews several lessons. Pause it as needed; the complete definition
 | Reading step | Unit guide |
 | :--- | :--- |
 | **1. Setup** | **Starting question:** Unit 01 (pQ), Unit 02 (Knows, knows_iff_determined, knows_mono, known_extension_inert), Unit 03 (information, information_mono, information_append_of_knows, information_lt_of_not_knows, not_knows_iff_witness), and Unit 04 (Exceeds, p1, p2, q3). |
-| **2. Move** | **Mechanism:** **Step 1. aggregates_inert and aggregates_inert_knows by induction on M.** When M = [], Q ++ [] = Q. |
-| **3. Result** | **Established:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. Move** | **Mechanism:** Return to I04's two members and question [0,0,1]. Both members together determine it. Repeat the first member's table: the answer signatures get longer, but their groups stay the same. |
+| **3. Result** | **Established:** Known summaries add no new distinctions. Removing a member can lose distinctions, while a complete representative preserves combined answers without recording how the family was assembled. |
 | **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
@@ -61,8 +61,8 @@ This video previews several lessons. Pause it as needed; the complete definition
 | Reading prompt | Short reminder |
 | :--- | :--- |
 | **1. The question** | Unit 01 (pQ), Unit 02 (Knows, knows_iff_determined, knows_mono, known_extension_inert), Unit 03 (information, information_mono, information_append_of_knows, information_lt_of_not_knows, not_knows_iff_witness), and Unit 04 (Exceeds, p1, p2, q3). |
-| **2. The move** | **Step 1. aggregates_inert and aggregates_inert_knows by induction on M.** When M = [], Q ++ [] = Q. |
-| **3. What holds** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. The move** | Return to I04's two members and question [0,0,1]. Both members together determine it. Repeat the first member's table: the answer signatures get longer, but their groups stay the same. |
+| **3. What holds** | Known summaries add no new distinctions. Removing a member can lose distinctions, while a complete representative preserves combined answers without recording how the family was assembled. |
 | **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
@@ -86,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** Read the complete statement below for its definitions, hypotheses, and scope.
+1. **What it supports:** Known summaries add no new distinctions. Removing a member can lose distinctions, while a complete representative preserves combined answers without recording how the family was assembled.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Inst 07 ▶](textbook_i07_long_chains_go_stationary) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `a35c553cab20`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Inst 07 ▶](textbook_i07_long_chains_go_stationary) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/a35c553cab202ca2e5fabe9eac37d474eda98ecd/textbook).
 
 </details>
 
@@ -99,7 +99,14 @@ flowchart LR
 
 # Unit 06. Degradation, aggregates, and loss
 
-**Claim.** Appending any list of aggregates (presentations the family already
+**Claim.** Known summaries add no new distinctions. Removing a member can lose
+distinctions, while a complete representative preserves combined answers
+without recording how the family was assembled.
+
+<details>
+<summary>Detailed statement, sources, and classification (optional)</summary>
+
+**Detailed statement.** Appending any list of aggregates (presentations the family already
 knows) leaves both information and knowledge unchanged; a member is essential
 exactly when the remaining members do not know it; an aggregate hides whether
 it arose from one fine member or from a family that exceeds its members; losing
@@ -107,6 +114,7 @@ a member can turn a separated pair into unanimous agreement while losing
 knowledge; and a member that guesses a report beyond its own partition cannot
 locate the pair on which it guessed, whereas the family locates it exactly when
 another member splits that pair.
+
 **Status:** derived. **Lean:** `Inst.information_congr_mem`,
 `Inst.aggregates_inert`, `Inst.aggregates_inert_knows`, `Inst.essential_iff`,
 `Inst.duplicate_inert`, `Inst.aggregate_hides_exceeding`,
@@ -129,6 +137,32 @@ destroying knowledge. It then connects this to a member's guess (`Guess D p s`):
 a report `s` that `[p]` does not know splits some pair that `p` merges, and no
 quantity computed from `p` alone can tell that pair apart, whereas a second
 member in the family can.
+
+</details>
+
+## First pass
+
+Return to I04's two members and question [0,0,1]. Both members
+together determine it. Repeat the first member's table: the answer
+signatures get longer, but their groups stay the same.
+
+Now remove the first member. The remaining table [0,1,1] merges inputs
+1 and 2, whose requested answers differ. The family loses that knowledge.
+
+A full representative of the original family can preserve all its
+distinctions in one table. That summary does not tell us whether its
+groups originally came from one fine table or two coarser tables.
+Loss of that history differs from loss of the represented answers.
+
+**Predict:** does every aggregation necessarily lose answer information?
+
+<details><summary>Check your prediction</summary>
+
+No. The full representative preserves the family partition. A coarser
+summary may discard distinctions. Appending an already-known summary
+adds none; these are different operations with different conclusions.
+
+</details>
 
 ## What you need first
 

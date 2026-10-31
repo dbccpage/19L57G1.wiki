@@ -176,7 +176,7 @@
 - [I04: A family knows what no member knows](textbook_i04_family_knows_more)
 - [I05: The shared carrier is an admission](textbook_i05_correspondence_is_an_admission)
 - [I06: Degradation, aggregates, and loss](textbook_i06_degradation_and_loss)
-- [I07: Long chains go stationary](textbook_i07_long_chains_go_stationary)
+- [I07: A long extension chain has a stationary step](textbook_i07_long_chains_go_stationary)
 - [I08: Determination is not truth](textbook_i08_determination_is_not_truth)
 - [I09: Assert or demur, and the demurred claim](textbook_i09_assert_or_demur)
 - [I10: Scoped authorization and the five-link...](textbook_i10_scoped_authorization)

@@ -8,11 +8,11 @@
 
 > [!IMPORTANT]
 > ### Short preview (`I03`)
-> **Core idea:** The information of a family is the number of signature classes on the carrier.
+> **Core idea:** Information here counts distinct answer signatures. Adding a known question leaves that count unchanged; adding an unknown question splits at least one group. The count is not a probability or a bit measure.
 >
 > - **Classification:** Read the complete unit's status and hypotheses below.
 > - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **Key point:** The information of a family is the number of signature classes on the carrier.
+> - **Key point:** Information here counts distinct answer signatures. Adding a known question leaves that count unchanged; adding an unknown question splits at least one group. The count is not a probability or a bit measure.
 
 ---
 
@@ -27,8 +27,8 @@ This video previews several lessons. Pause it as needed; the complete definition
 | Reading step | Unit guide |
 | :--- | :--- |
 | **1. Setup** | **Starting question:** Unit 00 (sigList, SigEq, sigEq_iff_sigList) and Unit 02 (Knows, knows_iff_determined, knows_iff_sigList). ### 1. |
-| **2. Move** | **Mechanism:** **Step 1. constructor.** Two implications. **Step 2. Left to right: exact information_append_of_knows.** If the family knows q, appending q leaves the count unchanged. |
-| **3. Result** | **Established:** The information of a family is the number of signature classes on the carrier. |
+| **2. Move** | **Mechanism:** Keep the three inputs 0, 1, and 2. |
+| **3. Result** | **Established:** Information here counts distinct answer signatures. Adding a known question leaves that count unchanged; adding an unknown question splits at least one group. The count is not a probability or a bit measure. |
 | **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
@@ -61,8 +61,8 @@ This video previews several lessons. Pause it as needed; the complete definition
 | Reading prompt | Short reminder |
 | :--- | :--- |
 | **1. The question** | Unit 00 (sigList, SigEq, sigEq_iff_sigList) and Unit 02 (Knows, knows_iff_determined, knows_iff_sigList). ### 1. |
-| **2. The move** | **Step 1. constructor.** Two implications. **Step 2. Left to right: exact information_append_of_knows.** If the family knows q, appending q leaves the count unchanged. |
-| **3. What holds** | The information of a family is the number of signature classes on the carrier. |
+| **2. The move** | Keep the three inputs 0, 1, and 2. |
+| **3. What holds** | Information here counts distinct answer signatures. Adding a known question leaves that count unchanged; adding an unknown question splits at least one group. The count is not a probability or a bit measure. |
 | **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
@@ -86,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** The information of a family is the number of signature classes on the carrier.
+1. **What it supports:** Information here counts distinct answer signatures. Adding a known question leaves that count unchanged; adding an unknown question splits at least one group. The count is not a probability or a bit measure.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Inst 04 ▶](textbook_i04_family_knows_more) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `a35c553cab20`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Inst 04 ▶](textbook_i04_family_knows_more) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/a35c553cab202ca2e5fabe9eac37d474eda98ecd/textbook).
 
 </details>
 
@@ -99,10 +99,18 @@ flowchart LR
 
 # Unit 03. Information counts the classes a family cuts the carrier into
 
-**Claim.** The information of a family is the number of signature classes
+**Claim.** Information here counts distinct answer signatures. Adding a known
+question leaves that count unchanged; adding an unknown question splits
+at least one group. The count is not a probability or a bit measure.
+
+<details>
+<summary>Detailed statement, sources, and classification (optional)</summary>
+
+**Detailed statement.** The information of a family is the number of signature classes
 on the carrier. It never exceeds the carrier, never falls when the family
 grows, and stays the same when a claim is added exactly when the family
 knows that claim: `Knows D Q q ↔ information D (Q ++ [q]) = information D Q`.
+
 **Status:** derived. **Lean:** `Institution.knows_iff_information_eq`
 (`two_theorems`), with `information_le_carrier`, `information_mono` and
 `information_lt_of_not_knows`. **Sources:**
@@ -116,6 +124,34 @@ it does. Here it is a number: how many groups of data the family's members,
 taken together, can tell apart. This unit proves four things about that
 number and then ties it to Unit 02's "knows": a family knows a claim
 exactly when adding the claim leaves the number where it was.
+
+</details>
+
+## First pass
+
+Keep the three inputs 0, 1, and 2. Add reporting tables one at a time:
+
+| Tables held | Groups distinguishable | Information |
+|---|---|---|
+| None | {0,1,2} | 1 |
+| [0,0,1] | {0,1}, {2} | 2 |
+| Also constant [7,7,7] | {0,1}, {2} | 2 |
+| Also [0,1,1] | {0}, {1}, {2} | 3 |
+
+The constant table adds an answer to each signature but splits no
+group. The last table separates 0 from 1, which previously agreed.
+That distinction raises the count.
+
+**Predict:** can three supplied inputs produce four nonempty signature
+groups?
+
+<details><summary>Check your prediction</summary>
+
+No. Each nonempty group needs an input. The formal upper bound uses
+the carrier list's length; repeated entries do not create new inputs
+or new signature groups. This information count is defined for this model.
+
+</details>
 
 ## What you need first
 

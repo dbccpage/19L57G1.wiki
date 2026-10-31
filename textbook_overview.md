@@ -81,14 +81,18 @@ For the source-placement index and recorded lesson dependency graph,
 see [`derivation_coverage.md`](textbook_coverage); for the 75-module
 audit records, see [`audit/README.md`](textbook_audit).
 For the remaining teaching work and the research-to-curriculum inventory,
-see [`audit/TEXTBOOK_GAP_PLAN.md`](https://github.com/dbccpage/19L57G1/blob/2e00f570755cc36e46101465dcb12b7e4c65dbd4/textbook/audit/TEXTBOOK_GAP_PLAN.md).
-The [Units 47–51 follow-up](https://github.com/dbccpage/19L57G1/blob/2e00f570755cc36e46101465dcb12b7e4c65dbd4/textbook/audit/PANEL_READING_REVIEW_2026-10-29.md)
+see [`audit/TEXTBOOK_GAP_PLAN.md`](https://github.com/dbccpage/19L57G1/blob/a35c553cab202ca2e5fabe9eac37d474eda98ecd/textbook/audit/TEXTBOOK_GAP_PLAN.md).
+The [Units 47–51 follow-up](https://github.com/dbccpage/19L57G1/blob/a35c553cab202ca2e5fabe9eac37d474eda98ecd/textbook/audit/PANEL_READING_REVIEW_2026-10-29.md)
 extends the concrete opening sequence through Unit 51 and records selected
 corrections about panels, policies, candidate menus, completed stages,
 and the limits of finite comparison.
-The [Units 52–56 follow-up](https://github.com/dbccpage/19L57G1/blob/2e00f570755cc36e46101465dcb12b7e4c65dbd4/textbook/audit/MAPPING_READING_REVIEW_2026-10-29.md)
+The [Units 52–56 follow-up](https://github.com/dbccpage/19L57G1/blob/a35c553cab202ca2e5fabe9eac37d474eda98ecd/textbook/audit/MAPPING_READING_REVIEW_2026-10-29.md)
 continues through maps, interfaces, supplied growth, and relation laws,
 with collapsing-map and colour-agreement examples before formal notation.
+
+The [institution review](https://github.com/dbccpage/19L57G1/blob/a35c553cab202ca2e5fabe9eac37d474eda98ecd/textbook/audit/INSTITUTIONS_READING_REVIEW_2026-10-31.md)
+covers the material after Act X: eighteen worked openings for I00–I17,
+selected theorem-scope corrections, and a repaired Python transition check.
 
 ## Status marks
 

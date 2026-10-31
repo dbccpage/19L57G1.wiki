@@ -8,11 +8,11 @@
 
 > [!IMPORTANT]
 > ### Short preview (`I12`)
-> **Core idea:** Read the complete statement below for its definitions, hypotheses, and scope.
+> **Core idea:** A probe asks only whether two actor values are equal. A transcript records the asked pairs and answers. Finite encoding preserves the specified carrier behavior; it does not reveal arbitrary numeric labels.
 >
 > - **Classification:** Read the complete unit's status and hypotheses below.
 > - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **Key point:** Read the complete statement below for its definitions, hypotheses, and scope.
+> - **Key point:** A probe asks only whether two actor values are equal. A transcript records the asked pairs and answers. Finite encoding preserves the specified carrier behavior; it does not reveal arbitrary numeric labels.
 
 ---
 
@@ -27,8 +27,8 @@ This video previews several lessons. Pause it as needed; the complete definition
 | Reading step | Unit guide |
 | :--- | :--- |
 | **1. Setup** | **Starting question:** Unit 00 (SigEq), Unit 01 (pQ, pQ_spec, pQ_exact), Unit 02 (Knows, knows_iff_determined, knows_iff_sigList), and Unit 03 (sigList, sigEq_iff_sigList, information, classCount). ### 1. |
-| **2. Move** | **Mechanism:** **Step 1. run_length_le and run_consistent by induction on k.** At k = 0, run π p 0 = [] has length 0 ≤ 0 and vacuously satisfies Consistent. |
-| **3. Result** | **Established:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. Move** | **Mechanism:** An unknown table reports [7,9,7] on inputs 0,1,2. A probe cannot ask for a stored number. |
+| **3. Result** | **Established:** A probe asks only whether two actor values are equal. A transcript records the asked pairs and answers. Finite encoding preserves the specified carrier behavior; it does not reveal arbitrary numeric labels. |
 | **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
@@ -61,8 +61,8 @@ This video previews several lessons. Pause it as needed; the complete definition
 | Reading prompt | Short reminder |
 | :--- | :--- |
 | **1. The question** | Unit 00 (SigEq), Unit 01 (pQ, pQ_spec, pQ_exact), Unit 02 (Knows, knows_iff_determined, knows_iff_sigList), and Unit 03 (sigList, sigEq_iff_sigList, information, classCount). ### 1. |
-| **2. The move** | **Step 1. run_length_le and run_consistent by induction on k.** At k = 0, run π p 0 = [] has length 0 ≤ 0 and vacuously satisfies Consistent. |
-| **3. What holds** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. The move** | An unknown table reports [7,9,7] on inputs 0,1,2. A probe cannot ask for a stored number. |
+| **3. What holds** | A probe asks only whether two actor values are equal. A transcript records the asked pairs and answers. Finite encoding preserves the specified carrier behavior; it does not reveal arbitrary numeric labels. |
 | **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
@@ -86,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** Read the complete statement below for its definitions, hypotheses, and scope.
+1. **What it supports:** A probe asks only whether two actor values are equal. A transcript records the asked pairs and answers. Finite encoding preserves the specified carrier behavior; it does not reveal arbitrary numeric labels.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Inst 13 ▶](textbook_i13_the_probe_lower_bound) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `a35c553cab20`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Inst 13 ▶](textbook_i13_the_probe_lower_bound) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/a35c553cab202ca2e5fabe9eac37d474eda98ecd/textbook).
 
 </details>
 
@@ -99,7 +99,14 @@ flowchart LR
 
 # Unit 12. Probing an actor, and finite question tables
 
-**Claim.** When an adaptive protocol `π : Transcript → Option (Nat × Nat)`
+**Claim.** A probe asks only whether two actor values are equal. A transcript
+records the asked pairs and answers. Finite encoding preserves the
+specified carrier behavior; it does not reveal arbitrary numeric labels.
+
+<details>
+<summary>Detailed statement, sources, and classification (optional)</summary>
+
+**Detailed statement.** When an adaptive protocol `π : Transcript → Option (Nat × Nat)`
 probes an actor `p : Nat → Nat` by asking whether `p x = p y`, the resulting
 transcript `run π p k` has at most `k` entries, is consistent with `p`, and is
 identical for any two actors `p, p'` that give the same boolean answer
@@ -108,8 +115,9 @@ carrier `D`, tabulating every member of an institution `Q` into a finite list of
 pairs `encode D Q : List (List (Nat × Nat))` and decoding back via `decode`
 preserves signatures, the canonical representative `pQ D Q`, knowledge of every
 question, and information (`encoding_faithful`); and knowing any `q : Nat → Nat`
-is equivalent to knowing its canonical representative `pQ D [q] : D → D`
+is equivalent to knowing its canonical representative `pQ D [q] : Nat → Nat`, read on `D`
 (`knows_iff_knows_pQ`).
+
 **Status:** derived (probe grammar admitted; `run_congr` and table fidelity
 derived). **Lean:** `Acquisition.Transcript`, `Acquisition.Protocol`,
 `Acquisition.entry`, `Acquisition.run`, `Acquisition.run_length_le`,
@@ -142,6 +150,34 @@ two pieces of foundation:
    (`encoding_faithful`), and the entire question space on `D` reduces to the
    finitely many canonical tables `pQ D [q]` from `D` into `D`
    (`knows_iff_knows_pQ`).
+
+</details>
+
+## First pass
+
+An unknown table reports [7,9,7] on inputs 0,1,2. A probe cannot ask
+for a stored number. It asks whether two entries are equal:
+
+| Probe | Answer |
+|---|---|
+| 0/1 | Different |
+| 0/2 | Equal |
+
+The table [20,30,20] gives the same answers. The prober can learn the
+grouping without learning the actual labels 7 and 9. A transcript is
+the ordered record of such pair questions and answers. An adaptive
+protocol chooses its next pair from that record.
+
+**Predict:** if two actors agree on every pair actually asked along
+the run, can this deterministic protocol secretly distinguish them?
+
+<details><summary>Check your prediction</summary>
+
+No. The next question depends on the same transcript. The theorem
+tracks this agreement inductively. Its grammar and finite encoding
+conditions are supplied assumptions, not all possible ways of learning.
+
+</details>
 
 ## What you need first
 

@@ -8,11 +8,11 @@
 
 > [!IMPORTANT]
 > ### Short preview (`I01`)
-> **Core idea:** Read the complete statement below for its definitions, hypotheses, and scope.
+> **Core idea:** On the supplied carrier, the first-match representative gives equal labels exactly to inputs with equal family signatures. The list order selects the labels; the theorem concerns the resulting groups.
 >
 > - **Classification:** Read the complete unit's status and hypotheses below.
 > - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **Key point:** Read the complete statement below for its definitions, hypotheses, and scope.
+> - **Key point:** On the supplied carrier, the first-match representative gives equal labels exactly to inputs with equal family signatures. The list order selects the labels; the theorem concerns the resulting groups.
 
 ---
 
@@ -27,8 +27,8 @@ This video previews several lessons. Pause it as needed; the complete definition
 | Reading step | Unit guide |
 | :--- | :--- |
 | **1. Setup** | **Starting question:** Unit 00: sigList, SigEq, sigEq_iff_sigList. ### 1. |
-| **2. Move** | **Mechanism:** **Step 1. intro x hx x' hx'.** Fix two data on the carrier: x with hx : x ∈ D and x' with hx' : x' ∈ D. |
-| **3. Result** | **Established:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. Move** | **Mechanism:** One table reports 0 on cards A and B, and 1 on C. Its groups are {A,B} and {C}. |
+| **3. Result** | **Established:** On the supplied carrier, the first-match representative gives equal labels exactly to inputs with equal family signatures. The list order selects the labels; the theorem concerns the resulting groups. |
 | **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
@@ -61,8 +61,8 @@ This video previews several lessons. Pause it as needed; the complete definition
 | Reading prompt | Short reminder |
 | :--- | :--- |
 | **1. The question** | Unit 00: sigList, SigEq, sigEq_iff_sigList. ### 1. |
-| **2. The move** | **Step 1. intro x hx x' hx'.** Fix two data on the carrier: x with hx : x ∈ D and x' with hx' : x' ∈ D. |
-| **3. What holds** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. The move** | One table reports 0 on cards A and B, and 1 on C. Its groups are {A,B} and {C}. |
+| **3. What holds** | On the supplied carrier, the first-match representative gives equal labels exactly to inputs with equal family signatures. The list order selects the labels; the theorem concerns the resulting groups. |
 | **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
@@ -86,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** Read the complete statement below for its definitions, hypotheses, and scope.
+1. **What it supports:** On the supplied carrier, the first-match representative gives equal labels exactly to inputs with equal family signatures. The list order selects the labels; the theorem concerns the resulting groups.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Inst 02 ▶](textbook_i02_knowing_is_factoring) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `a35c553cab20`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Inst 02 ▶](textbook_i02_knowing_is_factoring) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/a35c553cab202ca2e5fabe9eac37d474eda98ecd/textbook).
 
 </details>
 
@@ -99,9 +99,17 @@ flowchart LR
 
 # Unit 01. The representative merges exactly what the family cannot tell apart
 
-**Claim.** For data `x` and `x'` on the carrier, the family's
+**Claim.** On the supplied carrier, the first-match representative gives equal
+labels exactly to inputs with equal family signatures. The list order
+selects the labels; the theorem concerns the resulting groups.
+
+<details>
+<summary>Detailed statement, sources, and classification (optional)</summary>
+
+**Detailed statement.** For data `x` and `x'` on the carrier, the family's
 representative gives them the same value exactly when the family cannot
 tell them apart: `pQ D Q x = pQ D Q x' ↔ SigEq Q x x'`.
+
 **Status:** derived. **Lean:** `Compression.pQ_exact`. **Sources:**
 `lean4/Derivation/Compression.lean` lines 223–264.
 
@@ -110,6 +118,36 @@ presentation can stand for the whole list without losing any distinction
 the list makes, and without adding one. That single presentation is what
 `two_theorems` calls the institution's `actor`, and Unit 02 defines
 knowledge through it.
+
+</details>
+
+## First pass
+
+One table reports 0 on cards A and B, and 1 on C. Its groups are
+{A,B} and {C}. Scan the supplied order A, B, C and keep the first card
+from each group:
+
+| Input | Representative | Original answer |
+|---|---|---|
+| A | A | 0 |
+| B | A | 0 |
+| C | C | 1 |
+
+The representative reports the same label on A and B, exactly because
+their original answers agree. Reordering the scan to B, A, C would
+choose B for that group. It would change the representative label,
+while keeping the same grouping.
+
+**Predict:** does this prove that every input outside the supplied list
+has also been represented faithfully?
+
+<details><summary>Check your prediction</summary>
+
+No. The theorem assumes that both compared inputs belong to the carrier.
+The function has a default outside the represented cases; the theorem
+does not turn that default into faithful coverage.
+
+</details>
 
 ## What you need first
 

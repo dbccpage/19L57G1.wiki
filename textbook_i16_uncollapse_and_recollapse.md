@@ -8,11 +8,11 @@
 
 > [!IMPORTANT]
 > ### Short preview (`I16`)
-> **Core idea:** Read the complete statement below for its definitions, hypotheses, and scope.
+> **Core idea:** Admissions in one regime can alter an existing view and restore collapse. Adding another regime to a family follows a different rule. Comparisons between regimes require explicit input correspondences.
 >
 > - **Classification:** Read the complete unit's status and hypotheses below.
 > - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **Key point:** Read the complete statement below for its definitions, hypotheses, and scope.
+> - **Key point:** Admissions in one regime can alter an existing view and restore collapse. Adding another regime to a family follows a different rule. Comparisons between regimes require explicit input correspondences.
 
 ---
 
@@ -27,8 +27,8 @@ This video previews several lessons. Pause it as needed; the complete definition
 | Reading step | Unit guide |
 | :--- | :--- |
 | **1. Setup** | **Starting question:** Unit 05 (correspondence_matters, knows_rename) and Unit 11 (apart_persists). |
-| **2. Move** | **Mechanism:** **Step 1. |
-| **3. Result** | **Established:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. Move** | **Mechanism:** Keep inputs 0 and 1. A unary test currently answers Yes on 0 and No on 1, so it separates them. |
+| **3. Result** | **Established:** Admissions in one regime can alter an existing view and restore collapse. Adding another regime to a family follows a different rule. Comparisons between regimes require explicit input correspondences. |
 | **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
 ---
@@ -61,8 +61,8 @@ This video previews several lessons. Pause it as needed; the complete definition
 | Reading prompt | Short reminder |
 | :--- | :--- |
 | **1. The question** | Unit 05 (correspondence_matters, knows_rename) and Unit 11 (apart_persists). |
-| **2. The move** | **Step 1. |
-| **3. What holds** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **2. The move** | Keep inputs 0 and 1. A unary test currently answers Yes on 0 and No on 1, so it separates them. |
+| **3. What holds** | Admissions in one regime can alter an existing view and restore collapse. Adding another regime to a family follows a different rule. Comparisons between regimes require explicit input correspondences. |
 | **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
 </details>
@@ -86,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** Read the complete statement below for its definitions, hypotheses, and scope.
+1. **What it supports:** Admissions in one regime can alter an existing view and restore collapse. Adding another regime to a family follows a different rule. Comparisons between regimes require explicit input correspondences.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Inst 17 ▶](textbook_i17_the_interpreter_boundary_at_verdict_level) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `a35c553cab20`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Inst 17 ▶](textbook_i17_the_interpreter_boundary_at_verdict_level) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/a35c553cab202ca2e5fabe9eac37d474eda98ecd/textbook).
 
 </details>
 
@@ -99,7 +99,14 @@ flowchart LR
 
 # Unit 16. Uncollapse, recollapse, and families of regimes
 
-**Claim.** Under extension of a single regime by admissions (`applyDelta`), a
+**Claim.** Admissions in one regime can alter an existing view and restore
+collapse. Adding another regime to a family follows a different rule.
+Comparisons between regimes require explicit input correspondences.
+
+<details>
+<summary>Detailed statement, sources, and classification (optional)</summary>
+
+**Detailed statement.** Under extension of a single regime by admissions (`applyDelta`), a
 collapsed pair can become separated (`uncollapse_by_delta`); on a well-formed
 regime, a delta keeps a collapsed pair `d, d'` collapsed unless one of its items
 is a `.newInst f args` mentioning `d` or `d'` (`uncollapse_only_by_mention`,
@@ -117,6 +124,7 @@ and prevents a renamed copy from uncollapsing (`family_index_repaired`,
 `collapsedInR_rename_cons`), and `separable r` is a constructive apartness whose
 indistinguishability relation is `collapsed r` (`separable_isApart`,
 `collapsed_iff_indist`).
+
 **Status:** derived. **Lean:** `ResearchUncollapse.uncollapse_by_delta`,
 `ResearchUncollapse.collapsed_ruleAll`,
 `ResearchUncollapse.uncollapse_only_by_mention`,
@@ -153,6 +161,32 @@ joining a regime to a family of regimes (`collapsedIn` / `collapsedInR`)—and
 why admitting a rule or instance into a regime can *recollapse* a separated
 pair whereas appending a presentation to an `Institution` or a view to an
 `Evaluator` never can.
+
+</details>
+
+## First pass
+
+Keep inputs 0 and 1. A unary test currently answers Yes on 0 and
+No on 1, so it separates them. Admit an instance making the same test
+answer Yes on 1 as well. Its answers become Yes/Yes, and this distinction
+is lost. A rule deriving every plug can have the same effect.
+
+This changes an existing view. It differs from adding a new view while
+retaining all old views, which keeps an old separation available.
+It also differs from adding another regime to a family: a new member
+that separates the pair suffices for that family's separation.
+
+**Predict:** can we compare the same index numbers across independently
+renamed regimes without specifying what they refer to?
+
+<details><summary>Check your prediction</summary>
+
+No. Shared index spellings need not designate corresponding inputs.
+The repaired family comparison carries correspondence maps. No bridge
+between these distinct update rules is supplied merely by calling each
+operation an admission.
+
+</details>
 
 ## What you need first
 

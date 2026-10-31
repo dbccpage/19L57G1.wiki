@@ -8,11 +8,11 @@
 
 > [!IMPORTANT]
 > ### Short preview (`I00`)
-> **Core idea:** Read the complete statement below for its definitions, hypotheses, and scope.
+> **Core idea:** Presentations report values on supplied inputs. A family combines those reports into an answer list called a signature.
 >
 > - **Classification:** Read the complete unit's status and hypotheses below.
 > - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **Key point:** Read the complete statement below for its definitions, hypotheses, and scope.
+> - **Key point:** Presentations report values on supplied inputs. A family combines those reports into an answer list called a signature.
 
 ---
 
@@ -28,7 +28,7 @@ This video previews several lessons. Pause it as needed; the complete definition
 | :--- | :--- |
 | **1. Setup** | **Starting question:** Part 1's Unit 00 (the mark and the external constructor) and Unit 01 (what an admitted definition is). |
 | **2. Move** | **Mechanism:** Read the complete statement below for its definitions, hypotheses, and scope. |
-| **3. Result** | **Established:** Read the complete statement below for its definitions, hypotheses, and scope. |
+| **3. Result** | **Established:** Presentations report values on supplied inputs. A family combines those reports into an answer list called a signature. |
 | **4. Boundary** | **Scope limit:** **Metatheory used by this unit.** &#124; Lean &#124; Used for &#124; Status &#124; &#124;---&#124;---&#124;---&#124; &#124; Nat → Nat &#124; a presentation &#124; metatheory: Lean's function type. |
 
 ---
@@ -62,7 +62,7 @@ This video previews several lessons. Pause it as needed; the complete definition
 | :--- | :--- |
 | **1. The question** | Part 1's Unit 00 (the mark and the external constructor) and Unit 01 (what an admitted definition is). |
 | **2. The move** | Read the complete statement below for its definitions, hypotheses, and scope. |
-| **3. What holds** | Read the complete statement below for its definitions, hypotheses, and scope. |
+| **3. What holds** | Presentations report values on supplied inputs. A family combines those reports into an answer list called a signature. |
 | **4. Where it stops** | **Metatheory used by this unit.** &#124; Lean &#124; Used for &#124; Status &#124; &#124;---&#124;---&#124;---&#124; &#124; Nat → Nat &#124; a presentation &#124; metatheory: Lean's function type. |
 
 </details>
@@ -86,10 +86,10 @@ flowchart LR
 
 <br>
 
-1. **What it supports:** Read the complete statement below for its definitions, hypotheses, and scope.
+1. **What it supports:** Presentations report values on supplied inputs. A family combines those reports into an answer list called a signature.
 2. **What it does not support:** **Metatheory used by this unit.** &#124; Lean &#124; Used for &#124; Status &#124; &#124;---&#124;---&#124;---&#124; &#124; Nat → Nat &#124; a presentation &#124; metatheory: Lean's function type.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Inst 01 ▶](textbook_i01_representative_exact) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `a35c553cab20`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Inst 01 ▶](textbook_i01_representative_exact) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/a35c553cab202ca2e5fabe9eac37d474eda98ecd/textbook).
 
 </details>
 
@@ -99,11 +99,20 @@ flowchart LR
 
 # Unit 00. A presentation, a family, a signature
 
-**Claim.** Before anything can be proved about actors and institutions,
+**Claim.** Presentations report values on supplied inputs. A family combines
+those reports into an answer list called a signature. These definitions
+are supplied; their use of actor and institution does not make a claim
+about people or organizations.
+
+<details>
+<summary>Detailed statement, sources, and classification (optional)</summary>
+
+**Detailed statement.** Before anything can be proved about actors and institutions,
 three things must be admitted: a presentation is a function from data
 numbers to values; a family is a list of presentations; the signature of a
 datum under a family is the list of the members' values at it. Nothing
 below derives these from the mark.
+
 **Status:** admitted. **Lean:** `Compression.sigList`, `Compression.SigEq`
 (sealed), `Institution.Institution` (`two_theorems`). **Sources:**
 `lean4/Derivation/Compression.lean` lines 60–72;
@@ -115,6 +124,37 @@ show that the three admissions already have consequences. Its job is to
 fix what the words of this part are attached to, so that every later unit
 can be read for what it is: a result about functions read on a finite list,
 not a result about people, organizations or minds.
+
+</details>
+
+## First pass
+
+Use three cards, A, B, and C, and two supplied reporting tables:
+
+| Card | First table | Second table | Combined signature |
+|---|---|---|---|
+| A | 0 | 0 | [0,0] |
+| B | 1 | 1 | [1,1] |
+| C | 0 | 1 | [0,1] |
+
+A presentation is one reporting table. A family is the list of tables.
+A signature is the row of answers for one card, in family order. The
+first table merges A with C; the second merges B with C. Their combined
+signatures distinguish all three cards.
+
+This part calls a presentation an actor and a family an institution.
+Those are names for these mathematical objects. No person or organization
+has yet been modeled.
+
+**Predict:** if we repeat the first table, will any previously equal
+signatures become different?
+
+<details><summary>Check your prediction</summary>
+
+No. Equal old answers stay equal when the same answer is copied. Later
+lessons distinguish additional reports from additional distinctions.
+
+</details>
 
 ## What you need first
 
