@@ -74,4 +74,7 @@ Path-cost teaching continuation: [987515c036df](https://github.com/dbccpage/19L5
 
 Protocol teaching continuation: [98f6ba17f56d](https://github.com/dbccpage/19L57G1/commit/98f6ba17f56d4fa29b2697aef6fd9c3f2a370bba). Extends the Reasoning lab with six lessons on targets, records, probes, actual updates and supplied preparations, a separate prediction desk and changed-procedure practice. Earlier editions, author wording, Home and corrected media are preserved; no physical measurements or novice outcomes are claimed.
 
+
+Institution foundations reading follow-up: [17157d95b308](https://github.com/dbccpage/19L57G1/commit/17157d95b3083c307879f4d4f01da824ddb8f5b6). I00–I03 keep one worked table through signatures, first-input representatives, lookup rules and class counts. Dense definitions are divided into smaller steps, source proofs remain available in optional disclosures, and six changed-example tasks have separate answers. Quoted sources, author wording, Home and corrected media are preserved; no novice outcomes or physical observations are claimed.
+
 </details>
