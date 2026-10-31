@@ -31,6 +31,28 @@ Its fourth section classifies twelve **fictional** trial logs. It takes
 no measurements. The optional worksheet leaves space for separately
 recorded observations if you choose to perform it.
 
+## Apply the toolkit to an instrument model
+
+This optional continuation supplies a new model with separate targets,
+stored records, a message box and a configured counter. It uses selected
+`p200_operational_protocols` research; none of these boxes is derived
+from the earlier cards or the sealed seed. No prior physics is assumed.
+
+| Lesson | One question |
+|---|---|
+| [12. Target and record](textbook_reasoning_lab_12_target_and_record) | Does a target update also refresh its stored mark? |
+| [13. Change one place and read another](textbook_reasoning_lab_13_change_one_place_read_another) | Which actual dependencies let two operations commute? |
+| [14. Read, change, and account](textbook_reasoning_lab_14_read_change_and_account) | Does a matching diagnostic counter make two procedures agree? |
+| [15. Matching records and targets](textbook_reasoning_lab_15_matching_records_and_targets) | When do equal marks justify equal target values? |
+| [16. A connection needs an update](textbook_reasoning_lab_16_a_connection_needs_an_update) | Which copies actually transfer a value to another target? |
+| [17. Compare supplied preparations](textbook_reasoning_lab_17_compare_supplied_preparations) | Can pair agreement change while B's own list of marks stays fixed? |
+
+The separate [protocol desk](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/reasoning_lab/protocols.html) selects recording procedures
+and event-order comparisons. It leaves the original claim/evidence desk
+unchanged. Try the [new protocol practice](textbook_reasoning_lab_protocol_practice) before
+the [answers](textbook_reasoning_lab_protocol_answers). These are supplied model calculations;
+no physical observations or learner scores are generated.
+
 Then try the [practice](textbook_reasoning_lab_practice) before opening its [answers](textbook_reasoning_lab_answers).
 For the evidence route, use the changed [envelope example](textbook_reasoning_lab_evidence_practice)
 before its separate [answer guide](textbook_reasoning_lab_evidence_answers).
@@ -46,4 +68,4 @@ time, comprehension, and transfer still require novice testing.
 
 ---
 
-Source snapshot: [`81066e0ca413`](https://github.com/dbccpage/19L57G1/blob/81066e0ca413ce24c48c4a0fdd73b4318ca655d6/textbook/reasoning_lab/README.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`98f6ba17f56d`](https://github.com/dbccpage/19L57G1/blob/98f6ba17f56d4fa29b2697aef6fd9c3f2a370bba/textbook/reasoning_lab/README.md). Teaching apparatus; `AuthorityEffect: None`.

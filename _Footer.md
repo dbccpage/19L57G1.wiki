@@ -71,4 +71,7 @@ Map-desk presentation follow-up: [818e0f091d8a](https://github.com/dbccpage/19L5
 
 Path-cost teaching continuation: [987515c036df](https://github.com/dbccpage/19L57G1/commit/987515c036df6dcd0899eef7c381f89b549b1a6d). Extends the Path lab with six lessons, signed costs, potentials, commuting-square checks, a budget-loop diagram and separate changed-cost practice. Earlier editions, author wording, Home and corrected media are preserved; no physical measurements or novice outcomes are claimed.
 
+
+Protocol teaching continuation: [98f6ba17f56d](https://github.com/dbccpage/19L57G1/commit/98f6ba17f56d4fa29b2697aef6fd9c3f2a370bba). Extends the Reasoning lab with six lessons on targets, records, probes, actual updates and supplied preparations, a separate prediction desk and changed-procedure practice. Earlier editions, author wording, Home and corrected media are preserved; no physical measurements or novice outcomes are claimed.
+
 </details>
