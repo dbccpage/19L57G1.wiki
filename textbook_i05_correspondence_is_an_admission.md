@@ -26,7 +26,7 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 | Reading step | Unit guide |
 | :--- | :--- |
-| **1. Setup** | **Starting question:** Unit 00 (SigEq), Unit 01 (pQ, pQ_exact), Unit 02 (FiberConstant, Knows, knows_iff_determined), and Unit 04 (p1, p2, q3). An **observer** here is a supplied list of yes/no tests called **views**. |
+| **1. Setup** | **Starting question:** Use I00’s signatures, I01’s representative, I02’s recovery rule and I04’s two-member example. |
 | **2. Move** | **Mechanism:** The two members in I04 report [0,1,0] and [0,1,1]. Together they determine the question [0,0,1]. Their rows must refer to the same inputs. |
 | **3. Result** | **Established:** Combining members requires an explicit correspondence between their inputs. A common invertible relabeling preserves knowledge; changing one member's alignment can change it. A correspondence may merge only pairs the intended observed answer also merges. |
 | **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
@@ -60,7 +60,7 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 | Reading prompt | Short reminder |
 | :--- | :--- |
-| **1. The question** | Unit 00 (SigEq), Unit 01 (pQ, pQ_exact), Unit 02 (FiberConstant, Knows, knows_iff_determined), and Unit 04 (p1, p2, q3). An **observer** here is a supplied list of yes/no tests called **views**. |
+| **1. The question** | Use I00’s signatures, I01’s representative, I02’s recovery rule and I04’s two-member example. |
 | **2. The move** | The two members in I04 report [0,1,0] and [0,1,1]. Together they determine the question [0,0,1]. Their rows must refer to the same inputs. |
 | **3. What holds** | Combining members requires an explicit correspondence between their inputs. A common invertible relabeling preserves knowledge; changing one member's alignment can change it. A correspondence may merge only pairs the intended observed answer also merges. |
 | **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
@@ -88,8 +88,8 @@ flowchart LR
 
 1. **What it supports:** Combining members requires an explicit correspondence between their inputs. A common invertible relabeling preserves knowledge; changing one member's alignment can change it. A correspondence may merge only pairs the intended observed answer also merges.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `1709f9b59a7a`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Inst 06 ▶](textbook_i06_degradation_and_loss) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/1709f9b59a7a841e568f7ab136f8e155fe1fe1f4/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `5fc1c9553eb5`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Inst 06 ▶](textbook_i06_degradation_and_loss) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/5fc1c9553eb5695b7763b09064a88c386cd53bc0/textbook).
 
 </details>
 
@@ -171,8 +171,15 @@ on the question's groups; that reverses the condition.
 
 ## What you need first
 
+Use I00’s signatures, I01’s representative, I02’s recovery rule and I04’s two-member example. We will define the new observer and correspondence terms below.
+
+<details>
+<summary>Prerequisite source names (optional)</summary>
+
 Unit 00 (`SigEq`), Unit 01 (`pQ`, `pQ_exact`), Unit 02 (`FiberConstant`,
 `Knows`, `knows_iff_determined`), and Unit 04 (`p1`, `p2`, `q3`).
+
+</details>
 
 An **observer** here is a supplied list of yes/no tests called **views**.
 A view lists the inputs on which its answer is yes. It separates two

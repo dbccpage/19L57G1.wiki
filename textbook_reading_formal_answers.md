@@ -90,4 +90,4 @@ software validation of the examples alone is not a comprehension result.
 
 ---
 
-Source snapshot: [`1709f9b59a7a`](https://github.com/dbccpage/19L57G1/blob/1709f9b59a7a841e568f7ab136f8e155fe1fe1f4/textbook/reading_formal_answers.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`5fc1c9553eb5`](https://github.com/dbccpage/19L57G1/blob/5fc1c9553eb5695b7763b09064a88c386cd53bc0/textbook/reading_formal_answers.md). Teaching apparatus; `AuthorityEffect: None`.

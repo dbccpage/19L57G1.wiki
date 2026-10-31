@@ -80,4 +80,7 @@ Institution foundations reading follow-up: [17157d95b308](https://github.com/dbc
 
 Institution alignment and loss follow-up: [1709f9b59a7a](https://github.com/dbccpage/19L57G1/commit/1709f9b59a7a841e568f7ab136f8e155fe1fe1f4). I04–I07 separate combined reports, input alignment, observer requirements, append versus replacement, pair conflicts and stationary steps. Definitions have worked boundary cases, source proofs remain in optional disclosures, and six changed-example tasks have separate answers. Quoted sources, author wording, Home and corrected media are preserved; no novice outcomes or physical observations are claimed.
 
+
+Institution prerequisite reading follow-up: [5fc1c9553eb5](https://github.com/dbccpage/19L57G1/commit/5fc1c9553eb5695b7763b09064a88c386cd53bc0). I04â€“I07 separate combined reports, input alignment, observer requirements, append versus replacement, pair conflicts and stationary steps. Definitions have worked boundary cases, source proofs remain in optional disclosures, and six changed-example tasks have separate answers. Quoted sources, author wording, Home and corrected media are preserved; no novice outcomes or physical observations are claimed.
+
 </details>

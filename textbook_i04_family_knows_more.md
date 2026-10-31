@@ -26,7 +26,7 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 | Reading step | Unit guide |
 | :--- | :--- |
-| **1. Setup** | **Starting question:** Unit 00 (SigEq), Unit 02 (Knows, knows_iff_determined) and Unit 03 (not_knows_iff_witness). Keep two checks separate. First ask whether the combined answers recover the requested table. Then test each member on its own. |
+| **1. Setup** | **Starting question:** Use I00’s answer signatures, I02’s one-lookup condition and I03’s conflicting-pair test. |
 | **2. Move** | **Mechanism:** Read the complete statement below for its definitions, hypotheses, and scope. |
 | **3. Result** | **Established:** A nonempty family can determine a question that none of its members determines alone. The smallest such case has three distinct inputs and two members. The empty-family constant-question case is separate. |
 | **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
@@ -60,7 +60,7 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 | Reading prompt | Short reminder |
 | :--- | :--- |
-| **1. The question** | Unit 00 (SigEq), Unit 02 (Knows, knows_iff_determined) and Unit 03 (not_knows_iff_witness). Keep two checks separate. First ask whether the combined answers recover the requested table. Then test each member on its own. |
+| **1. The question** | Use I00’s answer signatures, I02’s one-lookup condition and I03’s conflicting-pair test. |
 | **2. The move** | Read the complete statement below for its definitions, hypotheses, and scope. |
 | **3. What holds** | A nonempty family can determine a question that none of its members determines alone. The smallest such case has three distinct inputs and two members. The empty-family constant-question case is separate. |
 | **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
@@ -88,8 +88,8 @@ flowchart LR
 
 1. **What it supports:** A nonempty family can determine a question that none of its members determines alone. The smallest such case has three distinct inputs and two members. The empty-family constant-question case is separate.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `1709f9b59a7a`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Inst 05 ▶](textbook_i05_correspondence_is_an_admission) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/1709f9b59a7a841e568f7ab136f8e155fe1fe1f4/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `5fc1c9553eb5`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Inst 05 ▶](textbook_i05_correspondence_is_an_admission) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/5fc1c9553eb5695b7763b09064a88c386cd53bc0/textbook).
 
 </details>
 
@@ -158,8 +158,15 @@ does not define communication, access, or an actor who performs the lookup.
 
 ## What you need first
 
+Use I00’s answer signatures, I02’s one-lookup condition and I03’s conflicting-pair test. Here we apply those checks to the full family and then to each member separately.
+
+<details>
+<summary>Prerequisite source names (optional)</summary>
+
 Unit 00 (`SigEq`), Unit 02 (`Knows`, `knows_iff_determined`) and Unit 03
 (`not_knows_iff_witness`).
+
+</details>
 
 Keep two checks separate. First ask whether the combined answers recover
 the requested table. Then test each member on its own. A family can pass

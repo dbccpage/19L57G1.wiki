@@ -26,7 +26,7 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 | Reading step | Unit guide |
 | :--- | :--- |
-| **1. Setup** | **Starting question:** Unit 01 (pQ), Unit 02 (Knows, knows_iff_determined), Unit 03 (known_extension_inert, information, information_mono, information_append_of_knows, information_lt_of_not_knows, not_knows_iff_witness), and Unit 04 (Exceeds, p1, p2, q3). |
+| **1. Setup** | **Starting question:** Use I01’s full representative, I02’s recovery rule, I03’s class count and I04’s two-member example. |
 | **2. Move** | **Mechanism:** Return to I04's two members and question [0,0,1]. Both members together determine it. Repeat the first member's table: the answer signatures get longer, but their groups stay the same. |
 | **3. Result** | **Established:** Known summaries add no new distinctions. Removing a member can lose distinctions, while a complete representative preserves combined answers without recording how the family was assembled. |
 | **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
@@ -60,7 +60,7 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 | Reading prompt | Short reminder |
 | :--- | :--- |
-| **1. The question** | Unit 01 (pQ), Unit 02 (Knows, knows_iff_determined), Unit 03 (known_extension_inert, information, information_mono, information_append_of_knows, information_lt_of_not_knows, not_knows_iff_witness), and Unit 04 (Exceeds, p1, p2, q3). |
+| **1. The question** | Use I01’s full representative, I02’s recovery rule, I03’s class count and I04’s two-member example. |
 | **2. The move** | Return to I04's two members and question [0,0,1]. Both members together determine it. Repeat the first member's table: the answer signatures get longer, but their groups stay the same. |
 | **3. What holds** | Known summaries add no new distinctions. Removing a member can lose distinctions, while a complete representative preserves combined answers without recording how the family was assembled. |
 | **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
@@ -88,8 +88,8 @@ flowchart LR
 
 1. **What it supports:** Known summaries add no new distinctions. Removing a member can lose distinctions, while a complete representative preserves combined answers without recording how the family was assembled.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `1709f9b59a7a`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Inst 07 ▶](textbook_i07_long_chains_go_stationary) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/1709f9b59a7a841e568f7ab136f8e155fe1fe1f4/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `5fc1c9553eb5`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Inst 07 ▶](textbook_i07_long_chains_go_stationary) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/5fc1c9553eb5695b7763b09064a88c386cd53bc0/textbook).
 
 </details>
 
@@ -167,6 +167,11 @@ adds none; these are different operations with different conclusions.
 
 ## What you need first
 
+Use I01’s full representative, I02’s recovery rule, I03’s class count and I04’s two-member example. The main question is which groups and recoverable answers remain after each operation.
+
+<details>
+<summary>Prerequisite source names (optional)</summary>
+
 Unit 01 (`pQ`), Unit 02 (`Knows`, `knows_iff_determined`),
 Unit 03 (`known_extension_inert`, `information`, `information_mono`,
 `information_append_of_knows`, `information_lt_of_not_knows`,
@@ -174,6 +179,8 @@ Unit 03 (`known_extension_inert`, `information`, `information_mono`,
 `two_theorems` (`Institution.lean` lines 250–252 and `Reading.lean` lines
 356–366), `parity` is `x % 2`, `half` is `x / 2`, and `Grounded D Q s` is the
 synonym `Knows D Q s` when `s` is read as a report (studied in full in Unit 09).
+
+</details>
 
 Start with the difference between **appending** a summary and **replacing**
 the family by it. Appending retains the old tables. Replacing can discard
@@ -344,6 +351,10 @@ theorem consensus_after_loss :
 </details>
 
 Third, which available reports distinguish a specified witness pair:
+
+The later four-input source example uses two simple tables: parity gives
+0 on even inputs and 1 on odd inputs; half gives 0 on inputs 0/1 and 1
+on 2/3. `Grounded` means that the family recovers the supplied report.
 
 <details>
 <summary>Lean source: own_guess_invisible, guess_visible_iff, shared_guess, guess_witness (optional)</summary>

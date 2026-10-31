@@ -26,7 +26,7 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 | Reading step | Unit guide |
 | :--- | :--- |
-| **1. Setup** | **Starting question:** Unit 01 (pQ, pQ_exact), Unit 02 (Knows, knows_iff_determined, knows_mono, knows_iff_sigList), and Unit 03 (information, classCount, classCount_pos, information_le_carrier, information_mono, information_member_le, knows_iff_information_eq, count_le_of_determines). ### 1. |
+| **1. Setup** | **Starting question:** Use I01’s full representative, I02’s recovery rule and I03’s class count. |
 | **2. Move** | **Mechanism:** Keep inputs 0, 1, and 2 fixed. Start with no tables, add a constant table, then I00's [0,1,0], then [0,1,1]. |
 | **3. Result** | **Established:** A sufficiently long finite extension chain on a fixed nonempty carrier has at least one step that adds no signature group. That stationary step need not prevent later additions from splitting groups. |
 | **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
@@ -60,7 +60,7 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 | Reading prompt | Short reminder |
 | :--- | :--- |
-| **1. The question** | Unit 01 (pQ, pQ_exact), Unit 02 (Knows, knows_iff_determined, knows_mono, knows_iff_sigList), and Unit 03 (information, classCount, classCount_pos, information_le_carrier, information_mono, information_member_le, knows_iff_information_eq, count_le_of_determines). ### 1. |
+| **1. The question** | Use I01’s full representative, I02’s recovery rule and I03’s class count. |
 | **2. The move** | Keep inputs 0, 1, and 2 fixed. Start with no tables, add a constant table, then I00's [0,1,0], then [0,1,1]. |
 | **3. What holds** | A sufficiently long finite extension chain on a fixed nonempty carrier has at least one step that adds no signature group. That stationary step need not prevent later additions from splitting groups. |
 | **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
@@ -88,8 +88,8 @@ flowchart LR
 
 1. **What it supports:** A sufficiently long finite extension chain on a fixed nonempty carrier has at least one step that adds no signature group. That stationary step need not prevent later additions from splitting groups.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `1709f9b59a7a`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Inst 08 ▶](textbook_i08_determination_is_not_truth) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/1709f9b59a7a841e568f7ab136f8e155fe1fe1f4/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `5fc1c9553eb5`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Inst 08 ▶](textbook_i08_determination_is_not_truth) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/5fc1c9553eb5695b7763b09064a88c386cd53bc0/textbook).
 
 </details>
 
@@ -170,10 +170,17 @@ replace that changing process with a fixed finite list.
 
 ## What you need first
 
+Use I01’s full representative, I02’s recovery rule and I03’s class count. Here every stage uses the same supplied carrier; an extension keeps all old members.
+
+<details>
+<summary>Prerequisite source names (optional)</summary>
+
 Unit 01 (`pQ`, `pQ_exact`), Unit 02 (`Knows`, `knows_iff_determined`,
 `knows_mono`, `knows_iff_sigList`), and Unit 03 (`information`, `classCount`,
 `classCount_pos`, `information_le_carrier`, `information_mono`,
 `information_member_le`, `knows_iff_information_eq`, `count_le_of_determines`).
+
+</details>
 
 ### 1. Extension chains and stationary steps
 
