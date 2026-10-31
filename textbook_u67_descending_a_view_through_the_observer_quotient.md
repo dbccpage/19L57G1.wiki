@@ -27,7 +27,7 @@ This video previews several lessons. Pause it as needed; the complete definition
 | Reading step | Unit guide |
 | :--- | :--- |
 | **1. Setup** | **Starting question:** Read the complete statement below for its definitions, hypotheses, and scope. |
-| **2. Move** | **Mechanism:** A quotient represents each group of identified items by one class. Descending a view means assigning an answer to the class that agrees with the original view on every member. |
+| **2. Move** | **Mechanism:** The Map lab introduces class labels and recovery rules. Suppose an observer groups the two items false and true into one class. A **view** gives an answer about an item. |
 | **3. Result** | **Established:** A view descends to an observer quotient exactly when it agrees on every pair the observer identifies. One identified pair with different view values blocks descent. |
 | **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
@@ -40,14 +40,14 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 <br>
 
-**Challenge:** Why does DeltaConstant hold for every kernel observer kernelObs view, and what goes wrong if you try to repeat that two-line proof for collapseAllObs? Verify your answer against kernelObs_deltaConstant in textbook/checks/u67_lean.py.
+**Challenge:** Before reading the proof of `U67`, ask: does `Unit 67. Descending a view through the observer quotient: exactness, the pair obstruction, and the compression dictionary` follow from the mark ⟨⟩ alone, or does it depend on the admitted representation and hypotheses listed below?
 
 <details>
 <summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
+> **Answer guide:** Check the complete claim and classification below. A definition is an admission; a theorem depends on its stated hypotheses.
 
 </details>
 
@@ -61,7 +61,7 @@ This video previews several lessons. Pause it as needed; the complete definition
 | Reading prompt | Short reminder |
 | :--- | :--- |
 | **1. The question** | Read the complete statement below for its definitions, hypotheses, and scope. |
-| **2. The move** | A quotient represents each group of identified items by one class. Descending a view means assigning an answer to the class that agrees with the original view on every member. |
+| **2. The move** | The Map lab introduces class labels and recovery rules. Suppose an observer groups the two items false and true into one class. A **view** gives an answer about an item. |
 | **3. What holds** | A view descends to an observer quotient exactly when it agrees on every pair the observer identifies. One identified pair with different view values blocks descent. |
 | **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
@@ -88,8 +88,8 @@ flowchart LR
 
 1. **What it supports:** A view descends to an observer quotient exactly when it agrees on every pair the observer identifies. One identified pair with different view values blocks descent.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 68 ▶](textbook_u68_what_an_observer_buys_from_an_apartness_and_what_it_costs_back) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40e8fd222573`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 68 ▶](textbook_u68_what_an_observer_buys_from_an_apartness_and_what_it_costs_back) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40e8fd222573394e8f50e0d116927702d35c7be8/textbook).
 
 </details>
 
@@ -100,6 +100,9 @@ flowchart LR
 # Unit 67. Descending a view through the observer quotient: exactness, the pair obstruction, and the compression dictionary
 
 **Claim.** A view descends to an observer quotient exactly when it agrees on every pair the observer identifies. One identified pair with different view values blocks descent.
+
+<details>
+<summary>Sources and classification (optional)</summary>
 
 **Status:** FROZEN (the
 descent theorems and the dictionary); CONDITIONAL (`view_descends_pair_blocked`,
@@ -113,19 +116,42 @@ imports `DiffInterface`, `Compression`. **Axioms:** 37 reports in
 (`DiffObs`, `ZeroRel`, `ObsQuotient`, `obsQuotient_eq_of_zero`, `kernelObs`),
 Unit 61 (`FiberConstant`, `FactorsOn`, `factors_iff_fiberConstant`, `SigEq`).
 
+</details>
+
 ## First pass
 
-A quotient represents each group of identified items by one class.
-Descending a view means assigning an answer to the class that agrees with
-the original view on every member.
+The [Map lab](textbook_map_lab) introduces class labels and recovery rules.
 
-Suppose the observer groups a and b together. A view with f(a) = f(b) can assign that shared answer to the class. A view with f(a) ≠ f(b) cannot.
+Suppose an observer groups the two items `false` and `true` into one
+class. A **view** gives an answer about an item. To **descend** means to
+give an answer using only the item's class, while preserving the view:
 
-For several classes, the view must agree within every class. For a pair of views, both components must pass this test. The formal sections extend this idea to difference maps and further quotients.
+| Item | Observer class | Constant view | Identity view |
+|---|---|---|---|
+| `false` | same class | `true` | `false` |
+| `true` | same class | `true` | `true` |
 
-The [Map lab](textbook_map_lab) works this out with cards and arrows.
-The [reading guide](textbook_reading_formal) translates the symbols
-and explains why an abstract condition need not supply a decision procedure.
+The constant view descends: return `true` for that class. The identity
+view cannot descend: the same class would need two different answers.
+One such pair blocks recovery; agreement must hold within every class.
+
+**Predict.** Can the paired view `(constant answer, original item)`
+descend because its first component can?
+
+<details>
+<summary>Check your prediction</summary>
+
+No. Its second component still asks for different answers from the same
+class. `collapseAll_flagship` checks both the successful constant view
+and the blocked paired view. Both components must pass.
+
+</details>
+
+The [reading guide](textbook_reading_formal) separates such a
+mathematical condition from a general decision procedure.
+
+<details>
+<summary>Detailed statement and formal anchors (optional)</summary>
 
 ## Detailed claim and formal anchors
 
@@ -176,6 +202,8 @@ domain-relative factorization of Unit 61 quantified over every finite list
 domain `D : List Nat` (`classConstant_iff_fiberConstant_all`,
 `descend_iff_factorsOn_all`), and the quantifier `∀ D` cannot be
 dropped (`fiberConstant_fixed_D_not_classConstant`).
+
+</details>
 
 ## Question
 
@@ -243,7 +271,7 @@ An observer `O` specifies a difference function `O.delta x y` and a condition
 `O.Zero` saying which reports count as zero. Its abstract type uses
 `Prop` for that condition and requires no decision algorithm. The finite
 Python instances provide concrete tests; that implementation is additional
-to the abstract signature. The [Unit 44 interface check](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook/checks/u44_observer_spec_lean.py)
+to the abstract signature. The [Unit 44 interface check](https://github.com/dbccpage/19L57G1/blob/40e8fd222573394e8f50e0d116927702d35c7be8/textbook/checks/u44_observer_spec_lean.py)
 exhibits this distinction using an arbitrary proposition.
 
 Forming `ObsQuotient O` groups exactly the zero-related items into
@@ -665,7 +693,8 @@ what goes wrong if you try to repeat that two-line proof for `collapseAllObs`?
 Verify your answer against `kernelObs_deltaConstant` in
 `textbook/checks/u67_lean.py`.
 
-## Answer
+<details>
+<summary>Student exercise answer</summary>
 
 For `O = kernelObs view`, `O.delta x y` is defined as the pair
 `(view x, view y)` and `ZeroRel O x x'` is defined as `view x = view x'`. So
@@ -679,6 +708,8 @@ between values of a view, while `collapseAllObs.delta x y` is `x`. Knowing
 with which to rewrite `collapseAllObs.delta true true = true` into
 `collapseAllObs.delta false false = false`. That decoupling of `Zero` from
 `delta` is what a non-kernel `DiffObs` allows and what `kernelObs` forbids.
+
+</details>
 
 ## Verification
 

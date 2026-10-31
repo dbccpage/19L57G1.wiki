@@ -26,8 +26,8 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 | Reading step | Unit guide |
 | :--- | :--- |
-| **1. Setup** | **Starting question:** In Unit 71, two presentations p : X → P and q : X → Q were compared by evaluating both on a shared finite list D : List X. |
-| **2. Move** | **Mechanism:** Translate an item from P to Q, then translate it back. Does it return to the same item? Check the other direction too. |
+| **1. Setup** | **Starting question:** Unit 71 compared numerical maps p q : Nat → Nat on a supplied D : List Nat. This lesson introduces different carrier types and direct translations between them. |
+| **2. Move** | **Mechanism:** Two presentations P and Q each have items called false and true. |
 | **3. Result** | **Established:** For a totalized translation pair, faithful common descent exists exactly when both round trips return each input unchanged. A nontrivial loop transport blocks faithful descent of the whole network. |
 | **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
@@ -40,14 +40,14 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 <br>
 
-**Challenge:** Consider a 2-index translation network N with N.Index = {0, 1}, N.Carrier 0 = {0, 1, 2}, and N.Carrier 1 = {0, 1, 2}.
+**Challenge:** Before reading the proof of `U72`, ask: does `Unit 72 — Round-Trip Coherence, Quotient Retention, and the Fidelity Closure` follow from the mark ⟨⟩ alone, or does it depend on the admitted representation and hypotheses listed below?
 
 <details>
 <summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
+> **Answer guide:** Check the complete claim and classification below. A definition is an admission; a theorem depends on its stated hypotheses.
 
 </details>
 
@@ -60,8 +60,8 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 | Reading prompt | Short reminder |
 | :--- | :--- |
-| **1. The question** | In Unit 71, two presentations p : X → P and q : X → Q were compared by evaluating both on a shared finite list D : List X. |
-| **2. The move** | Translate an item from P to Q, then translate it back. Does it return to the same item? Check the other direction too. |
+| **1. The question** | Unit 71 compared numerical maps p q : Nat → Nat on a supplied D : List Nat. This lesson introduces different carrier types and direct translations between them. |
+| **2. The move** | Two presentations P and Q each have items called false and true. |
 | **3. What holds** | For a totalized translation pair, faithful common descent exists exactly when both round trips return each input unchanged. A nontrivial loop transport blocks faithful descent of the whole network. |
 | **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
@@ -88,8 +88,8 @@ flowchart LR
 
 1. **What it supports:** For a totalized translation pair, faithful common descent exists exactly when both round trips return each input unchanged. A nontrivial loop transport blocks faithful descent of the whole network.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 73 ▶](textbook_u73_a_side_can_be_imposed_but_not_chosen_symmetrically_and_composition_without_an_operator) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40e8fd222573`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 73 ▶](textbook_u73_a_side_can_be_imposed_but_not_chosen_symmetrically_and_composition_without_an_operator) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40e8fd222573394e8f50e0d116927702d35c7be8/textbook).
 
 </details>
 
@@ -107,11 +107,38 @@ flowchart LR
 
 ## First pass
 
-Translate an item from P to Q, then translate it back. Does it return to the same item? Check the other direction too.
+Two presentations P and Q each have items called `false` and `true`.
+Supply a forward translation that flips the value and a backward
+translation that leaves it unchanged:
 
-If both round trips succeed, the two carriers can be represented together with the stated faithful identifications. If a round trip changes an item, that identification would lose a distinction.
+| Start in P | Forward to Q | Backward to P |
+|---|---|---|
+| `false` | `true` | `true` |
+| `true` | `false` | `false` |
 
-For a network, check paths as well as individual steps. A closed path that changes an item is the loop obstruction studied later in the lesson.
+Each map is one-to-one and reaches every target item (a bijection), but
+neither round trip returns its
+starting item. A **faithful common descent** must preserve distinctions
+inside each presentation and respect both supplied translation equations.
+These maps cannot meet that requirement.
+
+**Predict.** If the backward translation also flips, are these two
+round trips repaired?
+
+<details>
+<summary>Check your prediction</summary>
+
+Yes: two flips restore the starting value. But checking a network
+requires more. The source's one-presentation network permits a flip
+as a reversible step from that presentation to itself. Going around
+this loop once returns to the same presentation index but moves
+`false` to `true`. The backward step undoes it; the forward loop is
+still nontrivial. Local inverses do not settle every network loop.
+
+</details>
+
+<details>
+<summary>Detailed statement and formal anchors (optional)</summary>
 
 ## Detailed claim and formal anchors
 
@@ -121,9 +148,11 @@ When a relation refinement `RelationRefinement fine coarse` loses a coarse ident
 
 Over a `TranslationNetwork`, coherent steps generate the least equivalence relation `FidelityRel` (`fidelity_is_least_equivalence_containing_admitted_steps`) with quotient `FidelityQuotient` (`GeneratedMultiplicity`), labels descend to `FidelityQuotient` if and only if they are `FidelityRel`-invariant (`label_descends_iff_fidelity_invariant`), any nontrivial loop transport (`HolonomyResidual`) refutes global carrier descent (`holonomy_residual_refuses_faithful_network_descent`), and on `World` the operational projection `supportView` cannot be round-trip coherent with any candidate inverse because `noteVariantA` and `noteVariantB` share `support` while differing in `notes` (`no_support_inverse_faithfully_erases_index`).
 
+</details>
+
 ## Question
 
-In Unit 71, two presentations `p : X → P` and `q : X → Q` were compared by evaluating both on a shared finite list `D : List X`. What if no shared underlying substrate `D` is given ahead of time, and we instead have only attempted translations directly between presentation carriers `P` and `Q` (or across an indexed network `i : N.Index` of carriers `N.Carrier i`)? When can the presentation index be faithfully eliminated into a common carrier without erasing internal distinctions, when must distinct quotient classes be retained, and why does a single failed endomorphism at `i` not refute `i`'s self-fidelity whereas a nontrivial loop transport around `i` refutes global carrier descent?
+Unit 71 compared numerical maps `p q : Nat → Nat` on a supplied `D : List Nat`. This lesson introduces different carrier types and direct translations between them. What if no shared underlying substrate `D` is given ahead of time, and we instead have only attempted translations directly between presentation carriers `P` and `Q` (or across an indexed network `i : N.Index` of carriers `N.Carrier i`)? When can the presentation index be faithfully eliminated into a common carrier without erasing internal distinctions, when must distinct quotient classes be retained, and why does a single failed endomorphism at `i` not refute `i`'s self-fidelity whereas a nontrivial loop transport around `i` refutes global carrier descent?
 
 ---
 
@@ -533,7 +562,8 @@ Consider a 2-index translation network `N` with `N.Index = {0, 1}`, `N.Carrier 0
 
 ---
 
-## Answer
+<details>
+<summary>Student exercise answer</summary>
 
 1. For step `a`, `backward(forward(x)) = x` and `forward(backward(y)) = y` hold for all `x, y ∈ {0, 1, 2}`. For step `b`, `((x + 1) - 1) % 3 = x` and `((y - 1) + 1) % 3 = y` hold for all `x, y ∈ {0, 1, 2}`. Thus both steps are `RoundTripCoherent`.
 2. Because step `a` (or `b`) connects index `0` to index `1`, `FidelityRel N 0 1` holds and `FidelityQuotient N` has **1** equivalence class `{0, 1}`.
@@ -541,6 +571,8 @@ Consider a 2-index translation network `N` with `N.Index = {0, 1}`, `N.Carrier 0
 4. **No.** The triple `(index := 0, loop := b.trans a.symm, point := 0)` is a `HolonomyResidual N` (`loop.toBij.fwd(0) = 1 != 0`). By `holonomy_residual_refuses_faithful_network_descent`, any `FaithfulNetworkDescent N` would have to satisfy `embed 0 (loop.toBij.fwd 0) = embed 0 0`, forcing `embed 0 1 = embed 0 0` and violating `embed_injective 0`. Even though the index quotient `FidelityQuotient N` has 1 class, global carrier descent is refuted (`¬ Nonempty (FaithfulNetworkDescent N)`).
 
 ---
+
+</details>
 
 ## Verification
 

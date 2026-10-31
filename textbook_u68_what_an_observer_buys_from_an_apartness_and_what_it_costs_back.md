@@ -27,7 +27,7 @@ This video previews several lessons. Pause it as needed; the complete definition
 | Reading step | Unit guide |
 | :--- | :--- |
 | **1. Setup** | **Starting question:** Read the complete statement below for its definitions, hypotheses, and scope. |
-| **2. Move** | **Mechanism:** An observer says which differences count as zero. Its zero-complement says that a pair does not count as zero. A positive apartness relation has additional laws. |
+| **2. Move** | **Mechanism:** Use the Map lab for views that group cards. Give cards 0 and 1 the colour red, and card 2 the colour blue. Let **zero difference** mean equal colours. |
 | **3. Result** | **Established:** Passing between an observer's zero relation and a positive apartness relation requires explicit laws. Some converse and round-trip results additionally require their own stated decidability hypotheses. |
 | **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
@@ -40,14 +40,14 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 <br>
 
-**Challenge:** Read the complete statement below for its definitions, hypotheses, and scope.
+**Challenge:** Before reading the proof of `U68`, ask: does `Unit 68. What an observer buys from an apartness, and what it costs back` follow from the mark ⟨⟩ alone, or does it depend on the admitted representation and hypotheses listed below?
 
 <details>
 <summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
+> **Answer guide:** Check the complete claim and classification below. A definition is an admission; a theorem depends on its stated hypotheses.
 
 </details>
 
@@ -61,7 +61,7 @@ This video previews several lessons. Pause it as needed; the complete definition
 | Reading prompt | Short reminder |
 | :--- | :--- |
 | **1. The question** | Read the complete statement below for its definitions, hypotheses, and scope. |
-| **2. The move** | An observer says which differences count as zero. Its zero-complement says that a pair does not count as zero. A positive apartness relation has additional laws. |
+| **2. The move** | Use the Map lab for views that group cards. Give cards 0 and 1 the colour red, and card 2 the colour blue. Let **zero difference** mean equal colours. |
 | **3. What holds** | Passing between an observer's zero relation and a positive apartness relation requires explicit laws. Some converse and round-trip results additionally require their own stated decidability hypotheses. |
 | **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
@@ -88,8 +88,8 @@ flowchart LR
 
 1. **What it supports:** Passing between an observer's zero relation and a positive apartness relation requires explicit laws. Some converse and round-trip results additionally require their own stated decidability hypotheses.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 69 ▶](textbook_u69_the_common_kernel_of_a_witnessed_difference) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40e8fd222573`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 69 ▶](textbook_u69_the_common_kernel_of_a_witnessed_difference) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40e8fd222573394e8f50e0d116927702d35c7be8/textbook).
 
 </details>
 
@@ -100,6 +100,9 @@ flowchart LR
 # Unit 68. What an observer buys from an apartness, and what it costs back
 
 **Claim.** Passing between an observer's zero relation and a positive apartness relation requires explicit laws. Some converse and round-trip results additionally require their own stated decidability hypotheses.
+
+<details>
+<summary>Sources and classification (optional)</summary>
 
 **Status:** FROZEN
 (free laws, representability crown, pricing schemas, passage placement,
@@ -119,13 +122,44 @@ lines 39-73 and `lean4/Derivation/DiffAnchorCompat.lean` lines 1-17.
 (`IsApart`, `Indist`, `triSymRel`), Unit 67 (`ObsQuotient`,
 `obsQuotient_mk_eq_iff`, `DeltaConstant`).
 
+</details>
+
 ## First pass
 
-An observer says which differences count as zero. Its zero-complement says that a pair does not count as zero.
+Use the [Map lab](textbook_map_lab) for views that group cards.
 
-A positive apartness relation has additional laws. Do not assume that taking a complement automatically supplies all of them.
+Give cards 0 and 1 the colour red, and card 2 the colour blue. Let
+**zero difference** mean equal colours. This observer identifies 0 with
+1, while distinguishing either from 2. It is not identifying their
+printed card numbers.
 
-Follow the two directions separately: observer to relation, then relation to observer. Record the decidability assumption used in each direction; the assumptions are not interchangeable.
+Define the **zero-complement** to mean that the colours are not equal.
+In this finite table we can decide each comparison:
+
+| Middle card | Differs from card 0? | Differs from card 2? |
+|---|---|---|
+| 0 | No | Yes |
+| 1 | No | Yes |
+| 2 | Yes | No |
+
+Whenever 0 and 2 differ, every middle card differs from at least one
+endpoint. This is the example of the law called **cotransitivity**.
+
+**Predict.** Does merely declaring an abstract zero test give us a
+procedure deciding every zero comparison?
+
+<details>
+<summary>Check your prediction</summary>
+
+No. The general observer record supplies laws about its zero test,
+not that decision procedure. The theorem deriving cotransitivity of
+its complement explicitly assumes pointwise decidability of zero.
+The reverse construction and its round trip have separate hypotheses.
+
+</details>
+
+<details>
+<summary>Detailed statement and formal anchors (optional)</summary>
 
 ## Detailed claim and formal anchors
 
@@ -182,6 +216,8 @@ name collisions by the parked probe `DiffAnchorCompat`.
 Finally, a zero-pair
 separated by a view is equivalent to a `CollapseCollision` at the quotient
 projection (`pair_blocked_iff_collapse_collision`).
+
+</details>
 
 ## Question
 
@@ -677,7 +713,8 @@ Explain why `[∀ x y, Decidable (ZeroRel (apartObs r h) x y)]` is weaker than
 prices the gap between `Indist r x y` (or `¬¬ r x y`) and `r x y` across all
 observers.
 
-## Answer
+<details>
+<summary>Student exercise answer</summary>
 
 By definition of `apartObs r h`, `ZeroRel (apartObs r h) x y` is `¬ r x y`. So
 `Decidable (ZeroRel (apartObs r h) x y)` is `Decidable (¬ r x y)`, which lets
@@ -689,6 +726,8 @@ Having `Decidable (r x y)` gives `r x y ∨ ¬ r x y` directly, whereas
 that collapses double negation (`Indist (obsApart O) x y → ZeroRel O x y`) is
 priced by `stability_schema_iff_dne` at full double-negation elimination
 `∀ P : Prop, ¬¬ P → P`.
+
+</details>
 
 ## Verification
 

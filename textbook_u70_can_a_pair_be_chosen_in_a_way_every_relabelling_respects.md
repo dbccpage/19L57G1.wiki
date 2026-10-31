@@ -27,7 +27,7 @@ This video previews several lessons. Pause it as needed; the complete definition
 | Reading step | Unit guide |
 | :--- | :--- |
 | **1. Setup** | **Starting question:** Read the complete statement below for its definitions, hypotheses, and scope. |
-| **2. Move** | **Mechanism:** Imagine two points exchanged by a swap. A choice that treats both presentations alike must still choose after the swap. |
+| **2. Move** | **Mechanism:** Here we choose an **ordered pair**: first endpoint, then second. The two-point equality observer permits (false, true) and (true, false) as nonzero pairs. A relabeling swaps false and true. |
 | **3. Result** | **Established:** A selector required to respect every permitted relabeling may be blocked by symmetry. The obstruction depends on the stated action and selection requirements. |
 | **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
 
@@ -40,14 +40,14 @@ This video previews several lessons. Pause it as needed; the complete definition
 
 <br>
 
-**Challenge:** On card4Obs (Card4 = {e1, e2, e3, e4} with equality as zero relation), twIso swaps e1 ↔ e2 and fixes e3 and e4.
+**Challenge:** Before reading the proof of `U70`, ask: does `Unit 70: Can a Pair Be Chosen in a Way Every Relabelling Respects?` follow from the mark ⟨⟩ alone, or does it depend on the admitted representation and hypotheses listed below?
 
 <details>
 <summary><b>Read the answer guide</b></summary>
 
 <br>
 
-> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
+> **Answer guide:** Check the complete claim and classification below. A definition is an admission; a theorem depends on its stated hypotheses.
 
 </details>
 
@@ -61,7 +61,7 @@ This video previews several lessons. Pause it as needed; the complete definition
 | Reading prompt | Short reminder |
 | :--- | :--- |
 | **1. The question** | Read the complete statement below for its definitions, hypotheses, and scope. |
-| **2. The move** | Imagine two points exchanged by a swap. A choice that treats both presentations alike must still choose after the swap. |
+| **2. The move** | Here we choose an **ordered pair**: first endpoint, then second. The two-point equality observer permits (false, true) and (true, false) as nonzero pairs. A relabeling swaps false and true. |
 | **3. What holds** | A selector required to respect every permitted relabeling may be blocked by symmetry. The obstruction depends on the stated action and selection requirements. |
 | **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
 
@@ -88,8 +88,8 @@ flowchart LR
 
 1. **What it supports:** A selector required to respect every permitted relabeling may be blocked by symmetry. The obstruction depends on the stated action and selection requirements.
 2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40042318c3de`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 71 ▶](textbook_u71_when_are_two_presentations_the_same_and_what_a_failed_comparison_forces) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40042318c3de2cfa04974efa4793b2e1f7e6335b/textbook).
+3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40e8fd222573`. Generation does not rerun the unit's checks.
+4. **Next test / unit needed:** Proceed to [Unit 71 ▶](textbook_u71_when_are_two_presentations_the_same_and_what_a_failed_comparison_forces) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40e8fd222573394e8f50e0d116927702d35c7be8/textbook).
 
 </details>
 
@@ -103,16 +103,46 @@ flowchart LR
 
 ## First pass
 
-Imagine two points exchanged by a swap. A choice that treats both presentations alike must still choose after the swap.
+Here we choose an **ordered pair**: first endpoint, then second.
+The two-point equality observer permits `(false, true)` and
+`(true, false)` as nonzero pairs.
 
-If the chosen point must also be unchanged by the swap, neither point works: each is moved to the other.
+A relabeling swaps `false` and `true`. It preserves this observer's
+comparison rule and transports the ordered pairs as follows:
 
-Separate the carrier, the allowed relabelings, and the required kind of choice before reading the general obstruction.
+| Chosen pair | Transported pair |
+|---|---|
+| `(false, true)` | `(true, false)` |
+| `(true, false)` | `(false, true)` |
+
+A choice respecting that self-relabeling would need to return a pair
+unchanged by the transport. Neither row provides one.
+
+**Predict.** Does this prove that no pair can be chosen at all, or that
+the unordered pair of both points changes under the swap?
+
+<details>
+<summary>Check your prediction</summary>
+
+Neither. We can explicitly choose `(false, true)`; that choice fails
+the symmetry requirement. The unordered pair of both points stays the
+same, but it is a different kind of output. The theorem concerns the
+specified ordered-pair selection and permitted relabelings.
+
+</details>
+
+The later four-point example has fixed admissible pairs. Symmetry
+blocks a choice only under the stated family and output requirements.
+
+<details>
+<summary>Detailed statement and formal anchors (optional)</summary>
 
 ## Detailed claim and formal anchors
 
 `CL-PN-NATURAL-SELECTION`, `CL-PN-HETEROGENEOUS-TRANSPORT` (`FROZEN` / `VERIFIED_FINITE` / `OPEN`) — `lean4/Derivation/PresentationNaturality.lean`
 **Prerequisites**: Unit 44 (`DiffInterface`: `DiffObs`, `ZeroRel`, `kernelObs`), Unit 69 (`ContactKernel`: `NonZeroPair`, `boolEqObs`, `swapObs`, `no_equivariant_pair_valued_map`)
+
+</details>
 
 ## Question
 
@@ -391,9 +421,12 @@ theorem twIso_fixes_card4PairSwap :
 
 On `card4Obs` (`Card4 = {e1, e2, e3, e4}` with equality as zero relation), `twIso` swaps `e1 ↔ e2` and fixes `e3` and `e4`. Using `Textbook.U70.twIso_moves_e1_e2` and `Textbook.U70.twIso_fixes_card4PairSwap`, list all admissible pairs `p : NonZeroPair card4Obs` that are fixed by `twIso.mapPair`, and explain why `fun _ => card4MovedPair` is a valid raw section in `Sec (autoFamily card4Obs twIso)` that fails `IsNatural`.
 
-## Answer
+<details>
+<summary>Student exercise answer</summary>
 
 An admissible pair `(x, y)` of `card4Obs` satisfies `x ≠ y` (there are $4 \times 3 = 12$ such pairs). For `twIso.mapPair` to fix `(x, y)`, we need `(tw x, tw y) = (x, y)`, meaning both `x` and `y` must be fixed points of `tw`. Since `tw` moves `e1` and `e2` (`tw e1 = e2`, `tw e2 = e1`) and fixes only `e3` and `e4`, the only off-diagonal pairs fixed by `twIso.mapPair` are `card4Pair = (e3, e4)` (`twIso_fixes_card4Pair`) and its transpose `card4PairSwap = (e4, e3)` (`Textbook.U70.twIso_fixes_card4PairSwap`). The constant section `fun _ => card4MovedPair` at `(e1, e2)` is a well-typed raw section in `Sec (autoFamily card4Obs twIso)` because `e1 ≠ e2`, but `twIso.mapPair card4MovedPair = (e2, e1) ≠ (e1, e2)` (`Textbook.U70.twIso_moves_e1_e2`), so it fails `IsNatural`.
+
+</details>
 
 ## Verification
 

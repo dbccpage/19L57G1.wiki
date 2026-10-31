@@ -57,3 +57,5 @@ Institution reading edition: [a35c553cab20](https://github.com/dbccpage/19L57G1/
 Core reading continuation: [0eebc638a41e](https://github.com/dbccpage/19L57G1/commit/0eebc638a41e0eada965aba22faa05b9ae5c5394). Updates Units 57–61, the overview and audit hubs, and this footer. Earlier institution pages, Home, author wording, and corrected media are preserved.
 
 Protection and event-summary continuation: [90e9d31369ab](https://github.com/dbccpage/19L57G1/commit/90e9d31369abb75716e29990eb1a2d3b5f1671a1). Updates Units 62–66, the overview and audit hubs, and this footer. Earlier core and institution pages, Home, author wording, and corrected media are preserved.
+
+Descent, selection, and renaming continuation: [40e8fd222573](https://github.com/dbccpage/19L57G1/commit/40e8fd222573394e8f50e0d116927702d35c7be8). Updates Units 67–74, the overview and audit hubs, and this footer. Earlier core and institution pages, Home, author wording, and corrected media are preserved.
