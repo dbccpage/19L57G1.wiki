@@ -63,3 +63,5 @@ Descent, selection, and renaming continuation: [40e8fd222573](https://github.com
 Evidence teaching continuation: [81066e0ca413](https://github.com/dbccpage/19L57G1/commit/81066e0ca413ce24c48c4a0fdd73b4318ca655d6). Extends the Reasoning lab with four lessons, fictional logs, changed-example practice, an optional blank physical worksheet, and an updated desk. Earlier core/institution pages, Home, author wording, and corrected media are preserved. No measurements are claimed.
 
 Native-path teaching continuation: [e5d61df13a2c](https://github.com/dbccpage/19L57G1/commit/e5d61df13a2c51052f5a0a47732b8f620dc9855b). Extends the Map lab with six lessons, actual-step checks, observation recovery and separate three-state practice. Earlier editions, author wording, Home and corrected media are preserved; no physical measurements or novice outcomes are claimed.
+
+Map-desk presentation follow-up: [818e0f091d8a](https://github.com/dbccpage/19L57G1/commit/818e0f091d8a38f971123326395d754584932047). Plain-language trace feedback and keyboard-scrollable tables; the lesson pages retain their original source pin.
