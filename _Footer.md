@@ -77,4 +77,7 @@ Protocol teaching continuation: [98f6ba17f56d](https://github.com/dbccpage/19L57
 
 Institution foundations reading follow-up: [17157d95b308](https://github.com/dbccpage/19L57G1/commit/17157d95b3083c307879f4d4f01da824ddb8f5b6). I00–I03 keep one worked table through signatures, first-input representatives, lookup rules and class counts. Dense definitions are divided into smaller steps, source proofs remain available in optional disclosures, and six changed-example tasks have separate answers. Quoted sources, author wording, Home and corrected media are preserved; no novice outcomes or physical observations are claimed.
 
+
+Institution alignment and loss follow-up: [1709f9b59a7a](https://github.com/dbccpage/19L57G1/commit/1709f9b59a7a841e568f7ab136f8e155fe1fe1f4). I04–I07 separate combined reports, input alignment, observer requirements, append versus replacement, pair conflicts and stationary steps. Definitions have worked boundary cases, source proofs remain in optional disclosures, and six changed-example tasks have separate answers. Quoted sources, author wording, Home and corrected media are preserved; no novice outcomes or physical observations are claimed.
+
 </details>
