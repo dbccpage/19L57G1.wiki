@@ -80,6 +80,11 @@ The [`Number lab`](textbook_number_lab) teaches totals, shares, zero,
 signed steps, squares, and coordinate addition before selected finite
 readout examples. It connects Unit 64's arithmetic to an introduction
 to `qm_bridge`, keeping its supplied formula and open rows explicit.
+After that toolkit and the Map-lab continuation, the
+[Path-lab cost route](textbook_path_lab_07_two_cost_questions) introduces
+signed path costs, potentials, return loops and commuting squares. It
+explains the source's closed but non-exact state-change count and keeps
+the earlier face calculus separate from native event histories.
 
 New readers can then read [`START_HERE.md`](textbook_start_here) (see also the
 short spoken introduction in [`video_script_15s.md`](textbook_video_15s)).
@@ -89,31 +94,31 @@ For the source-placement index and recorded lesson dependency graph,
 see [`derivation_coverage.md`](textbook_coverage); for the 75-module
 audit records, see [`audit/README.md`](textbook_audit).
 For the remaining teaching work and the research-to-curriculum inventory,
-see [`audit/TEXTBOOK_GAP_PLAN.md`](https://github.com/dbccpage/19L57G1/blob/e5d61df13a2c51052f5a0a47732b8f620dc9855b/textbook/audit/TEXTBOOK_GAP_PLAN.md).
-The [Units 47–51 follow-up](https://github.com/dbccpage/19L57G1/blob/e5d61df13a2c51052f5a0a47732b8f620dc9855b/textbook/audit/PANEL_READING_REVIEW_2026-10-29.md)
+see [`audit/TEXTBOOK_GAP_PLAN.md`](https://github.com/dbccpage/19L57G1/blob/987515c036df6dcd0899eef7c381f89b549b1a6d/textbook/audit/TEXTBOOK_GAP_PLAN.md).
+The [Units 47–51 follow-up](https://github.com/dbccpage/19L57G1/blob/987515c036df6dcd0899eef7c381f89b549b1a6d/textbook/audit/PANEL_READING_REVIEW_2026-10-29.md)
 extends the concrete opening sequence through Unit 51 and records selected
 corrections about panels, policies, candidate menus, completed stages,
 and the limits of finite comparison.
-The [Units 52–56 follow-up](https://github.com/dbccpage/19L57G1/blob/e5d61df13a2c51052f5a0a47732b8f620dc9855b/textbook/audit/MAPPING_READING_REVIEW_2026-10-29.md)
+The [Units 52–56 follow-up](https://github.com/dbccpage/19L57G1/blob/987515c036df6dcd0899eef7c381f89b549b1a6d/textbook/audit/MAPPING_READING_REVIEW_2026-10-29.md)
 continues through maps, interfaces, supplied growth, and relation laws,
 with collapsing-map and colour-agreement examples before formal notation.
-The [Units 57–61 follow-up](https://github.com/dbccpage/19L57G1/blob/e5d61df13a2c51052f5a0a47732b8f620dc9855b/textbook/audit/REPLAY_READING_REVIEW_2026-10-31.md)
+The [Units 57–61 follow-up](https://github.com/dbccpage/19L57G1/blob/987515c036df6dcd0899eef7c381f89b549b1a6d/textbook/audit/REPLAY_READING_REVIEW_2026-10-31.md)
 continues through interpreter records, controller-specific replay,
 attachment, signed coefficients, and ordered compression representatives.
 The revised concrete opening route now extends through Unit 61.
 
-The [Units 62–66 follow-up](https://github.com/dbccpage/19L57G1/blob/e5d61df13a2c51052f5a0a47732b8f620dc9855b/textbook/audit/PROTECTION_READING_REVIEW_2026-10-31.md)
+The [Units 62–66 follow-up](https://github.com/dbccpage/19L57G1/blob/987515c036df6dcd0899eef7c381f89b549b1a6d/textbook/audit/PROTECTION_READING_REVIEW_2026-10-31.md)
 continues through protected updates, supplied growth, zero-total profiles,
 event summaries, and repeated versus reordered requests. The concrete
 opening sequence now extends through Unit 66.
 
-The [Units 67–74 follow-up](https://github.com/dbccpage/19L57G1/blob/e5d61df13a2c51052f5a0a47732b8f620dc9855b/textbook/audit/DESCENT_READING_REVIEW_2026-10-31.md)
+The [Units 67–74 follow-up](https://github.com/dbccpage/19L57G1/blob/987515c036df6dcd0899eef7c381f89b549b1a6d/textbook/audit/DESCENT_READING_REVIEW_2026-10-31.md)
 continues through class answers, zero relations, ordered-pair selection,
 round trips, symmetry, composition, and consistent form renaming. The
 revised concrete opening sequence reaches Unit 74; semantic coverage
 and reader mastery remain separate work.
 
-The [institution review](https://github.com/dbccpage/19L57G1/blob/e5d61df13a2c51052f5a0a47732b8f620dc9855b/textbook/audit/INSTITUTIONS_READING_REVIEW_2026-10-31.md)
+The [institution review](https://github.com/dbccpage/19L57G1/blob/987515c036df6dcd0899eef7c381f89b549b1a6d/textbook/audit/INSTITUTIONS_READING_REVIEW_2026-10-31.md)
 covers the material after Act X: eighteen worked openings for I00–I17,
 selected theorem-scope corrections, and a repaired Python transition check.
 

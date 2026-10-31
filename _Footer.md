@@ -65,3 +65,5 @@ Evidence teaching continuation: [81066e0ca413](https://github.com/dbccpage/19L57
 Native-path teaching continuation: [e5d61df13a2c](https://github.com/dbccpage/19L57G1/commit/e5d61df13a2c51052f5a0a47732b8f620dc9855b). Extends the Map lab with six lessons, actual-step checks, observation recovery and separate three-state practice. Earlier editions, author wording, Home and corrected media are preserved; no physical measurements or novice outcomes are claimed.
 
 Map-desk presentation follow-up: [818e0f091d8a](https://github.com/dbccpage/19L57G1/commit/818e0f091d8a38f971123326395d754584932047). Plain-language trace feedback and keyboard-scrollable tables; the lesson pages retain their original source pin.
+
+Path-cost teaching continuation: [987515c036df](https://github.com/dbccpage/19L57G1/commit/987515c036df6dcd0899eef7c381f89b549b1a6d). Extends the Path lab with six lessons, signed costs, potentials, commuting-square checks, a budget-loop diagram and separate changed-cost practice. Earlier editions, author wording, Home and corrected media are preserved; no physical measurements or novice outcomes are claimed.
