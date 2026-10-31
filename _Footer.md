@@ -59,3 +59,5 @@ Core reading continuation: [0eebc638a41e](https://github.com/dbccpage/19L57G1/co
 Protection and event-summary continuation: [90e9d31369ab](https://github.com/dbccpage/19L57G1/commit/90e9d31369abb75716e29990eb1a2d3b5f1671a1). Updates Units 62–66, the overview and audit hubs, and this footer. Earlier core and institution pages, Home, author wording, and corrected media are preserved.
 
 Descent, selection, and renaming continuation: [40e8fd222573](https://github.com/dbccpage/19L57G1/commit/40e8fd222573394e8f50e0d116927702d35c7be8). Updates Units 67–74, the overview and audit hubs, and this footer. Earlier core and institution pages, Home, author wording, and corrected media are preserved.
+
+Evidence teaching continuation: [81066e0ca413](https://github.com/dbccpage/19L57G1/commit/81066e0ca413ce24c48c4a0fdd73b4318ca655d6). Extends the Reasoning lab with four lessons, fictional logs, changed-example practice, an optional blank physical worksheet, and an updated desk. Earlier core/institution pages, Home, author wording, and corrected media are preserved. No measurements are claimed.
