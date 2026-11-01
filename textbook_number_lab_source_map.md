@@ -99,6 +99,18 @@ check establishes a measurement connection, beginner comprehension,
 unfamiliar-example transfer, or delayed retention.
 
 
+## Fraction branch: Lessons 09–12
+
+The [fraction toolkit](textbook_number_lab_fractions_sources) supplies the missing
+addition, multiplication and division steps after Number 00–02. It
+includes four lessons, six changed tasks and separate answers. Its
+seven book reports are checked through the existing Reasoning driver,
+which already consumes the exact QVal definition; the original 37-report
+Number readout population above remains unchanged. A supplied positive-
+divisor quotient is a book operation, not a native API claim. Arithmetic
+checks, proof scope and reader evidence remain separate.
+
+
 ---
 
-Source snapshot: [`38df8d720e86`](https://github.com/dbccpage/19L57G1/blob/38df8d720e868207e4be83a64957965435daac81/textbook/number_lab/SOURCE_MAP.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`67d90164ecb6`](https://github.com/dbccpage/19L57G1/blob/67d90164ecb63656564032a4cdf8a739eab6698c/textbook/number_lab/SOURCE_MAP.md). Teaching apparatus; `AuthorityEffect: None`.

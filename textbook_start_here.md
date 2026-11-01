@@ -9,6 +9,12 @@ Python, or Lean. Begin with [three cards and two questions](textbook_first_steps
 Predict an answer before revealing it. The formal chapters become easier
 when you can already explain one small example.
 
+For a concrete sequence with places to stop, use the
+[reading path](textbook_learning_path). Its first route is First steps, then
+Reasoning 00–07 and practice, then Search and Change. The later
+applications have separate prerequisites; the fraction branch can be
+studied before numerical applications.
+
 ## 1. What can this record tell us?
 
 Imagine a lost-property desk whose record says only whether an item is
@@ -97,6 +103,10 @@ Each later theorem names the extra rule, if any, that its conclusion needs.
 
 ## 5. Choose the next question you want to understand
 
+The [reading path](textbook_learning_path) names the bounded lesson ranges
+needed for each branch. A link to a whole lab does not require finishing
+all of its later continuations before moving on.
+
 | Question | Concrete route |
 |---|---|
 | Can two different items have the same record? | [First steps](textbook_first_steps) |
@@ -149,4 +159,4 @@ time each written definition needs; the video duration is not a reading target.
 [Watch or download the MP4](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act00_pre_genesis_mark.mp4) · [Read the spoken script](textbook_video_15s).
 The existing media verifier checks the video and GIF durations.
 
-Source edition: [38df8d720e86](https://github.com/dbccpage/19L57G1/commit/38df8d720e868207e4be83a64957965435daac81). Teaching apparatus; `AuthorityEffect: None`.
+Source edition: [67d90164ecb6](https://github.com/dbccpage/19L57G1/commit/67d90164ecb63656564032a4cdf8a739eab6698c). Teaching apparatus; `AuthorityEffect: None`.

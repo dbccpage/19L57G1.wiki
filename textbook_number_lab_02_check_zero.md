@@ -33,9 +33,11 @@ Change the middle table to `(4, 6)`. The first comparison passes, but
 the second already fails. The zero-total exception had hidden that
 difference. A hypothesis can be the part that makes an inference work.
 
-Next: [signed steps](textbook_number_lab_03_signed_steps).
+For fraction arithmetic, continue to [09. Equal pieces](textbook_number_lab_09_equal_pieces).
+For the separate signed-step branch, use [03. Signed steps](textbook_number_lab_03_signed_steps).
+The [reading path](textbook_learning_path) explains when each is useful.
 
 
 ---
 
-Source snapshot: [`38df8d720e86`](https://github.com/dbccpage/19L57G1/blob/38df8d720e868207e4be83a64957965435daac81/textbook/number_lab/02_check_zero.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`67d90164ecb6`](https://github.com/dbccpage/19L57G1/blob/67d90164ecb63656564032a4cdf8a739eab6698c/textbook/number_lab/02_check_zero.md). Teaching apparatus; `AuthorityEffect: None`.

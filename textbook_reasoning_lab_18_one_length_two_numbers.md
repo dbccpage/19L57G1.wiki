@@ -2,9 +2,10 @@
 
 # 18. One length, two numbers
 
-Start with the Number lab’s [shares and fractions](textbook_number_lab)
-if halves or division are unfamiliar. This continuation supplies a new
-calibration model; it is not derived from the earlier cards or seed.
+Before this application, use the [fraction toolkit, Number 09–12](textbook_number_lab_09_equal_pieces)
+if adding, multiplying or dividing fractions is unfamiliar.
+
+This continuation supplies a new calibration model; it is not derived from the earlier cards or seed.
 
 Imagine a model strip X of length 12 small steps. A unit U spans two
 steps. A larger unit W spans four. These lengths are supplied facts of
@@ -63,4 +64,4 @@ AuthorityEffect: None. Supplied standards and exact-rational examples.
 
 ---
 
-Source snapshot: [`6eac8ca8bd2e`](https://github.com/dbccpage/19L57G1/blob/6eac8ca8bd2e7b7bcfed8436a5f052e00ea0954e/textbook/reasoning_lab/18_one_length_two_numbers.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`67d90164ecb6`](https://github.com/dbccpage/19L57G1/blob/67d90164ecb63656564032a4cdf8a739eab6698c/textbook/reasoning_lab/18_one_length_two_numbers.md). Teaching apparatus; `AuthorityEffect: None`.

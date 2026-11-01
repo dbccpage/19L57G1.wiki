@@ -237,6 +237,17 @@ preceding 114-report portion, the combined driver checks 148. No physical
 probability law or general rational Python/Lean bridge is inferred.
 
 
+## Core route and supplied fraction prerequisites
+
+The [reading path](textbook_learning_path) makes 00–07 the first Reasoning
+pass and retains the evidence and later model routes as applications.
+The Number lab's [fraction source guide](textbook_number_lab_fractions_sources)
+adds seven book statements to the already consumed QVal body. With the
+preceding 148-report portion, the combined driver has 155: 127 empty,
+two `propext`, 26 `propext, Quot.sound`. The Number lab's separate
+37-report readout driver is unchanged. No new research tree is introduced.
+
+
 ---
 
-Source snapshot: [`c8d6ba2913cc`](https://github.com/dbccpage/19L57G1/blob/c8d6ba2913cc28c8a346f996bd5390ea2356dbef/textbook/reasoning_lab/SOURCE_MAP.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`67d90164ecb6`](https://github.com/dbccpage/19L57G1/blob/67d90164ecb63656564032a4cdf8a739eab6698c/textbook/reasoning_lab/SOURCE_MAP.md). Teaching apparatus; `AuthorityEffect: None`.

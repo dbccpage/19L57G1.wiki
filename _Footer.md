@@ -101,4 +101,7 @@ Composite systems: [a567f6399f10](https://github.com/dbccpage/19L57G1/commit/a56
 
 Chances and responses: [c8d6ba2913cc](https://github.com/dbccpage/19L57G1/commit/c8d6ba2913cc28c8a346f996bd5390ea2356dbef). Reasoning Lessons 37–44 teach normalized preparation chances, conditional responses, mixtures, allowed-family recipe ambiguity, complete branch sums and selection, with a sixth desk and eight changed tasks. Python rational probabilities and native Lean Nat statements retain separate scopes; value equivalence is distinct from literal fraction records. All earlier desks, author pages, Home, corrected videos and unselected content are preserved. No device frequencies or learner scores are claimed.
 
+
+Reading path and arithmetic prerequisites: [67d90164ecb6](https://github.com/dbccpage/19L57G1/commit/67d90164ecb63656564032a4cdf8a739eab6698c). The core Reasoning route ends at 07 with practice and a Search exit; six later applications remain available in disclosures. A new reading guide names bounded prerequisites and pause points. Number 09–12 supplies missing fraction addition, multiplication and positive-divisor division, with six changed tasks and separate answers. Earlier packets, desks, figures, corrected videos, author pages, Home and unselected files are preserved. No measured learning speed or mastery is claimed.
+
 </details>

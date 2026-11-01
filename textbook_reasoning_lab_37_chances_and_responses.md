@@ -4,7 +4,7 @@
 
 Supply two possible outcomes, 0 and 1. A preparation assigns them chances
 3/4 and 1/4. If fractions are unfamiliar, begin with the
-[Number lab](textbook_number_lab).
+[fraction toolkit, Number 09–12](textbook_number_lab_09_equal_pieces).
 
 Now supply a Yes response rule: if outcome 0 occurs, its Yes chance is
 1/2; if outcome 1 occurs, its Yes chance is 1.
@@ -50,4 +50,4 @@ AuthorityEffect: None. Supplied finite probability model, outside the sealed der
 
 ---
 
-Source snapshot: [`c8d6ba2913cc`](https://github.com/dbccpage/19L57G1/blob/c8d6ba2913cc28c8a346f996bd5390ea2356dbef/textbook/reasoning_lab/37_chances_and_responses.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`67d90164ecb6`](https://github.com/dbccpage/19L57G1/blob/67d90164ecb63656564032a4cdf8a739eab6698c/textbook/reasoning_lab/37_chances_and_responses.md). Teaching apparatus; `AuthorityEffect: None`.

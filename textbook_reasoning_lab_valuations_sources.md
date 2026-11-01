@@ -109,10 +109,12 @@ beginner comprehension. Published rendering is checked separately.
 The full native Lean text is re-elaborated unchanged. Reports cover all
 25 explicit native theorems, with seventeen empty sets and eight exactly
 `propext, Quot.sound`. Nine book reports add six empty sets and three
-exactly `propext, Quot.sound`. The combined Reasoning driver checks 148
+exactly `propext, Quot.sound`. The logic-through-valuation portion contributes 148
 reports: 123 empty sets, two `propext`, 23 `propext, Quot.sound`.
 The native 85-theorem compiled census includes generated declarations
-and remains a separate historical receipt. No native receipt is rebuilt.
+and remains a separate historical receipt. No native receipt is rebuilt. The later
+[fraction prerequisite toolkit](textbook_number_lab_fractions_sources) adds
+seven book reports; the combined driver then checks 155.
 
 Initial book attempts failed to synthesize a decision procedure for the
 defined equivalence, and an automated tactic introduced Classical.choice.
@@ -129,4 +131,4 @@ frequency, calibrated device probability or learner score.
 
 ---
 
-Source snapshot: [`c8d6ba2913cc`](https://github.com/dbccpage/19L57G1/blob/c8d6ba2913cc28c8a346f996bd5390ea2356dbef/textbook/reasoning_lab/VALUATIONS_SOURCES.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`67d90164ecb6`](https://github.com/dbccpage/19L57G1/blob/67d90164ecb63656564032a4cdf8a739eab6698c/textbook/reasoning_lab/VALUATIONS_SOURCES.md). Teaching apparatus; `AuthorityEffect: None`.

@@ -9,6 +9,12 @@ No previous logic or mathematical notation is needed here.
 We will read a rule, try it on a case, and identify exactly what would
 make it fail. A small change in a sentence can change what it claims.
 
+## First visit: Lessons 00–07
+
+Begin with these eight lessons. Stop after Lesson 07, try the packet
+practice, and choose your next route. The later applications below have
+their own prerequisites and are not required for that first pass.
+
 | Lesson | One question |
 |---|---|
 | [00. A rule and a record](textbook_reasoning_lab_00_rule_and_record) | Does listing an answer explain why it follows? |
@@ -19,19 +25,40 @@ make it fail. A small change in a sentence can change what it claims.
 | [05. Does the witness depend on the pair?](textbook_reasoning_lab_05_order_of_questions) | Is one test per pair the same as one test for all pairs? |
 | [06. Carry the hypotheses](textbook_reasoning_lab_06_carry_the_hypotheses) | What changes when a result's conditions are missing? |
 | [07. Match evidence to a claim](textbook_reasoning_lab_07_evidence_for_a_claim) | Does a table calculation tell us how a sensor behaves? |
+
+Use the [claim desk](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/reasoning_lab/results.html) to predict the conditional, witness
+and recovery results. The complete written lessons work without it.
+The desk's fictional-log section belongs to the optional evidence route.
+
+After Lesson 07, attempt the [packet practice](textbook_reasoning_lab_practice) before its
+[answers](textbook_reasoning_lab_answers). Continue to the [Search lab](textbook_search_lab)
+when you can give a counterexample and carry a claim's conditions.
+For a different question, use the [reading path](textbook_learning_path).
+
+## Return for an application
+
+Open the branch you want to study. Start with the fraction toolkit before
+unit conversions or probability calculations; the reading path names the
+specific prerequisite lessons.
+
+<details><summary>Optional application: evidence and trial records (08–11)</summary>
+
+| Lesson | One question |
+|---|---|
 | [08. From a model row to a trial](textbook_reasoning_lab_08_from_a_model_to_a_trial) | What procedure connects an answer code to an observation? |
 | [09. What a disagreement changes](textbook_reasoning_lab_09_what_a_disagreement_changes) | Which application premises cannot all hold? |
 | [10. Repeats, uncertainty, and scope](textbook_reasoning_lab_10_repeats_uncertainty_and_scope) | What do we retain when readings conflict or remain unclear? |
 | [11. Try one physical check](textbook_reasoning_lab_11_try_a_physical_check) | What would I actually record, and what would remain unmeasured? |
 
-Use the [claim desk](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/reasoning_lab/results.html) to change the question, direction, and
-declared card list. Make a prediction before revealing the checked rows.
-The complete lessons remain usable without the desk.
-Its fourth section classifies twelve **fictional** trial logs. It takes
-no measurements. The optional worksheet leaves space for separately
-recorded observations if you choose to perform it.
+These lessons supply a declared protocol, twelve fictional trial logs,
+partial readings and an optional blank physical worksheet. Use the changed
+[envelope practice](textbook_reasoning_lab_evidence_practice) before its separate
+[answers](textbook_reasoning_lab_evidence_answers). Studying the examples requires no experiment;
+observations exist only if an activity is actually performed.
 
-## Apply the toolkit to an instrument model
+</details>
+
+<details><summary>Later application: targets and stored readings (12–17)</summary>
 
 This optional continuation supplies a new model with separate targets,
 stored records, a message box and a configured counter. It uses selected
@@ -53,7 +80,9 @@ unchanged. Try the [new protocol practice](textbook_reasoning_lab_protocol_pract
 the [answers](textbook_reasoning_lab_protocol_answers). These are supplied model calculations;
 no physical observations or learner scores are generated.
 
-## Give the recorded number its unit
+</details>
+
+<details><summary>Later application: units and calibration (18–23)</summary>
 
 After the [Number lab](textbook_number_lab), this optional continuation
 uses selected P201 definitions for nonnegative rational quantities. No
@@ -75,7 +104,9 @@ The [source guide](textbook_reasoning_lab_calibration_sources) separates native 
 book-side premise checks and selected Lean claims. The clock model is
 outside this selected continuation.
 
-## Compare clocks and future readings
+</details>
+
+<details><summary>Later application: clocks and future readings (24–29)</summary>
 
 This continuation keeps the source's Python pulse and Lean uniform
 rules separate. It introduces a declared countdown contrast for finite
@@ -94,7 +125,9 @@ Use the separate [clock desk](https://htmlpreview.github.io/?https://raw.githubu
 and [answers](textbook_reasoning_lab_clocks_answers). The [source guide](textbook_reasoning_lab_clocks_sources)
 keeps native proofs, finite executions and the countdown explicit.
 
-## Combine parts without losing the conditions
+</details>
+
+<details><summary>Later application: combining systems (30–36)</summary>
 
 This selected P203 route uses named records and explicit procedures.
 It keeps regrouping, preparation shares, actual dependencies, declared
@@ -114,7 +147,9 @@ Use the separate [composite desk](https://htmlpreview.github.io/?https://raw.git
 [practice](textbook_reasoning_lab_composites_practice) and [answers](textbook_reasoning_lab_composites_answers).
 Optional [source details](textbook_reasoning_lab_composites_sources) retain the precise scope.
 
-## Give chances and responses their separate roles
+</details>
+
+<details><summary>Later application: chances and responses (37–44)</summary>
 
 This selected P204 route starts with two-outcome tables. It distinguishes
 preparation chances, conditional response rules, mixing procedures,
@@ -136,19 +171,15 @@ Use the [valuation desk](https://htmlpreview.github.io/?https://raw.githubuserco
 The optional [source guide](textbook_reasoning_lab_valuations_sources) keeps Python rational
 probabilities, native Lean Nat results and added book arithmetic distinct.
 
-Then try the original [practice](textbook_reasoning_lab_practice) before opening its [answers](textbook_reasoning_lab_answers).
-For the evidence route, use the changed [envelope example](textbook_reasoning_lab_evidence_practice)
-before its separate [answer guide](textbook_reasoning_lab_evidence_answers).
-The [source map](textbook_reasoning_lab_source_map) separates the teaching logic from native
-definitions; [DEVELOPMENT.md](textbook_reasoning_lab_development) explains reproduction.
-Continue to the [Search lab](textbook_search_lab) when you can name a
-claim's conditions and give a counterexample to its failed reverse.
+</details>
 
-AuthorityEffect: None. The cards, tables, logic, and checking apparatus
-are supplied teaching material outside the sealed derivation. Learning
-time, comprehension, and transfer still require novice testing.
+The [source map](textbook_reasoning_lab_source_map) separates teaching logic from native
+models; [DEVELOPMENT.md](textbook_reasoning_lab_development) explains reproduction.
+
+AuthorityEffect: None. Supplied teaching material outside the sealed
+derivation. Reading time, understanding and transfer require reader evidence.
 
 
 ---
 
-Source snapshot: [`c8d6ba2913cc`](https://github.com/dbccpage/19L57G1/blob/c8d6ba2913cc28c8a346f996bd5390ea2356dbef/textbook/reasoning_lab/README.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`67d90164ecb6`](https://github.com/dbccpage/19L57G1/blob/67d90164ecb63656564032a4cdf8a739eab6698c/textbook/reasoning_lab/README.md). Teaching apparatus; `AuthorityEffect: None`.

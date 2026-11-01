@@ -45,7 +45,12 @@ Write one definition, one conclusion from the card table, and one claim
 about a physical device that still needs evidence. Name a possible
 observation that would challenge the last claim.
 
-Continue with [08. From a model row to a trial](textbook_reasoning_lab_08_from_a_model_to_a_trial)
+This completes the core Reasoning route. Attempt the
+[packet practice](textbook_reasoning_lab_practice) before its separate [answers](textbook_reasoning_lab_answers).
+Then continue to the [Search lab](textbook_search_lab), or choose
+another question in the [reading path](textbook_learning_path).
+
+For an optional application, use [08. From a model row to a trial](textbook_reasoning_lab_08_from_a_model_to_a_trial)
 for a declared protocol, fictional raw logs, a conflicting repeat,
 uncertainty, and an optional physical worksheet. The worked example
 keeps calculations on supplied logs separate from actual observations.
@@ -55,4 +60,4 @@ AuthorityEffect: None. No physical measurement or learning outcome is claimed.
 
 ---
 
-Source snapshot: [`81066e0ca413`](https://github.com/dbccpage/19L57G1/blob/81066e0ca413ce24c48c4a0fdd73b4318ca655d6/textbook/reasoning_lab/07_evidence_for_a_claim.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`67d90164ecb6`](https://github.com/dbccpage/19L57G1/blob/67d90164ecb63656564032a4cdf8a739eab6698c/textbook/reasoning_lab/07_evidence_for_a_claim.md). Teaching apparatus; `AuthorityEffect: None`.

@@ -50,10 +50,14 @@ add the correction and its reason. A repeat is another row.
 If you did not perform the activity, write **not performed**. That is
 more informative than treating an imagined outcome as a measurement.
 
+Return to the [core practice](textbook_reasoning_lab_practice), continue to the
+[Search lab](textbook_search_lab), or choose another application in
+the [reading path](textbook_learning_path).
+
 AuthorityEffect: None. This worksheet records no observations by itself
 and is not an assessment of your learning.
 
 
 ---
 
-Source snapshot: [`81066e0ca413`](https://github.com/dbccpage/19L57G1/blob/81066e0ca413ce24c48c4a0fdd73b4318ca655d6/textbook/reasoning_lab/11_try_a_physical_check.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`67d90164ecb6`](https://github.com/dbccpage/19L57G1/blob/67d90164ecb63656564032a4cdf8a739eab6698c/textbook/reasoning_lab/11_try_a_physical_check.md). Teaching apparatus; `AuthorityEffect: None`.
