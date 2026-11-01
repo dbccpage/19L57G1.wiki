@@ -137,4 +137,7 @@ Units 08–10 context/search review: [889972b44313](https://github.com/dbccpage/
 
 Units 08–10 final reading edition: [eb5be08f4f02](https://github.com/dbccpage/19L57G1/commit/eb5be08f4f02002d55dbbf796612c8292047e9e1). Context-table code spans preserve the literal hole patterns in rendered Markdown. Small examples and separate practice explain profiles, witness search and rule masking. Original source fences, videos, figures, desks and author pages are preserved. No physical observation or learner outcome is inferred.
 
+
+Units 11–16 reading edition: [1c26b8bda484](https://github.com/dbccpage/19L57G1/commit/1c26b8bda484e3d828021fe2c5447c1b7c47be0c). Small examples distinguish admission assumptions, old comparisons, separate relation models and requests. Twelve changed questions have separate answers. Original source fences, videos, figures, desks and author pages are preserved. Model checks establish no physical observation or learner outcome.
+
 </details>

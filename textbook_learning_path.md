@@ -61,6 +61,11 @@ their [answers](textbook_context_answers). The new book search supplies a
 soundness/completeness proof for the native Lean context grammar;
 Python checks and physical observations retain separate scopes.
 
+Units 11–16 then distinguish the single-token bound, fresh-data comparisons,
+admission witnesses, separate relation models and requests. Try the
+[twelve changed questions](textbook_admission_practice) one group at a time before
+their [answers](textbook_admission_answers). Keep each starting model explicit.
+
 ## Choose another toolkit when you need it
 
 | What you need next | Read this bounded part | Before it |
@@ -107,4 +112,4 @@ AuthorityEffect: None. Reading guidance and proposed prerequisites, not a measur
 
 ---
 
-Source snapshot: [`eb5be08f4f02`](https://github.com/dbccpage/19L57G1/blob/eb5be08f4f02002d55dbbf796612c8292047e9e1/textbook/learning_path.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`1c26b8bda484`](https://github.com/dbccpage/19L57G1/blob/1c26b8bda484e3d828021fe2c5447c1b7c47be0c/textbook/learning_path.md). Teaching apparatus; `AuthorityEffect: None`.
