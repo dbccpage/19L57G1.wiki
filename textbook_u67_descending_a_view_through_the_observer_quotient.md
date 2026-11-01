@@ -1,101 +1,10 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 66](textbook_u66_every_step_is_idempotent_and_that_is_almost_all_the_algebra_there_is) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 68 ▶](textbook_u68_what_an_observer_buys_from_an_apartness_and_what_it_costs_back)
+[◀ Unit 66](textbook_u66_every_step_is_idempotent_and_that_is_almost_all_the_algebra_there_is) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Unit 68 ▶](textbook_u68_what_an_observer_buys_from_an_apartness_and_what_it_costs_back)
 
-`Part 1 (Frozen Derivation)` · **Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67+)** · Progress: `[███████████░]` (`68 / 75`) · `AuthorityEffect: None`
+`Part 1 · Derivation` · `U67` · Lesson 68 of 75
 
----
-
-> [!IMPORTANT]
-> ### Short preview (`U67`)
-> **Core idea:** A view descends to an observer quotient exactly when it agrees on every pair the observer identifies. One identified pair with different view values blocks descent.
->
-> - **Classification:** Read the complete unit's status and hypotheses below.
-> - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **Key point:** A view descends to an observer quotient exactly when it agrees on every pair the observer identifies. One identified pair with different view values blocks descent.
-
----
-
-## 🎬 Act overview (`<= 15.0s`)
-
-This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
-
-![Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67+) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.gif)
-
-**[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
-
-| Reading step | Unit guide |
-| :--- | :--- |
-| **1. Setup** | **Starting question:** Read the complete statement below for its definitions, hypotheses, and scope. |
-| **2. Move** | **Mechanism:** The Map lab introduces class labels and recovery rules. Suppose an observer groups the two items false and true into one class. A **view** gives an answer about an item. |
-| **3. Result** | **Established:** A view descends to an observer quotient exactly when it agrees on every pair the observer identifies. One identified pair with different view values blocks descent. |
-| **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
-
----
-
-## Practice before the formal details
-
-<details>
-<summary><b>Step 1 · Make a prediction before reading</b></summary>
-
-<br>
-
-**Challenge:** Before reading the proof of `U67`, ask: does `Unit 67. Descending a view through the observer quotient: exactness, the pair obstruction, and the compression dictionary` follow from the mark ⟨⟩ alone, or does it depend on the admitted representation and hypotheses listed below?
-
-<details>
-<summary><b>Read the answer guide</b></summary>
-
-<br>
-
-> **Answer guide:** Check the complete claim and classification below. A definition is an admission; a theorem depends on its stated hypotheses.
-
-</details>
-
-</details>
-
-<details>
-<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
-
-<br>
-
-| Reading prompt | Short reminder |
-| :--- | :--- |
-| **1. The question** | Read the complete statement below for its definitions, hypotheses, and scope. |
-| **2. The move** | The Map lab introduces class labels and recovery rules. Suppose an observer groups the two items false and true into one class. A **view** gives an answer about an item. |
-| **3. What holds** | A view descends to an observer quotient exactly when it agrees on every pair the observer identifies. One identified pair with different view values blocks descent. |
-| **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
-
-</details>
-
-<details>
-<summary><b>🗺️ Step 3 · Visual Dependency & Scope Flowchart (Click to Expand)</b></summary>
-
-<br>
-
-```mermaid
-flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U67)"] --> B["Study the Python and Lean sources"]
-    B --> C["Classification and hypotheses: see complete unit"]
-    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
-```
-
-</details>
-
-<details>
-<summary><b>🛡️ Step 4 · Claim-Hygiene Boundaries (What This Supports vs. What It Does Not)</b></summary>
-
-<br>
-
-1. **What it supports:** A view descends to an observer quotient exactly when it agrees on every pair the observer identifies. One identified pair with different view values blocks descent.
-2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40e8fd222573`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 68 ▶](textbook_u68_what_an_observer_buys_from_an_apartness_and_what_it_costs_back) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40e8fd222573394e8f50e0d116927702d35c7be8/textbook).
-
-</details>
-
----
-
-## 📖 Complete Textbook Unit (Unabridged Mirror)
+Start with the [First pass](#first-pass). The lesson states its definitions, conditions and limits.
 
 # Unit 67. Descending a view through the observer quotient: exactness, the pair obstruction, and the compression dictionary
 
@@ -271,7 +180,7 @@ An observer `O` specifies a difference function `O.delta x y` and a condition
 `O.Zero` saying which reports count as zero. Its abstract type uses
 `Prop` for that condition and requires no decision algorithm. The finite
 Python instances provide concrete tests; that implementation is additional
-to the abstract signature. The [Unit 44 interface check](https://github.com/dbccpage/19L57G1/blob/40e8fd222573394e8f50e0d116927702d35c7be8/textbook/checks/u44_observer_spec_lean.py)
+to the abstract signature. The [Unit 44 interface check](https://github.com/dbccpage/19L57G1/blob/16456f1a677bfc71d36bc34e237bf58a8cc3609f/textbook/checks/u44_observer_spec_lean.py)
 exhibits this distinction using an arbitrary proposition.
 
 Forming `ObsQuotient O` groups exactly the zero-related items into
@@ -726,4 +635,39 @@ with which to rewrite `collapseAllObs.delta true true = true` into
 
 ---
 
-[◀ Unit 66](textbook_u66_every_step_is_idempotent_and_that_is_almost_all_the_algebra_there_is) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 68 ▶](textbook_u68_what_an_observer_buys_from_an_apartness_and_what_it_costs_back)
+<details>
+<summary>Act video (optional)</summary>
+
+**Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67+)**
+
+This video previews several lessons. Pause it as needed and use the worked examples above for this Unit's conditions and reasoning.
+
+![Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67+) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.gif)
+
+[Watch or download the MP4](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.mp4) · Verified duration at most 15 seconds · [All Act videos](textbook_video_15s)
+
+</details>
+
+<details>
+<summary>Questions to use while reading (optional)</summary>
+
+1. What are the inputs and the question in this lesson?
+2. Which definitions or rules were supplied?
+3. Which conditions are needed for the stated conclusion?
+4. Can you explain the worked example, then change one part?
+5. What evidence supports the claim, and what remains unestablished?
+
+</details>
+
+<details>
+<summary>Source edition and checks (optional)</summary>
+
+This page preserves the complete lesson from [source edition `16456f1a677b`](https://github.com/dbccpage/19L57G1/blob/16456f1a677bfc71d36bc34e237bf58a8cc3609f/textbook/units/67_descending_a_view_through_the_observer_quotient.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
+
+[Coverage map](textbook_coverage) · [Research trees](textbook_research_trees) · `AuthorityEffect: None`
+
+</details>
+
+---
+
+[◀ Unit 66](textbook_u66_every_step_is_idempotent_and_that_is_almost_all_the_algebra_there_is) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Unit 68 ▶](textbook_u68_what_an_observer_buys_from_an_apartness_and_what_it_costs_back)

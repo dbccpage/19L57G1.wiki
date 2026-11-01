@@ -1,101 +1,10 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 12](textbook_u12_fresh_datum_no_power) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 14 ▶](textbook_u14_factors_through_point)
+[◀ Unit 12](textbook_u12_fresh_datum_no_power) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Unit 14 ▶](textbook_u14_factors_through_point)
 
-`Part 1 (Frozen Derivation)` · **Act II · Token Erasure & Observational Collapse (Units 05–16)** · Progress: `[██░░░░░░░░░░]` (`14 / 75`) · `AuthorityEffect: None`
+`Part 1 · Derivation` · `U13` · Lesson 14 of 75
 
----
-
-> [!IMPORTANT]
-> ### Short preview (`U13`)
-> **Core idea:** If a history run from the empty token-aware state ends with two or more admitted data, then some event of that history admits a token different from any given token t0.
->
-> - **Classification:** Read the complete unit's status and hypotheses below.
-> - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **Key point:** If a history run from the empty token-aware state ends with two or more admitted data, then some event of that history admits a token different from any given token t0.
-
----
-
-## 🎬 Act overview (`<= 15.0s`)
-
-This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
-
-![Act II · Token Erasure & Observational Collapse (Units 05–16) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act01_tokens_erasure_collapse.gif)
-
-**[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act01_tokens_erasure_collapse.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
-
-| Reading step | Unit guide |
-| :--- | :--- |
-| **1. Setup** | **Starting question:** Unit 11 bounded what one token can do: at most one datum. Challenge 3 is about two data. So where does the second one come from? |
-| **2. Move** | **Mechanism:** A successful history starts empty and finishes with tokens A and B. If every datum admission had carried A, Unit 11 would have limited the final store to one entry. |
-| **3. Result** | **Established:** If a history run from the empty token-aware state ends with two or more admitted data, then some event of that history admits a token different from any given token t0. |
-| **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
-
----
-
-## Practice before the formal details
-
-<details>
-<summary><b>Step 1 · Make a prediction before reading</b></summary>
-
-<br>
-
-**Challenge:** Apply the theorem to the history [.admitDatum 3, .admitDatum 3, .admitDatum 5, .admitDatum 3, .admitDatum 7] from the empty state, with t0 = 3.
-
-<details>
-<summary><b>Read the answer guide</b></summary>
-
-<br>
-
-> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
-
-</details>
-
-</details>
-
-<details>
-<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
-
-<br>
-
-| Reading prompt | Short reminder |
-| :--- | :--- |
-| **1. The question** | Unit 11 bounded what one token can do: at most one datum. Challenge 3 is about two data. So where does the second one come from? |
-| **2. The move** | A successful history starts empty and finishes with tokens A and B. If every datum admission had carried A, Unit 11 would have limited the final store to one entry. |
-| **3. What holds** | If a history run from the empty token-aware state ends with two or more admitted data, then some event of that history admits a token different from any given token t0. |
-| **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
-
-</details>
-
-<details>
-<summary><b>🗺️ Step 3 · Visual Dependency & Scope Flowchart (Click to Expand)</b></summary>
-
-<br>
-
-```mermaid
-flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U13)"] --> B["Study the Python and Lean sources"]
-    B --> C["Classification and hypotheses: see complete unit"]
-    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
-```
-
-</details>
-
-<details>
-<summary><b>🛡️ Step 4 · Claim-Hygiene Boundaries (What This Supports vs. What It Does Not)</b></summary>
-
-<br>
-
-1. **What it supports:** If a history run from the empty token-aware state ends with two or more admitted data, then some event of that history admits a token different from any given token t0.
-2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `64b70399ee54`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 14 ▶](textbook_u14_factors_through_point) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook).
-
-</details>
-
----
-
-## 📖 Complete Textbook Unit (Unabridged Mirror)
+Start with the [First pass](#first-pass). The lesson states its definitions, conditions and limits.
 
 # Unit 13. Two data need a second, different token
 
@@ -431,4 +340,39 @@ first.)
 
 ---
 
-[◀ Unit 12](textbook_u12_fresh_datum_no_power) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 14 ▶](textbook_u14_factors_through_point)
+<details>
+<summary>Act video (optional)</summary>
+
+**Act II · Token Erasure & Observational Collapse (Units 05–16)**
+
+This video previews several lessons. Pause it as needed and use the worked examples above for this Unit's conditions and reasoning.
+
+![Act II · Token Erasure & Observational Collapse (Units 05–16) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act01_tokens_erasure_collapse.gif)
+
+[Watch or download the MP4](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act01_tokens_erasure_collapse.mp4) · Verified duration at most 15 seconds · [All Act videos](textbook_video_15s)
+
+</details>
+
+<details>
+<summary>Questions to use while reading (optional)</summary>
+
+1. What are the inputs and the question in this lesson?
+2. Which definitions or rules were supplied?
+3. Which conditions are needed for the stated conclusion?
+4. Can you explain the worked example, then change one part?
+5. What evidence supports the claim, and what remains unestablished?
+
+</details>
+
+<details>
+<summary>Source edition and checks (optional)</summary>
+
+This page preserves the complete lesson from [source edition `16456f1a677b`](https://github.com/dbccpage/19L57G1/blob/16456f1a677bfc71d36bc34e237bf58a8cc3609f/textbook/units/13_second_token_required.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
+
+[Coverage map](textbook_coverage) · [Research trees](textbook_research_trees) · `AuthorityEffect: None`
+
+</details>
+
+---
+
+[◀ Unit 12](textbook_u12_fresh_datum_no_power) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Unit 14 ▶](textbook_u14_factors_through_point)

@@ -1,101 +1,10 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 24](textbook_u24_irrefl_witness_ne) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 26 ▶](textbook_u26_irrefl_law_not_entailed)
+[◀ Unit 24](textbook_u24_irrefl_witness_ne) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Unit 26 ▶](textbook_u26_irrefl_law_not_entailed)
 
-`Part 1 (Frozen Derivation)` · **Act III · Witnessed Separation, Minimality & Irreflexivity (Units 17–26)** · Progress: `[████░░░░░░░░]` (`26 / 75`) · `AuthorityEffect: None`
+`Part 1 · Derivation` · `U25` · Lesson 26 of 75
 
----
-
-> [!IMPORTANT]
-> ### Short preview (`U25`)
-> **Core idea:** Merging the ends of a recorded pair creates a self-pair in the pushed relation. The definition calls this a collision. It calls it an obstruction when the collision also violates the selected protected property.
->
-> - **Classification:** Read the complete unit's status and hypotheses below.
-> - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **Key point:** Merging the ends of a recorded pair creates a self-pair in the pushed relation. The definition calls this a collision. It calls it an obstruction when the collision also violates the selected protected property.
-
----
-
-## 🎬 Act overview (`<= 15.0s`)
-
-This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
-
-![Act III · Witnessed Separation, Minimality & Irreflexivity (Units 17–26) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act02_separation_and_minimality.gif)
-
-**[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act02_separation_and_minimality.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
-
-| Reading step | Unit guide |
-| :--- | :--- |
-| **1. Setup** | **Starting question:** What happens to a recorded pair when a map sends both ends to one target point? Which selected property does the target relation violate? |
-| **2. Move** | **Mechanism:** Begin with exactly P → Q on two points. A map sends both P and Q to one target point M. |
-| **3. Result** | **Established:** Merging the ends of a recorded pair creates a self-pair in the pushed relation. The definition calls this a collision. It calls it an obstruction when the collision also violates the selected protected property. |
-| **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
-
----
-
-## Practice before the formal details
-
-<details>
-<summary><b>Step 1 · Make a prediction before reading</b></summary>
-
-<br>
-
-**Challenge:** Take S2 (both orientations asserted on Bool) and the merge to one point. Is it a collision? An obstruction under Irrefl? What is the pushforward, and does the pushforward "remember" that two edges were merged, or one?
-
-<details>
-<summary><b>Read the answer guide</b></summary>
-
-<br>
-
-> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
-
-</details>
-
-</details>
-
-<details>
-<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
-
-<br>
-
-| Reading prompt | Short reminder |
-| :--- | :--- |
-| **1. The question** | What happens to a recorded pair when a map sends both ends to one target point? Which selected property does the target relation violate? |
-| **2. The move** | Begin with exactly P → Q on two points. A map sends both P and Q to one target point M. |
-| **3. What holds** | Merging the ends of a recorded pair creates a self-pair in the pushed relation. The definition calls this a collision. It calls it an obstruction when the collision also violates the selected protected property. |
-| **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
-
-</details>
-
-<details>
-<summary><b>🗺️ Step 3 · Visual Dependency & Scope Flowchart (Click to Expand)</b></summary>
-
-<br>
-
-```mermaid
-flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U25)"] --> B["Study the Python and Lean sources"]
-    B --> C["Classification and hypotheses: see complete unit"]
-    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
-```
-
-</details>
-
-<details>
-<summary><b>🛡️ Step 4 · Claim-Hygiene Boundaries (What This Supports vs. What It Does Not)</b></summary>
-
-<br>
-
-1. **What it supports:** Merging the ends of a recorded pair creates a self-pair in the pushed relation. The definition calls this a collision. It calls it an obstruction when the collision also violates the selected protected property.
-2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `a290178df1d4`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 26 ▶](textbook_u26_irrefl_law_not_entailed) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/a290178df1d45b1e886a51bc43fee7c3667457d2/textbook).
-
-</details>
-
----
-
-## 📖 Complete Textbook Unit (Unabridged Mirror)
+Start with the [First pass](#first-pass). The lesson states its definitions, conditions and limits.
 
 # Unit 25. Under irreflexivity, collapsing a related pair is obstructed
 
@@ -482,4 +391,39 @@ symmetrization only, which is the content of
 
 ---
 
-[◀ Unit 24](textbook_u24_irrefl_witness_ne) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 26 ▶](textbook_u26_irrefl_law_not_entailed)
+<details>
+<summary>Act video (optional)</summary>
+
+**Act III · Witnessed Separation, Minimality & Irreflexivity (Units 17–26)**
+
+This video previews several lessons. Pause it as needed and use the worked examples above for this Unit's conditions and reasoning.
+
+![Act III · Witnessed Separation, Minimality & Irreflexivity (Units 17–26) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act02_separation_and_minimality.gif)
+
+[Watch or download the MP4](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act02_separation_and_minimality.mp4) · Verified duration at most 15 seconds · [All Act videos](textbook_video_15s)
+
+</details>
+
+<details>
+<summary>Questions to use while reading (optional)</summary>
+
+1. What are the inputs and the question in this lesson?
+2. Which definitions or rules were supplied?
+3. Which conditions are needed for the stated conclusion?
+4. Can you explain the worked example, then change one part?
+5. What evidence supports the claim, and what remains unestablished?
+
+</details>
+
+<details>
+<summary>Source edition and checks (optional)</summary>
+
+This page preserves the complete lesson from [source edition `16456f1a677b`](https://github.com/dbccpage/19L57G1/blob/16456f1a677bfc71d36bc34e237bf58a8cc3609f/textbook/units/25_obstruction_under_irrefl.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
+
+[Coverage map](textbook_coverage) · [Research trees](textbook_research_trees) · `AuthorityEffect: None`
+
+</details>
+
+---
+
+[◀ Unit 24](textbook_u24_irrefl_witness_ne) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Unit 26 ▶](textbook_u26_irrefl_law_not_entailed)

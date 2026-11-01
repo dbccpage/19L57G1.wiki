@@ -110,4 +110,7 @@ Selected channel/process lessons: [e492b100aaa2](https://github.com/dbccpage/19L
 
 Core entrance review: [783fe1991145](https://github.com/dbccpage/19L57G1/commit/783fe1991145a6b02b580d42094d7849025984e0). Units 00–03 now begin with short examples and predictions before separately folded definitions and proof records. Six changed tasks have separate answers. Lookup arguments, definition/admission roles, event identity, and token-aware versus token-erased admission receive explicit scope corrections. All 34 original fenced blocks remain intact. Existing figures, desks, corrected videos, author pages and unselected content are preserved. No measured beginner outcome or full semantic-completeness claim is made.
 
+
+Shared Unit layout: [16456f1a677b](https://github.com/dbccpage/19L57G1/commit/16456f1a677bfc71d36bc34e237bf58a8cc3609f). All 93 Units now begin with the complete lesson and a First pass jump before optional Act video, reading questions and source record. Every Unit source and its 601 fenced blocks are unchanged. The existing verifier checks complete text, pinned Git source files and folded-video placement. Corrected media, figures, desks, author pages and unselected content are preserved. Layout and source-custody checks establish no measured learning outcome.
+
 </details>

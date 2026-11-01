@@ -1,101 +1,10 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Inst 06](textbook_i06_degradation_and_loss) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 08 ▶](textbook_i08_determination_is_not_truth)
+[◀ Inst 06](textbook_i06_degradation_and_loss) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Inst 08 ▶](textbook_i08_determination_is_not_truth)
 
-`Part 2 (Institutions)` · **Part 2 · Act XI · Actors, Institutions, Synergy & Policy (Institutions 00–11)** · Progress: `[█████░░░░░░░]` (`8 / 18`) · `AuthorityEffect: None`
+`Part 2 · Institutions` · `I07` · Lesson 8 of 18
 
----
-
-> [!IMPORTANT]
-> ### Short preview (`I07`)
-> **Core idea:** A sufficiently long finite extension chain on a fixed nonempty carrier has at least one step that adds no signature group. That stationary step need not prevent later additions from splitting groups.
->
-> - **Classification:** Read the complete unit's status and hypotheses below.
-> - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **Key point:** A sufficiently long finite extension chain on a fixed nonempty carrier has at least one step that adds no signature group. That stationary step need not prevent later additions from splitting groups.
-
----
-
-## 🎬 Act overview (`<= 15.0s`)
-
-This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
-
-![Part 2 · Act XI · Actors, Institutions, Synergy & Policy (Institutions 00–11) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act10_institutions_synergy_policy.gif)
-
-**[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act10_institutions_synergy_policy.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
-
-| Reading step | Unit guide |
-| :--- | :--- |
-| **1. Setup** | **Starting question:** Use I01’s full representative, I02’s recovery rule and I03’s class count. |
-| **2. Move** | **Mechanism:** Keep inputs 0, 1, and 2 fixed. Start with no tables, add a constant table, then I00's [0,1,0], then [0,1,1]. |
-| **3. Result** | **Established:** A sufficiently long finite extension chain on a fixed nonempty carrier has at least one step that adds no signature group. That stationary step need not prevent later additions from splitting groups. |
-| **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
-
----
-
-## Practice before the formal details
-
-<details>
-<summary><b>Step 1 · Make a prediction before reading</b></summary>
-
-<br>
-
-**Challenge:** Before reading the proof of `I07`, ask: does `Unit 07. A long extension chain has a stationary step` follow from the mark ⟨⟩ alone, or does it depend on the admitted representation and hypotheses listed below?
-
-<details>
-<summary><b>Read the answer guide</b></summary>
-
-<br>
-
-> **Answer guide:** Check the complete claim and classification below. A definition is an admission; a theorem depends on its stated hypotheses.
-
-</details>
-
-</details>
-
-<details>
-<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
-
-<br>
-
-| Reading prompt | Short reminder |
-| :--- | :--- |
-| **1. The question** | Use I01’s full representative, I02’s recovery rule and I03’s class count. |
-| **2. The move** | Keep inputs 0, 1, and 2 fixed. Start with no tables, add a constant table, then I00's [0,1,0], then [0,1,1]. |
-| **3. What holds** | A sufficiently long finite extension chain on a fixed nonempty carrier has at least one step that adds no signature group. That stationary step need not prevent later additions from splitting groups. |
-| **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
-
-</details>
-
-<details>
-<summary><b>🗺️ Step 3 · Visual Dependency & Scope Flowchart (Click to Expand)</b></summary>
-
-<br>
-
-```mermaid
-flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(I07)"] --> B["Study the Python and Lean sources"]
-    B --> C["Classification and hypotheses: see complete unit"]
-    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
-```
-
-</details>
-
-<details>
-<summary><b>🛡️ Step 4 · Claim-Hygiene Boundaries (What This Supports vs. What It Does Not)</b></summary>
-
-<br>
-
-1. **What it supports:** A sufficiently long finite extension chain on a fixed nonempty carrier has at least one step that adds no signature group. That stationary step need not prevent later additions from splitting groups.
-2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `5fc1c9553eb5`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Inst 08 ▶](textbook_i08_determination_is_not_truth) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/5fc1c9553eb5695b7763b09064a88c386cd53bc0/textbook).
-
-</details>
-
----
-
-## 📖 Complete Textbook Unit (Unabridged Mirror)
+Start with the [First pass](#first-pass). The lesson states its definitions, conditions and limits.
 
 # Unit 07. A long extension chain has a stationary step
 
@@ -544,4 +453,39 @@ before its [separate answers](textbook_reading_formal_answers#combined-reports-a
 
 ---
 
-[◀ Inst 06](textbook_i06_degradation_and_loss) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 08 ▶](textbook_i08_determination_is_not_truth)
+<details>
+<summary>Act video (optional)</summary>
+
+**Part 2 · Act XI · Actors, Institutions, Synergy & Policy (Institutions 00–11)**
+
+This video previews several lessons. Pause it as needed and use the worked examples above for this Unit's conditions and reasoning.
+
+![Part 2 · Act XI · Actors, Institutions, Synergy & Policy (Institutions 00–11) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act10_institutions_synergy_policy.gif)
+
+[Watch or download the MP4](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act10_institutions_synergy_policy.mp4) · Verified duration at most 15 seconds · [All Act videos](textbook_video_15s)
+
+</details>
+
+<details>
+<summary>Questions to use while reading (optional)</summary>
+
+1. What are the inputs and the question in this lesson?
+2. Which definitions or rules were supplied?
+3. Which conditions are needed for the stated conclusion?
+4. Can you explain the worked example, then change one part?
+5. What evidence supports the claim, and what remains unestablished?
+
+</details>
+
+<details>
+<summary>Source edition and checks (optional)</summary>
+
+This page preserves the complete lesson from [source edition `16456f1a677b`](https://github.com/dbccpage/19L57G1/blob/16456f1a677bfc71d36bc34e237bf58a8cc3609f/textbook/institutions/units/07_long_chains_go_stationary.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
+
+[Coverage map](textbook_coverage) · [Research trees](textbook_research_trees) · `AuthorityEffect: None`
+
+</details>
+
+---
+
+[◀ Inst 06](textbook_i06_degradation_and_loss) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Inst 08 ▶](textbook_i08_determination_is_not_truth)

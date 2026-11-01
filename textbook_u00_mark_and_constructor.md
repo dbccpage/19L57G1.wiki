@@ -1,101 +1,10 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Start Here](textbook_start_here) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 01 ▶](textbook_u01_genesis_underivable)
+[◀ Start Here](textbook_start_here) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Unit 01 ▶](textbook_u01_genesis_underivable)
 
-`Part 1 (Frozen Derivation)` · **Act I · The Mark & Inertia (Units 00–04)** · Progress: `[█░░░░░░░░░░░]` (`1 / 75`) · `AuthorityEffect: None`
+`Part 1 · Derivation` · `U00` · Lesson 1 of 75
 
----
-
-> [!IMPORTANT]
-> ### Short preview (`U00`)
-> **Core idea:** Before any theorem can be proved about ⟨⟩, a formal language must be admitted from outside. The mark does not supply one.
->
-> - **Classification:** Read the complete unit's status and hypotheses below.
-> - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **Key point:** Before any theorem can be proved about ⟨⟩, a formal language must be admitted from outside. The mark does not supply one.
-
----
-
-## 🎬 Act overview (`<= 15.0s`)
-
-This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
-
-![Act I · The Mark & Inertia (Units 00–04) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act00_pre_genesis_mark.gif)
-
-**[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act00_pre_genesis_mark.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
-
-| Reading step | Unit guide |
-| :--- | :--- |
-| **1. Setup** | **Starting question:** Does seeing a mark also give us rules for using it? |
-| **2. Move** | **Mechanism:** Write <> on a card. |
-| **3. Result** | **Established:** Before any theorem can be proved about ⟨⟩, a formal language must be admitted from outside. The mark does not supply one. |
-| **4. Boundary** | **Scope limit:** This whole unit is about what sits outside. |
-
----
-
-## Practice before the formal details
-
-<details>
-<summary><b>Step 1 · Make a prediction before reading</b></summary>
-
-<br>
-
-**Challenge:** Before reading the proof of `U00`, ask: does `Unit 00. The mark and the external constructor` follow from the mark ⟨⟩ alone, or does it depend on the admitted representation and hypotheses listed below?
-
-<details>
-<summary><b>Read the answer guide</b></summary>
-
-<br>
-
-> **Answer guide:** Check the complete claim and classification below. A definition is an admission; a theorem depends on its stated hypotheses.
-
-</details>
-
-</details>
-
-<details>
-<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
-
-<br>
-
-| Reading prompt | Short reminder |
-| :--- | :--- |
-| **1. The question** | Does seeing a mark also give us rules for using it? |
-| **2. The move** | Write <> on a card. |
-| **3. What holds** | Before any theorem can be proved about ⟨⟩, a formal language must be admitted from outside. The mark does not supply one. |
-| **4. Where it stops** | This whole unit is about what sits outside. |
-
-</details>
-
-<details>
-<summary><b>🗺️ Step 3 · Visual Dependency & Scope Flowchart (Click to Expand)</b></summary>
-
-<br>
-
-```mermaid
-flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U00)"] --> B["Study the Python and Lean sources"]
-    B --> C["Classification and hypotheses: see complete unit"]
-    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
-```
-
-</details>
-
-<details>
-<summary><b>🛡️ Step 4 · Claim-Hygiene Boundaries (What This Supports vs. What It Does Not)</b></summary>
-
-<br>
-
-1. **What it supports:** Before any theorem can be proved about ⟨⟩, a formal language must be admitted from outside. The mark does not supply one.
-2. **What it does not support:** This whole unit is about what sits outside.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `783fe1991145`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 01 ▶](textbook_u01_genesis_underivable) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/783fe1991145a6b02b580d42094d7849025984e0/textbook).
-
-</details>
-
----
-
-## 📖 Complete Textbook Unit (Unabridged Mirror)
+Start with the [First pass](#first-pass). The lesson states its definitions, conditions and limits.
 
 # Unit 00. The mark and the external constructor
 
@@ -301,4 +210,39 @@ a derivation of the representation from the mark.
 
 ---
 
-[◀ Start Here](textbook_start_here) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 01 ▶](textbook_u01_genesis_underivable)
+<details>
+<summary>Act video (optional)</summary>
+
+**Act I · The Mark & Inertia (Units 00–04)**
+
+This video previews several lessons. Pause it as needed and use the worked examples above for this Unit's conditions and reasoning.
+
+![Act I · The Mark & Inertia (Units 00–04) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act00_pre_genesis_mark.gif)
+
+[Watch or download the MP4](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act00_pre_genesis_mark.mp4) · Verified duration at most 15 seconds · [All Act videos](textbook_video_15s)
+
+</details>
+
+<details>
+<summary>Questions to use while reading (optional)</summary>
+
+1. What are the inputs and the question in this lesson?
+2. Which definitions or rules were supplied?
+3. Which conditions are needed for the stated conclusion?
+4. Can you explain the worked example, then change one part?
+5. What evidence supports the claim, and what remains unestablished?
+
+</details>
+
+<details>
+<summary>Source edition and checks (optional)</summary>
+
+This page preserves the complete lesson from [source edition `16456f1a677b`](https://github.com/dbccpage/19L57G1/blob/16456f1a677bfc71d36bc34e237bf58a8cc3609f/textbook/units/00_mark_and_constructor.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
+
+[Coverage map](textbook_coverage) · [Research trees](textbook_research_trees) · `AuthorityEffect: None`
+
+</details>
+
+---
+
+[◀ Start Here](textbook_start_here) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Unit 01 ▶](textbook_u01_genesis_underivable)

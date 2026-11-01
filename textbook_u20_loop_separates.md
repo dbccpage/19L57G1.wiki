@@ -1,101 +1,10 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 19](textbook_u19_link_separates) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 21 ▶](textbook_u21_mu1_not_unique)
+[◀ Unit 19](textbook_u19_link_separates) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Unit 21 ▶](textbook_u21_mu1_not_unique)
 
-`Part 1 (Frozen Derivation)` · **Act III · Witnessed Separation, Minimality & Irreflexivity (Units 17–26)** · Progress: `[███░░░░░░░░░]` (`21 / 75`) · `AuthorityEffect: None`
+`Part 1 · Derivation` · `U20` · Lesson 21 of 75
 
----
-
-> [!IMPORTANT]
-> ### Short preview (`U20`)
-> **Core idea:** On R2L, one binary form and a self-loop instance also distinguish the data at cost two. Reversible renaming cannot turn this loop into the link of Unit 19.
->
-> - **Classification:** Read the complete unit's status and hypotheses below.
-> - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **Key point:** On R2L, one binary form and a self-loop instance also distinguish the data at cost two. Reversible renaming cannot turn this loop into the link of Unit 19.
-
----
-
-## 🎬 Act overview (`<= 15.0s`)
-
-This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
-
-![Act III · Witnessed Separation, Minimality & Irreflexivity (Units 17–26) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act02_separation_and_minimality.gif)
-
-**[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act02_separation_and_minimality.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
-
-| Reading step | Unit guide |
-| :--- | :--- |
-| **1. Setup** | **Starting question:** The link used both data. Can a sentence about *one* datum separate the two? |
-| **2. Move** | **Mechanism:** Keep two data and one two-place form. This time admit only link(0, 0), with no uniform rule. Ask “is link(□, 0) derivable?” For 0 it gives the admitted instance. |
-| **3. Result** | **Established:** On R2L, one binary form and a self-loop instance also distinguish the data at cost two. Reversible renaming cannot turn this loop into the link of Unit 19. |
-| **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
-
----
-
-## Practice before the formal details
-
-<details>
-<summary><b>Step 1 · Make a prediction before reading</b></summary>
-
-<br>
-
-**Challenge:** Prove in your own words that there is no isomorphism from BD to BL either (the direction Genesis does not state). Which field of Iso would you use, and what goes wrong?
-
-<details>
-<summary><b>Read the answer guide</b></summary>
-
-<br>
-
-> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
-
-</details>
-
-</details>
-
-<details>
-<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
-
-<br>
-
-| Reading prompt | Short reminder |
-| :--- | :--- |
-| **1. The question** | The link used both data. Can a sentence about *one* datum separate the two? |
-| **2. The move** | Keep two data and one two-place form. This time admit only link(0, 0), with no uniform rule. Ask “is link(□, 0) derivable?” For 0 it gives the admitted instance. |
-| **3. What holds** | On R2L, one binary form and a self-loop instance also distinguish the data at cost two. Reversible renaming cannot turn this loop into the link of Unit 19. |
-| **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
-
-</details>
-
-<details>
-<summary><b>🗺️ Step 3 · Visual Dependency & Scope Flowchart (Click to Expand)</b></summary>
-
-<br>
-
-```mermaid
-flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U20)"] --> B["Study the Python and Lean sources"]
-    B --> C["Classification and hypotheses: see complete unit"]
-    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
-```
-
-</details>
-
-<details>
-<summary><b>🛡️ Step 4 · Claim-Hygiene Boundaries (What This Supports vs. What It Does Not)</b></summary>
-
-<br>
-
-1. **What it supports:** On R2L, one binary form and a self-loop instance also distinguish the data at cost two. Reversible renaming cannot turn this loop into the link of Unit 19.
-2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `3da8cf21aae7`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 21 ▶](textbook_u21_mu1_not_unique) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/3da8cf21aae7b051139960142653e3ab073f4b0d/textbook).
-
-</details>
-
----
-
-## 📖 Complete Textbook Unit (Unabridged Mirror)
+Start with the [First pass](#first-pass). The lesson states its definitions, conditions and limits.
 
 # Unit 20. The self-loop regime `BD` separates
 
@@ -390,4 +299,39 @@ book Lean; the frozen derivation did not need either.
 
 ---
 
-[◀ Unit 19](textbook_u19_link_separates) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 21 ▶](textbook_u21_mu1_not_unique)
+<details>
+<summary>Act video (optional)</summary>
+
+**Act III · Witnessed Separation, Minimality & Irreflexivity (Units 17–26)**
+
+This video previews several lessons. Pause it as needed and use the worked examples above for this Unit's conditions and reasoning.
+
+![Act III · Witnessed Separation, Minimality & Irreflexivity (Units 17–26) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act02_separation_and_minimality.gif)
+
+[Watch or download the MP4](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act02_separation_and_minimality.mp4) · Verified duration at most 15 seconds · [All Act videos](textbook_video_15s)
+
+</details>
+
+<details>
+<summary>Questions to use while reading (optional)</summary>
+
+1. What are the inputs and the question in this lesson?
+2. Which definitions or rules were supplied?
+3. Which conditions are needed for the stated conclusion?
+4. Can you explain the worked example, then change one part?
+5. What evidence supports the claim, and what remains unestablished?
+
+</details>
+
+<details>
+<summary>Source edition and checks (optional)</summary>
+
+This page preserves the complete lesson from [source edition `16456f1a677b`](https://github.com/dbccpage/19L57G1/blob/16456f1a677bfc71d36bc34e237bf58a8cc3609f/textbook/units/20_loop_separates.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
+
+[Coverage map](textbook_coverage) · [Research trees](textbook_research_trees) · `AuthorityEffect: None`
+
+</details>
+
+---
+
+[◀ Unit 19](textbook_u19_link_separates) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Unit 21 ▶](textbook_u21_mu1_not_unique)

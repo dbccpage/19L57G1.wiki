@@ -1,101 +1,10 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 07](textbook_u07_erasure) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 09 ▶](textbook_u09_separable_not_collapsed)
+[◀ Unit 07](textbook_u07_erasure) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Unit 09 ▶](textbook_u09_separable_not_collapsed)
 
-`Part 1 (Frozen Derivation)` · **Act II · Token Erasure & Observational Collapse (Units 05–16)** · Progress: `[█░░░░░░░░░░░]` (`9 / 75`) · `AuthorityEffect: None`
+`Part 1 · Derivation` · `U08` · Lesson 9 of 75
 
----
-
-> [!IMPORTANT]
-> ### Short preview (`U08`)
-> **Core idea:** A context is a test with an empty slot. Two admitted data are separable when some well-formed context succeeds for one and fails for the other.
->
-> - **Classification:** Read the complete unit's status and hypotheses below.
-> - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **Key point:** A context is a test with an empty slot. Two admitted data are separable when some well-formed context succeeds for one and fails for the other.
-
----
-
-## 🎬 Act overview (`<= 15.0s`)
-
-This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
-
-![Act II · Token Erasure & Observational Collapse (Units 05–16) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act01_tokens_erasure_collapse.gif)
-
-**[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act01_tokens_erasure_collapse.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
-
-| Reading step | Unit guide |
-| :--- | :--- |
-| **1. Setup** | **Starting question:** Challenge 3 will demand that ⟨A⟩ and ⟨AB⟩ be "internally separable". The metatheory can tell them apart by looking at the strings. |
-| **2. Move** | **Mechanism:** Use two data, 0 and 1, and a one-place form called marked. The context marked(_) leaves a hole. |
-| **3. Result** | **Established:** A context is a test with an empty slot. Two admitted data are separable when some well-formed context succeeds for one and fails for the other. |
-| **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
-
----
-
-## Practice before the formal details
-
-<details>
-<summary><b>Step 1 · Make a prediction before reading</b></summary>
-
-<br>
-
-**Challenge:** In the regime ⟨2, [2], [(0, [0, 1])], [], []⟩ (two data, one binary form, one instance linking datum 0 to datum 1), list the well-formed contexts and find a witness that 0 and 1 are separable.
-
-<details>
-<summary><b>Read the answer guide</b></summary>
-
-<br>
-
-> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
-
-</details>
-
-</details>
-
-<details>
-<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
-
-<br>
-
-| Reading prompt | Short reminder |
-| :--- | :--- |
-| **1. The question** | Challenge 3 will demand that ⟨A⟩ and ⟨AB⟩ be "internally separable". The metatheory can tell them apart by looking at the strings. |
-| **2. The move** | Use two data, 0 and 1, and a one-place form called marked. The context marked(_) leaves a hole. |
-| **3. What holds** | A context is a test with an empty slot. Two admitted data are separable when some well-formed context succeeds for one and fails for the other. |
-| **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
-
-</details>
-
-<details>
-<summary><b>🗺️ Step 3 · Visual Dependency & Scope Flowchart (Click to Expand)</b></summary>
-
-<br>
-
-```mermaid
-flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U08)"] --> B["Study the Python and Lean sources"]
-    B --> C["Classification and hypotheses: see complete unit"]
-    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
-```
-
-</details>
-
-<details>
-<summary><b>🛡️ Step 4 · Claim-Hygiene Boundaries (What This Supports vs. What It Does Not)</b></summary>
-
-<br>
-
-1. **What it supports:** A context is a test with an empty slot. Two admitted data are separable when some well-formed context succeeds for one and fails for the other.
-2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `64b70399ee54`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 09 ▶](textbook_u09_separable_not_collapsed) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/64b70399ee5485adbdd4deaf5338d266a8bfb991/textbook).
-
-</details>
-
----
-
-## 📖 Complete Textbook Unit (Unabridged Mirror)
+Start with the [First pass](#first-pass). The lesson states its definitions, conditions and limits.
 
 # Unit 08. Contexts, profiles, collapse and separability
 
@@ -479,4 +388,39 @@ underivable.
 
 ---
 
-[◀ Unit 07](textbook_u07_erasure) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 09 ▶](textbook_u09_separable_not_collapsed)
+<details>
+<summary>Act video (optional)</summary>
+
+**Act II · Token Erasure & Observational Collapse (Units 05–16)**
+
+This video previews several lessons. Pause it as needed and use the worked examples above for this Unit's conditions and reasoning.
+
+![Act II · Token Erasure & Observational Collapse (Units 05–16) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act01_tokens_erasure_collapse.gif)
+
+[Watch or download the MP4](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act01_tokens_erasure_collapse.mp4) · Verified duration at most 15 seconds · [All Act videos](textbook_video_15s)
+
+</details>
+
+<details>
+<summary>Questions to use while reading (optional)</summary>
+
+1. What are the inputs and the question in this lesson?
+2. Which definitions or rules were supplied?
+3. Which conditions are needed for the stated conclusion?
+4. Can you explain the worked example, then change one part?
+5. What evidence supports the claim, and what remains unestablished?
+
+</details>
+
+<details>
+<summary>Source edition and checks (optional)</summary>
+
+This page preserves the complete lesson from [source edition `16456f1a677b`](https://github.com/dbccpage/19L57G1/blob/16456f1a677bfc71d36bc34e237bf58a8cc3609f/textbook/units/08_contexts_and_collapse.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
+
+[Coverage map](textbook_coverage) · [Research trees](textbook_research_trees) · `AuthorityEffect: None`
+
+</details>
+
+---
+
+[◀ Unit 07](textbook_u07_erasure) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Unit 09 ▶](textbook_u09_separable_not_collapsed)

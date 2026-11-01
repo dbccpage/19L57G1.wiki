@@ -1,101 +1,10 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 32](textbook_u32_same_proof_one_more_datum) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 34 ▶](textbook_u34_closed_run_bound)
+[◀ Unit 32](textbook_u32_same_proof_one_more_datum) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Unit 34 ▶](textbook_u34_closed_run_bound)
 
-`Part 1 (Frozen Derivation)` · **Act IV · Quotients, Pair Counting & Transport (Units 27–36)** · Progress: `[█████░░░░░░░]` (`34 / 75`) · `AuthorityEffect: None`
+`Part 1 · Derivation` · `U33` · Lesson 34 of 75
 
----
-
-> [!IMPORTANT]
-> ### Short preview (`U33`)
-> **Core idea:** Removing every newly added uniform-rule item from a valid response keeps it valid.
->
-> - **Classification:** Read the complete unit's status and hypotheses below.
-> - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **Key point:** Removing every newly added uniform-rule item from a valid response keeps it valid.
-
----
-
-## 🎬 Act overview (`<= 15.0s`)
-
-This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
-
-![Act IV · Quotients, Pair Counting & Transport (Units 27–36) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act03_quotients_counting_transport.gif)
-
-**[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act03_quotients_counting_transport.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
-
-| Reading step | Unit guide |
-| :--- | :--- |
-| **1. Setup** | **Starting question:** The enumeration of two-item responses never tries a delta containing a uniform rule (Unit 18 listed the pruning shapes; none has a NewRuleAll). Why may it skip them? |
-| **2. Move** | **Mechanism:** Start with two data, A and B, one unary form marked, and only the instance marked(A). Asking marked(□) gives Yes on A and No on B, so the pair is separated. |
-| **3. Result** | **Established:** Removing every newly added uniform-rule item from a valid response keeps it valid. |
-| **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
-
----
-
-## Practice before the formal details
-
-<details>
-<summary><b>Step 1 · Make a prediction before reading</b></summary>
-
-<br>
-
-**Challenge:** applyDelta_dropRules is stated for *any* replacement rule list rs, but validResponse_dropRules only ever uses it at rs := r.rules. Why not state the lemma for that case alone?
-
-<details>
-<summary><b>Read the answer guide</b></summary>
-
-<br>
-
-> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
-
-</details>
-
-</details>
-
-<details>
-<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
-
-<br>
-
-| Reading prompt | Short reminder |
-| :--- | :--- |
-| **1. The question** | The enumeration of two-item responses never tries a delta containing a uniform rule (Unit 18 listed the pruning shapes; none has a NewRuleAll). Why may it skip them? |
-| **2. The move** | Start with two data, A and B, one unary form marked, and only the instance marked(A). Asking marked(□) gives Yes on A and No on B, so the pair is separated. |
-| **3. What holds** | Removing every newly added uniform-rule item from a valid response keeps it valid. |
-| **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
-
-</details>
-
-<details>
-<summary><b>🗺️ Step 3 · Visual Dependency & Scope Flowchart (Click to Expand)</b></summary>
-
-<br>
-
-```mermaid
-flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U33)"] --> B["Study the Python and Lean sources"]
-    B --> C["Classification and hypotheses: see complete unit"]
-    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
-```
-
-</details>
-
-<details>
-<summary><b>🛡️ Step 4 · Claim-Hygiene Boundaries (What This Supports vs. What It Does Not)</b></summary>
-
-<br>
-
-1. **What it supports:** Removing every newly added uniform-rule item from a valid response keeps it valid.
-2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `7527829b32c9`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 34 ▶](textbook_u34_closed_run_bound) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/7527829b32c9908d72bd3f46a39aa46c09c20c82/textbook).
-
-</details>
-
----
-
-## 📖 Complete Textbook Unit (Unabridged Mirror)
+Start with the [First pass](#first-pass). The lesson states its definitions, conditions and limits.
 
 # Unit 33. Uniform-rule items cannot minimize the declared costs
 
@@ -594,4 +503,39 @@ not a claim that no other proof of the restricted statement could work.
 
 ---
 
-[◀ Unit 32](textbook_u32_same_proof_one_more_datum) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 34 ▶](textbook_u34_closed_run_bound)
+<details>
+<summary>Act video (optional)</summary>
+
+**Act IV · Quotients, Pair Counting & Transport (Units 27–36)**
+
+This video previews several lessons. Pause it as needed and use the worked examples above for this Unit's conditions and reasoning.
+
+![Act IV · Quotients, Pair Counting & Transport (Units 27–36) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act03_quotients_counting_transport.gif)
+
+[Watch or download the MP4](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act03_quotients_counting_transport.mp4) · Verified duration at most 15 seconds · [All Act videos](textbook_video_15s)
+
+</details>
+
+<details>
+<summary>Questions to use while reading (optional)</summary>
+
+1. What are the inputs and the question in this lesson?
+2. Which definitions or rules were supplied?
+3. Which conditions are needed for the stated conclusion?
+4. Can you explain the worked example, then change one part?
+5. What evidence supports the claim, and what remains unestablished?
+
+</details>
+
+<details>
+<summary>Source edition and checks (optional)</summary>
+
+This page preserves the complete lesson from [source edition `16456f1a677b`](https://github.com/dbccpage/19L57G1/blob/16456f1a677bfc71d36bc34e237bf58a8cc3609f/textbook/units/33_rule_never_pays.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
+
+[Coverage map](textbook_coverage) · [Research trees](textbook_research_trees) · `AuthorityEffect: None`
+
+</details>
+
+---
+
+[◀ Unit 32](textbook_u32_same_proof_one_more_datum) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Unit 34 ▶](textbook_u34_closed_run_bound)

@@ -1,101 +1,10 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 64](textbook_u64_a_profile_without_division) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 66 ▶](textbook_u66_every_step_is_idempotent_and_that_is_almost_all_the_algebra_there_is)
+[◀ Unit 64](textbook_u64_a_profile_without_division) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Unit 66 ▶](textbook_u66_every_step_is_idempotent_and_that_is_almost_all_the_algebra_there_is)
 
-`Part 1 (Frozen Derivation)` · **Act VIII · Effect Classes, Repeated Events & Interpreter Boundary (Units 57–58, 65–66)** · Progress: `[███████████░]` (`66 / 75`) · `AuthorityEffect: None`
+`Part 1 · Derivation` · `U65` · Lesson 66 of 75
 
----
-
-> [!IMPORTANT]
-> ### Short preview (`U65`)
-> **Core idea:** On the declared class of live states whose protected pairs are retained, thirteen effect classes summarize accepted single transitions.
->
-> - **Classification:** Read the complete unit's status and hypotheses below.
-> - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **Key point:** On the declared class of live states whose protected pairs are retained, thirteen effect classes summarize accepted single transitions.
-
----
-
-## 🎬 Act overview (`<= 15.0s`)
-
-This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
-
-![Act VIII · Effect Classes, Repeated Events & Interpreter Boundary (Units 57–58, 65–66) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act07_interpreter_controller_boundary.gif)
-
-**[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act07_interpreter_controller_boundary.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
-
-| Reading step | Unit guide |
-| :--- | :--- |
-| **1. Setup** | **Starting question:** The primitive-passage grammar PEvent has eleven constructors (admitOcc, assertWit, admitWit, protect, declareObs, refineCol, addCol, refuse, setBudget, setLicense, halt). |
-| **2. Move** | **Mechanism:** Use the Change lab if event replay is unfamiliar. An **effect class** is a short summary of one event acting on one state. |
-| **3. Result** | **Established:** On the declared class of live states whose protected pairs are retained, thirteen effect classes summarize accepted single transitions. |
-| **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
-
----
-
-## Practice before the formal details
-
-<details>
-<summary><b>Step 1 · Make a prediction before reading</b></summary>
-
-<br>
-
-**Challenge:** Before reading the proof of `U65`, ask: does `Unit 65. Thirteen codes, and why they are not an alphabet` follow from the mark ⟨⟩ alone, or does it depend on the admitted representation and hypotheses listed below?
-
-<details>
-<summary><b>Read the answer guide</b></summary>
-
-<br>
-
-> **Answer guide:** Check the complete claim and classification below. A definition is an admission; a theorem depends on its stated hypotheses.
-
-</details>
-
-</details>
-
-<details>
-<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
-
-<br>
-
-| Reading prompt | Short reminder |
-| :--- | :--- |
-| **1. The question** | The primitive-passage grammar PEvent has eleven constructors (admitOcc, assertWit, admitWit, protect, declareObs, refineCol, addCol, refuse, setBudget, setLicense, halt). |
-| **2. The move** | Use the Change lab if event replay is unfamiliar. An **effect class** is a short summary of one event acting on one state. |
-| **3. What holds** | On the declared class of live states whose protected pairs are retained, thirteen effect classes summarize accepted single transitions. |
-| **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
-
-</details>
-
-<details>
-<summary><b>🗺️ Step 3 · Visual Dependency & Scope Flowchart (Click to Expand)</b></summary>
-
-<br>
-
-```mermaid
-flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U65)"] --> B["Study the Python and Lean sources"]
-    B --> C["Classification and hypotheses: see complete unit"]
-    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
-```
-
-</details>
-
-<details>
-<summary><b>🛡️ Step 4 · Claim-Hygiene Boundaries (What This Supports vs. What It Does Not)</b></summary>
-
-<br>
-
-1. **What it supports:** On the declared class of live states whose protected pairs are retained, thirteen effect classes summarize accepted single transitions.
-2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `90e9d31369ab`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 66 ▶](textbook_u66_every_step_is_idempotent_and_that_is_almost_all_the_algebra_there_is) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/90e9d31369abb75716e29990eb1a2d3b5f1671a1/textbook).
-
-</details>
-
----
-
-## 📖 Complete Textbook Unit (Unabridged Mirror)
+Start with the [First pass](#first-pass). The lesson states its definitions, conditions and limits.
 
 # Unit 65. Thirteen codes, and why they are not an alphabet
 
@@ -556,4 +465,39 @@ Let `s = budS wObstructed 2` (so `s.occ = [0, 1]`, `s.asserted = s.wit = s.prot 
 
 ---
 
-[◀ Unit 64](textbook_u64_a_profile_without_division) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 66 ▶](textbook_u66_every_step_is_idempotent_and_that_is_almost_all_the_algebra_there_is)
+<details>
+<summary>Act video (optional)</summary>
+
+**Act VIII · Effect Classes, Repeated Events & Interpreter Boundary (Units 57–58, 65–66)**
+
+This video previews several lessons. Pause it as needed and use the worked examples above for this Unit's conditions and reasoning.
+
+![Act VIII · Effect Classes, Repeated Events & Interpreter Boundary (Units 57–58, 65–66) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act07_interpreter_controller_boundary.gif)
+
+[Watch or download the MP4](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act07_interpreter_controller_boundary.mp4) · Verified duration at most 15 seconds · [All Act videos](textbook_video_15s)
+
+</details>
+
+<details>
+<summary>Questions to use while reading (optional)</summary>
+
+1. What are the inputs and the question in this lesson?
+2. Which definitions or rules were supplied?
+3. Which conditions are needed for the stated conclusion?
+4. Can you explain the worked example, then change one part?
+5. What evidence supports the claim, and what remains unestablished?
+
+</details>
+
+<details>
+<summary>Source edition and checks (optional)</summary>
+
+This page preserves the complete lesson from [source edition `16456f1a677b`](https://github.com/dbccpage/19L57G1/blob/16456f1a677bfc71d36bc34e237bf58a8cc3609f/textbook/units/65_thirteen_codes_and_why_they_are_not_an_alphabet.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
+
+[Coverage map](textbook_coverage) · [Research trees](textbook_research_trees) · `AuthorityEffect: None`
+
+</details>
+
+---
+
+[◀ Unit 64](textbook_u64_a_profile_without_division) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Unit 66 ▶](textbook_u66_every_step_is_idempotent_and_that_is_almost_all_the_algebra_there_is)

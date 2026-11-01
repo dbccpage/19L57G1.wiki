@@ -1,101 +1,10 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 55](textbook_u55_the_first_graph_is_supplied_its_observer_is_created) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 57 ▶](textbook_u57_the_interpreter_is_not_in_its_own_family)
+[◀ Unit 55](textbook_u55_the_first_graph_is_supplied_its_observer_is_created) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Unit 57 ▶](textbook_u57_the_interpreter_is_not_in_its_own_family)
 
-`Part 1 (Frozen Derivation)` · **Act VII · Nine Readings of Difference, Initial D2 & Apartness (Units 51–56)** · Progress: `[█████████░░░]` (`57 / 75`) · `AuthorityEffect: None`
+`Part 1 · Derivation` · `U56` · Lesson 57 of 75
 
----
-
-> [!IMPORTANT]
-> ### Short preview (`U56`)
-> **Core idea:** Irreflexivity, symmetry, and cotransitivity of a relation suffice to make its negation an equivalence. Countermodels show that simply dropping a law can fail.
->
-> - **Classification:** Read the complete unit's status and hypotheses below.
-> - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **Key point:** Irreflexivity, symmetry, and cotransitivity of a relation suffice to make its negation an equivalence. Countermodels show that simply dropping a law can fail.
-
----
-
-## 🎬 Act overview (`<= 15.0s`)
-
-This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
-
-![Act VII · Nine Readings of Difference, Initial D2 & Apartness (Units 51–56) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act06_primitive_difference_apartness.gif)
-
-**[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act06_primitive_difference_apartness.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
-
-| Reading step | Unit guide |
-| :--- | :--- |
-| **1. Setup** | **Starting question:** The derivation starts from asserted difference, never from asserted sameness. If "the same" is to mean anything, it has to be "not different". |
-| **2. Move** | **Mechanism:** Take three cards: A is red, B is red, and C is blue. |
-| **3. Result** | **Established:** Irreflexivity, symmetry, and cotransitivity of a relation suffice to make its negation an equivalence. Countermodels show that simply dropping a law can fail. |
-| **4. Boundary** | **Scope limit:** Fin 3, Unit, Subsingleton and funext are the metatheory's. Each countermodel is a finite relation written out; the quantifier over all relations in the Python check is the reader's enumeration. |
-
----
-
-## Practice before the formal details
-
-<details>
-<summary><b>Step 1 · Make a prediction before reading</b></summary>
-
-<br>
-
-**Challenge:** Take the three-point relation r = {(0, 1), (1, 0), (1, 2), (2, 1)}: two symmetric edges sharing the point 1.
-
-<details>
-<summary><b>Read the answer guide</b></summary>
-
-<br>
-
-> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
-
-</details>
-
-</details>
-
-<details>
-<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
-
-<br>
-
-| Reading prompt | Short reminder |
-| :--- | :--- |
-| **1. The question** | The derivation starts from asserted difference, never from asserted sameness. If "the same" is to mean anything, it has to be "not different". |
-| **2. The move** | Take three cards: A is red, B is red, and C is blue. |
-| **3. What holds** | Irreflexivity, symmetry, and cotransitivity of a relation suffice to make its negation an equivalence. Countermodels show that simply dropping a law can fail. |
-| **4. Where it stops** | Fin 3, Unit, Subsingleton and funext are the metatheory's. Each countermodel is a finite relation written out; the quantifier over all relations in the Python check is the reader's enumeration. |
-
-</details>
-
-<details>
-<summary><b>🗺️ Step 3 · Visual Dependency & Scope Flowchart (Click to Expand)</b></summary>
-
-<br>
-
-```mermaid
-flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U56)"] --> B["Study the Python and Lean sources"]
-    B --> C["Classification and hypotheses: see complete unit"]
-    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
-```
-
-</details>
-
-<details>
-<summary><b>🛡️ Step 4 · Claim-Hygiene Boundaries (What This Supports vs. What It Does Not)</b></summary>
-
-<br>
-
-1. **What it supports:** Irreflexivity, symmetry, and cotransitivity of a relation suffice to make its negation an equivalence. Countermodels show that simply dropping a law can fail.
-2. **What it does not support:** Fin 3, Unit, Subsingleton and funext are the metatheory's. Each countermodel is a finite relation written out; the quantifier over all relations in the Python check is the reader's enumeration.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `2e00f570755c`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 57 ▶](textbook_u57_the_interpreter_is_not_in_its_own_family) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/2e00f570755cc36e46101465dcb12b7e4c65dbd4/textbook).
-
-</details>
-
----
-
-## 📖 Complete Textbook Unit (Unabridged Mirror)
+Start with the [First pass](#first-pass). The lesson states its definitions, conditions and limits.
 
 # Unit 56. When not-apart forms an equivalence
 
@@ -658,4 +567,39 @@ point 1. (The book's Python check confirms `is_apart(3, r)` and
 
 ---
 
-[◀ Unit 55](textbook_u55_the_first_graph_is_supplied_its_observer_is_created) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 57 ▶](textbook_u57_the_interpreter_is_not_in_its_own_family)
+<details>
+<summary>Act video (optional)</summary>
+
+**Act VII · Nine Readings of Difference, Initial D2 & Apartness (Units 51–56)**
+
+This video previews several lessons. Pause it as needed and use the worked examples above for this Unit's conditions and reasoning.
+
+![Act VII · Nine Readings of Difference, Initial D2 & Apartness (Units 51–56) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act06_primitive_difference_apartness.gif)
+
+[Watch or download the MP4](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act06_primitive_difference_apartness.mp4) · Verified duration at most 15 seconds · [All Act videos](textbook_video_15s)
+
+</details>
+
+<details>
+<summary>Questions to use while reading (optional)</summary>
+
+1. What are the inputs and the question in this lesson?
+2. Which definitions or rules were supplied?
+3. Which conditions are needed for the stated conclusion?
+4. Can you explain the worked example, then change one part?
+5. What evidence supports the claim, and what remains unestablished?
+
+</details>
+
+<details>
+<summary>Source edition and checks (optional)</summary>
+
+This page preserves the complete lesson from [source edition `16456f1a677b`](https://github.com/dbccpage/19L57G1/blob/16456f1a677bfc71d36bc34e237bf58a8cc3609f/textbook/units/56_sameness_earned_from_difference.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
+
+[Coverage map](textbook_coverage) · [Research trees](textbook_research_trees) · `AuthorityEffect: None`
+
+</details>
+
+---
+
+[◀ Unit 55](textbook_u55_the_first_graph_is_supplied_its_observer_is_created) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Unit 57 ▶](textbook_u57_the_interpreter_is_not_in_its_own_family)

@@ -1,101 +1,10 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 53](textbook_u53_the_fixed_interface_a_collision_meets) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 55 ▶](textbook_u55_the_first_graph_is_supplied_its_observer_is_created)
+[◀ Unit 53](textbook_u53_the_fixed_interface_a_collision_meets) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Unit 55 ▶](textbook_u55_the_first_graph_is_supplied_its_observer_is_created)
 
-`Part 1 (Frozen Derivation)` · **Act VII · Nine Readings of Difference, Initial D2 & Apartness (Units 51–56)** · Progress: `[█████████░░░]` (`55 / 75`) · `AuthorityEffect: None`
+`Part 1 · Derivation` · `U54` · Lesson 55 of 75
 
----
-
-> [!IMPORTANT]
-> ### Short preview (`U54`)
-> **Core idea:** The passage machine records assertion, retention, protection, and observation separately. An obstructed pair with distinct endpoints and an in-range first endpoint has the stated repair-or-singleton-extension alternative. Execution still needs its own guards.
->
-> - **Classification:** Read the complete unit's status and hypotheses below.
-> - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **Key point:** The passage machine records assertion, retention, protection, and observation separately. An obstructed pair with distinct endpoints and an in-range first endpoint has the stated repair-or-singleton-extension alternative. Execution still needs its own guards.
-
----
-
-## 🎬 Act overview (`<= 15.0s`)
-
-This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
-
-![Act VII · Nine Readings of Difference, Initial D2 & Apartness (Units 51–56) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act06_primitive_difference_apartness.gif)
-
-**[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act06_primitive_difference_apartness.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
-
-| Reading step | Unit guide |
-| :--- | :--- |
-| **1. Setup** | **Starting question:** A difference has been asserted between two occurrences. |
-| **2. Move** | **Mechanism:** Admit tokens 7 and 8. Their positions are 0 and 1; events below refer to those positions. |
-| **3. Result** | **Established:** The passage machine records assertion, retention, protection, and observation separately. An obstructed pair with distinct endpoints and an in-range first endpoint has the stated repair-or-singleton-extension alternative. Execution still needs its own guards. |
-| **4. Boundary** | **Scope limit:** The positions Nat, the Option type, and the quantifier over every cols : List (List Nat) in the zero laws are metatheory. |
-
----
-
-## Practice before the formal details
-
-<details>
-<summary><b>Step 1 · Make a prediction before reading</b></summary>
-
-<br>
-
-**Challenge:** Start from gateWitnessAll but with obs := some [[0, 1]]: one column holding both positions. Decide, by hand, each of the four gates for the pair (0, 1), then obstP.
-
-<details>
-<summary><b>Read the answer guide</b></summary>
-
-<br>
-
-> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
-
-</details>
-
-</details>
-
-<details>
-<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
-
-<br>
-
-| Reading prompt | Short reminder |
-| :--- | :--- |
-| **1. The question** | A difference has been asserted between two occurrences. |
-| **2. The move** | Admit tokens 7 and 8. Their positions are 0 and 1; events below refer to those positions. |
-| **3. What holds** | The passage machine records assertion, retention, protection, and observation separately. An obstructed pair with distinct endpoints and an in-range first endpoint has the stated repair-or-singleton-extension alternative. Execution still needs its own guards. |
-| **4. Where it stops** | The positions Nat, the Option type, and the quantifier over every cols : List (List Nat) in the zero laws are metatheory. |
-
-</details>
-
-<details>
-<summary><b>🗺️ Step 3 · Visual Dependency & Scope Flowchart (Click to Expand)</b></summary>
-
-<br>
-
-```mermaid
-flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U54)"] --> B["Study the Python and Lean sources"]
-    B --> C["Classification and hypotheses: see complete unit"]
-    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
-```
-
-</details>
-
-<details>
-<summary><b>🛡️ Step 4 · Claim-Hygiene Boundaries (What This Supports vs. What It Does Not)</b></summary>
-
-<br>
-
-1. **What it supports:** The passage machine records assertion, retention, protection, and observation separately. An obstructed pair with distinct endpoints and an in-range first endpoint has the stated repair-or-singleton-extension alternative. Execution still needs its own guards.
-2. **What it does not support:** The positions Nat, the Option type, and the quantifier over every cols : List (List Nat) in the zero laws are metatheory.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `2e00f570755c`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 55 ▶](textbook_u55_the_first_graph_is_supplied_its_observer_is_created) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/2e00f570755cc36e46101465dcb12b7e4c65dbd4/textbook).
-
-</details>
-
----
-
-## 📖 Complete Textbook Unit (Unabridged Mirror)
+Start with the [First pass](#first-pass). The lesson states its definitions, conditions and limits.
 
 # Unit 54. From an asserted difference to a response
 
@@ -771,4 +680,39 @@ separates the pair, so `obstP` becomes `false`.
 
 ---
 
-[◀ Unit 53](textbook_u53_the_fixed_interface_a_collision_meets) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 55 ▶](textbook_u55_the_first_graph_is_supplied_its_observer_is_created)
+<details>
+<summary>Act video (optional)</summary>
+
+**Act VII · Nine Readings of Difference, Initial D2 & Apartness (Units 51–56)**
+
+This video previews several lessons. Pause it as needed and use the worked examples above for this Unit's conditions and reasoning.
+
+![Act VII · Nine Readings of Difference, Initial D2 & Apartness (Units 51–56) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act06_primitive_difference_apartness.gif)
+
+[Watch or download the MP4](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act06_primitive_difference_apartness.mp4) · Verified duration at most 15 seconds · [All Act videos](textbook_video_15s)
+
+</details>
+
+<details>
+<summary>Questions to use while reading (optional)</summary>
+
+1. What are the inputs and the question in this lesson?
+2. Which definitions or rules were supplied?
+3. Which conditions are needed for the stated conclusion?
+4. Can you explain the worked example, then change one part?
+5. What evidence supports the claim, and what remains unestablished?
+
+</details>
+
+<details>
+<summary>Source edition and checks (optional)</summary>
+
+This page preserves the complete lesson from [source edition `16456f1a677b`](https://github.com/dbccpage/19L57G1/blob/16456f1a677bfc71d36bc34e237bf58a8cc3609f/textbook/units/54_from_an_asserted_difference_to_a_response.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
+
+[Coverage map](textbook_coverage) · [Research trees](textbook_research_trees) · `AuthorityEffect: None`
+
+</details>
+
+---
+
+[◀ Unit 53](textbook_u53_the_fixed_interface_a_collision_meets) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Unit 55 ▶](textbook_u55_the_first_graph_is_supplied_its_observer_is_created)

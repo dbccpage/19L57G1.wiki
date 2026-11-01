@@ -1,101 +1,10 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 36](textbook_u36_lists_that_mean_sets) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 38 ▶](textbook_u38_refusal_as_a_source_of_difference)
+[◀ Unit 36](textbook_u36_lists_that_mean_sets) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Unit 38 ▶](textbook_u38_refusal_as_a_source_of_difference)
 
-`Part 1 (Frozen Derivation)` · **Act V · Refusal Rungs, Demand Generator & Capacity Bounds (Units 37–43)** · Progress: `[██████░░░░░░]` (`38 / 75`) · `AuthorityEffect: None`
+`Part 1 · Derivation` · `U37` · Lesson 38 of 75
 
----
-
-> [!IMPORTANT]
-> ### Short preview (`U37`)
-> **Core idea:** With two fixed points and no arrows from a point to itself, there are exactly four possible arrow patterns. Listing them does not choose one of them.
->
-> - **Classification:** Read the complete unit's status and hypotheses below.
-> - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **Key point:** With two fixed points and no arrows from a point to itself, there are exactly four possible arrow patterns. Listing them does not choose one of them.
-
----
-
-## 🎬 Act overview (`<= 15.0s`)
-
-This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
-
-![Act V · Refusal Rungs, Demand Generator & Capacity Bounds (Units 37–43) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act04_refusal_generator_capacity.gif)
-
-**[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act04_refusal_generator_capacity.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
-
-| Reading step | Unit guide |
-| :--- | :--- |
-| **1. Setup** | **Starting question:** Does listing every pattern allowed by a rule also tell us which pattern to choose? |
-| **2. Move** | **Mechanism:** Draw two dots called A and B. We will keep their labels fixed. |
-| **3. Result** | **Established:** With two fixed points and no arrows from a point to itself, there are exactly four possible arrow patterns. Listing them does not choose one of them. |
-| **4. Boundary** | **Scope limit:** These are results about the declared two-dot model. The theorem does not establish that a real situation has only four possible explanations. Ask three questions separately: **What are the candidates? |
-
----
-
-## Practice before the formal details
-
-<details>
-<summary><b>Step 1 · Make a prediction before reading</b></summary>
-
-<br>
-
-**Challenge:** With fixed dots C and D and no self-loops, require exactly one arrow. Which patterns remain? Require exactly one arrow. Describe every remaining picture. Also forbid an arrow from C to D. Which picture remains? Which new requirement made that selection possible?
-
-<details>
-<summary><b>Read the answer guide</b></summary>
-
-<br>
-
-> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
-
-</details>
-
-</details>
-
-<details>
-<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
-
-<br>
-
-| Reading prompt | Short reminder |
-| :--- | :--- |
-| **1. The question** | Does listing every pattern allowed by a rule also tell us which pattern to choose? |
-| **2. The move** | Draw two dots called A and B. We will keep their labels fixed. |
-| **3. What holds** | With two fixed points and no arrows from a point to itself, there are exactly four possible arrow patterns. Listing them does not choose one of them. |
-| **4. Where it stops** | These are results about the declared two-dot model. The theorem does not establish that a real situation has only four possible explanations. Ask three questions separately: **What are the candidates? |
-
-</details>
-
-<details>
-<summary><b>🗺️ Step 3 · Visual Dependency & Scope Flowchart (Click to Expand)</b></summary>
-
-<br>
-
-```mermaid
-flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U37)"] --> B["Study the Python and Lean sources"]
-    B --> C["Classification and hypotheses: see complete unit"]
-    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
-```
-
-</details>
-
-<details>
-<summary><b>🛡️ Step 4 · Claim-Hygiene Boundaries (What This Supports vs. What It Does Not)</b></summary>
-
-<br>
-
-1. **What it supports:** With two fixed points and no arrows from a point to itself, there are exactly four possible arrow patterns. Listing them does not choose one of them.
-2. **What it does not support:** These are results about the declared two-dot model. The theorem does not establish that a real situation has only four possible explanations. Ask three questions separately: **What are the candidates?
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `d2a8ae95018a`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 38 ▶](textbook_u38_refusal_as_a_source_of_difference) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/d2a8ae95018a9f402d783c3ce9aade4204a4cb47/textbook).
-
-</details>
-
----
-
-## 📖 Complete Textbook Unit (Unabridged Mirror)
+Start with the [First pass](#first-pass-two-dots-and-two-separate-questions). The lesson states its definitions, conditions and limits.
 
 # Unit 37. An inventory is not a derivation
 
@@ -718,4 +627,39 @@ axiom dependencies.
 
 ---
 
-[◀ Unit 36](textbook_u36_lists_that_mean_sets) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 38 ▶](textbook_u38_refusal_as_a_source_of_difference)
+<details>
+<summary>Act video (optional)</summary>
+
+**Act V · Refusal Rungs, Demand Generator & Capacity Bounds (Units 37–43)**
+
+This video previews several lessons. Pause it as needed and use the worked examples above for this Unit's conditions and reasoning.
+
+![Act V · Refusal Rungs, Demand Generator & Capacity Bounds (Units 37–43) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act04_refusal_generator_capacity.gif)
+
+[Watch or download the MP4](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act04_refusal_generator_capacity.mp4) · Verified duration at most 15 seconds · [All Act videos](textbook_video_15s)
+
+</details>
+
+<details>
+<summary>Questions to use while reading (optional)</summary>
+
+1. What are the inputs and the question in this lesson?
+2. Which definitions or rules were supplied?
+3. Which conditions are needed for the stated conclusion?
+4. Can you explain the worked example, then change one part?
+5. What evidence supports the claim, and what remains unestablished?
+
+</details>
+
+<details>
+<summary>Source edition and checks (optional)</summary>
+
+This page preserves the complete lesson from [source edition `16456f1a677b`](https://github.com/dbccpage/19L57G1/blob/16456f1a677bfc71d36bc34e237bf58a8cc3609f/textbook/units/37_an_inventory_is_not_a_derivation.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
+
+[Coverage map](textbook_coverage) · [Research trees](textbook_research_trees) · `AuthorityEffect: None`
+
+</details>
+
+---
+
+[◀ Unit 36](textbook_u36_lists_that_mean_sets) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Unit 38 ▶](textbook_u38_refusal_as_a_source_of_difference)

@@ -1,101 +1,10 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 70](textbook_u70_can_a_pair_be_chosen_in_a_way_every_relabelling_respects) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 72 ▶](textbook_u72_round_trip_coherence_quotient_retention_and_the_fidelity_closure)
+[◀ Unit 70](textbook_u70_can_a_pair_be_chosen_in_a_way_every_relabelling_respects) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Unit 72 ▶](textbook_u72_round_trip_coherence_quotient_retention_and_the_fidelity_closure)
 
-`Part 1 (Frozen Derivation)` · **Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67+)** · Progress: `[████████████]` (`72 / 75`) · `AuthorityEffect: None`
+`Part 1 · Derivation` · `U71` · Lesson 72 of 75
 
----
-
-> [!IMPORTANT]
-> ### Short preview (`U71`)
-> **Core idea:** On a supplied finite list of natural numbers, two numerical presentations preserve the same distinctions exactly when each can be recovered from the other. A failed recovery has a witnessing pair.
->
-> - **Classification:** Read the complete unit's status and hypotheses below.
-> - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **Key point:** On a supplied finite list of natural numbers, two numerical presentations preserve the same distinctions exactly when each can be recovered from the other. A failed recovery has a witnessing pair.
-
----
-
-## 🎬 Act overview (`<= 15.0s`)
-
-This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
-
-![Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67+) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.gif)
-
-**[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
-
-| Reading step | Unit guide |
-| :--- | :--- |
-| **1. Setup** | **Starting question:** Which distinctions do two presentations share? If one presentation loses a distinction made by the other, what must any repair preserve? |
-| **2. Move** | **Mechanism:** A presentation assigns a numerical label to each datum. Two presentations can use different labels yet group the data in exactly the same way. |
-| **3. Result** | **Established:** On a supplied finite list of natural numbers, two numerical presentations preserve the same distinctions exactly when each can be recovered from the other. A failed recovery has a witnessing pair. |
-| **4. Boundary** | **Scope limit:** Scoped to the declared definitions and finite ledger; does not establish claims outside the admitted representation. |
-
----
-
-## Practice before the formal details
-
-<details>
-<summary><b>Step 1 · Make a prediction before reading</b></summary>
-
-<br>
-
-**Challenge:** Before reading the proof of `U71`, ask: does `Unit 71. When do two presentations preserve the same distinctions?` follow from the mark ⟨⟩ alone, or does it depend on the admitted representation and hypotheses listed below?
-
-<details>
-<summary><b>Read the answer guide</b></summary>
-
-<br>
-
-> **Answer guide:** Check the complete claim and classification below. A definition is an admission; a theorem depends on its stated hypotheses.
-
-</details>
-
-</details>
-
-<details>
-<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
-
-<br>
-
-| Reading prompt | Short reminder |
-| :--- | :--- |
-| **1. The question** | Which distinctions do two presentations share? If one presentation loses a distinction made by the other, what must any repair preserve? |
-| **2. The move** | A presentation assigns a numerical label to each datum. Two presentations can use different labels yet group the data in exactly the same way. |
-| **3. What holds** | On a supplied finite list of natural numbers, two numerical presentations preserve the same distinctions exactly when each can be recovered from the other. A failed recovery has a witnessing pair. |
-| **4. Where it stops** | Scoped to the declared definitions and finite ledger; does not establish claims outside the admitted representation. |
-
-</details>
-
-<details>
-<summary><b>🗺️ Step 3 · Visual Dependency & Scope Flowchart (Click to Expand)</b></summary>
-
-<br>
-
-```mermaid
-flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U71)"] --> B["Study the Python and Lean sources"]
-    B --> C["Classification and hypotheses: see complete unit"]
-    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
-```
-
-</details>
-
-<details>
-<summary><b>🛡️ Step 4 · Claim-Hygiene Boundaries (What This Supports vs. What It Does Not)</b></summary>
-
-<br>
-
-1. **What it supports:** On a supplied finite list of natural numbers, two numerical presentations preserve the same distinctions exactly when each can be recovered from the other. A failed recovery has a witnessing pair.
-2. **What it does not support:** Scoped to the declared definitions and finite ledger; does not establish claims outside the admitted representation.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `40e8fd222573`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 72 ▶](textbook_u72_round_trip_coherence_quotient_retention_and_the_fidelity_closure) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/40e8fd222573394e8f50e0d116927702d35c7be8/textbook).
-
-</details>
-
----
-
-## 📖 Complete Textbook Unit (Unabridged Mirror)
+Start with the [First pass](#first-pass-compare-the-groups-then-the-labels). The lesson states its definitions, conditions and limits.
 
 # Unit 71. When do two presentations preserve the same distinctions?
 
@@ -273,4 +182,39 @@ The pair `0, 1` witnesses failure: both have `p`-value `0`, but their `q`-values
 
 ---
 
-[◀ Unit 70](textbook_u70_can_a_pair_be_chosen_in_a_way_every_relabelling_respects) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 72 ▶](textbook_u72_round_trip_coherence_quotient_retention_and_the_fidelity_closure)
+<details>
+<summary>Act video (optional)</summary>
+
+**Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67+)**
+
+This video previews several lessons. Pause it as needed and use the worked examples above for this Unit's conditions and reasoning.
+
+![Act X · Observer Descent, Naturality, Fidelity & Canonical Iso (Units 67+) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.gif)
+
+[Watch or download the MP4](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act09_descent_relativity_fidelity.mp4) · Verified duration at most 15 seconds · [All Act videos](textbook_video_15s)
+
+</details>
+
+<details>
+<summary>Questions to use while reading (optional)</summary>
+
+1. What are the inputs and the question in this lesson?
+2. Which definitions or rules were supplied?
+3. Which conditions are needed for the stated conclusion?
+4. Can you explain the worked example, then change one part?
+5. What evidence supports the claim, and what remains unestablished?
+
+</details>
+
+<details>
+<summary>Source edition and checks (optional)</summary>
+
+This page preserves the complete lesson from [source edition `16456f1a677b`](https://github.com/dbccpage/19L57G1/blob/16456f1a677bfc71d36bc34e237bf58a8cc3609f/textbook/units/71_when_are_two_presentations_the_same_and_what_a_failed_comparison_forces.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
+
+[Coverage map](textbook_coverage) · [Research trees](textbook_research_trees) · `AuthorityEffect: None`
+
+</details>
+
+---
+
+[◀ Unit 70](textbook_u70_can_a_pair_be_chosen_in_a_way_every_relabelling_respects) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Unit 72 ▶](textbook_u72_round_trip_coherence_quotient_retention_and_the_fidelity_closure)

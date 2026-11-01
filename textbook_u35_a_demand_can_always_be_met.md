@@ -1,101 +1,10 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 34](textbook_u34_closed_run_bound) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 36 ▶](textbook_u36_lists_that_mean_sets)
+[◀ Unit 34](textbook_u34_closed_run_bound) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Unit 36 ▶](textbook_u36_lists_that_mean_sets)
 
-`Part 1 (Frozen Derivation)` · **Act IV · Quotients, Pair Counting & Transport (Units 27–36)** · Progress: `[██████░░░░░░]` (`36 / 75`) · `AuthorityEffect: None`
+`Part 1 · Derivation` · `U35` · Lesson 36 of 75
 
----
-
-> [!IMPORTANT]
-> ### Short preview (`U35`)
-> **Core idea:** In a well-formed regime with all recorded demands already met, a new unary form and one instance on a target datum give a valid response for two distinct admitted data.
->
-> - **Classification:** Read the complete unit's status and hypotheses below.
-> - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **Key point:** In a well-formed regime with all recorded demands already met, a new unary form and one instance on a target datum give a valid response for two distinct admitted data.
-
----
-
-## 🎬 Act overview (`<= 15.0s`)
-
-This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
-
-![Act IV · Quotients, Pair Counting & Transport (Units 27–36) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act03_quotients_counting_transport.gif)
-
-**[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act03_quotients_counting_transport.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
-
-| Reading step | Unit guide |
-| :--- | :--- |
-| **1. Setup** | **Starting question:** Units 21 and 22 found the cheapest response to one demand on one regime. The engine then keeps going: it imposes demand after demand and answers each. |
-| **2. Move** | **Mechanism:** Suppose two admitted data, A and B, need to be distinguished. The current record is well formed, and all its recorded demands are met. |
-| **3. Result** | **Established:** In a well-formed regime with all recorded demands already met, a new unary form and one instance on a target datum give a valid response for two distinct admitted data. |
-| **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
-
----
-
-## Practice before the formal details
-
-<details>
-<summary><b>Step 1 · Make a prediction before reading</b></summary>
-
-<br>
-
-**Challenge:** mark_progress puts the instance on j, the second datum of the demand. Would the theorem hold with the instance on i instead? Would it hold with the instance on some third datum k, admitted and different from both?
-
-<details>
-<summary><b>Read the answer guide</b></summary>
-
-<br>
-
-> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
-
-</details>
-
-</details>
-
-<details>
-<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
-
-<br>
-
-| Reading prompt | Short reminder |
-| :--- | :--- |
-| **1. The question** | Units 21 and 22 found the cheapest response to one demand on one regime. The engine then keeps going: it imposes demand after demand and answers each. |
-| **2. The move** | Suppose two admitted data, A and B, need to be distinguished. The current record is well formed, and all its recorded demands are met. |
-| **3. What holds** | In a well-formed regime with all recorded demands already met, a new unary form and one instance on a target datum give a valid response for two distinct admitted data. |
-| **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
-
-</details>
-
-<details>
-<summary><b>🗺️ Step 3 · Visual Dependency & Scope Flowchart (Click to Expand)</b></summary>
-
-<br>
-
-```mermaid
-flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U35)"] --> B["Study the Python and Lean sources"]
-    B --> C["Classification and hypotheses: see complete unit"]
-    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
-```
-
-</details>
-
-<details>
-<summary><b>🛡️ Step 4 · Claim-Hygiene Boundaries (What This Supports vs. What It Does Not)</b></summary>
-
-<br>
-
-1. **What it supports:** In a well-formed regime with all recorded demands already met, a new unary form and one instance on a target datum give a valid response for two distinct admitted data.
-2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `7527829b32c9`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 36 ▶](textbook_u36_lists_that_mean_sets) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/7527829b32c9908d72bd3f46a39aa46c09c20c82/textbook).
-
-</details>
-
----
-
-## 📖 Complete Textbook Unit (Unabridged Mirror)
+Start with the [First pass](#first-pass). The lesson states its definitions, conditions and limits.
 
 # Unit 35. A fresh mark answers a distinct pair under stated conditions
 
@@ -632,4 +541,39 @@ witness still works. The failure concerns a target that needed repair.
 
 ---
 
-[◀ Unit 34](textbook_u34_closed_run_bound) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 36 ▶](textbook_u36_lists_that_mean_sets)
+<details>
+<summary>Act video (optional)</summary>
+
+**Act IV · Quotients, Pair Counting & Transport (Units 27–36)**
+
+This video previews several lessons. Pause it as needed and use the worked examples above for this Unit's conditions and reasoning.
+
+![Act IV · Quotients, Pair Counting & Transport (Units 27–36) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act03_quotients_counting_transport.gif)
+
+[Watch or download the MP4](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act03_quotients_counting_transport.mp4) · Verified duration at most 15 seconds · [All Act videos](textbook_video_15s)
+
+</details>
+
+<details>
+<summary>Questions to use while reading (optional)</summary>
+
+1. What are the inputs and the question in this lesson?
+2. Which definitions or rules were supplied?
+3. Which conditions are needed for the stated conclusion?
+4. Can you explain the worked example, then change one part?
+5. What evidence supports the claim, and what remains unestablished?
+
+</details>
+
+<details>
+<summary>Source edition and checks (optional)</summary>
+
+This page preserves the complete lesson from [source edition `16456f1a677b`](https://github.com/dbccpage/19L57G1/blob/16456f1a677bfc71d36bc34e237bf58a8cc3609f/textbook/units/35_a_demand_can_always_be_met.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
+
+[Coverage map](textbook_coverage) · [Research trees](textbook_research_trees) · `AuthorityEffect: None`
+
+</details>
+
+---
+
+[◀ Unit 34](textbook_u34_closed_run_bound) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Unit 36 ▶](textbook_u36_lists_that_mean_sets)

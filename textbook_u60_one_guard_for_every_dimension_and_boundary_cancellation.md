@@ -1,101 +1,10 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 59](textbook_u59_growing_the_carrier_by_one_and_renaming_the_supply) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 61 ▶](textbook_u61_compressing_a_presentation_against_a_question_list)
+[◀ Unit 59](textbook_u59_growing_the_carrier_by_one_and_renaming_the_supply) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Unit 61 ▶](textbook_u61_compressing_a_presentation_against_a_question_list)
 
-`Part 1 (Frozen Derivation)` · **Act IX · Carrier Attachment, Boundary d² = 0, Compression & Profiles (Units 59–64)** · Progress: `[██████████░░]` (`61 / 75`) · `AuthorityEffect: None`
+`Part 1 · Derivation` · `U60` · Lesson 61 of 75
 
----
-
-> [!IMPORTANT]
-> ### Short preview (`U60`)
-> **Core idea:** For the declared signed boundary construction, taking a boundary twice gives coefficient zero at every target. The unreduced list may remain nonempty. The unsigned construction has counterexamples.
->
-> - **Classification:** Read the complete unit's status and hypotheses below.
-> - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **Key point:** For the declared signed boundary construction, taking a boundary twice gives coefficient zero at every target. The unreduced list may remain nonempty. The unsigned construction has counterexamples.
-
----
-
-## 🎬 Act overview (`<= 15.0s`)
-
-This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
-
-![Act IX · Carrier Attachment, Boundary d² = 0, Compression & Profiles (Units 59–64) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act08_attachment_ladder_compression.gif)
-
-**[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act08_attachment_ladder_compression.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
-
-| Reading step | Unit guide |
-| :--- | :--- |
-| **1. Setup** | **Starting question:** What single guard licenses adding a cell at any finite dimension k ≥ 1 without admitting degenerate repeated-vertex lists? |
-| **2. Move** | **Mechanism:** For the signed-edge pictures, use the Path lab. Draw a triangle with vertices 0, 1, and 2. |
-| **3. Result** | **Established:** For the declared signed boundary construction, taking a boundary twice gives coefficient zero at every target. The unreduced list may remain nonempty. The unsigned construction has counterexamples. |
-| **4. Boundary** | **Scope limit:** ComplexN.cells : Nat → List (List Nat) is a metatheoretic function over all Nat, and WFComplex quantifies over ∀ k. |
-
----
-
-## Practice before the formal details
-
-<details>
-<summary><b>Step 1 · Make a prediction before reading</b></summary>
-
-<br>
-
-**Challenge:** Before reading the proof of `U60`, ask: does `Unit 60. One guard for every dimension, and boundary cancellation` follow from the mark ⟨⟩ alone, or does it depend on the admitted representation and hypotheses listed below?
-
-<details>
-<summary><b>Read the answer guide</b></summary>
-
-<br>
-
-> **Answer guide:** Check the complete claim and classification below. A definition is an admission; a theorem depends on its stated hypotheses.
-
-</details>
-
-</details>
-
-<details>
-<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
-
-<br>
-
-| Reading prompt | Short reminder |
-| :--- | :--- |
-| **1. The question** | What single guard licenses adding a cell at any finite dimension k ≥ 1 without admitting degenerate repeated-vertex lists? |
-| **2. The move** | For the signed-edge pictures, use the Path lab. Draw a triangle with vertices 0, 1, and 2. |
-| **3. What holds** | For the declared signed boundary construction, taking a boundary twice gives coefficient zero at every target. The unreduced list may remain nonempty. The unsigned construction has counterexamples. |
-| **4. Where it stops** | ComplexN.cells : Nat → List (List Nat) is a metatheoretic function over all Nat, and WFComplex quantifies over ∀ k. |
-
-</details>
-
-<details>
-<summary><b>🗺️ Step 3 · Visual Dependency & Scope Flowchart (Click to Expand)</b></summary>
-
-<br>
-
-```mermaid
-flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U60)"] --> B["Study the Python and Lean sources"]
-    B --> C["Classification and hypotheses: see complete unit"]
-    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
-```
-
-</details>
-
-<details>
-<summary><b>🛡️ Step 4 · Claim-Hygiene Boundaries (What This Supports vs. What It Does Not)</b></summary>
-
-<br>
-
-1. **What it supports:** For the declared signed boundary construction, taking a boundary twice gives coefficient zero at every target. The unreduced list may remain nonempty. The unsigned construction has counterexamples.
-2. **What it does not support:** ComplexN.cells : Nat → List (List Nat) is a metatheoretic function over all Nat, and WFComplex quantifies over ∀ k.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `0eebc638a41e`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 61 ▶](textbook_u61_compressing_a_presentation_against_a_question_list) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/0eebc638a41e0eada965aba22faa05b9ae5c5394/textbook).
-
-</details>
-
----
-
-## 📖 Complete Textbook Unit (Unabridged Mirror)
+Start with the [First pass](#first-pass). The lesson states its definitions, conditions and limits.
 
 # Unit 60. One guard for every dimension, and boundary cancellation
 
@@ -468,4 +377,39 @@ Only conjunct 1 (`ascB (σ.map r) = true`, proved by `ascB_map r hr σ hasc`) us
 
 ---
 
-[◀ Unit 59](textbook_u59_growing_the_carrier_by_one_and_renaming_the_supply) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 61 ▶](textbook_u61_compressing_a_presentation_against_a_question_list)
+<details>
+<summary>Act video (optional)</summary>
+
+**Act IX · Carrier Attachment, Boundary d² = 0, Compression & Profiles (Units 59–64)**
+
+This video previews several lessons. Pause it as needed and use the worked examples above for this Unit's conditions and reasoning.
+
+![Act IX · Carrier Attachment, Boundary d² = 0, Compression & Profiles (Units 59–64) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act08_attachment_ladder_compression.gif)
+
+[Watch or download the MP4](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act08_attachment_ladder_compression.mp4) · Verified duration at most 15 seconds · [All Act videos](textbook_video_15s)
+
+</details>
+
+<details>
+<summary>Questions to use while reading (optional)</summary>
+
+1. What are the inputs and the question in this lesson?
+2. Which definitions or rules were supplied?
+3. Which conditions are needed for the stated conclusion?
+4. Can you explain the worked example, then change one part?
+5. What evidence supports the claim, and what remains unestablished?
+
+</details>
+
+<details>
+<summary>Source edition and checks (optional)</summary>
+
+This page preserves the complete lesson from [source edition `16456f1a677b`](https://github.com/dbccpage/19L57G1/blob/16456f1a677bfc71d36bc34e237bf58a8cc3609f/textbook/units/60_one_guard_for_every_dimension_and_boundary_cancellation.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
+
+[Coverage map](textbook_coverage) · [Research trees](textbook_research_trees) · `AuthorityEffect: None`
+
+</details>
+
+---
+
+[◀ Unit 59](textbook_u59_growing_the_carrier_by_one_and_renaming_the_supply) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Unit 61 ▶](textbook_u61_compressing_a_presentation_against_a_question_list)

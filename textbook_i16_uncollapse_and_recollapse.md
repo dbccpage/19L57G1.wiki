@@ -1,101 +1,10 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Inst 15](textbook_i15_fixing_a_partition_and_the_promised_count_refutation) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 17 ▶](textbook_i17_the_interpreter_boundary_at_verdict_level)
+[◀ Inst 15](textbook_i15_fixing_a_partition_and_the_promised_count_refutation) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Inst 17 ▶](textbook_i17_the_interpreter_boundary_at_verdict_level)
 
-`Part 2 (Institutions)` · **Part 2 · Act XII · Discovery Tax n(n-1)/2, Uncollapse & Verdict Boundary (Institutions 12+)** · Progress: `[███████████░]` (`17 / 18`) · `AuthorityEffect: None`
+`Part 2 · Institutions` · `I16` · Lesson 17 of 18
 
----
-
-> [!IMPORTANT]
-> ### Short preview (`I16`)
-> **Core idea:** Admissions in one regime can alter an existing view and restore collapse. Adding another regime to a family follows a different rule. Comparisons between regimes require explicit input correspondences.
->
-> - **Classification:** Read the complete unit's status and hypotheses below.
-> - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **Key point:** Admissions in one regime can alter an existing view and restore collapse. Adding another regime to a family follows a different rule. Comparisons between regimes require explicit input correspondences.
-
----
-
-## 🎬 Act overview (`<= 15.0s`)
-
-This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
-
-![Part 2 · Act XII · Discovery Tax n(n-1)/2, Uncollapse & Verdict Boundary (Institutions 12+) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act11_probing_uncollapse_verdict.gif)
-
-**[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act11_probing_uncollapse_verdict.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
-
-| Reading step | Unit guide |
-| :--- | :--- |
-| **1. Setup** | **Starting question:** Recall I05’s input correspondences and I11’s separation retained under append-only extension. This unit returns to the regime model: admitted data and test templates generate Yes/No views. |
-| **2. Move** | **Mechanism:** Keep inputs 0 and 1. A unary test currently answers Yes on 0 and No on 1, so it separates them. |
-| **3. Result** | **Established:** Admissions in one regime can alter an existing view and restore collapse. Adding another regime to a family follows a different rule. Comparisons between regimes require explicit input correspondences. |
-| **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
-
----
-
-## Practice before the formal details
-
-<details>
-<summary><b>Step 1 · Make a prediction before reading</b></summary>
-
-<br>
-
-**Challenge:** Before reading the proof of `I16`, ask: does `Unit 16. Uncollapse, recollapse, and families of regimes` follow from the mark ⟨⟩ alone, or does it depend on the admitted representation and hypotheses listed below?
-
-<details>
-<summary><b>Read the answer guide</b></summary>
-
-<br>
-
-> **Answer guide:** Check the complete claim and classification below. A definition is an admission; a theorem depends on its stated hypotheses.
-
-</details>
-
-</details>
-
-<details>
-<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
-
-<br>
-
-| Reading prompt | Short reminder |
-| :--- | :--- |
-| **1. The question** | Recall I05’s input correspondences and I11’s separation retained under append-only extension. This unit returns to the regime model: admitted data and test templates generate Yes/No views. |
-| **2. The move** | Keep inputs 0 and 1. A unary test currently answers Yes on 0 and No on 1, so it separates them. |
-| **3. What holds** | Admissions in one regime can alter an existing view and restore collapse. Adding another regime to a family follows a different rule. Comparisons between regimes require explicit input correspondences. |
-| **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
-
-</details>
-
-<details>
-<summary><b>🗺️ Step 3 · Visual Dependency & Scope Flowchart (Click to Expand)</b></summary>
-
-<br>
-
-```mermaid
-flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(I16)"] --> B["Study the Python and Lean sources"]
-    B --> C["Classification and hypotheses: see complete unit"]
-    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
-```
-
-</details>
-
-<details>
-<summary><b>🛡️ Step 4 · Claim-Hygiene Boundaries (What This Supports vs. What It Does Not)</b></summary>
-
-<br>
-
-1. **What it supports:** Admissions in one regime can alter an existing view and restore collapse. Adding another regime to a family follows a different rule. Comparisons between regimes require explicit input correspondences.
-2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `c0474f369111`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Inst 17 ▶](textbook_i17_the_interpreter_boundary_at_verdict_level) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/c0474f369111a2ec1433d59d88a74fc5e348af5e/textbook).
-
-</details>
-
----
-
-## 📖 Complete Textbook Unit (Unabridged Mirror)
+Start with the [First pass](#first-pass). The lesson states its definitions, conditions and limits.
 
 # Unit 16. Uncollapse, recollapse, and families of regimes
 
@@ -550,4 +459,39 @@ explicit admissibility hypothesis (`separable_unadmitted`).
 
 ---
 
-[◀ Inst 15](textbook_i15_fixing_a_partition_and_the_promised_count_refutation) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 17 ▶](textbook_i17_the_interpreter_boundary_at_verdict_level)
+<details>
+<summary>Act video (optional)</summary>
+
+**Part 2 · Act XII · Discovery Tax n(n-1)/2, Uncollapse & Verdict Boundary (Institutions 12+)**
+
+This video previews several lessons. Pause it as needed and use the worked examples above for this Unit's conditions and reasoning.
+
+![Part 2 · Act XII · Discovery Tax n(n-1)/2, Uncollapse & Verdict Boundary (Institutions 12+) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act11_probing_uncollapse_verdict.gif)
+
+[Watch or download the MP4](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act11_probing_uncollapse_verdict.mp4) · Verified duration at most 15 seconds · [All Act videos](textbook_video_15s)
+
+</details>
+
+<details>
+<summary>Questions to use while reading (optional)</summary>
+
+1. What are the inputs and the question in this lesson?
+2. Which definitions or rules were supplied?
+3. Which conditions are needed for the stated conclusion?
+4. Can you explain the worked example, then change one part?
+5. What evidence supports the claim, and what remains unestablished?
+
+</details>
+
+<details>
+<summary>Source edition and checks (optional)</summary>
+
+This page preserves the complete lesson from [source edition `16456f1a677b`](https://github.com/dbccpage/19L57G1/blob/16456f1a677bfc71d36bc34e237bf58a8cc3609f/textbook/institutions/units/16_uncollapse_and_recollapse.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
+
+[Coverage map](textbook_coverage) · [Research trees](textbook_research_trees) · `AuthorityEffect: None`
+
+</details>
+
+---
+
+[◀ Inst 15](textbook_i15_fixing_a_partition_and_the_promised_count_refutation) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Inst 17 ▶](textbook_i17_the_interpreter_boundary_at_verdict_level)

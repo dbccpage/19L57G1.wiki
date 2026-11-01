@@ -1,101 +1,10 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 43](textbook_u43_no_bounded_local_repair_clears_a_growing_demand) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 45 ▶](textbook_u45_a_kernel_with_no_outside)
+[◀ Unit 43](textbook_u43_no_bounded_local_repair_clears_a_growing_demand) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Unit 45 ▶](textbook_u45_a_kernel_with_no_outside)
 
-`Part 1 (Frozen Derivation)` · **Act VI · Represented Kernel, Rule 1 & Every-Stage Horizon (Units 44–50)** · Progress: `[███████░░░░░]` (`45 / 75`) · `AuthorityEffect: None`
+`Part 1 · Derivation` · `U44` · Lesson 45 of 75
 
----
-
-> [!IMPORTANT]
-> ### Short preview (`U44`)
-> **Core idea:** In this declared interface, a pair is active when it is retained, protected, and zero-related under the current observer. A closure step carries proofs of its stated guarantees.
->
-> - **Classification:** Read the complete unit's status and hypotheses below.
-> - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **Key point:** In this declared interface, a pair is active when it is retained, protected, and zero-related under the current observer. A closure step carries proofs of its stated guarantees.
-
----
-
-## 🎬 Act overview (`<= 15.0s`)
-
-This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
-
-![Act VI · Represented Kernel, Rule 1 & Every-Stage Horizon (Units 44–50) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act05_represented_kernel_horizon.gif)
-
-**[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act05_represented_kernel_horizon.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
-
-| Reading step | Unit guide |
-| :--- | :--- |
-| **1. Setup** | **Starting question:** Read the complete statement below for its definitions, hypotheses, and scope. |
-| **2. Move** | **Mechanism:** Keep two cards, A and B. The current test gives the same answer on both. |
-| **3. Result** | **Established:** In this declared interface, a pair is active when it is retained, protected, and zero-related under the current observer. A closure step carries proofs of its stated guarantees. |
-| **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
-
----
-
-## Practice before the formal details
-
-<details>
-<summary><b>Step 1 · Make a prediction before reading</b></summary>
-
-<br>
-
-**Challenge:** Write down the stage (s, h) = (5, 2): its live points, its active pairs, its measure. Say what towerNext does to it, what the measure is afterwards, and how much fuel drive needs to report closed.
-
-<details>
-<summary><b>Read the answer guide</b></summary>
-
-<br>
-
-> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
-
-</details>
-
-</details>
-
-<details>
-<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
-
-<br>
-
-| Reading prompt | Short reminder |
-| :--- | :--- |
-| **1. The question** | Read the complete statement below for its definitions, hypotheses, and scope. |
-| **2. The move** | Keep two cards, A and B. The current test gives the same answer on both. |
-| **3. What holds** | In this declared interface, a pair is active when it is retained, protected, and zero-related under the current observer. A closure step carries proofs of its stated guarantees. |
-| **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
-
-</details>
-
-<details>
-<summary><b>🗺️ Step 3 · Visual Dependency & Scope Flowchart (Click to Expand)</b></summary>
-
-<br>
-
-```mermaid
-flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U44)"] --> B["Study the Python and Lean sources"]
-    B --> C["Classification and hypotheses: see complete unit"]
-    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
-```
-
-</details>
-
-<details>
-<summary><b>🛡️ Step 4 · Claim-Hygiene Boundaries (What This Supports vs. What It Does Not)</b></summary>
-
-<br>
-
-1. **What it supports:** In this declared interface, a pair is active when it is retained, protected, and zero-related under the current observer. A closure step carries proofs of its stated guarantees.
-2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `69bbd4d24426`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 45 ▶](textbook_u45_a_kernel_with_no_outside) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/69bbd4d2442684471550609ed3bdf543e8db3d96/textbook).
-
-</details>
-
----
-
-## 📖 Complete Textbook Unit (Unabridged Mirror)
+Start with the [First pass](#first-pass). The lesson states its definitions, conditions and limits.
 
 # Unit 44. Retained, protected, and unseen: when a pair is active
 
@@ -917,4 +826,39 @@ at a time.
 
 ---
 
-[◀ Unit 43](textbook_u43_no_bounded_local_repair_clears_a_growing_demand) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 45 ▶](textbook_u45_a_kernel_with_no_outside)
+<details>
+<summary>Act video (optional)</summary>
+
+**Act VI · Represented Kernel, Rule 1 & Every-Stage Horizon (Units 44–50)**
+
+This video previews several lessons. Pause it as needed and use the worked examples above for this Unit's conditions and reasoning.
+
+![Act VI · Represented Kernel, Rule 1 & Every-Stage Horizon (Units 44–50) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act05_represented_kernel_horizon.gif)
+
+[Watch or download the MP4](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act05_represented_kernel_horizon.mp4) · Verified duration at most 15 seconds · [All Act videos](textbook_video_15s)
+
+</details>
+
+<details>
+<summary>Questions to use while reading (optional)</summary>
+
+1. What are the inputs and the question in this lesson?
+2. Which definitions or rules were supplied?
+3. Which conditions are needed for the stated conclusion?
+4. Can you explain the worked example, then change one part?
+5. What evidence supports the claim, and what remains unestablished?
+
+</details>
+
+<details>
+<summary>Source edition and checks (optional)</summary>
+
+This page preserves the complete lesson from [source edition `16456f1a677b`](https://github.com/dbccpage/19L57G1/blob/16456f1a677bfc71d36bc34e237bf58a8cc3609f/textbook/units/44_reflect_obstruct_close_or_propose.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
+
+[Coverage map](textbook_coverage) · [Research trees](textbook_research_trees) · `AuthorityEffect: None`
+
+</details>
+
+---
+
+[◀ Unit 43](textbook_u43_no_bounded_local_repair_clears_a_growing_demand) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Unit 45 ▶](textbook_u45_a_kernel_with_no_outside)

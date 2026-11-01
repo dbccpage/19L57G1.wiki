@@ -1,101 +1,10 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 23](textbook_u23_selfdiff_consistent) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 25 ▶](textbook_u25_obstruction_under_irrefl)
+[◀ Unit 23](textbook_u23_selfdiff_consistent) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Unit 25 ▶](textbook_u25_obstruction_under_irrefl)
 
-`Part 1 (Frozen Derivation)` · **Act III · Witnessed Separation, Minimality & Irreflexivity (Units 17–26)** · Progress: `[████░░░░░░░░]` (`25 / 75`) · `AuthorityEffect: None`
+`Part 1 · Derivation` · `U24` · Lesson 25 of 75
 
----
-
-> [!IMPORTANT]
-> ### Short preview (`U24`)
-> **Core idea:** If a relation has no self-pairs, every pair it does contain has unequal ends. This is a theorem about the supplied relation and equality on its carrier, not a process that creates new points.
->
-> - **Classification:** Read the complete unit's status and hypotheses below.
-> - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **Key point:** If a relation has no self-pairs, every pair it does contain has unequal ends. This is a theorem about the supplied relation and equality on its carrier, not a process that creates new points.
-
----
-
-## 🎬 Act overview (`<= 15.0s`)
-
-This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
-
-![Act III · Witnessed Separation, Minimality & Irreflexivity (Units 17–26) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act02_separation_and_minimality.gif)
-
-**[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act02_separation_and_minimality.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
-
-| Reading step | Unit guide |
-| :--- | :--- |
-| **1. Setup** | **Starting question:** Unit 23 refuted a general implication from assertion to inequality. Which condition guarantees inequality for every asserted pair? |
-| **2. Move** | **Mechanism:** A relation is **irreflexive** when it has no self-pair: no P → P for any point P. On two points, consider exactly the record P → Q. It is irreflexive. |
-| **3. Result** | **Established:** If a relation has no self-pairs, every pair it does contain has unequal ends. This is a theorem about the supplied relation and equality on its carrier, not a process that creates new points. |
-| **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
-
----
-
-## Practice before the formal details
-
-<details>
-<summary><b>Step 1 · Make a prediction before reading</b></summary>
-
-<br>
-
-**Challenge:** Relation on Fin 3 (three points 0, 1, 2): r x y :⇔ x < y. Is it irreflexive? Apply the theorem to the pair (0, 2). Then change the relation to x ≤ y and say exactly where the proof breaks.
-
-<details>
-<summary><b>Read the answer guide</b></summary>
-
-<br>
-
-> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
-
-</details>
-
-</details>
-
-<details>
-<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
-
-<br>
-
-| Reading prompt | Short reminder |
-| :--- | :--- |
-| **1. The question** | Unit 23 refuted a general implication from assertion to inequality. Which condition guarantees inequality for every asserted pair? |
-| **2. The move** | A relation is **irreflexive** when it has no self-pair: no P → P for any point P. On two points, consider exactly the record P → Q. It is irreflexive. |
-| **3. What holds** | If a relation has no self-pairs, every pair it does contain has unequal ends. This is a theorem about the supplied relation and equality on its carrier, not a process that creates new points. |
-| **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
-
-</details>
-
-<details>
-<summary><b>🗺️ Step 3 · Visual Dependency & Scope Flowchart (Click to Expand)</b></summary>
-
-<br>
-
-```mermaid
-flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U24)"] --> B["Study the Python and Lean sources"]
-    B --> C["Classification and hypotheses: see complete unit"]
-    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
-```
-
-</details>
-
-<details>
-<summary><b>🛡️ Step 4 · Claim-Hygiene Boundaries (What This Supports vs. What It Does Not)</b></summary>
-
-<br>
-
-1. **What it supports:** If a relation has no self-pairs, every pair it does contain has unequal ends. This is a theorem about the supplied relation and equality on its carrier, not a process that creates new points.
-2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `a290178df1d4`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 25 ▶](textbook_u25_obstruction_under_irrefl) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/a290178df1d45b1e886a51bc43fee7c3667457d2/textbook).
-
-</details>
-
----
-
-## 📖 Complete Textbook Unit (Unabridged Mirror)
+Start with the [First pass](#first-pass). The lesson states its definitions, conditions and limits.
 
 # Unit 24. Under irreflexivity, a witnessed pair is two things
 
@@ -389,4 +298,39 @@ predicts.
 
 ---
 
-[◀ Unit 23](textbook_u23_selfdiff_consistent) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 25 ▶](textbook_u25_obstruction_under_irrefl)
+<details>
+<summary>Act video (optional)</summary>
+
+**Act III · Witnessed Separation, Minimality & Irreflexivity (Units 17–26)**
+
+This video previews several lessons. Pause it as needed and use the worked examples above for this Unit's conditions and reasoning.
+
+![Act III · Witnessed Separation, Minimality & Irreflexivity (Units 17–26) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act02_separation_and_minimality.gif)
+
+[Watch or download the MP4](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act02_separation_and_minimality.mp4) · Verified duration at most 15 seconds · [All Act videos](textbook_video_15s)
+
+</details>
+
+<details>
+<summary>Questions to use while reading (optional)</summary>
+
+1. What are the inputs and the question in this lesson?
+2. Which definitions or rules were supplied?
+3. Which conditions are needed for the stated conclusion?
+4. Can you explain the worked example, then change one part?
+5. What evidence supports the claim, and what remains unestablished?
+
+</details>
+
+<details>
+<summary>Source edition and checks (optional)</summary>
+
+This page preserves the complete lesson from [source edition `16456f1a677b`](https://github.com/dbccpage/19L57G1/blob/16456f1a677bfc71d36bc34e237bf58a8cc3609f/textbook/units/24_irrefl_witness_ne.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
+
+[Coverage map](textbook_coverage) · [Research trees](textbook_research_trees) · `AuthorityEffect: None`
+
+</details>
+
+---
+
+[◀ Unit 23](textbook_u23_selfdiff_consistent) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Unit 25 ▶](textbook_u25_obstruction_under_irrefl)

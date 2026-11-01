@@ -1,101 +1,10 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 65](textbook_u65_thirteen_codes_and_why_they_are_not_an_alphabet) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 67 ▶](textbook_u67_descending_a_view_through_the_observer_quotient)
+[◀ Unit 65](textbook_u65_thirteen_codes_and_why_they_are_not_an_alphabet) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Unit 67 ▶](textbook_u67_descending_a_view_through_the_observer_quotient)
 
-`Part 1 (Frozen Derivation)` · **Act VIII · Effect Classes, Repeated Events & Interpreter Boundary (Units 57–58, 65–66)** · Progress: `[███████████░]` (`67 / 75`) · `AuthorityEffect: None`
+`Part 1 · Derivation` · `U66` · Lesson 67 of 75
 
----
-
-> [!IMPORTANT]
-> ### Short preview (`U66`)
-> **Core idea:** Repeating the same concrete passage event is idempotent. Different events may fail to commute, and the stated sound trace rewrites do not decide every replay equivalence.
->
-> - **Classification:** Read the complete unit's status and hypotheses below.
-> - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **Key point:** Repeating the same concrete passage event is idempotent. Different events may fail to commute, and the stated sound trace rewrites do not decide every replay equivalence.
-
----
-
-## 🎬 Act overview (`<= 15.0s`)
-
-This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
-
-![Act VIII · Effect Classes, Repeated Events & Interpreter Boundary (Units 57–58, 65–66) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act07_interpreter_controller_boundary.gif)
-
-**[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act07_interpreter_controller_boundary.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
-
-| Reading step | Unit guide |
-| :--- | :--- |
-| **1. Setup** | **Starting question:** Unit 65 showed that single-step transitions (s, e) cannot be quotiented into a state-independent event alphabet. What algebraic laws **do** hold on finite event traces l : List PEvent under replayP? |
-| **2. Move** | **Mechanism:** The Change lab supplies the state machine used here. Start with budget 0. A request to set the budget to 1 produces budget 1. |
-| **3. Result** | **Established:** Repeating the same concrete passage event is idempotent. Different events may fail to commute, and the stated sound trace rewrites do not decide every replay equivalence. |
-| **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
-
----
-
-## Practice before the formal details
-
-<details>
-<summary><b>Step 1 · Make a prediction before reading</b></summary>
-
-<br>
-
-**Challenge:** Before reading the proof of `U66`, ask: does `Unit 66. Every step is idempotent, and that is almost all the algebra there is` follow from the mark ⟨⟩ alone, or does it depend on the admitted representation and hypotheses listed below?
-
-<details>
-<summary><b>Read the answer guide</b></summary>
-
-<br>
-
-> **Answer guide:** Check the complete claim and classification below. A definition is an admission; a theorem depends on its stated hypotheses.
-
-</details>
-
-</details>
-
-<details>
-<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
-
-<br>
-
-| Reading prompt | Short reminder |
-| :--- | :--- |
-| **1. The question** | Unit 65 showed that single-step transitions (s, e) cannot be quotiented into a state-independent event alphabet. What algebraic laws **do** hold on finite event traces l : List PEvent under replayP? |
-| **2. The move** | The Change lab supplies the state machine used here. Start with budget 0. A request to set the budget to 1 produces budget 1. |
-| **3. What holds** | Repeating the same concrete passage event is idempotent. Different events may fail to commute, and the stated sound trace rewrites do not decide every replay equivalence. |
-| **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
-
-</details>
-
-<details>
-<summary><b>🗺️ Step 3 · Visual Dependency & Scope Flowchart (Click to Expand)</b></summary>
-
-<br>
-
-```mermaid
-flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U66)"] --> B["Study the Python and Lean sources"]
-    B --> C["Classification and hypotheses: see complete unit"]
-    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
-```
-
-</details>
-
-<details>
-<summary><b>🛡️ Step 4 · Claim-Hygiene Boundaries (What This Supports vs. What It Does Not)</b></summary>
-
-<br>
-
-1. **What it supports:** Repeating the same concrete passage event is idempotent. Different events may fail to commute, and the stated sound trace rewrites do not decide every replay equivalence.
-2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `90e9d31369ab`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 67 ▶](textbook_u67_descending_a_view_through_the_observer_quotient) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/90e9d31369abb75716e29990eb1a2d3b5f1671a1/textbook).
-
-</details>
-
----
-
-## 📖 Complete Textbook Unit (Unabridged Mirror)
+Start with the [First pass](#first-pass). The lesson states its definitions, conditions and limits.
 
 # Unit 66. Every step is idempotent, and that is almost all the algebra there is
 
@@ -523,4 +432,39 @@ and the witness state `wObstructed` (`occ = [0, 1]`, `asserted = wit = prot = [(
 
 ---
 
-[◀ Unit 65](textbook_u65_thirteen_codes_and_why_they_are_not_an_alphabet) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 67 ▶](textbook_u67_descending_a_view_through_the_observer_quotient)
+<details>
+<summary>Act video (optional)</summary>
+
+**Act VIII · Effect Classes, Repeated Events & Interpreter Boundary (Units 57–58, 65–66)**
+
+This video previews several lessons. Pause it as needed and use the worked examples above for this Unit's conditions and reasoning.
+
+![Act VIII · Effect Classes, Repeated Events & Interpreter Boundary (Units 57–58, 65–66) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act07_interpreter_controller_boundary.gif)
+
+[Watch or download the MP4](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act07_interpreter_controller_boundary.mp4) · Verified duration at most 15 seconds · [All Act videos](textbook_video_15s)
+
+</details>
+
+<details>
+<summary>Questions to use while reading (optional)</summary>
+
+1. What are the inputs and the question in this lesson?
+2. Which definitions or rules were supplied?
+3. Which conditions are needed for the stated conclusion?
+4. Can you explain the worked example, then change one part?
+5. What evidence supports the claim, and what remains unestablished?
+
+</details>
+
+<details>
+<summary>Source edition and checks (optional)</summary>
+
+This page preserves the complete lesson from [source edition `16456f1a677b`](https://github.com/dbccpage/19L57G1/blob/16456f1a677bfc71d36bc34e237bf58a8cc3609f/textbook/units/66_every_step_is_idempotent_and_that_is_almost_all_the_algebra_there_is.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
+
+[Coverage map](textbook_coverage) · [Research trees](textbook_research_trees) · `AuthorityEffect: None`
+
+</details>
+
+---
+
+[◀ Unit 65](textbook_u65_thirteen_codes_and_why_they_are_not_an_alphabet) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Unit 67 ▶](textbook_u67_descending_a_view_through_the_observer_quotient)

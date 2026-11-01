@@ -1,101 +1,10 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 44](textbook_u44_reflect_obstruct_close_or_propose) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 46 ▶](textbook_u46_rule_1_in_a_fixed_kernel)
+[◀ Unit 44](textbook_u44_reflect_obstruct_close_or_propose) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Unit 46 ▶](textbook_u46_rule_1_in_a_fixed_kernel)
 
-`Part 1 (Frozen Derivation)` · **Act VI · Represented Kernel, Rule 1 & Every-Stage Horizon (Units 44–50)** · Progress: `[███████░░░░░]` (`46 / 75`) · `AuthorityEffect: None`
+`Part 1 · Derivation` · `U45` · Lesson 46 of 75
 
----
-
-> [!IMPORTANT]
-> ### Short preview (`U45`)
-> **Core idea:** The fixed step function uses the represented world and supplied event. Operational support ignores notes, although the full record keeps them.
->
-> - **Classification:** Read the complete unit's status and hypotheses below.
-> - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **Key point:** The fixed step function uses the represented world and supplied event. Operational support ignores notes, although the full record keeps them.
-
----
-
-## 🎬 Act overview (`<= 15.0s`)
-
-This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
-
-![Act VI · Represented Kernel, Rule 1 & Every-Stage Horizon (Units 44–50) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act05_represented_kernel_horizon.gif)
-
-**[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act05_represented_kernel_horizon.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
-
-| Reading step | Unit guide |
-| :--- | :--- |
-| **1. Setup** | **Starting question:** Earlier units let an evaluator, a tie-break or a "next fresh name" sit in the metatheory. |
-| **2. Move** | **Mechanism:** Use three positions, A, B, and C. One column says Yes on A and No on B and C. |
-| **3. Result** | **Established:** The fixed step function uses the represented world and supplied event. Operational support ignores notes, although the full record keeps them. |
-| **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
-
----
-
-## Practice before the formal details
-
-<details>
-<summary><b>Step 1 · Make a prediction before reading</b></summary>
-
-<br>
-
-**Challenge:** Take the story world after addView [1] (data [10, 20, 30], views [[0], [1]], three satisfied requirements, budget 7). Admit a fourth token and require (2, 3).
-
-<details>
-<summary><b>Read the answer guide</b></summary>
-
-<br>
-
-> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
-
-</details>
-
-</details>
-
-<details>
-<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
-
-<br>
-
-| Reading prompt | Short reminder |
-| :--- | :--- |
-| **1. The question** | Earlier units let an evaluator, a tie-break or a "next fresh name" sit in the metatheory. |
-| **2. The move** | Use three positions, A, B, and C. One column says Yes on A and No on B and C. |
-| **3. What holds** | The fixed step function uses the represented world and supplied event. Operational support ignores notes, although the full record keeps them. |
-| **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
-
-</details>
-
-<details>
-<summary><b>🗺️ Step 3 · Visual Dependency & Scope Flowchart (Click to Expand)</b></summary>
-
-<br>
-
-```mermaid
-flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U45)"] --> B["Study the Python and Lean sources"]
-    B --> C["Classification and hypotheses: see complete unit"]
-    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
-```
-
-</details>
-
-<details>
-<summary><b>🛡️ Step 4 · Claim-Hygiene Boundaries (What This Supports vs. What It Does Not)</b></summary>
-
-<br>
-
-1. **What it supports:** The fixed step function uses the represented world and supplied event. Operational support ignores notes, although the full record keeps them.
-2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `69bbd4d24426`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 46 ▶](textbook_u46_rule_1_in_a_fixed_kernel) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/69bbd4d2442684471550609ed3bdf543e8db3d96/textbook).
-
-</details>
-
----
-
-## 📖 Complete Textbook Unit (Unabridged Mirror)
+Start with the [First pass](#first-pass). The lesson states its definitions, conditions and limits.
 
 # Unit 45. Replaying represented events under a fixed kernel
 
@@ -974,4 +883,39 @@ script's mirror confirms each line.
 
 ---
 
-[◀ Unit 44](textbook_u44_reflect_obstruct_close_or_propose) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 46 ▶](textbook_u46_rule_1_in_a_fixed_kernel)
+<details>
+<summary>Act video (optional)</summary>
+
+**Act VI · Represented Kernel, Rule 1 & Every-Stage Horizon (Units 44–50)**
+
+This video previews several lessons. Pause it as needed and use the worked examples above for this Unit's conditions and reasoning.
+
+![Act VI · Represented Kernel, Rule 1 & Every-Stage Horizon (Units 44–50) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act05_represented_kernel_horizon.gif)
+
+[Watch or download the MP4](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act05_represented_kernel_horizon.mp4) · Verified duration at most 15 seconds · [All Act videos](textbook_video_15s)
+
+</details>
+
+<details>
+<summary>Questions to use while reading (optional)</summary>
+
+1. What are the inputs and the question in this lesson?
+2. Which definitions or rules were supplied?
+3. Which conditions are needed for the stated conclusion?
+4. Can you explain the worked example, then change one part?
+5. What evidence supports the claim, and what remains unestablished?
+
+</details>
+
+<details>
+<summary>Source edition and checks (optional)</summary>
+
+This page preserves the complete lesson from [source edition `16456f1a677b`](https://github.com/dbccpage/19L57G1/blob/16456f1a677bfc71d36bc34e237bf58a8cc3609f/textbook/units/45_a_kernel_with_no_outside.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
+
+[Coverage map](textbook_coverage) · [Research trees](textbook_research_trees) · `AuthorityEffect: None`
+
+</details>
+
+---
+
+[◀ Unit 44](textbook_u44_reflect_obstruct_close_or_propose) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Unit 46 ▶](textbook_u46_rule_1_in_a_fixed_kernel)

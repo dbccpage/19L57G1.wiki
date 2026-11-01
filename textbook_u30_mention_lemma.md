@@ -1,101 +1,10 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Unit 29](textbook_u29_renaming_changes_nothing_seen) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 31 ▶](textbook_u31_transition_transport)
+[◀ Unit 29](textbook_u29_renaming_changes_nothing_seen) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Unit 31 ▶](textbook_u31_transition_transport)
 
-`Part 1 (Frozen Derivation)` · **Act IV · Quotients, Pair Counting & Transport (Units 27–36)** · Progress: `[█████░░░░░░░]` (`31 / 75`) · `AuthorityEffect: None`
+`Part 1 · Derivation` · `U30` · Lesson 31 of 75
 
----
-
-> [!IMPORTANT]
-> ### Short preview (`U30`)
-> **Core idea:** If newly added instances mention neither of two target data, the old comparison between those targets is unchanged. Fresh-data and fresh-form results have additional range conditions; their scope is spelled out separately below.
->
-> - **Classification:** Read the complete unit's status and hypotheses below.
-> - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **Key point:** If newly added instances mention neither of two target data, the old comparison between those targets is unchanged. Fresh-data and fresh-form results have additional range conditions; their scope is spelled out separately below.
-
----
-
-## 🎬 Act overview (`<= 15.0s`)
-
-This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
-
-![Act IV · Quotients, Pair Counting & Transport (Units 27–36) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act03_quotients_counting_transport.gif)
-
-**[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act03_quotients_counting_transport.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
-
-| Reading step | Unit guide |
-| :--- | :--- |
-| **1. Setup** | **Starting question:** Genesis's enumeration of two-item responses prunes most candidates before testing them (Unit 18). |
-| **2. Move** | **Mechanism:** Use three data, one unary form marked, no instances, and no uniform rule. Compare data 0 and 1: the question marked(□) is negative for both. Add only marked(2). |
-| **3. Result** | **Established:** If newly added instances mention neither of two target data, the old comparison between those targets is unchanged. Fresh-data and fresh-form results have additional range conditions; their scope is spelled out separately below. |
-| **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
-
----
-
-## Practice before the formal details
-
-<details>
-<summary><b>Step 1 · Make a prediction before reading</b></summary>
-
-<br>
-
-**Challenge:** R3 changes only insts. Why does it not directly cover a candidate that also admits a fresh datum? Assume the old instance arguments are all admitted data and an old pair is collapsed.
-
-<details>
-<summary><b>Read the answer guide</b></summary>
-
-<br>
-
-> **Answer guide:** Read the worked answer in the complete lesson below; it includes the reasoning and qualifications.
-
-</details>
-
-</details>
-
-<details>
-<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
-
-<br>
-
-| Reading prompt | Short reminder |
-| :--- | :--- |
-| **1. The question** | Genesis's enumeration of two-item responses prunes most candidates before testing them (Unit 18). |
-| **2. The move** | Use three data, one unary form marked, no instances, and no uniform rule. Compare data 0 and 1: the question marked(□) is negative for both. Add only marked(2). |
-| **3. What holds** | If newly added instances mention neither of two target data, the old comparison between those targets is unchanged. Fresh-data and fresh-form results have additional range conditions; their scope is spelled out separately below. |
-| **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
-
-</details>
-
-<details>
-<summary><b>🗺️ Step 3 · Visual Dependency & Scope Flowchart (Click to Expand)</b></summary>
-
-<br>
-
-```mermaid
-flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(U30)"] --> B["Study the Python and Lean sources"]
-    B --> C["Classification and hypotheses: see complete unit"]
-    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
-```
-
-</details>
-
-<details>
-<summary><b>🛡️ Step 4 · Claim-Hygiene Boundaries (What This Supports vs. What It Does Not)</b></summary>
-
-<br>
-
-1. **What it supports:** If newly added instances mention neither of two target data, the old comparison between those targets is unchanged. Fresh-data and fresh-form results have additional range conditions; their scope is spelled out separately below.
-2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `87f4dba248ce`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Unit 31 ▶](textbook_u31_transition_transport) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/87f4dba248ce699e2630c134d5b926157069b684/textbook).
-
-</details>
-
----
-
-## 📖 Complete Textbook Unit (Unabridged Mirror)
+Start with the [First pass](#first-pass). The lesson states its definitions, conditions and limits.
 
 # Unit 30. Adding instances that avoid both targets preserves their comparison
 
@@ -542,4 +451,39 @@ for target `(0, 1)`. Generation and validity checking are different steps.
 
 ---
 
-[◀ Unit 29](textbook_u29_renaming_changes_nothing_seen) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Unit 31 ▶](textbook_u31_transition_transport)
+<details>
+<summary>Act video (optional)</summary>
+
+**Act IV · Quotients, Pair Counting & Transport (Units 27–36)**
+
+This video previews several lessons. Pause it as needed and use the worked examples above for this Unit's conditions and reasoning.
+
+![Act IV · Quotients, Pair Counting & Transport (Units 27–36) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act03_quotients_counting_transport.gif)
+
+[Watch or download the MP4](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act03_quotients_counting_transport.mp4) · Verified duration at most 15 seconds · [All Act videos](textbook_video_15s)
+
+</details>
+
+<details>
+<summary>Questions to use while reading (optional)</summary>
+
+1. What are the inputs and the question in this lesson?
+2. Which definitions or rules were supplied?
+3. Which conditions are needed for the stated conclusion?
+4. Can you explain the worked example, then change one part?
+5. What evidence supports the claim, and what remains unestablished?
+
+</details>
+
+<details>
+<summary>Source edition and checks (optional)</summary>
+
+This page preserves the complete lesson from [source edition `16456f1a677b`](https://github.com/dbccpage/19L57G1/blob/16456f1a677bfc71d36bc34e237bf58a8cc3609f/textbook/units/30_mention_lemma.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
+
+[Coverage map](textbook_coverage) · [Research trees](textbook_research_trees) · `AuthorityEffect: None`
+
+</details>
+
+---
+
+[◀ Unit 29](textbook_u29_renaming_changes_nothing_seen) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Unit 31 ▶](textbook_u31_transition_transport)

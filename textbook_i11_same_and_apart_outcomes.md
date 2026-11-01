@@ -1,101 +1,10 @@
 <!-- markdownlint-disable MD041 MD033 -->
 
-[◀ Inst 10](textbook_i10_scoped_authorization) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 12 ▶](textbook_i12_probing_an_actor)
+[◀ Inst 10](textbook_i10_scoped_authorization) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Inst 12 ▶](textbook_i12_probing_an_actor)
 
-`Part 2 (Institutions)` · **Part 2 · Act XI · Actors, Institutions, Synergy & Policy (Institutions 00–11)** · Progress: `[████████░░░░]` (`12 / 18`) · `AuthorityEffect: None`
+`Part 2 · Institutions` · `I11` · Lesson 12 of 18
 
----
-
-> [!IMPORTANT]
-> ### Short preview (`I11`)
-> **Core idea:** The declared pair policy supports apartness when a member separates the pair, and otherwise leaves it unresolved. Its treatment of same is a policy definition, not a theorem that literal identity cannot be proved.
->
-> - **Classification:** Read the complete unit's status and hypotheses below.
-> - **Formal sources:** Read the complete unit's Lean anchors below.
-> - **Key point:** The declared pair policy supports apartness when a member separates the pair, and otherwise leaves it unresolved. Its treatment of same is a policy definition, not a theorem that literal identity cannot be proved.
-
----
-
-## 🎬 Act overview (`<= 15.0s`)
-
-This video previews several lessons. Pause it as needed; the complete definition and worked examples are below.
-
-![Part 2 · Act XI · Actors, Institutions, Synergy & Policy (Institutions 00–11) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act10_institutions_synergy_policy.gif)
-
-**[▶ Watch / Download High-Resolution 15s MP4 Video](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act10_institutions_synergy_policy.mp4)** · *Duration verified `<= 15.0s` via `ffprobe` · Built with Manim 0.19.2*
-
-| Reading step | Unit guide |
-| :--- | :--- |
-| **1. Setup** | **Starting question:** Use I00’s signatures, I04’s separating members and I07’s extensions that retain old members. |
-| **2. Move** | **Mechanism:** Ask whether inputs A and B are apart. If a held table gives them different values, the policy returns supported. |
-| **3. Result** | **Established:** The declared pair policy supports apartness when a member separates the pair, and otherwise leaves it unresolved. Its treatment of same is a policy definition, not a theorem that literal identity cannot be proved. |
-| **4. Boundary** | **Scope limit:** Read the complete statement below for its definitions, hypotheses, and scope. |
-
----
-
-## Practice before the formal details
-
-<details>
-<summary><b>Step 1 · Make a prediction before reading</b></summary>
-
-<br>
-
-**Challenge:** Before reading the proof of `I11`, ask: does `Unit 11. Same and apart outcomes` follow from the mark ⟨⟩ alone, or does it depend on the admitted representation and hypotheses listed below?
-
-<details>
-<summary><b>Read the answer guide</b></summary>
-
-<br>
-
-> **Answer guide:** Check the complete claim and classification below. A definition is an admission; a theorem depends on its stated hypotheses.
-
-</details>
-
-</details>
-
-<details>
-<summary><b>Step 2 · Four reading prompts (take the time you need)</b></summary>
-
-<br>
-
-| Reading prompt | Short reminder |
-| :--- | :--- |
-| **1. The question** | Use I00’s signatures, I04’s separating members and I07’s extensions that retain old members. |
-| **2. The move** | Ask whether inputs A and B are apart. If a held table gives them different values, the policy returns supported. |
-| **3. What holds** | The declared pair policy supports apartness when a member separates the pair, and otherwise leaves it unresolved. Its treatment of same is a policy definition, not a theorem that literal identity cannot be proved. |
-| **4. Where it stops** | Read the complete statement below for its definitions, hypotheses, and scope. |
-
-</details>
-
-<details>
-<summary><b>🗺️ Step 3 · Visual Dependency & Scope Flowchart (Click to Expand)</b></summary>
-
-<br>
-
-```mermaid
-flowchart LR
-    A["Admitted Ledger & Prerequisites<br/>(I11)"] --> B["Study the Python and Lean sources"]
-    B --> C["Classification and hypotheses: see complete unit"]
-    C --> D["Boundary: the unit's stated carrier and hypotheses<br/>(AuthorityEffect: None)"]
-```
-
-</details>
-
-<details>
-<summary><b>🛡️ Step 4 · Claim-Hygiene Boundaries (What This Supports vs. What It Does Not)</b></summary>
-
-<br>
-
-1. **What it supports:** The declared pair policy supports apartness when a member separates the pair, and otherwise leaves it unresolved. Its treatment of same is a policy definition, not a theorem that literal identity cannot be proved.
-2. **What it does not support:** Read the complete statement below for its definitions, hypotheses, and scope.
-3. **Complete statement:** Read the claim, classification, and hypotheses in the mirrored unit below. Source snapshot: `33f8ad52ed25`. Generation does not rerun the unit's checks.
-4. **Next test / unit needed:** Proceed to [Inst 12 ▶](textbook_i12_probing_an_actor) or run the unit's Python and Lean check scripts in [`textbook/`](https://github.com/dbccpage/19L57G1/blob/33f8ad52ed2525022e4e33e64fcbfc9e6f3a4111/textbook).
-
-</details>
-
----
-
-## 📖 Complete Textbook Unit (Unabridged Mirror)
+Start with the [First pass](#first-pass). The lesson states its definitions, conditions and limits.
 
 # Unit 11. Same and apart outcomes
 
@@ -456,4 +365,39 @@ before its [separate answers](textbook_reading_formal_answers#targets-policies-a
 
 ---
 
-[◀ Inst 10](textbook_i10_scoped_authorization) · [🏠 Textbook Hub](textbook_overview) · [🚀 Start Here](textbook_start_here) · [Read the notation](textbook_reading_formal) · [🎬 15s Videos](textbook_video_15s) · [🗺️ Coverage Map](textbook_coverage) · [🌲 Research Trees](textbook_research_trees) · [Inst 12 ▶](textbook_i12_probing_an_actor)
+<details>
+<summary>Act video (optional)</summary>
+
+**Part 2 · Act XI · Actors, Institutions, Synergy & Policy (Institutions 00–11)**
+
+This video previews several lessons. Pause it as needed and use the worked examples above for this Unit's conditions and reasoning.
+
+![Part 2 · Act XI · Actors, Institutions, Synergy & Policy (Institutions 00–11) — 15s Manim Visual](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act10_institutions_synergy_policy.gif)
+
+[Watch or download the MP4](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/manim/act10_institutions_synergy_policy.mp4) · Verified duration at most 15 seconds · [All Act videos](textbook_video_15s)
+
+</details>
+
+<details>
+<summary>Questions to use while reading (optional)</summary>
+
+1. What are the inputs and the question in this lesson?
+2. Which definitions or rules were supplied?
+3. Which conditions are needed for the stated conclusion?
+4. Can you explain the worked example, then change one part?
+5. What evidence supports the claim, and what remains unestablished?
+
+</details>
+
+<details>
+<summary>Source edition and checks (optional)</summary>
+
+This page preserves the complete lesson from [source edition `16456f1a677b`](https://github.com/dbccpage/19L57G1/blob/16456f1a677bfc71d36bc34e237bf58a8cc3609f/textbook/institutions/units/11_same_and_apart_outcomes.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
+
+[Coverage map](textbook_coverage) · [Research trees](textbook_research_trees) · `AuthorityEffect: None`
+
+</details>
+
+---
+
+[◀ Inst 10](textbook_i10_scoped_authorization) · [Reading path](textbook_learning_path) · [Read the notation](textbook_reading_formal) · [Textbook Hub](textbook_overview) · [Inst 12 ▶](textbook_i12_probing_an_actor)
