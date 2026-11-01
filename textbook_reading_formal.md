@@ -173,4 +173,4 @@ learning outcome is claimed.
 
 ---
 
-Source snapshot: [`8e1e1b964745`](https://github.com/dbccpage/19L57G1/blob/8e1e1b964745ba48ff15e578a3b082fad486b316/textbook/reading_formal_statements.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`9f95f47a4861`](https://github.com/dbccpage/19L57G1/blob/9f95f47a4861fb65a6c452a9322f167eea4655f2/textbook/reading_formal_statements.md). Teaching apparatus; `AuthorityEffect: None`.

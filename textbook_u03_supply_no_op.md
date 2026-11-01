@@ -657,7 +657,7 @@ This video previews several lessons. Pause it as needed and use the worked examp
 <details>
 <summary>Source edition and checks (optional)</summary>
 
-This page preserves the complete lesson from [source edition `8e1e1b964745`](https://github.com/dbccpage/19L57G1/blob/8e1e1b964745ba48ff15e578a3b082fad486b316/textbook/units/03_supply_no_op.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
+This page preserves the complete lesson from [source edition `9f95f47a4861`](https://github.com/dbccpage/19L57G1/blob/9f95f47a4861fb65a6c452a9322f167eea4655f2/textbook/units/03_supply_no_op.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
 
 [Coverage map](textbook_coverage) · [Research trees](textbook_research_trees) · `AuthorityEffect: None`
 

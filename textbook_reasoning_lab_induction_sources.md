@@ -25,7 +25,9 @@ for the native source census or the full repository gate contract.
 
 The source counting comment uses “rounds” for a bound whose formal L
 counts states. The textbook follows the proposition: at most B + 1
-states and B transitions between them. The stated argument requires strict increase, a nonnegative measure
+states and B transitions between them. `stationary_run` uses the explicitly
+finite Boolean Off/On carrier and an identity update. The stated argument
+requires strict increase, a nonnegative measure
 and a fixed ceiling. Native source and comments remain
 unchanged. Unit 11's changing token-store invariant is a separate theorem;
 its initial-store, event and successful-replay premises remain necessary.
@@ -56,4 +58,4 @@ AuthorityEffect: None. Source-grounded mathematical teaching outside the seal.
 
 ---
 
-Source snapshot: [`8e1e1b964745`](https://github.com/dbccpage/19L57G1/blob/8e1e1b964745ba48ff15e578a3b082fad486b316/textbook/reasoning_lab/INDUCTION_SOURCES.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`9f95f47a4861`](https://github.com/dbccpage/19L57G1/blob/9f95f47a4861fb65a6c452a9322f167eea4655f2/textbook/reasoning_lab/INDUCTION_SOURCES.md). Teaching apparatus; `AuthorityEffect: None`.
