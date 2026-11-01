@@ -95,4 +95,7 @@ Calibration continuation: [6eac8ca8bd2e](https://github.com/dbccpage/19L57G1/com
 
 Clocks and future readings: [e13187961b01](https://github.com/dbccpage/19L57G1/commit/e13187961b0106f2ff2e34ee4d99caa8b0abcd6e). Reasoning Lessons 24–29 teach tick updates, elapsed changes, selected readouts, bounded comparisons and shifted starts, with a separate prediction desk and changed practice/answers. Python and Lean clock rules differ; the countdown is a separately supplied contrast. Selected P202 proofs establish model-specific claims, not physical clock laws. Earlier desks, author pages, Home, all twelve video pairs and unrelated files are preserved; no observations or learner scores are claimed.
 
+
+Composite systems: [a567f6399f10](https://github.com/dbccpage/19L57G1/commit/a567f6399f1030f33d8fb9c2f43e93659a6b2ef3). Reasoning Lessons 30–36 teach joining, regrouping, actual local dependencies, declared graphs, relay order, exact outcome shares and separate symmetry premises, with a fifth desk and seven changed tasks. Equal shares can hide changed paired readings; graph construction executes no relay. Native graph/Boolean, callback and proof scopes remain explicit. Earlier desks, author pages, Home, all twelve video pairs and unrelated files are preserved; no physical or learner observations are claimed.
+
 </details>

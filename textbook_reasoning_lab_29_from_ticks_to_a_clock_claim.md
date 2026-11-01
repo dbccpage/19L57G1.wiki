@@ -58,10 +58,13 @@ Try the [changed practice](textbook_reasoning_lab_clocks_practice) before its
 [answers](textbook_reasoning_lab_clocks_answers). The [source guide](textbook_reasoning_lab_clocks_sources)
 states exactly which owner and book claims were checked.
 
+Continue to [combine named parts](textbook_reasoning_lab_30_join_records_keep_names) for the
+separate P203 model of local changes, connections and readouts.
+
 AuthorityEffect: None. Blank optional worksheet; zero measured durations
 or beginner learning scores.
 
 
 ---
 
-Source snapshot: [`e13187961b01`](https://github.com/dbccpage/19L57G1/blob/e13187961b0106f2ff2e34ee4d99caa8b0abcd6e/textbook/reasoning_lab/29_from_ticks_to_a_clock_claim.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`a567f6399f10`](https://github.com/dbccpage/19L57G1/blob/a567f6399f1030f33d8fb9c2f43e93659a6b2ef3/textbook/reasoning_lab/29_from_ticks_to_a_clock_claim.md). Teaching apparatus; `AuthorityEffect: None`.
