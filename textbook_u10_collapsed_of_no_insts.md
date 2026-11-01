@@ -365,7 +365,7 @@ This video previews several lessons. Pause it as needed and use the worked examp
 <details>
 <summary>Source edition and checks (optional)</summary>
 
-This page preserves the complete lesson from [source edition `889972b44313`](https://github.com/dbccpage/19L57G1/blob/889972b4431306eca7a988e9f2ed2f46180114a2/textbook/units/10_collapsed_of_no_insts.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
+This page preserves the complete lesson from [source edition `eb5be08f4f02`](https://github.com/dbccpage/19L57G1/blob/eb5be08f4f02002d55dbbf796612c8292047e9e1/textbook/units/10_collapsed_of_no_insts.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
 
 [Coverage map](textbook_coverage) · [Research trees](textbook_research_trees) · `AuthorityEffect: None`
 

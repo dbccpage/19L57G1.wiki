@@ -45,11 +45,11 @@ every hole receives the tested datum.
 
 | Test slots | On 0 | On 1 |
 |---|---|---|
-| (_,_) | No | No |
-| (_,0) | No | No |
-| (_,1) | Yes | No |
-| (0,_) | No | Yes |
-| (1,_) | No | No |
+| `(_,_)` | No | No |
+| `(_,0)` | No | No |
+| `(_,1)` | Yes | No |
+| `(0,_)` | No | Yes |
+| `(1,_)` | No | No |
 
 The first two rows agree. The third is a witness, so search can stop
 there when its task is to find one. Checking every row would also find
@@ -132,7 +132,7 @@ inputs; an application to admitted data still checks their range.
 
 <details><summary>Finite-search proof and source names (optional)</summary>
 
-[The book source](https://github.com/dbccpage/19L57G1/blob/889972b4431306eca7a988e9f2ed2f46180114a2/textbook/checks/context_search_lean.py) defines `slotChoices`,
+[The book source](https://github.com/dbccpage/19L57G1/blob/eb5be08f4f02002d55dbbf796612c8292047e9e1/textbook/checks/context_search_lean.py) defines `slotChoices`,
 `slotLists`, `allContexts`, `scan` and `firstWitness`. It proves
 `allContexts_sound`, `allContexts_complete`, `firstWitness_some_sound`,
 `firstWitness_none_iff_collapsed` and `separable_of_not_collapsed`, with
@@ -412,7 +412,7 @@ This video previews several lessons. Pause it as needed and use the worked examp
 <details>
 <summary>Source edition and checks (optional)</summary>
 
-This page preserves the complete lesson from [source edition `889972b44313`](https://github.com/dbccpage/19L57G1/blob/889972b4431306eca7a988e9f2ed2f46180114a2/textbook/units/09_separable_not_collapsed.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
+This page preserves the complete lesson from [source edition `eb5be08f4f02`](https://github.com/dbccpage/19L57G1/blob/eb5be08f4f02002d55dbbf796612c8292047e9e1/textbook/units/09_separable_not_collapsed.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
 
 [Coverage map](textbook_coverage) · [Research trees](textbook_research_trees) · `AuthorityEffect: None`
 

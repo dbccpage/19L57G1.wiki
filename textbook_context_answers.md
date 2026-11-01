@@ -42,4 +42,4 @@ AuthorityEffect: None. Model answers and an unperformed observation question.
 
 ---
 
-Source snapshot: [`889972b44313`](https://github.com/dbccpage/19L57G1/blob/889972b4431306eca7a988e9f2ed2f46180114a2/textbook/context_answers.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`eb5be08f4f02`](https://github.com/dbccpage/19L57G1/blob/eb5be08f4f02002d55dbbf796612c8292047e9e1/textbook/context_answers.md). Teaching apparatus; `AuthorityEffect: None`.

@@ -134,4 +134,7 @@ Units 04–07 reading review: [b19d5e9b98ad](https://github.com/dbccpage/19L57G1
 
 Units 08–10 context/search review: [889972b44313](https://github.com/dbccpage/19L57G1/commit/889972b4431306eca7a988e9f2ed2f46180114a2). Small tables, prediction disclosures and separate eight-question practice explain contexts, shared holes, profiles and complete witness search. New book proofs verify finite enumeration and search correctness, and show how a uniform rule can mask separation. Original source fences, videos, figures, desks and author pages are preserved. Model calculations supply no physical identity or reader outcome evidence.
 
+
+Units 08–10 final reading edition: [eb5be08f4f02](https://github.com/dbccpage/19L57G1/commit/eb5be08f4f02002d55dbbf796612c8292047e9e1). Context-table code spans preserve the literal hole patterns in rendered Markdown. Small examples and separate practice explain profiles, witness search and rule masking. Original source fences, videos, figures, desks and author pages are preserved. No physical observation or learner outcome is inferred.
+
 </details>
