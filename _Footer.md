@@ -107,4 +107,7 @@ Reading path and arithmetic prerequisites: [67d90164ecb6](https://github.com/dbc
 
 Selected channel/process lessons: [e492b100aaa2](https://github.com/dbccpage/19L57G1/commit/e492b100aaa298e886a690e7fec955480c10d817). Reasoning 45–51 adds conditional rows, composition, brackets versus execution order, stored distinctions and reset/recovery. Seven changed tasks have separate answers. A seventh optional branch and process desk preserve the core practice exit. Native Python probability rows, deterministic Lean statements and book binary row algebra retain separate scopes. No device frequencies, physical cost law or learner outcome is inferred. Older desks, figures, corrected media, author pages, Home and unselected files are preserved.
 
+
+Core entrance review: [783fe1991145](https://github.com/dbccpage/19L57G1/commit/783fe1991145a6b02b580d42094d7849025984e0). Units 00–03 now begin with short examples and predictions before separately folded definitions and proof records. Six changed tasks have separate answers. Lookup arguments, definition/admission roles, event identity, and token-aware versus token-erased admission receive explicit scope corrections. All 34 original fenced blocks remain intact. Existing figures, desks, corrected videos, author pages and unselected content are preserved. No measured beginner outcome or full semantic-completeness claim is made.
+
 </details>
