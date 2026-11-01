@@ -4,7 +4,7 @@
 
 `Part 2 · Institutions` · `I04` · Lesson 5 of 18
 
-Start with the [First pass](#user-content-first-pass). The lesson states its definitions, conditions and limits.
+Begin with the **First pass** example below. The lesson states its definitions, conditions and limits.
 
 # Unit 04. A family knows what no member knows
 
@@ -586,7 +586,7 @@ This video previews several lessons. Pause it as needed and use the worked examp
 <details>
 <summary>Source edition and checks (optional)</summary>
 
-This page preserves the complete lesson from [source edition `4b1ec53d5588`](https://github.com/dbccpage/19L57G1/blob/4b1ec53d55883eac905c00ae189c083710d22008/textbook/institutions/units/04_family_knows_more.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
+This page preserves the complete lesson from [source edition `cbe52e4a7c92`](https://github.com/dbccpage/19L57G1/blob/cbe52e4a7c92feeb49fab0afaa817abd1740eeab/textbook/institutions/units/04_family_knows_more.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
 
 [Coverage map](textbook_coverage) · [Research trees](textbook_research_trees) · `AuthorityEffect: None`
 

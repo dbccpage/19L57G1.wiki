@@ -4,7 +4,7 @@
 
 `Part 1 · Derivation` · `U67` · Lesson 68 of 75
 
-Start with the [First pass](#user-content-first-pass). The lesson states its definitions, conditions and limits.
+Begin with the **First pass** example below. The lesson states its definitions, conditions and limits.
 
 # Unit 67. Descending a view through the observer quotient: exactness, the pair obstruction, and the compression dictionary
 
@@ -180,7 +180,7 @@ An observer `O` specifies a difference function `O.delta x y` and a condition
 `O.Zero` saying which reports count as zero. Its abstract type uses
 `Prop` for that condition and requires no decision algorithm. The finite
 Python instances provide concrete tests; that implementation is additional
-to the abstract signature. The [Unit 44 interface check](https://github.com/dbccpage/19L57G1/blob/4b1ec53d55883eac905c00ae189c083710d22008/textbook/checks/u44_observer_spec_lean.py)
+to the abstract signature. The [Unit 44 interface check](https://github.com/dbccpage/19L57G1/blob/cbe52e4a7c92feeb49fab0afaa817abd1740eeab/textbook/checks/u44_observer_spec_lean.py)
 exhibits this distinction using an arbitrary proposition.
 
 Forming `ObsQuotient O` groups exactly the zero-related items into
@@ -662,7 +662,7 @@ This video previews several lessons. Pause it as needed and use the worked examp
 <details>
 <summary>Source edition and checks (optional)</summary>
 
-This page preserves the complete lesson from [source edition `4b1ec53d5588`](https://github.com/dbccpage/19L57G1/blob/4b1ec53d55883eac905c00ae189c083710d22008/textbook/units/67_descending_a_view_through_the_observer_quotient.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
+This page preserves the complete lesson from [source edition `cbe52e4a7c92`](https://github.com/dbccpage/19L57G1/blob/cbe52e4a7c92feeb49fab0afaa817abd1740eeab/textbook/units/67_descending_a_view_through_the_observer_quotient.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
 
 [Coverage map](textbook_coverage) · [Research trees](textbook_research_trees) · `AuthorityEffect: None`
 

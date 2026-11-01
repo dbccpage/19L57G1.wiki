@@ -41,8 +41,8 @@ distinct. Try each route's changed practice before its answer guide.
 For the formal source development, use
 [Reading a formal statement](textbook_reading_formal), then
 [Unit 00](textbook_u00_mark_and_constructor). The [textbook hub](textbook_overview)
-keeps Units 00–74 in source order. Each Wiki Unit links directly to its
-First pass; its optional Act video follows the complete lesson. After Unit 03, attempt the
+keeps Units 00–74 in source order. Each Wiki Unit begins with the complete
+lesson and its First pass example; the optional Act video follows it. After Unit 03, attempt the
 [six changed examples](textbook_core_start_practice) before their
 [separate answers](textbook_core_start_answers). You can return to a concrete lab when
 a definition needs an example; the research branches are not admission
@@ -92,4 +92,4 @@ AuthorityEffect: None. Reading guidance and proposed prerequisites, not a measur
 
 ---
 
-Source snapshot: [`4b1ec53d5588`](https://github.com/dbccpage/19L57G1/blob/4b1ec53d55883eac905c00ae189c083710d22008/textbook/learning_path.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`cbe52e4a7c92`](https://github.com/dbccpage/19L57G1/blob/cbe52e4a7c92feeb49fab0afaa817abd1740eeab/textbook/learning_path.md). Teaching apparatus; `AuthorityEffect: None`.

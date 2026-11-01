@@ -116,4 +116,7 @@ Shared Unit layout: [16456f1a677b](https://github.com/dbccpage/19L57G1/commit/16
 
 Shared Unit layout, heading-ID correction: [4b1ec53d5588](https://github.com/dbccpage/19L57G1/commit/4b1ec53d55883eac905c00ae189c083710d22008). All 93 Units now begin with the complete lesson and a First pass jump before optional Act video, reading questions and source record. Every Unit source and its 601 fenced blocks are unchanged. The existing verifier checks complete text, pinned Git source files and folded-video placement. Corrected media, figures, desks, author pages and unselected content are preserved. Layout and source-custody checks establish no measured learning outcome.
 
+
+Shared Unit layout, direct reading guidance: [cbe52e4a7c92](https://github.com/dbccpage/19L57G1/commit/cbe52e4a7c92feeb49fab0afaa817abd1740eeab). All 93 Units now begin with the complete lesson and First pass reading guidance before optional Act video, reading questions and source record. Every Unit source and its 601 fenced blocks are unchanged. The existing verifier checks complete text, pinned Git source files and folded-video placement. Corrected media, figures, desks, author pages and unselected content are preserved. Layout and source-custody checks establish no measured learning outcome.
+
 </details>

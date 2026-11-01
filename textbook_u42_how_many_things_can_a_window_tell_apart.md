@@ -4,7 +4,7 @@
 
 `Part 1 · Derivation` · `U42` · Lesson 43 of 75
 
-Start with the [First pass](#user-content-first-pass). The lesson states its definitions, conditions and limits.
+Begin with the **First pass** example below. The lesson states its definitions, conditions and limits.
 
 # Unit 42. Bounded colour windows limit the number of distinct views
 
@@ -682,7 +682,7 @@ This video previews several lessons. Pause it as needed and use the worked examp
 <details>
 <summary>Source edition and checks (optional)</summary>
 
-This page preserves the complete lesson from [source edition `4b1ec53d5588`](https://github.com/dbccpage/19L57G1/blob/4b1ec53d55883eac905c00ae189c083710d22008/textbook/units/42_how_many_things_can_a_window_tell_apart.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
+This page preserves the complete lesson from [source edition `cbe52e4a7c92`](https://github.com/dbccpage/19L57G1/blob/cbe52e4a7c92feeb49fab0afaa817abd1740eeab/textbook/units/42_how_many_things_can_a_window_tell_apart.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
 
 [Coverage map](textbook_coverage) · [Research trees](textbook_research_trees) · `AuthorityEffect: None`
 
