@@ -53,7 +53,11 @@ result alone does not establish about that application.
 
 AuthorityEffect: None. Formal consequences and empirical correspondences remain separate.
 
+Try the [practice](textbook_change_lab_practice) and check the [answers](textbook_change_lab_answers), then
+continue to [reading formal statements](textbook_reading_formal).
+The [reading path](textbook_learning_path) identifies optional branches.
+
 
 ---
 
-Source snapshot: [`5da344ccaac6`](https://github.com/dbccpage/19L57G1/blob/5da344ccaac64049acc355f79634270d6c712043/textbook/change_lab/07_keep_the_model_in_view.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`7896a0e7f3b9`](https://github.com/dbccpage/19L57G1/blob/7896a0e7f3b974232fd38662af266539f10355d0/textbook/change_lab/07_keep_the_model_in_view.md). Teaching apparatus; `AuthorityEffect: None`.

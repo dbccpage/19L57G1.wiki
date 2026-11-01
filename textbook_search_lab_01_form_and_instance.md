@@ -44,7 +44,7 @@ fails on both entries. `G(_,B)` is the witness that works here.
 
 - A form without a recorded instance supplies no successful test here.
 - An instance on a form that has not been admitted is refused as
-  ill-formed: the admission kernel reports `unknown form 0`.
+  ill-formed: the admission check reports `unknown form 0`.
 - A rule saying that every tuple succeeds on the same new form makes
   every test on that form succeed for both entries. It does not separate them.
 
@@ -58,4 +58,4 @@ AuthorityEffect: None. These are instances of the declared admission grammar.
 
 ---
 
-Source snapshot: [`028971573532`](https://github.com/dbccpage/19L57G1/blob/0289715735320ca37b81715a093594be89c79407/textbook/search_lab/01_form_and_instance.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`7896a0e7f3b9`](https://github.com/dbccpage/19L57G1/blob/7896a0e7f3b974232fd38662af266539f10355d0/textbook/search_lab/01_form_and_instance.md). Teaching apparatus; `AuthorityEffect: None`.

@@ -167,9 +167,11 @@ reading L (Unit 05).
 **What the outside does not bring with it.** Admitting a metatheory does not
 admit its totalities into the system. Lean has unbounded types such as
 `Nat`; the system gets none of them. The constructor is not an observer
-inside the system, and the system gets no viewpoint from it. Whatever the
-system later holds arrives by named admission events, one at a time, each
-with its price (README, **No imports from nowhere**).
+inside the system, and the system gets no viewpoint from it. Later ledger
+contents enter through the model's declared admission rules and events
+(README, **No imports from nowhere**). A numerical price requires a named
+cost measure. Calling a metatheoretic definition “admitted” does not by
+itself assign such a price.
 
 </details>
 
@@ -237,7 +239,7 @@ This video previews several lessons. Pause it as needed and use the worked examp
 <details>
 <summary>Source edition and checks (optional)</summary>
 
-This page preserves the complete lesson from [source edition `cbe52e4a7c92`](https://github.com/dbccpage/19L57G1/blob/cbe52e4a7c92feeb49fab0afaa817abd1740eeab/textbook/units/00_mark_and_constructor.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
+This page preserves the complete lesson from [source edition `7896a0e7f3b9`](https://github.com/dbccpage/19L57G1/blob/7896a0e7f3b974232fd38662af266539f10355d0/textbook/units/00_mark_and_constructor.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
 
 [Coverage map](textbook_coverage) · [Research trees](textbook_research_trees) · `AuthorityEffect: None`
 

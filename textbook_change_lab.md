@@ -41,11 +41,15 @@ convention are supplied. These are formal teaching models, with no new
 physical measurements. Reading time and learning outcomes remain to be
 tested with novice readers.
 
-Continue to the [Path lab](textbook_path_lab) for a visual introduction
+After the practice and answers, continue along the core route to
+[reading formal statements](textbook_reading_formal). That guide
+leads into Unit 00. The [reading path](textbook_learning_path) lists other choices.
+
+The optional [Path lab](textbook_path_lab) gives a visual introduction
 to points, walks, faces, and signed boundaries. It uses a separate declared
 cell calculus, with its own membership and admission rules.
 
 
 ---
 
-Source snapshot: [`4b22e6ca5b6d`](https://github.com/dbccpage/19L57G1/blob/4b22e6ca5b6d2c05639f9951ca088515e2386bfa/textbook/change_lab/README.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`7896a0e7f3b9`](https://github.com/dbccpage/19L57G1/blob/7896a0e7f3b974232fd38662af266539f10355d0/textbook/change_lab/README.md). Teaching apparatus; `AuthorityEffect: None`.

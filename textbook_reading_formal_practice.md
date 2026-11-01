@@ -34,6 +34,12 @@ Supply this new table:
 9. A generic driver returns `closed` when its supplied next-step function
    returns `none`. Does the tag by itself establish that no active demand remains?
 
+This completes the core practice. Check the [answers](textbook_reading_formal_answers),
+then continue to [Unit 00](textbook_u00_mark_and_constructor).
+
+<details>
+<summary>Optional: institution exercises after the named later Units</summary>
+
 ## Institution foundations I00–I03
 
 Use a new four-input example, after reading
@@ -201,10 +207,12 @@ Predict the result, name the assumptions, then consult the separate answers.
     or identify the missing evidence, and state what would need to be
     observed or specified for a conclusion about the actual device.
 
+</details>
+
 AuthorityEffect: None. Labels, codes, requested values, and domain choices
 are supplied. Explain every answer from the stated task and assumptions.
 
 
 ---
 
-Source snapshot: [`c0474f369111`](https://github.com/dbccpage/19L57G1/blob/c0474f369111a2ec1433d59d88a74fc5e348af5e/textbook/reading_formal_practice.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`7896a0e7f3b9`](https://github.com/dbccpage/19L57G1/blob/7896a0e7f3b974232fd38662af266539f10355d0/textbook/reading_formal_practice.md). Teaching apparatus; `AuthorityEffect: None`.

@@ -40,7 +40,10 @@ not established by the passage's supplied columns or Boolean switch.
 
 AuthorityEffect: None. These answers concern the stated exercise.
 
+Continue to [reading formal statements](textbook_reading_formal)
+for the core route into Unit 00.
+
 
 ---
 
-Source snapshot: [`5da344ccaac6`](https://github.com/dbccpage/19L57G1/blob/5da344ccaac64049acc355f79634270d6c712043/textbook/change_lab/ANSWERS.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`7896a0e7f3b9`](https://github.com/dbccpage/19L57G1/blob/7896a0e7f3b974232fd38662af266539f10355d0/textbook/change_lab/ANSWERS.md). Teaching apparatus; `AuthorityEffect: None`.

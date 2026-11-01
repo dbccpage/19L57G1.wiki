@@ -141,6 +141,16 @@ the starting state, rule, event kind and ceiling.
 
 ## 6. Move from a familiar example to its formal owner
 
+For the core route, try questions 1–9 of the
+[practice](textbook_reading_formal_practice), then check the
+[answers](textbook_reading_formal_answers). Continue to
+[Unit 00: a mark and a constructor](textbook_u00_mark_and_constructor).
+The institution exercises on those pages are optional later work with
+their own prerequisites.
+
+<details>
+<summary>Optional: follow a particular example to its later formal owner</summary>
+
 | Concrete route | Suggested next source reading |
 |---|---|
 | First steps | Units 08–10: the declared tests and their answers |
@@ -165,6 +175,8 @@ For the worked material, open the [Map lab](textbook_map_lab),
 Try the [practice](textbook_reading_formal_practice) before its
 [answers](textbook_reading_formal_answers).
 
+</details>
+
 AuthorityEffect: None. The table is supplied teaching data. The interface
 example is checked by `textbook/checks/u44_observer_spec_lean.py`, outside
 the seal. No undecidability theorem, physical correspondence, or novice
@@ -173,4 +185,4 @@ learning outcome is claimed.
 
 ---
 
-Source snapshot: [`9f95f47a4861`](https://github.com/dbccpage/19L57G1/blob/9f95f47a4861fb65a6c452a9322f167eea4655f2/textbook/reading_formal_statements.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`7896a0e7f3b9`](https://github.com/dbccpage/19L57G1/blob/7896a0e7f3b974232fd38662af266539f10355d0/textbook/reading_formal_statements.md). Teaching apparatus; `AuthorityEffect: None`.
