@@ -130,6 +130,15 @@ The arrow is used in function types and in implications. Its surrounding
 types tell you which reading is intended. See the [Reasoning lab](textbook_reasoning_lab)
 for witnesses, counterexamples, and quantifier order.
 
+## When a proof says “by induction”
+
+The [four-lesson proof toolkit](textbook_reasoning_lab_52_start_then_one_more)
+teaches the start case, preserving step and finite-list argument on small
+examples. Use it before the induction details in Units 03, 11 or 28.
+A list of successful tests and an argument for every count have different
+scopes. The [separate practice](textbook_reasoning_lab_induction_practice) changes
+the starting state, rule, event kind and ceiling.
+
 ## 6. Move from a familiar example to its formal owner
 
 | Concrete route | Suggested next source reading |
@@ -164,4 +173,4 @@ learning outcome is claimed.
 
 ---
 
-Source snapshot: [`38df8d720e86`](https://github.com/dbccpage/19L57G1/blob/38df8d720e868207e4be83a64957965435daac81/textbook/reading_formal_statements.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`8e1e1b964745`](https://github.com/dbccpage/19L57G1/blob/8e1e1b964745ba48ff15e578a3b082fad486b316/textbook/reading_formal_statements.md). Teaching apparatus; `AuthorityEffect: None`.

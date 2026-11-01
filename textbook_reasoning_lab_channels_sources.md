@@ -52,7 +52,7 @@ results check flip/reset order, equal balanced outputs with different
 channels, equal-record processing, recovery only on reachable values,
 and a retained copy. This is not a general Python-to-Lean refinement.
 
-The combined Reasoning driver has 179 reports: 148 empty, three exactly
+The logic-through-channels portion has 179 reports: 148 empty, three exactly
 `propext`, 28 exactly `propext, Quot.sound`. Earlier 155-report counts
 describe the logic-through-fractions portion. Source pins use UTF-8/LF
 text hashes in [channels.json](https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/reasoning_lab/channels.json).
@@ -72,7 +72,10 @@ changes the model. The physical worksheet remains optional and blank.
 No learning speed, mastery, device validation or measured frequency follows
 from software receipts. AuthorityEffect: None.
 
+The later [induction toolkit](textbook_reasoning_lab_induction_sources) brings the combined
+Reasoning driver to 190 reports; this channel selection stays unchanged.
+
 
 ---
 
-Source snapshot: [`e492b100aaa2`](https://github.com/dbccpage/19L57G1/blob/e492b100aaa298e886a690e7fec955480c10d817/textbook/reasoning_lab/CHANNELS_SOURCES.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`8e1e1b964745`](https://github.com/dbccpage/19L57G1/blob/8e1e1b964745ba48ff15e578a3b082fad486b316/textbook/reasoning_lab/CHANNELS_SOURCES.md). Teaching apparatus; `AuthorityEffect: None`.

@@ -52,6 +52,7 @@ requirements for starting Unit 00.
 
 | What you need next | Read this bounded part | Before it |
 |---|---|---|
+| Reading induction in a proof | [Reasoning 52–55](textbook_reasoning_lab_52_start_then_one_more) | Reasoning 00–07 and Number 00; later applications are not prerequisites |
 | Groups and recoverable answers | [Map Lessons 00–07](textbook_map_lab_00_follow_a_map) | First steps and Reasoning 00–07 |
 | Graphs, walks and boundaries | [Path Lessons 00–06](textbook_path_lab_00_points_and_connections) | Reasoning 00–07 |
 | Counts, shares and fraction arithmetic | [Number 00–02](textbook_number_lab_00_count_and_multiply), then [09–12](textbook_number_lab_09_equal_pieces) | Core reasoning; no map theory required |
@@ -92,4 +93,4 @@ AuthorityEffect: None. Reading guidance and proposed prerequisites, not a measur
 
 ---
 
-Source snapshot: [`cbe52e4a7c92`](https://github.com/dbccpage/19L57G1/blob/cbe52e4a7c92feeb49fab0afaa817abd1740eeab/textbook/learning_path.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`8e1e1b964745`](https://github.com/dbccpage/19L57G1/blob/8e1e1b964745ba48ff15e578a3b082fad486b316/textbook/learning_path.md). Teaching apparatus; `AuthorityEffect: None`.

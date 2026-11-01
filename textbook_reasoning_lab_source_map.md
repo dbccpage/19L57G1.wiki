@@ -258,7 +258,15 @@ and physical erasure-cost claims are outside this selection.
 The process continuation adds 24 reports for 179 combined: 148 empty,
 three exactly `propext`, 28 exactly `propext, Quot.sound`.
 
+## Induction prerequisite toolkit
+
+Lessons 52–55 add arithmetic, start/step contrasts, a restated supply-history
+argument and a bounded-measure application. [The source guide](textbook_reasoning_lab_induction_sources)
+names the eight book statements and three selected compiled owner reports.
+The combined driver now checks 190 reports: 154 empty, five exactly
+`propext`, 31 exactly `propext, Quot.sound`. This adds no research tree.
+
 
 ---
 
-Source snapshot: [`e492b100aaa2`](https://github.com/dbccpage/19L57G1/blob/e492b100aaa298e886a690e7fec955480c10d817/textbook/reasoning_lab/SOURCE_MAP.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`8e1e1b964745`](https://github.com/dbccpage/19L57G1/blob/8e1e1b964745ba48ff15e578a3b082fad486b316/textbook/reasoning_lab/SOURCE_MAP.md). Teaching apparatus; `AuthorityEffect: None`.

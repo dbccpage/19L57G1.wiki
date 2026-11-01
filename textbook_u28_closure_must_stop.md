@@ -39,6 +39,8 @@ pairs `i < j` below the datum count (Unit 17); collapse and separation
 
 ## First pass
 
+Use [Reasoning 52–55](textbook_reasoning_lab_52_start_then_one_more) for the induction method and the distinction between states, rounds and a fixed ceiling.
+
 Three admitted data, 0, 1, and 2, permit just three different
 small-first demands: `(0, 1)`, `(0, 2)`, and `(1, 2)`.
 They are possible requests; they need not all be on the books already.
@@ -459,7 +461,7 @@ This video previews several lessons. Pause it as needed and use the worked examp
 <details>
 <summary>Source edition and checks (optional)</summary>
 
-This page preserves the complete lesson from [source edition `cbe52e4a7c92`](https://github.com/dbccpage/19L57G1/blob/cbe52e4a7c92feeb49fab0afaa817abd1740eeab/textbook/units/28_closure_must_stop.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
+This page preserves the complete lesson from [source edition `8e1e1b964745`](https://github.com/dbccpage/19L57G1/blob/8e1e1b964745ba48ff15e578a3b082fad486b316/textbook/units/28_closure_must_stop.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
 
 [Coverage map](textbook_coverage) · [Research trees](textbook_research_trees) · `AuthorityEffect: None`
 

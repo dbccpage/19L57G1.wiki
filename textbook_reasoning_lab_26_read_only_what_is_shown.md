@@ -54,7 +54,10 @@ Next: [how far the record looks](textbook_reasoning_lab_27_how_far_the_record_lo
 
 AuthorityEffect: None. Selected readout and transition; no physical identity claim.
 
+For the proof method, use the [induction toolkit](textbook_reasoning_lab_52_start_then_one_more).
+The method still needs this particular update's preservation premise.
+
 
 ---
 
-Source snapshot: [`e13187961b01`](https://github.com/dbccpage/19L57G1/blob/e13187961b0106f2ff2e34ee4d99caa8b0abcd6e/textbook/reasoning_lab/26_read_only_what_is_shown.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`8e1e1b964745`](https://github.com/dbccpage/19L57G1/blob/8e1e1b964745ba48ff15e578a3b082fad486b316/textbook/reasoning_lab/26_read_only_what_is_shown.md). Teaching apparatus; `AuthorityEffect: None`.
