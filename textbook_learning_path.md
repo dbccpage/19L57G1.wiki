@@ -68,6 +68,13 @@ their [answers](textbook_admission_answers). Keep each starting model explicit.
 
 ## Choose another toolkit when you need it
 
+Units 17–22 follow a recorded demand through repair, cost and renaming.
+Read the [changed repair questions](textbook_repair_practice) one group at a time
+before their [answers](textbook_repair_answers). Keep admission success, validity
+for all stored requests, and minimum cost separate. The
+[completion status](textbook_completion_status) records remaining editorial work;
+it adds no prerequisite to this reading path.
+
 | What you need next | Read this bounded part | Before it |
 |---|---|---|
 | Reading induction in a proof | [Reasoning 52–55](textbook_reasoning_lab_52_start_then_one_more) | Reasoning 00–07 and Number 00; later applications are not prerequisites |
@@ -112,4 +119,4 @@ AuthorityEffect: None. Reading guidance and proposed prerequisites, not a measur
 
 ---
 
-Source snapshot: [`fc9364cfb470`](https://github.com/dbccpage/19L57G1/blob/fc9364cfb47012819e8bbe3438a43b8cac434183/textbook/learning_path.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`7cf8fa7ae698`](https://github.com/dbccpage/19L57G1/blob/7cf8fa7ae698e891433389ddbdae5b6d7a47669c/textbook/learning_path.md). Teaching apparatus; `AuthorityEffect: None`.
