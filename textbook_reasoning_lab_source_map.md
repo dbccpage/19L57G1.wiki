@@ -211,8 +211,12 @@ independent novice learning remain outside this selected P200 introduction.
 The separate [P201 calibration guide](textbook_reasoning_lab_calibration_sources) now supports
 Lessons 18–23, adding eleven scoped reports to the combined driver.
 It does not identify the two owners' models or teach P202 clocks.
+The distinct [clock/future-reading route](textbook_reasoning_lab_clocks_sources) now supplies
+Lessons 24–29. Its P202 scope and countdown contrast add sixteen
+reports; the combined driver checks 72. No general bridge between
+the Python pulse and Lean uniform schedules is asserted.
 
 
 ---
 
-Source snapshot: [`6eac8ca8bd2e`](https://github.com/dbccpage/19L57G1/blob/6eac8ca8bd2e7b7bcfed8436a5f052e00ea0954e/textbook/reasoning_lab/SOURCE_MAP.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`e13187961b01`](https://github.com/dbccpage/19L57G1/blob/e13187961b0106f2ff2e34ee4d99caa8b0abcd6e/textbook/reasoning_lab/SOURCE_MAP.md). Teaching apparatus; `AuthorityEffect: None`.

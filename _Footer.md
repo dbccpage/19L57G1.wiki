@@ -92,4 +92,7 @@ Institution acquisition and interpreter revision: [c0474f369111](https://github.
 
 Calibration continuation: [6eac8ca8bd2e](https://github.com/dbccpage/19L57G1/commit/6eac8ca8bd2e7b7bcfed8436a5f052e00ea0954e). Reasoning Lessons 18–23 teach number/standard records, mixed-unit ratios, shared errors and caller premises, with a separate calibration desk and changed practice/answers. Selected P201 algebra remains distinct from physical calibration and P202 clocks. Earlier desks, author pages, Home, all twelve video pairs and unrelated files are preserved; no observations or learner scores are claimed.
 
+
+Clocks and future readings: [e13187961b01](https://github.com/dbccpage/19L57G1/commit/e13187961b0106f2ff2e34ee4d99caa8b0abcd6e). Reasoning Lessons 24–29 teach tick updates, elapsed changes, selected readouts, bounded comparisons and shifted starts, with a separate prediction desk and changed practice/answers. Python and Lean clock rules differ; the countdown is a separately supplied contrast. Selected P202 proofs establish model-specific claims, not physical clock laws. Earlier desks, author pages, Home, all twelve video pairs and unrelated files are preserved; no observations or learner scores are claimed.
+
 </details>

@@ -75,6 +75,25 @@ The [source guide](textbook_reasoning_lab_calibration_sources) separates native 
 book-side premise checks and selected Lean claims. The clock model is
 outside this selected continuation.
 
+## Compare clocks and future readings
+
+This continuation keeps the source's Python pulse and Lean uniform
+rules separate. It introduces a declared countdown contrast for finite
+predictions. No clock bridge or physical synchronization law is assumed.
+
+| Lesson | One question |
+|---|---|
+| [24. Count updates and ticks](textbook_reasoning_lab_24_count_updates_and_ticks) | What does one application of a tick rule count? |
+| [25. Compare changes, not totals](textbook_reasoning_lab_25_compare_changes_not_totals) | Does a starting offset belong in an elapsed ratio? |
+| [26. Read only what is shown](textbook_reasoning_lab_26_read_only_what_is_shown) | Can hidden clocks differ while all selected readouts agree? |
+| [27. How far the record looks](textbook_reasoning_lab_27_how_far_the_record_looks) | Does a finite window include the next untested reading? |
+| [28. Move the start forward](textbook_reasoning_lab_28_move_the_start_forward) | Which comparisons survive a shifted start? |
+| [29. From model ticks to a clock claim](textbook_reasoning_lab_29_from_ticks_to_a_clock_claim) | What connects counter updates to a physical clock? |
+
+Use the separate [clock desk](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/reasoning_lab/clocks.html), [practice](textbook_reasoning_lab_clocks_practice)
+and [answers](textbook_reasoning_lab_clocks_answers). The [source guide](textbook_reasoning_lab_clocks_sources)
+keeps native proofs, finite executions and the countdown explicit.
+
 Then try the original [practice](textbook_reasoning_lab_practice) before opening its [answers](textbook_reasoning_lab_answers).
 For the evidence route, use the changed [envelope example](textbook_reasoning_lab_evidence_practice)
 before its separate [answer guide](textbook_reasoning_lab_evidence_answers).
@@ -90,4 +109,4 @@ time, comprehension, and transfer still require novice testing.
 
 ---
 
-Source snapshot: [`6eac8ca8bd2e`](https://github.com/dbccpage/19L57G1/blob/6eac8ca8bd2e7b7bcfed8436a5f052e00ea0954e/textbook/reasoning_lab/README.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`e13187961b01`](https://github.com/dbccpage/19L57G1/blob/e13187961b0106f2ff2e34ee4d99caa8b0abcd6e/textbook/reasoning_lab/README.md). Teaching apparatus; `AuthorityEffect: None`.

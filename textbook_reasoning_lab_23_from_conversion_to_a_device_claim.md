@@ -66,9 +66,12 @@ with P201. They are not taught or validated by these calibration lessons.
 In particular, the source Python and Lean clocks use different step
 schedules; this route asserts no common clock theorem for them.
 
+Continue to [count updates and ticks](textbook_reasoning_lab_24_count_updates_and_ticks) for
+the separate clock and future-reading route.
+
 AuthorityEffect: None. Blank optional worksheet; zero claimed observations.
 
 
 ---
 
-Source snapshot: [`6eac8ca8bd2e`](https://github.com/dbccpage/19L57G1/blob/6eac8ca8bd2e7b7bcfed8436a5f052e00ea0954e/textbook/reasoning_lab/23_from_conversion_to_a_device_claim.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`e13187961b01`](https://github.com/dbccpage/19L57G1/blob/e13187961b0106f2ff2e34ee4d99caa8b0abcd6e/textbook/reasoning_lab/23_from_conversion_to_a_device_claim.md). Teaching apparatus; `AuthorityEffect: None`.
