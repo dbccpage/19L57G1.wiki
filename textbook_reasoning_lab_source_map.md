@@ -263,10 +263,20 @@ three exactly `propext`, 28 exactly `propext, Quot.sound`.
 Lessons 52–55 add arithmetic, start/step contrasts, a restated supply-history
 argument and a bounded-measure application. [The source guide](textbook_reasoning_lab_induction_sources)
 names the eight book statements and three selected compiled owner reports.
-The combined driver now checks 190 reports: 154 empty, five exactly
+The portion through induction checks 190 reports: 154 empty, five exactly
 `propext`, 31 exactly `propext, Quot.sound`. This adds no research tree.
+
+## Selected X301 interpretation route
+
+Lessons 56–61 consume X301 read-only and keep supplied model semantics,
+intervention menus, panel policy and checksums distinct. The
+[source guide](textbook_reasoning_lab_semantics_sources) records malformed-input and callback
+limits and the Python/Lean differences. Eight owner reports add six
+empty sets and two exactly `propext, Quot.sound`, bringing the combined
+driver to 198: 160 empty, five `propext`, 33 both. No new book theorem,
+physical trial or general refinement is claimed.
 
 
 ---
 
-Source snapshot: [`9f95f47a4861`](https://github.com/dbccpage/19L57G1/blob/9f95f47a4861fb65a6c452a9322f167eea4655f2/textbook/reasoning_lab/SOURCE_MAP.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`c72e7de530c8`](https://github.com/dbccpage/19L57G1/blob/c72e7de530c8e94be3fdf7294b9247d7b1f517d5/textbook/reasoning_lab/SOURCE_MAP.md). Teaching apparatus; `AuthorityEffect: None`.

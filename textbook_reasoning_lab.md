@@ -215,6 +215,28 @@ before the [separate answers](textbook_reasoning_lab_channels_answers). Optional
 
 </details>
 
+<details><summary>Later application: meaning, changes and reports (56–61)</summary>
+
+Use core Reasoning 00–07; read Number 09 before the truth-score lesson
+if fractions are unfamiliar. The other applications and induction route
+are not prerequisites. This selected X301 route supplies its interpretation.
+
+| Lesson | One question |
+|---|---|
+| [56. A claim needs an interpretation](textbook_reasoning_lab_56_a_claim_needs_an_interpretation) | Which model and assignment give the expression its answer? |
+| [57. Name the domain](textbook_reasoning_lab_57_name_the_domain) | Does an empty or smaller domain answer the intended question? |
+| [58. Read the score rule](textbook_reasoning_lab_58_read_the_score_rule) | What does negation do to a score of one half? |
+| [59. Change and compare](textbook_reasoning_lab_59_change_and_compare) | Did an intervention change the answer or disprove an earlier claim? |
+| [60. Agreement and the guard](textbook_reasoning_lab_60_agreement_and_the_guard) | What do panel agreement and step refusal each establish? |
+| [61. A receipt has a scope](textbook_reasoning_lab_61_a_receipt_has_a_scope) | Does a valid checksum establish a verdict's truth? |
+
+Try the eight [changed questions](textbook_reasoning_lab_semantics_practice) before the
+[separate answers](textbook_reasoning_lab_semantics_answers). Optional
+[source details](textbook_reasoning_lab_semantics_sources) retain implementation and callback
+limits. No physical trial or independent observer evidence is supplied.
+
+</details>
+
 The [source map](textbook_reasoning_lab_source_map) separates teaching logic from native
 models; [DEVELOPMENT.md](textbook_reasoning_lab_development) explains reproduction.
 
@@ -224,4 +246,4 @@ derivation. Reading time, understanding and transfer require reader evidence.
 
 ---
 
-Source snapshot: [`9f95f47a4861`](https://github.com/dbccpage/19L57G1/blob/9f95f47a4861fb65a6c452a9322f167eea4655f2/textbook/reasoning_lab/README.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`c72e7de530c8`](https://github.com/dbccpage/19L57G1/blob/c72e7de530c8e94be3fdf7294b9247d7b1f517d5/textbook/reasoning_lab/README.md). Teaching apparatus; `AuthorityEffect: None`.

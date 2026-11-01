@@ -70,6 +70,7 @@ application in every lab.
 
 | Question | Application | Needed tools |
 |---|---|---|
+| What gives a claim meaning, and what does agreement establish? | [Reasoning 56–61](textbook_reasoning_lab_56_a_claim_needs_an_interpretation) | Core reasoning; Number 09 before fractional truth scores |
 | How does a target differ from its stored reading? | [Reasoning 12–17](textbook_reasoning_lab_12_target_and_record) | Core reasoning; Number 00–02 before the share comparisons |
 | What does a changed unit do to a number? | [Reasoning 18–23](textbook_reasoning_lab_18_one_length_two_numbers) | Number 00–02 and 09–12 |
 | What do stored clocks and future comparisons count? | [Reasoning 24–29](textbook_reasoning_lab_24_count_updates_and_ticks) | The calibration route and fraction toolkit |
@@ -93,4 +94,4 @@ AuthorityEffect: None. Reading guidance and proposed prerequisites, not a measur
 
 ---
 
-Source snapshot: [`9f95f47a4861`](https://github.com/dbccpage/19L57G1/blob/9f95f47a4861fb65a6c452a9322f167eea4655f2/textbook/learning_path.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`c72e7de530c8`](https://github.com/dbccpage/19L57G1/blob/c72e7de530c8e94be3fdf7294b9247d7b1f517d5/textbook/learning_path.md). Teaching apparatus; `AuthorityEffect: None`.

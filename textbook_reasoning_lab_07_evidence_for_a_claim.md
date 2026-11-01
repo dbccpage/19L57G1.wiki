@@ -55,9 +55,13 @@ for a declared protocol, fictional raw logs, a conflicting repeat,
 uncertainty, and an optional physical worksheet. The worked example
 keeps calculations on supplied logs separate from actual observations.
 
+For a separate model of expressions and their interpretations, return
+later to [56. A claim needs an interpretation](textbook_reasoning_lab_56_a_claim_needs_an_interpretation).
+It distinguishes model evaluation, changed inputs, panel reports and receipts.
+
 AuthorityEffect: None. No physical measurement or learning outcome is claimed.
 
 
 ---
 
-Source snapshot: [`67d90164ecb6`](https://github.com/dbccpage/19L57G1/blob/67d90164ecb63656564032a4cdf8a739eab6698c/textbook/reasoning_lab/07_evidence_for_a_claim.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`c72e7de530c8`](https://github.com/dbccpage/19L57G1/blob/c72e7de530c8e94be3fdf7294b9247d7b1f517d5/textbook/reasoning_lab/07_evidence_for_a_claim.md). Teaching apparatus; `AuthorityEffect: None`.

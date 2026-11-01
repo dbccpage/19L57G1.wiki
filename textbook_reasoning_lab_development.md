@@ -240,7 +240,19 @@ are checked; the seventh practice question asks for application reasoning
 and is not an observed reader result. Source and false-claim receipts are
 retained separately in the audit's evidence directory.
 
+## Interpretation and reports continuation
+
+Run `python textbook/reasoning_lab/semantics.py` and the existing Reasoning
+wrappers. A separate `-I` process isolates X301's bare module names and
+checks six source text pins. Finite examples cover 24 assignments, 64
+model/domain pairs, 96 panel/menu contexts and 25 score pairs. Seven
+changed computational tasks are checked; the eighth is a protocol question.
+The Lean assembly includes the unchanged whole X301 body and eight selected
+reports, for 198 combined: 160 empty, five `propext`, 33 both. The initial
+two wrong empty-set expectations remain in the local evidence before their
+exact correction. No gate family, native receipt or vocabulary pin changes.
+
 
 ---
 
-Source snapshot: [`9f95f47a4861`](https://github.com/dbccpage/19L57G1/blob/9f95f47a4861fb65a6c452a9322f167eea4655f2/textbook/reasoning_lab/DEVELOPMENT.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`c72e7de530c8`](https://github.com/dbccpage/19L57G1/blob/c72e7de530c8e94be3fdf7294b9247d7b1f517d5/textbook/reasoning_lab/DEVELOPMENT.md). Teaching apparatus; `AuthorityEffect: None`.

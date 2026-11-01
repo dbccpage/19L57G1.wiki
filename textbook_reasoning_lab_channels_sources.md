@@ -72,10 +72,11 @@ changes the model. The physical worksheet remains optional and blank.
 No learning speed, mastery, device validation or measured frequency follows
 from software receipts. AuthorityEffect: None.
 
-The later [induction toolkit](textbook_reasoning_lab_induction_sources) brings the combined
-Reasoning driver to 190 reports; this channel selection stays unchanged.
+The later [induction toolkit](textbook_reasoning_lab_induction_sources) brings the portion
+through induction to 190 reports. The [interpretation route](textbook_reasoning_lab_semantics_sources)
+brings the current combined driver to 198; this channel selection stays unchanged.
 
 
 ---
 
-Source snapshot: [`9f95f47a4861`](https://github.com/dbccpage/19L57G1/blob/9f95f47a4861fb65a6c452a9322f167eea4655f2/textbook/reasoning_lab/CHANNELS_SOURCES.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`c72e7de530c8`](https://github.com/dbccpage/19L57G1/blob/c72e7de530c8e94be3fdf7294b9247d7b1f517d5/textbook/reasoning_lab/CHANNELS_SOURCES.md). Teaching apparatus; `AuthorityEffect: None`.

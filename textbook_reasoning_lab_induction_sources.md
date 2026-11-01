@@ -19,9 +19,12 @@ supplied book examples. None is derived from the opaque mark or from trials.
 The selected compiled native supply and counting reports comprise one
 exactly `propext` and two exactly `propext, Quot.sound`. The eight book
 reports comprise six empty sets, one exactly `propext` and one exactly
-`propext, Quot.sound`. Combined Reasoning has 190 reports: 154 empty,
+`propext, Quot.sound`. The logic-through-induction portion has 190 reports: 154 empty,
 five `propext`, 31 both. These are selected reports, not a replacement
 for the native source census or the full repository gate contract.
+
+The later [interpretation route](textbook_reasoning_lab_semantics_sources) brings the combined
+Reasoning driver to 198 reports; this induction selection stays unchanged.
 
 The source counting comment uses “rounds” for a bound whose formal L
 counts states. The textbook follows the proposition: at most B + 1
@@ -58,4 +61,4 @@ AuthorityEffect: None. Source-grounded mathematical teaching outside the seal.
 
 ---
 
-Source snapshot: [`9f95f47a4861`](https://github.com/dbccpage/19L57G1/blob/9f95f47a4861fb65a6c452a9322f167eea4655f2/textbook/reasoning_lab/INDUCTION_SOURCES.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`c72e7de530c8`](https://github.com/dbccpage/19L57G1/blob/c72e7de530c8e94be3fdf7294b9247d7b1f517d5/textbook/reasoning_lab/INDUCTION_SOURCES.md). Teaching apparatus; `AuthorityEffect: None`.

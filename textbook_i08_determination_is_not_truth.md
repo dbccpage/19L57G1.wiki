@@ -82,6 +82,11 @@ separate evidence outside this model of tables.
 
 </details>
 
+For a separate worked model of formula evaluation and panel reports, see
+[Reasoning 56–61](textbook_reasoning_lab_56_a_claim_needs_an_interpretation).
+That optional X301 route uses its own definitions; it is not a proved
+translation of this institution model.
+
 ## What you need first
 
 Use I02’s recovery rule and I03’s class count. This unit adds a separately supplied target and a rule comparing the report with it.
@@ -416,7 +421,7 @@ This video previews several lessons. Pause it as needed and use the worked examp
 <details>
 <summary>Source edition and checks (optional)</summary>
 
-This page preserves the complete lesson from [source edition `cbe52e4a7c92`](https://github.com/dbccpage/19L57G1/blob/cbe52e4a7c92feeb49fab0afaa817abd1740eeab/textbook/institutions/units/08_determination_is_not_truth.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
+This page preserves the complete lesson from [source edition `c72e7de530c8`](https://github.com/dbccpage/19L57G1/blob/c72e7de530c8e94be3fdf7294b9247d7b1f517d5/textbook/institutions/units/08_determination_is_not_truth.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
 
 [Coverage map](textbook_coverage) · [Research trees](textbook_research_trees) · `AuthorityEffect: None`
 
