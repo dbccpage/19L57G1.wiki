@@ -54,6 +54,13 @@ before the [separate answers](textbook_state_history_answers). Carry the actual
 starting ledger when translating an event; equal final ledgers need not
 have equal histories.
 
+Units 08–10 next compare context answers. Trace a plugging, find a
+particular disagreement, and distinguish a complete search from an early
+stop. Use the [changed context questions](textbook_context_practice) before
+their [answers](textbook_context_answers). The new book search supplies a
+soundness/completeness proof for the native Lean context grammar;
+Python checks and physical observations retain separate scopes.
+
 ## Choose another toolkit when you need it
 
 | What you need next | Read this bounded part | Before it |
@@ -100,4 +107,4 @@ AuthorityEffect: None. Reading guidance and proposed prerequisites, not a measur
 
 ---
 
-Source snapshot: [`b19d5e9b98ad`](https://github.com/dbccpage/19L57G1/blob/b19d5e9b98ad84afe9c66920777bf78ac10ce89d/textbook/learning_path.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`889972b44313`](https://github.com/dbccpage/19L57G1/blob/889972b4431306eca7a988e9f2ed2f46180114a2/textbook/learning_path.md). Teaching apparatus; `AuthorityEffect: None`.

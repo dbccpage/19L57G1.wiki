@@ -131,4 +131,7 @@ Selected interpretation/report route: [c72e7de530c8](https://github.com/dbccpage
 
 Units 04–07 reading review: [b19d5e9b98ad](https://github.com/dbccpage/19L57G1/commit/b19d5e9b98ad84afe9c66920777bf78ac10ce89d). Small tables, prediction disclosures and separate eight-question practice clarify policies, the two readings, event identity, raw duplicate lists and actual-base erasure. Original source fences, videos, figures, desks and author pages are preserved. Model calculations supply no physical identity or reader outcome evidence.
 
+
+Units 08–10 context/search review: [889972b44313](https://github.com/dbccpage/19L57G1/commit/889972b4431306eca7a988e9f2ed2f46180114a2). Small tables, prediction disclosures and separate eight-question practice explain contexts, shared holes, profiles and complete witness search. New book proofs verify finite enumeration and search correctness, and show how a uniform rule can mask separation. Original source fences, videos, figures, desks and author pages are preserved. Model calculations supply no physical identity or reader outcome evidence.
+
 </details>
