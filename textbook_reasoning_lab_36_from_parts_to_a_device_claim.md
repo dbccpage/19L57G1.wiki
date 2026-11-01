@@ -56,9 +56,12 @@ Try the [changed practice](textbook_reasoning_lab_composites_practice) before th
 [answers](textbook_reasoning_lab_composites_answers). Optional [source details](textbook_reasoning_lab_composites_sources)
 state which native definitions, book proofs and finite checks support this route.
 
+Continue with [chances and response rules](textbook_reasoning_lab_37_chances_and_responses)
+in the separate P204 model.
+
 AuthorityEffect: None. Blank optional worksheet; zero physical or learner observations.
 
 
 ---
 
-Source snapshot: [`a567f6399f10`](https://github.com/dbccpage/19L57G1/blob/a567f6399f1030f33d8fb9c2f43e93659a6b2ef3/textbook/reasoning_lab/36_from_parts_to_a_device_claim.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`c8d6ba2913cc`](https://github.com/dbccpage/19L57G1/blob/c8d6ba2913cc28c8a346f996bd5390ea2356dbef/textbook/reasoning_lab/36_from_parts_to_a_device_claim.md). Teaching apparatus; `AuthorityEffect: None`.

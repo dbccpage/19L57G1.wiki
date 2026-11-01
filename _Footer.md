@@ -98,4 +98,7 @@ Clocks and future readings: [e13187961b01](https://github.com/dbccpage/19L57G1/c
 
 Composite systems: [a567f6399f10](https://github.com/dbccpage/19L57G1/commit/a567f6399f1030f33d8fb9c2f43e93659a6b2ef3). Reasoning Lessons 30–36 teach joining, regrouping, actual local dependencies, declared graphs, relay order, exact outcome shares and separate symmetry premises, with a fifth desk and seven changed tasks. Equal shares can hide changed paired readings; graph construction executes no relay. Native graph/Boolean, callback and proof scopes remain explicit. Earlier desks, author pages, Home, all twelve video pairs and unrelated files are preserved; no physical or learner observations are claimed.
 
+
+Chances and responses: [c8d6ba2913cc](https://github.com/dbccpage/19L57G1/commit/c8d6ba2913cc28c8a346f996bd5390ea2356dbef). Reasoning Lessons 37–44 teach normalized preparation chances, conditional responses, mixtures, allowed-family recipe ambiguity, complete branch sums and selection, with a sixth desk and eight changed tasks. Python rational probabilities and native Lean Nat statements retain separate scopes; value equivalence is distinct from literal fraction records. All earlier desks, author pages, Home, corrected videos and unselected content are preserved. No device frequencies or learner scores are claimed.
+
 </details>

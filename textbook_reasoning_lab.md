@@ -114,6 +114,28 @@ Use the separate [composite desk](https://htmlpreview.github.io/?https://raw.git
 [practice](textbook_reasoning_lab_composites_practice) and [answers](textbook_reasoning_lab_composites_answers).
 Optional [source details](textbook_reasoning_lab_composites_sources) retain the precise scope.
 
+## Give chances and responses their separate roles
+
+This selected P204 route starts with two-outcome tables. It distinguishes
+preparation chances, conditional response rules, mixing procedures,
+allowed recipe families, complete branch sums and conditional selection.
+
+| Lesson | One question |
+|---|---|
+| [37. Chances and responses answer different questions](textbook_reasoning_lab_37_chances_and_responses) | Which weights must sum to one? |
+| [38. Multiply, then add](textbook_reasoning_lab_38_multiply_then_add) | How does each outcome contribute to Yes? |
+| [39. Mix recipes and keep the choice procedure](textbook_reasoning_lab_39_mix_recipes_keep_the_choice) | Are the recipe and response choices independent or coordinated? |
+| [40. Recover the indicator weights](textbook_reasoning_lab_40_recover_indicator_weights) | Which specified candidate weights are unique? |
+| [41. Two recipes, one table](textbook_reasoning_lab_41_two_recipes_one_table) | Can different allowed recipes give the same preparation table? |
+| [42. Keep every branch](textbook_reasoning_lab_42_keep_every_branch) | Which sum uses a complete partition? |
+| [43. Sum out A before reading B](textbook_reasoning_lab_43_sum_out_a_before_reading_b) | Does keeping one branch ask the marginal question? |
+| [44. From chance tables to observations](textbook_reasoning_lab_44_from_chances_to_observations) | What evidence connects supplied chances to device counts? |
+
+Use the [valuation desk](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/reasoning_lab/valuations.html), then changed
+[practice](textbook_reasoning_lab_valuations_practice) and separate [answers](textbook_reasoning_lab_valuations_answers).
+The optional [source guide](textbook_reasoning_lab_valuations_sources) keeps Python rational
+probabilities, native Lean Nat results and added book arithmetic distinct.
+
 Then try the original [practice](textbook_reasoning_lab_practice) before opening its [answers](textbook_reasoning_lab_answers).
 For the evidence route, use the changed [envelope example](textbook_reasoning_lab_evidence_practice)
 before its separate [answer guide](textbook_reasoning_lab_evidence_answers).
@@ -129,4 +151,4 @@ time, comprehension, and transfer still require novice testing.
 
 ---
 
-Source snapshot: [`a567f6399f10`](https://github.com/dbccpage/19L57G1/blob/a567f6399f1030f33d8fb9c2f43e93659a6b2ef3/textbook/reasoning_lab/README.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`c8d6ba2913cc`](https://github.com/dbccpage/19L57G1/blob/c8d6ba2913cc28c8a346f996bd5390ea2356dbef/textbook/reasoning_lab/README.md). Teaching apparatus; `AuthorityEffect: None`.
