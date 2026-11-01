@@ -237,6 +237,26 @@ limits. No physical trial or independent observer evidence is supplied.
 
 </details>
 
+<details><summary>Later application: supports, conflicts and withdrawal (62–64)</summary>
+
+Use core Reasoning 00–07 first. The other applications are not prerequisites.
+This selected X302 route follows a supplied notebook through a conflict;
+it does not assume its surviving claims are true of the world.
+
+| Lesson | One question |
+|---|---|
+| [62. Keep the support with the claim](textbook_reasoning_lab_62_keep_the_support) | Which assumptions did this particular derivation use? |
+| [63. Withdraw a support](textbook_reasoning_lab_63_withdraw_a_support) | Which downstream records lose their support? |
+| [64. Choose without claiming truth](textbook_reasoning_lab_64_choose_without_claiming_truth) | What does the declared minimum rule actually select? |
+
+Try the ten [changed questions](textbook_reasoning_lab_revision_practice) before the
+[separate answers](textbook_reasoning_lab_revision_answers). Optional
+[source details](textbook_reasoning_lab_revision_sources) separate recorded conflicts,
+conditional Lean theorems and real observations. Return to the
+[reading path](textbook_learning_path) afterward.
+
+</details>
+
 The [source map](textbook_reasoning_lab_source_map) separates teaching logic from native
 models; [DEVELOPMENT.md](textbook_reasoning_lab_development) explains reproduction.
 
@@ -246,4 +266,4 @@ derivation. Reading time, understanding and transfer require reader evidence.
 
 ---
 
-Source snapshot: [`c72e7de530c8`](https://github.com/dbccpage/19L57G1/blob/c72e7de530c8e94be3fdf7294b9247d7b1f517d5/textbook/reasoning_lab/README.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`b39af739424a`](https://github.com/dbccpage/19L57G1/blob/b39af739424a9e0a08d50a33bae46b1332139186/textbook/reasoning_lab/README.md). Teaching apparatus; `AuthorityEffect: None`.

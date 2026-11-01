@@ -252,7 +252,19 @@ reports, for 198 combined: 160 empty, five `propext`, 33 both. The initial
 two wrong empty-set expectations remain in the local evidence before their
 exact correction. No gate family, native receipt or vocabulary pin changes.
 
+## Supports and withdrawal continuation
+
+Run `python textbook/checks/u00_revision.py` and
+`python textbook/checks/u00_revision_lean.py`. The first checks the three
+lessons, nine computational practice questions and all 128 conflict families
+on three hypothesis names at 27 positive cost assignments (3,456 notebooks).
+It compares an independent subset oracle and replays tied candidates.
+The second assembles unchanged X302 source for eighteen exact native reports:
+seventeen empty and one exactly `propext`. These checks are discovered by
+the canonical textbook job without changing its family definitions.
+No new browser application, video or research receipt is generated.
+
 
 ---
 
-Source snapshot: [`c72e7de530c8`](https://github.com/dbccpage/19L57G1/blob/c72e7de530c8e94be3fdf7294b9247d7b1f517d5/textbook/reasoning_lab/DEVELOPMENT.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`b39af739424a`](https://github.com/dbccpage/19L57G1/blob/b39af739424a9e0a08d50a33bae46b1332139186/textbook/reasoning_lab/DEVELOPMENT.md). Teaching apparatus; `AuthorityEffect: None`.
