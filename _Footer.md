@@ -146,4 +146,7 @@ Units 11–16 reading edition: [fc9364cfb470](https://github.com/dbccpage/19L57G
 
 Units 17–22 reading edition: [7cf8fa7ae698](https://github.com/dbccpage/19L57G1/commit/7cf8fa7ae698e891433389ddbdae5b6d7a47669c). Small examples distinguish request acceptance, all-request repair validity, cost and reversible renaming. Twelve changed questions have separate answers. A completion audit records existing content and the remaining review work. Original source fences, videos, figures, desks and author pages are preserved. Model checks establish no physical observation or learner outcome.
 
+
+Units 17–22 reading edition: [26c06c086421](https://github.com/dbccpage/19L57G1/commit/26c06c086421776e31f2301f254c570dfb6ef472). Small examples distinguish request acceptance, all-request repair validity, cost and reversible renaming. Twelve changed questions have separate answers. A completion audit records existing content and the remaining review work. Original source fences, videos, figures, desks and author pages are preserved. Model checks establish no physical observation or learner outcome.
+
 </details>

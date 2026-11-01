@@ -57,4 +57,4 @@ no measured learner outcome.
 
 ---
 
-Source snapshot: [`7cf8fa7ae698`](https://github.com/dbccpage/19L57G1/blob/7cf8fa7ae698e891433389ddbdae5b6d7a47669c/textbook/repair_practice.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`26c06c086421`](https://github.com/dbccpage/19L57G1/blob/26c06c086421776e31f2301f254c570dfb6ef472/textbook/repair_practice.md). Teaching apparatus; `AuthorityEffect: None`.

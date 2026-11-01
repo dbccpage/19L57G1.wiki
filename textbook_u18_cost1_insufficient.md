@@ -421,7 +421,7 @@ This video previews several lessons. Pause it as needed and use the worked examp
 <details>
 <summary>Source edition and checks (optional)</summary>
 
-This page preserves the complete lesson from [source edition `7cf8fa7ae698`](https://github.com/dbccpage/19L57G1/blob/7cf8fa7ae698e891433389ddbdae5b6d7a47669c/textbook/units/18_cost1_insufficient.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
+This page preserves the complete lesson from [source edition `26c06c086421`](https://github.com/dbccpage/19L57G1/blob/26c06c086421776e31f2301f254c570dfb6ef472/textbook/units/18_cost1_insufficient.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
 
 [Coverage map](textbook_coverage) · [Research trees](textbook_research_trees) · `AuthorityEffect: None`
 

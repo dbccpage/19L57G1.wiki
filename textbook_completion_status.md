@@ -62,17 +62,17 @@ not an implied requirement and would obscure the beginner route.
 - [Coverage matrix](textbook_coverage): all 75 source modules and the
   limits of its declaration-placement claims.
 - [Dated reviews](textbook_audit): corrections and scoped checks already done.
-- [Research inventory](https://github.com/dbccpage/19L57G1/blob/7cf8fa7ae698e891433389ddbdae5b6d7a47669c/textbook/audit/research_inventory.md): 18 selected
+- [Research inventory](https://github.com/dbccpage/19L57G1/blob/26c06c086421776e31f2301f254c570dfb6ef472/textbook/audit/research_inventory.md): 18 selected
   introductions and 105 trees without a dedicated treatment established by
   that inventory; it is not a verdict that all need chapters.
-- [Original gap plan](https://github.com/dbccpage/19L57G1/blob/7cf8fa7ae698e891433389ddbdae5b6d7a47669c/textbook/audit/TEXTBOOK_GAP_PLAN.md): the broader teaching
+- [Original gap plan](https://github.com/dbccpage/19L57G1/blob/26c06c086421776e31f2301f254c570dfb6ef472/textbook/audit/TEXTBOOK_GAP_PLAN.md): the broader teaching
   structure and historical proposed reader targets. Its proposed timings
   are not achieved outcomes or new requirements imposed on the author.
-- [Video review](https://github.com/dbccpage/19L57G1/blob/7cf8fa7ae698e891433389ddbdae5b6d7a47669c/textbook/media/REVIEW_2026-10-28.md): twelve rendered pairs and
+- [Video review](https://github.com/dbccpage/19L57G1/blob/26c06c086421776e31f2301f254c570dfb6ef472/textbook/media/REVIEW_2026-10-28.md): twelve rendered pairs and
   90 settled layout states, with sampled appearance rather than a claim
   about every interpolation frame.
 
 
 ---
 
-Source snapshot: [`7cf8fa7ae698`](https://github.com/dbccpage/19L57G1/blob/7cf8fa7ae698e891433389ddbdae5b6d7a47669c/textbook/completion_status.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`26c06c086421`](https://github.com/dbccpage/19L57G1/blob/26c06c086421776e31f2301f254c570dfb6ef472/textbook/completion_status.md). Teaching apparatus; `AuthorityEffect: None`.
