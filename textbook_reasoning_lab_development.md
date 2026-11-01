@@ -264,7 +264,19 @@ seventeen empty and one exactly `propext`. These checks are discovered by
 the canonical textbook job without changing its family definitions.
 No new browser application, video or research receipt is generated.
 
+## Bounded memory and permission continuation
+
+Run `python textbook/checks/u00_agency.py`,
+`python textbook/checks/u00_agency_lean.py` and
+`python -m unittest textbook.reasoning_lab.test_agency`. An isolated worker
+checks 36 FIFO cases and 2,304 one-step controller cases (672 successes,
+1,632 refusals), plus named lifecycle, license and contract-boundary controls.
+The unchanged separate Lean body supplies sixteen exact reports, each
+`propext, Quot.sound`. Twenty-three normalized source pins preserve the
+selected source identity. Both wrappers are discovered by the canonical
+textbook job. No new browser desk, video or native research receipt is needed.
+
 
 ---
 
-Source snapshot: [`b39af739424a`](https://github.com/dbccpage/19L57G1/blob/b39af739424a9e0a08d50a33bae46b1332139186/textbook/reasoning_lab/DEVELOPMENT.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`d0386aee976e`](https://github.com/dbccpage/19L57G1/blob/d0386aee976e9dc46eec6cb6548ca8376faee0d3/textbook/reasoning_lab/DEVELOPMENT.md). Teaching apparatus; `AuthorityEffect: None`.

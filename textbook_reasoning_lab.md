@@ -257,6 +257,26 @@ conditional Lean theorems and real observations. Return to the
 
 </details>
 
+<details><summary>Later application: bounded memory and permission (65–67)</summary>
+
+Use the Change lab and Reasoning 56 and 59–61 first. One-candidate examples
+need no fractional scores. This selected X303 route supplies its envelope
+and authorization policy; its records are not physical observations.
+
+| Lesson | One question |
+|---|---|
+| [65. Memory has a horizon](textbook_reasoning_lab_65_memory_has_a_horizon) | Does evicting a record undo its event? |
+| [66. Project before permission](textbook_reasoning_lab_66_project_before_permission) | Can an affordable proposal still fail an envelope or license check? |
+| [67. Read a refusal](textbook_reasoning_lab_67_read_a_refusal) | Which state and records remain when an attempt is refused? |
+
+Try the ten [changed questions](textbook_reasoning_lab_agency_practice) before the
+[separate answers](textbook_reasoning_lab_agency_answers). Optional
+[source details](textbook_reasoning_lab_agency_sources) state the action/key assumptions and
+the separate Lean model's scope. Return to the
+[reading path](textbook_learning_path) afterward.
+
+</details>
+
 The [source map](textbook_reasoning_lab_source_map) separates teaching logic from native
 models; [DEVELOPMENT.md](textbook_reasoning_lab_development) explains reproduction.
 
@@ -266,4 +286,4 @@ derivation. Reading time, understanding and transfer require reader evidence.
 
 ---
 
-Source snapshot: [`b39af739424a`](https://github.com/dbccpage/19L57G1/blob/b39af739424a9e0a08d50a33bae46b1332139186/textbook/reasoning_lab/README.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`d0386aee976e`](https://github.com/dbccpage/19L57G1/blob/d0386aee976e9dc46eec6cb6548ca8376faee0d3/textbook/reasoning_lab/README.md). Teaching apparatus; `AuthorityEffect: None`.

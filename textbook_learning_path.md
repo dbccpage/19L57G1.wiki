@@ -97,6 +97,7 @@ application in every lab.
 |---|---|---|
 | What gives a claim meaning, and what does agreement establish? | [Reasoning 56–61](textbook_reasoning_lab_56_a_claim_needs_an_interpretation) | Core reasoning; Number 09 before fractional truth scores |
 | Which claims lose support when an assumption is withdrawn? | [Reasoning 62–64](textbook_reasoning_lab_62_keep_the_support) | Core Reasoning 00–07; other applications are optional |
+| What can limited memory and a model license establish? | [Reasoning 65–67](textbook_reasoning_lab_65_memory_has_a_horizon) | Change lab; Reasoning 56 and 59–61; fractional scores are not needed |
 | How does a target differ from its stored reading? | [Reasoning 12–17](textbook_reasoning_lab_12_target_and_record) | Core reasoning; Number 00–02 before the share comparisons |
 | What does a changed unit do to a number? | [Reasoning 18–23](textbook_reasoning_lab_18_one_length_two_numbers) | Number 00–02 and 09–12 |
 | What do stored clocks and future comparisons count? | [Reasoning 24–29](textbook_reasoning_lab_24_count_updates_and_ticks) | The calibration route and fraction toolkit |
@@ -120,4 +121,4 @@ AuthorityEffect: None. Reading guidance and proposed prerequisites, not a measur
 
 ---
 
-Source snapshot: [`b39af739424a`](https://github.com/dbccpage/19L57G1/blob/b39af739424a9e0a08d50a33bae46b1332139186/textbook/learning_path.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`d0386aee976e`](https://github.com/dbccpage/19L57G1/blob/d0386aee976e9dc46eec6cb6548ca8376faee0d3/textbook/learning_path.md). Teaching apparatus; `AuthorityEffect: None`.
