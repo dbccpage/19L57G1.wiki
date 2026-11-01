@@ -173,6 +173,29 @@ probabilities, native Lean Nat results and added book arithmetic distinct.
 
 </details>
 
+
+<details><summary>Later application: processes and information loss (45–51)</summary>
+
+Use the fraction toolkit and Reasoning 37–38 before this selected X300
+route. It separates process rows, execution order, output chances, stored
+distinctions and recovery from retained information.
+
+| Lesson | One question |
+|---|---|
+| [45. Each input gets a row](textbook_reasoning_lab_45_each_input_gets_a_row) | Which chances sum across inputs, and which across outputs? |
+| [46. Follow the middle value](textbook_reasoning_lab_46_follow_the_middle_value) | Which paths lead through each middle value? |
+| [47. Brackets and order](textbook_reasoning_lab_47_brackets_and_order) | Does changing brackets authorize a swap? |
+| [48. One output table can hide a difference](textbook_reasoning_lab_48_one_output_table) | Does one preparation identify the process? |
+| [49. Process only the stored answer](textbook_reasoning_lab_49_only_the_stored_answer) | What can a function of only the record recover? |
+| [50. Reset and recovery](textbook_reasoning_lab_50_reset_and_recovery) | Which final components does recovery receive? |
+| [51. From rows to a device claim](textbook_reasoning_lab_51_from_rows_to_a_device_claim) | What evidence connects conditional rows to devices? |
+
+Use the [process desk](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/dbccpage/19L57G1/media/reasoning_lab/channels.html), then seven [changed questions](textbook_reasoning_lab_channels_practice)
+before the [separate answers](textbook_reasoning_lab_channels_answers). Optional
+[source details](textbook_reasoning_lab_channels_sources) retain Python/Lean and physical-claim boundaries.
+
+</details>
+
 The [source map](textbook_reasoning_lab_source_map) separates teaching logic from native
 models; [DEVELOPMENT.md](textbook_reasoning_lab_development) explains reproduction.
 
@@ -182,4 +205,4 @@ derivation. Reading time, understanding and transfer require reader evidence.
 
 ---
 
-Source snapshot: [`67d90164ecb6`](https://github.com/dbccpage/19L57G1/blob/67d90164ecb63656564032a4cdf8a739eab6698c/textbook/reasoning_lab/README.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`e492b100aaa2`](https://github.com/dbccpage/19L57G1/blob/e492b100aaa298e886a690e7fec955480c10d817/textbook/reasoning_lab/README.md). Teaching apparatus; `AuthorityEffect: None`.

@@ -104,4 +104,7 @@ Chances and responses: [c8d6ba2913cc](https://github.com/dbccpage/19L57G1/commit
 
 Reading path and arithmetic prerequisites: [67d90164ecb6](https://github.com/dbccpage/19L57G1/commit/67d90164ecb63656564032a4cdf8a739eab6698c). The core Reasoning route ends at 07 with practice and a Search exit; six later applications remain available in disclosures. A new reading guide names bounded prerequisites and pause points. Number 09–12 supplies missing fraction addition, multiplication and positive-divisor division, with six changed tasks and separate answers. Earlier packets, desks, figures, corrected videos, author pages, Home and unselected files are preserved. No measured learning speed or mastery is claimed.
 
+
+Selected channel/process lessons: [e492b100aaa2](https://github.com/dbccpage/19L57G1/commit/e492b100aaa298e886a690e7fec955480c10d817). Reasoning 45–51 adds conditional rows, composition, brackets versus execution order, stored distinctions and reset/recovery. Seven changed tasks have separate answers. A seventh optional branch and process desk preserve the core practice exit. Native Python probability rows, deterministic Lean statements and book binary row algebra retain separate scopes. No device frequencies, physical cost law or learner outcome is inferred. Older desks, figures, corrected media, author pages, Home and unselected files are preserved.
+
 </details>

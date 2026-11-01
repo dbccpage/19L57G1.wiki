@@ -243,11 +243,22 @@ The [reading path](textbook_learning_path) makes 00–07 the first Reasoning
 pass and retains the evidence and later model routes as applications.
 The Number lab's [fraction source guide](textbook_number_lab_fractions_sources)
 adds seven book statements to the already consumed QVal body. With the
-preceding 148-report portion, the combined driver has 155: 127 empty,
+preceding 148-report portion, the logic-through-fractions portion has 155: 127 empty,
 two `propext`, 26 `propext, Quot.sound`. The Number lab's separate
 37-report readout driver is unchanged. No new research tree is introduced.
+
+## Selected X300 process route
+
+Lessons 45–51 consume `research/x300_observer_information` read-only.
+[The source guide](textbook_reasoning_lab_channels_sources) separates exact Python conditional
+rows, deterministic native Lean claims and book binary row algebra.
+Owner sources and receipts are unchanged; general quantitative information
+and physical erasure-cost claims are outside this selection.
+
+The process continuation adds 24 reports for 179 combined: 148 empty,
+three exactly `propext`, 28 exactly `propext, Quot.sound`.
 
 
 ---
 
-Source snapshot: [`67d90164ecb6`](https://github.com/dbccpage/19L57G1/blob/67d90164ecb63656564032a4cdf8a739eab6698c/textbook/reasoning_lab/SOURCE_MAP.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`e492b100aaa2`](https://github.com/dbccpage/19L57G1/blob/e492b100aaa298e886a690e7fec955480c10d817/textbook/reasoning_lab/SOURCE_MAP.md). Teaching apparatus; `AuthorityEffect: None`.

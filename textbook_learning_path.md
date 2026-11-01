@@ -71,6 +71,7 @@ application in every lab.
 | What do stored clocks and future comparisons count? | [Reasoning 24–29](textbook_reasoning_lab_24_count_updates_and_ticks) | The calibration route and fraction toolkit |
 | What survives joining systems or changing one part? | [Reasoning 30–36](textbook_reasoning_lab_30_join_records_keep_names) | Core reasoning, protocol route, fraction toolkit |
 | How do preparation chances and responses combine? | [Reasoning 37–44](textbook_reasoning_lab_37_chances_and_responses) | Fraction toolkit; composite route for joint/marginal comparisons |
+| What does a process preserve or lose? | [Reasoning 45–51](textbook_reasoning_lab_45_each_input_gets_a_row) | Fraction toolkit, Reasoning 37–38 and core function/recovery lessons |
 | How does a proposed rule meet actual records? | [Reasoning 08–11](textbook_reasoning_lab_08_from_a_model_to_a_trial) | Core reasoning; physical activity is optional |
 
 The [Reasoning hub](textbook_reasoning_lab) keeps all branches available.
@@ -88,4 +89,4 @@ AuthorityEffect: None. Reading guidance and proposed prerequisites, not a measur
 
 ---
 
-Source snapshot: [`67d90164ecb6`](https://github.com/dbccpage/19L57G1/blob/67d90164ecb63656564032a4cdf8a739eab6698c/textbook/learning_path.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`e492b100aaa2`](https://github.com/dbccpage/19L57G1/blob/e492b100aaa298e886a690e7fec955480c10d817/textbook/learning_path.md). Teaching apparatus; `AuthorityEffect: None`.

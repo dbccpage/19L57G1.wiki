@@ -56,7 +56,10 @@ the added book statements.
 
 AuthorityEffect: None. Blank optional worksheet; zero measured trials or learner scores.
 
+An optional next route starts with [45. Each input gets a row](textbook_reasoning_lab_45_each_input_gets_a_row).
+It supplies explicit update rules that the valuation API itself does not define.
+
 
 ---
 
-Source snapshot: [`c8d6ba2913cc`](https://github.com/dbccpage/19L57G1/blob/c8d6ba2913cc28c8a346f996bd5390ea2356dbef/textbook/reasoning_lab/44_from_chances_to_observations.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`e492b100aaa2`](https://github.com/dbccpage/19L57G1/blob/e492b100aaa298e886a690e7fec955480c10d817/textbook/reasoning_lab/44_from_chances_to_observations.md). Teaching apparatus; `AuthorityEffect: None`.

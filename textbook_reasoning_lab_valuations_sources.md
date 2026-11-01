@@ -114,7 +114,8 @@ reports: 123 empty sets, two `propext`, 23 `propext, Quot.sound`.
 The native 85-theorem compiled census includes generated declarations
 and remains a separate historical receipt. No native receipt is rebuilt. The later
 [fraction prerequisite toolkit](textbook_number_lab_fractions_sources) adds
-seven book reports; the combined driver then checks 155.
+seven book reports; the logic-through-fractions portion then checks 155. The later
+[process route](textbook_reasoning_lab_channels_sources) brings the combined driver to 179.
 
 Initial book attempts failed to synthesize a decision procedure for the
 defined equivalence, and an automated tactic introduced Classical.choice.
@@ -131,4 +132,4 @@ frequency, calibrated device probability or learner score.
 
 ---
 
-Source snapshot: [`67d90164ecb6`](https://github.com/dbccpage/19L57G1/blob/67d90164ecb63656564032a4cdf8a739eab6698c/textbook/reasoning_lab/VALUATIONS_SOURCES.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`e492b100aaa2`](https://github.com/dbccpage/19L57G1/blob/e492b100aaa298e886a690e7fec955480c10d817/textbook/reasoning_lab/VALUATIONS_SOURCES.md). Teaching apparatus; `AuthorityEffect: None`.
