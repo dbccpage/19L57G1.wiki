@@ -4,7 +4,7 @@
 
 `Part 1 · Derivation` · `U37` · Lesson 38 of 75
 
-Start with the [First pass](#first-pass-two-dots-and-two-separate-questions). The lesson states its definitions, conditions and limits.
+Start with the [First pass](#user-content-first-pass-two-dots-and-two-separate-questions). The lesson states its definitions, conditions and limits.
 
 # Unit 37. An inventory is not a derivation
 
@@ -654,7 +654,7 @@ This video previews several lessons. Pause it as needed and use the worked examp
 <details>
 <summary>Source edition and checks (optional)</summary>
 
-This page preserves the complete lesson from [source edition `16456f1a677b`](https://github.com/dbccpage/19L57G1/blob/16456f1a677bfc71d36bc34e237bf58a8cc3609f/textbook/units/37_an_inventory_is_not_a_derivation.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
+This page preserves the complete lesson from [source edition `4b1ec53d5588`](https://github.com/dbccpage/19L57G1/blob/4b1ec53d55883eac905c00ae189c083710d22008/textbook/units/37_an_inventory_is_not_a_derivation.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
 
 [Coverage map](textbook_coverage) · [Research trees](textbook_research_trees) · `AuthorityEffect: None`
 
