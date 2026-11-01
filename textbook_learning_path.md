@@ -48,6 +48,12 @@ lesson and its First pass example; the optional Act video follows it. After Unit
 a definition needs an example; the research branches are not admission
 requirements for starting Unit 00.
 
+Continue through Units 04–07 for policies, the two readings and token
+erasure. Try the [eight state/history questions](textbook_state_history_practice)
+before the [separate answers](textbook_state_history_answers). Carry the actual
+starting ledger when translating an event; equal final ledgers need not
+have equal histories.
+
 ## Choose another toolkit when you need it
 
 | What you need next | Read this bounded part | Before it |
@@ -94,4 +100,4 @@ AuthorityEffect: None. Reading guidance and proposed prerequisites, not a measur
 
 ---
 
-Source snapshot: [`c72e7de530c8`](https://github.com/dbccpage/19L57G1/blob/c72e7de530c8e94be3fdf7294b9247d7b1f517d5/textbook/learning_path.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`b19d5e9b98ad`](https://github.com/dbccpage/19L57G1/blob/b19d5e9b98ad84afe9c66920777bf78ac10ce89d/textbook/learning_path.md). Teaching apparatus; `AuthorityEffect: None`.

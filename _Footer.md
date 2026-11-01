@@ -128,4 +128,7 @@ Induction prerequisite, explicit finite-carrier control: [9f95f47a4861](https://
 
 Selected interpretation/report route: [c72e7de530c8](https://github.com/dbccpage/19L57G1/commit/c72e7de530c8e94be3fdf7294b9247d7b1f517d5). Reasoning 56–61 separates formula interpretation, domains, truth scores, model changes, panel policy and checksum scope. Eight changed questions have separate answers. Core reasoning and Number 09 for halves are sufficient. Native model and implementation differences remain explicit. Existing Unit quotations, corrected media, figures, desks and author pages are preserved. No observation or learner outcome is inferred.
 
+
+Units 04–07 reading review: [b19d5e9b98ad](https://github.com/dbccpage/19L57G1/commit/b19d5e9b98ad84afe9c66920777bf78ac10ce89d). Small tables, prediction disclosures and separate eight-question practice clarify policies, the two readings, event identity, raw duplicate lists and actual-base erasure. Original source fences, videos, figures, desks and author pages are preserved. Model calculations supply no physical identity or reader outcome evidence.
+
 </details>
