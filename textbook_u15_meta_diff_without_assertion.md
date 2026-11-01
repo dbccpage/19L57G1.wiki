@@ -303,7 +303,7 @@ This video previews several lessons. Pause it as needed and use the worked examp
 <details>
 <summary>Source edition and checks (optional)</summary>
 
-This page preserves the complete lesson from [source edition `1c26b8bda484`](https://github.com/dbccpage/19L57G1/blob/1c26b8bda484e3d828021fe2c5447c1b7c47be0c/textbook/units/15_meta_diff_without_assertion.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
+This page preserves the complete lesson from [source edition `fc9364cfb470`](https://github.com/dbccpage/19L57G1/blob/fc9364cfb47012819e8bbe3438a43b8cac434183/textbook/units/15_meta_diff_without_assertion.md). The lesson names its definitions, proof sources and local checks. Publishing a page does not run those checks.
 
 [Coverage map](textbook_coverage) · [Research trees](textbook_research_trees) · `AuthorityEffect: None`
 

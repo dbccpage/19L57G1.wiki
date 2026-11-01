@@ -140,4 +140,7 @@ Units 08–10 final reading edition: [eb5be08f4f02](https://github.com/dbccpage/
 
 Units 11–16 reading edition: [1c26b8bda484](https://github.com/dbccpage/19L57G1/commit/1c26b8bda484e3d828021fe2c5447c1b7c47be0c). Small examples distinguish admission assumptions, old comparisons, separate relation models and requests. Twelve changed questions have separate answers. Original source fences, videos, figures, desks and author pages are preserved. Model checks establish no physical observation or learner outcome.
 
+
+Units 11–16 reading edition: [fc9364cfb470](https://github.com/dbccpage/19L57G1/commit/fc9364cfb47012819e8bbe3438a43b8cac434183). Small examples distinguish admission assumptions, old comparisons, separate relation models and requests. Twelve changed questions have separate answers. Original source fences, videos, figures, desks and author pages are preserved. Model checks establish no physical observation or learner outcome.
+
 </details>

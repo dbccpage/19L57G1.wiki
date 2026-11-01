@@ -112,4 +112,4 @@ AuthorityEffect: None. Reading guidance and proposed prerequisites, not a measur
 
 ---
 
-Source snapshot: [`1c26b8bda484`](https://github.com/dbccpage/19L57G1/blob/1c26b8bda484e3d828021fe2c5447c1b7c47be0c/textbook/learning_path.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`fc9364cfb470`](https://github.com/dbccpage/19L57G1/blob/fc9364cfb47012819e8bbe3438a43b8cac434183/textbook/learning_path.md). Teaching apparatus; `AuthorityEffect: None`.

@@ -1,6 +1,6 @@
 [Genesis Wiki](Home) · [Start here](textbook_start_here) · [Reading formal statements](textbook_reading_formal)
 
-# Units 11â€“16: answers
+# Units 11–16: answers
 
 Attempt one group of [practice questions](textbook_admission_practice) first.
 
@@ -60,4 +60,4 @@ AuthorityEffect: None. Model answers and an unperformed observation question.
 
 ---
 
-Source snapshot: [`1c26b8bda484`](https://github.com/dbccpage/19L57G1/blob/1c26b8bda484e3d828021fe2c5447c1b7c47be0c/textbook/admission_answers.md). Teaching apparatus; `AuthorityEffect: None`.
+Source snapshot: [`fc9364cfb470`](https://github.com/dbccpage/19L57G1/blob/fc9364cfb47012819e8bbe3438a43b8cac434183/textbook/admission_answers.md). Teaching apparatus; `AuthorityEffect: None`.
